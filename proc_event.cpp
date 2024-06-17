@@ -14,11 +14,6 @@ void* hk::proc_event(const SDK::UObject* this_, SDK::UFunction* func, void* para
 
 	auto caller_name = this_->GetName();
 
-	if (caller_name.find("CameraComponent") != std::string::npos) {
-		const auto func_name = func->GetName();
-		printf("Caller: %s Function: %s\n", caller_name.c_str(), func_name.c_str());
-	}
-
 	caller_name.pop_back();
 
 	if (caller_name == "TsAnimNotifyReSkillEvent_C_") {
