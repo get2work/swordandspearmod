@@ -1,0 +1,16 @@
+#pragma once
+#include <Windows.h>
+#include <WinUser.h>
+#include <iostream>
+#include <chrono>
+#include <fstream>
+#include <string>
+#include <pugixml.hpp>
+#include <shlobj.h>
+#include <shlwapi.h>
+#include <locale>
+#include <codecvt>
+#include <vector>
+#include <filesystem>
+#include <unordered_map>
+#include <map>
