@@ -23,11 +23,6 @@ namespace globals {
 
 	inline std::unordered_map<std::string, std::string> custom_items;
 
-	inline uintptr_t proc_event = 0x0;
-	inline uintptr_t base = 0x00;
-	inline uintptr_t newstring_offset = 0x4CCCCC0;
-	inline uintptr_t newstring = 0x00;
-
 	inline void print(const char* text)
 	{
 	#ifdef _DEBUG
@@ -55,6 +50,7 @@ namespace globals {
 		bool pm_flyhackkeystate = false;
 		int pm_flyhackkey = 0;
 		int pm_flyhackkeymode = 1;
+		float pm_flyhackspeed = 1.f;
 
 		bool pm_speedhack = true;
 		bool pm_speedhackkeystate = false;

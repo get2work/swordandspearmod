@@ -8,7 +8,7 @@ struct draw_item {
 	std::string name = "";
 	std::string distance = "";
 	SDK::AActor* actor = nullptr;
-	ImU32 color;
+	ImU32 color = NULL;
 };
 
 struct draw_creature {

@@ -9,8 +9,6 @@
 #include "esp.h"
 #include "misc.h"
 
-rD3D11 rd11;
-bool ShowMenu = false;
 bool ImGui_Initialised = false;
 WNDCLASSEX WindowClass;
 HWND WindowHwnd;
@@ -62,15 +60,15 @@ LRESULT CALLBACK hWndProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam) {
     return CallWindowProc(Process::WndProc, hwnd, uMsg, wParam, lParam);
 }
 
-HRESULT __stdcall hkPresent(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT Flags)
+HRESULT __stdcall hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT Flags)
 {
     if (GetAsyncKeyState(VK_DELETE) & 1) {
         globals::unload = true;
-        return rd11.oPresentTramp(pSwapChain, SyncInterval, Flags);
+        return g_hk.o_present(pSwapChain, SyncInterval, Flags);
     }
 
     if (globals::unload)
-        return rd11.oPresentTramp(pSwapChain, SyncInterval, Flags);
+        return g_hk.o_present(pSwapChain, SyncInterval, Flags);
 
     if (!ImGui_Initialised) {
         if (rd11.InitD3DDraw(pSwapChain)) {
@@ -106,32 +104,37 @@ HRESULT __stdcall hkPresent(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT 
 
     ImGui::NewFrame();
 
-    g_menu.update_key_states();
+    if (g_mem.threads_complete >= 3) {
+        g_menu.update_key_states();
 
-    g_menu.render();
+        g_menu.render();
 
-    g_misc.run();
-    g_esp.main();
+        g_misc.run();
+        g_esp.main();
+    }
+    else {
+        g_render.render_text(ImGui::GetForegroundDrawList(), "Loading...", ImVec2(200, 200), 64, g_menu.get_u32(SDK::FColor(0, 255, 0, 255)));
+    }
 
     ImGui::Render();
 
     rd11.pContext->OMSetRenderTargets(1, &rd11.pRenderTargetView, NULL);
     ImGui_ImplDX11_RenderDrawData(ImGui::GetDrawData());
 
-	return rd11.oPresentTramp(pSwapChain, SyncInterval, Flags);
+	return g_hk.o_present(pSwapChain, SyncInterval, Flags);
 }
 
-void __stdcall hkDrawIndexed(ID3D11DeviceContext* pContext, UINT IndexCount, UINT StartIndexLocation, INT BaseVertexLocation) {
+void __stdcall hk_draw_indexed(ID3D11DeviceContext* pContext, UINT IndexCount, UINT StartIndexLocation, INT BaseVertexLocation) {
     //rd11.oDrawIndexedTramp(pContext, IndexCount, StartIndexLocation, BaseVertexLocation);
 }
 
-HRESULT hkResizeBuffers(IDXGISwapChain* pThis, UINT BufferCount, UINT Width, UINT Height, DXGI_FORMAT NewFormat, UINT SwapChainFlags) {
+HRESULT hk_resize_buffers(IDXGISwapChain* pThis, UINT BufferCount, UINT Width, UINT Height, DXGI_FORMAT NewFormat, UINT SwapChainFlags) {
     if (rd11.pRenderTargetView) {
         rd11.pContext->OMSetRenderTargets(0, 0, 0);
         rd11.pRenderTargetView->Release();
     }
 
-    HRESULT hr = rd11.oResizeBuffersTramp(pThis, BufferCount, Width, Height, NewFormat, SwapChainFlags);
+    HRESULT hr = g_hk.o_resize_buffers(pThis, BufferCount, Width, Height, NewFormat, SwapChainFlags);
 
     if (!rd11.pDevice || !rd11.pRenderTargetView || !rd11.pContext)
         return hr;

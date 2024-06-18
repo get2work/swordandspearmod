@@ -9,7 +9,6 @@
 // Package: CoreUObject
 
 #include "Basic.hpp"
-#include "../hooks.h"
 
 
 namespace SDK
@@ -64,19 +63,13 @@ public:
 		return static_cast<UEType*>(FindObjectFastImpl(Name, RequiredType));
 	}
 
-	//void ProcessEvent(class UFunction* Function, void* Parms) const
-	//{
-	//	InSDKUtils::CallGameFunction(InSDKUtils::GetVirtualFunction<void(*)(const UObject*, class UFunction*, void*)>(this, Offsets::ProcessEventIdx), this, Function, Parms);
-	//}
-
-	void ProcessEvent(class UFunction* function, void* parms)
+	void ProcessEvent(class UFunction* Function, void* Parms) const
 	{
-		return BasicFilesImpleUtils::ProcessEvent(this, function, parms);
-	}
-
-	void ProcessEvent(class UFunction* function, void* parms) const
-	{
-		return BasicFilesImpleUtils::ProcessEvent(this, function, parms);
+		if (g_hk.hooked_proc_event) {
+			g_hk.o_proc_event(this, Function, Parms);
+			return;
+		}
+		InSDKUtils::CallGameFunction(InSDKUtils::GetVirtualFunction<void(*)(const UObject*, class UFunction*, void*)>(this, Offsets::ProcessEventIdx), this, Function, Parms);
 	}
 
 	static class UClass* StaticClass()

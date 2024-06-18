@@ -53,9 +53,6 @@
     <ClCompile Include="SDK\Engine_functions.cpp">
       <Filter>sdk</Filter>
     </ClCompile>
-    <ClCompile Include="SDK\ABP_MonsterCommon_functions.cpp">
-      <Filter>sdk</Filter>
-    </ClCompile>
     <ClCompile Include="SDK\KuroAnim_functions.cpp">
       <Filter>sdk</Filter>
     </ClCompile>
@@ -92,6 +89,18 @@
     <ClCompile Include="misc.cpp">
       <Filter>hacks\misc</Filter>
     </ClCompile>
+    <ClCompile Include="mem.cpp">
+      <Filter>utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="hooks.cpp">
+      <Filter>hooks</Filter>
+    </ClCompile>
+    <ClCompile Include="fps_hack.cpp">
+      <Filter>hooks</Filter>
+    </ClCompile>
+    <ClCompile Include="SDK\AnimNotifyEffect_functions.cpp">
+      <Filter>sdk</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Filter Include="pch">
@@ -126,6 +135,9 @@
     </Filter>
     <Filter Include="hacks\misc">
       <UniqueIdentifier>{18311fd6-55c1-4a31-a5bc-0c51b23c33cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="utilities">
+      <UniqueIdentifier>{b219e701-4dca-46e3-9fec-3b089417b53f}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
@@ -207,6 +219,12 @@
     </ClInclude>
     <ClInclude Include="config.hpp">
       <Filter>menu</Filter>
+    </ClInclude>
+    <ClInclude Include="mem.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="custom_sdk.h">
+      <Filter>sdk</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

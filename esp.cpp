@@ -2,7 +2,6 @@
 #include "globals.h"
 #include "SDK/CoreUObject_classes.hpp"
 #include "SDK/Engine_classes.hpp"
-#include "SDK/ABP_MonsterCommon_classes.hpp"
 #include "rD3D11.h"
 #include "render.h"
 #include <array>
@@ -104,6 +103,8 @@ auto c_esp::update( ) -> void
 		auto name = actor->GetFullName();
 			
 		if (name.find("BP_BaseItem_C") != std::string::npos) {
+			root_comp->SetVisibility(true, true);
+
 			if (controller->ProjectWorldLocationToScreen(location, &screen_pos, false)) {
 
 				const auto bpname = actor->BlueprintTypeName.ToString();

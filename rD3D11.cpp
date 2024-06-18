@@ -1,6 +1,9 @@
 #include "pch.h"
 #include "rD3D11.h"
 #include "globals.h"
+#include "hooks.h"
+
+rD3D11 rd11;
 
 bool rD3D11::GetDeviceContextRenderTarget(IDXGISwapChain* pSwapchain)
 {
@@ -63,63 +66,19 @@ bool rD3D11::DummyDeviceGetPresent()
 
 	if (FAILED(hr)) return false;
 
-	void** pVMT = *(void***)pSwapchain;
+	auto pVMT = *(void***)pSwapchain;
 
 	// Get Present's address out of vmt
-	oPresent = (fnPresent)(pVMT[(UINT)IDXGISwapChainVMT::Present]);
-	oResizeBuffers = (fnResizeBuffers)(pVMT[(UINT)IDXGISwapChainVMT::ResizeBuffers]);
-	oDrawIndexed = (fnDrawIndexed)(pVMT[(UINT)IDXGISwapChainVMT::GetDesc]);
+
+	g_hk.p_present = (fn_present)(pVMT[(UINT)IDXGISwapChainVMT::Present]);
+	g_hk.p_resizebuffers = (fn_resize_buffers)(pVMT[(UINT)IDXGISwapChainVMT::ResizeBuffers]);
+	g_hk.p_drawindexed = (fn_draw_indexed)(pVMT[(UINT)IDXGISwapChainVMT::GetDesc]);
 
 	// got what we need, we can release device and swapchain now
 	//safe_release(pSwapchain);
 	safe_release(pDevice);
 
 	return true;
-}
-
-bool rD3D11::HookD3D()
-{
-	if (MH_CreateHook(oPresent, &hkPresent, (LPVOID*)(&oPresentTramp)) == MH_OK)
-	{
-		MH_STATUS stat = MH_EnableHook(oPresent);
-		printf("Status: %d\n", stat);
-		printf("hkPresent Hook enabled\n");
-	}
-	else
-	{
-		return false;
-		printf("Failed to hook hkPresent\n");
-	}
-
-	if (MH_CreateHook(oResizeBuffers, &hkResizeBuffers, (LPVOID*)(&oResizeBuffersTramp)) == MH_OK)
-	{
-		MH_STATUS stat = MH_EnableHook(oResizeBuffers);
-		printf("Status: %d\n", stat);
-		printf("hkResizeBuffers Hook enabled\n");
-	}
-	else
-	{
-		return false;
-		printf("Failed to hook hkResizeBuffers\n");
-	}
-
-	if (MH_CreateHook(oDrawIndexed, &hkDrawIndexed, (LPVOID*)(&oDrawIndexedTramp)) == MH_OK)
-	{
-		MH_STATUS stat = MH_EnableHook(oDrawIndexed);
-		printf("Status: %d\n", stat);
-		printf("hkDrawIndexed Hook enabled\n");
-	}
-	else
-	{
-		return false;
-		printf("Failed to hook hkDrawIndexed\n");
-	}
-	return true;
-}
-
-void rD3D11::UnHook()
-{
-
 }
 
 HWND FindMainWindow(DWORD dwPID)
@@ -151,6 +110,5 @@ void rD3D11::CleanupD3D()
 
 rD3D11::~rD3D11()
 {
-	UnHook();
 	CleanupD3D();
 }

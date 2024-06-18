@@ -444,7 +444,7 @@ public:
 	}
 };
 //static_assert(alignof(UKuroBezierMeshComponent) == 0x000010, "Wrong alignment on UKuroBezierMeshComponent");
-////static_assert(sizeof(UKuroBezierMeshComponent) == 0x000630, "Wrong size on UKuroBezierMeshComponent");
+//static_assert(sizeof(UKuroBezierMeshComponent) == 0x000630, "Wrong size on UKuroBezierMeshComponent");
 
 // Class KuroRenderingRuntimeBPPlugin.KuroUiSceneRootActor
 // 0x0000 (0x02A8 - 0x02A8)

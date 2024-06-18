@@ -168,6 +168,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="hooks.cpp" />
+    <ClCompile Include="mem.cpp" />
     <ClCompile Include="misc.cpp" />
     <ClCompile Include="proc_event.cpp" />
     <ClCompile Include="eval_script.cpp" />
@@ -185,7 +187,7 @@
     <ClCompile Include="pch.cpp" />
     <ClCompile Include="present.cpp" />
     <ClCompile Include="rD3D11.cpp" />
-    <ClCompile Include="SDK\ABP_MonsterCommon_functions.cpp" />
+    <ClCompile Include="SDK\AnimNotifyEffect_functions.cpp" />
     <ClCompile Include="SDK\Basic.cpp" />
     <ClCompile Include="SDK\CoreUObject_functions.cpp" />
     <ClCompile Include="SDK\Engine_functions.cpp" />
@@ -198,13 +200,16 @@
     <ClCompile Include="SDK\TsAnimNotifyReSkillEvent_functions.cpp" />
     <ClCompile Include="SDK\TsAnimNotifyStateCounterAttack_functions.cpp" />
     <ClCompile Include="SDK\UMG_functions.cpp" />
+    <ClCompile Include="fps_hack.cpp" />
     <ClCompile Include="ui.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="config.hpp" />
     <ClInclude Include="cousine.h" />
+    <ClInclude Include="custom_sdk.h" />
     <ClInclude Include="droid.h" />
     <ClInclude Include="fonts.h" />
+    <ClInclude Include="mem.h" />
     <ClInclude Include="misc.h" />
     <ClInclude Include="old.h" />
     <ClInclude Include="render.h" />

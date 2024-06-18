@@ -39,15 +39,16 @@ public:
 
 	auto update_combo(bool force_update = false) -> void;
 
-private:
-	auto setup_style() -> void;
-	auto setup_colors() -> void;
-
 	inline auto get_u32(SDK::FColor _color) -> ImU32
 	{
 		return ((_color.A & 0xff) << 24) + ((_color.B & 0xff) << 16) + ((_color.G & 0xff) << 8)
 			+ (_color.R & 0xff);
 	}
+
+private:
+	auto setup_style() -> void;
+	auto setup_colors() -> void;
+
 
 	ImGuiStyle        _style;
 	ImVec4			  background = ImVec4(0.02f, 0.f, 0.05f, 0.4f);

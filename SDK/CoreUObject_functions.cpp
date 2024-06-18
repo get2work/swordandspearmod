@@ -12,7 +12,7 @@
 
 #include "CoreUObject_classes.hpp"
 #include "CoreUObject_parameters.hpp"
-#include "../hooks.h"
+
 
 namespace SDK
 {
@@ -115,12 +115,6 @@ bool UObject::IsA(EClassCastFlags TypeFlags) const
 
 bool UObject::IsA(class UClass* TypeClass) const
 {
-	if (!TypeClass)
-		return false;
-
-	if (!Class)
-		return false;
-
 	return Class->IsSubclassOf(TypeClass);
 }
 

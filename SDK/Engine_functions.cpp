@@ -1092,7 +1092,7 @@ bool AActor::K2_SetActorLocation(const struct FVector& NewLocation, bool bSweep,
 
 	Params::Actor_K2_SetActorLocation Parms{};
 
-	Parms.NewLocation = NewLocation;
+	Parms.NewLocation = std::move(NewLocation);
 	Parms.bSweep = bSweep;
 	Parms.bTeleport = bTeleport;
 

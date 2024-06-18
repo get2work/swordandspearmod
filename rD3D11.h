@@ -14,12 +14,6 @@
 #pragma comment(lib, "d3d11.lib")
 #pragma comment(lib, "d3dcompiler.lib")
 
-HRESULT __stdcall hkPresent(IDXGISwapChain* pThis, UINT SyncInterval, UINT Flags);
-HRESULT __stdcall hkResizeBuffers(IDXGISwapChain* pThis, UINT BufferCount, UINT Width, UINT Height, DXGI_FORMAT NewFormat, UINT SwapChainFlags);
-void __stdcall hkDrawIndexed(ID3D11DeviceContext* pContext, UINT IndexCount, UINT StartIndexLocation, INT BaseVertexLocation);
-
-class rD3D11;
-
 class rD3D11
 {
 public:
@@ -35,29 +29,18 @@ public:
 	D3D11_VIEWPORT myViewport;
 	DirectX::XMMATRIX mOrtho;
 
-	//hook stuff
-	using fnPresent = HRESULT(__stdcall*)(IDXGISwapChain* pThis, UINT SyncInterval, UINT Flags);
-	void* oPresent;					// Pointer to the original Present function
-	fnPresent oPresentTramp;		// Pointer to our trampoline
-
-	using fnResizeBuffers = HRESULT(__stdcall*)(IDXGISwapChain* pThis, UINT BufferCount, UINT Width, UINT Height, DXGI_FORMAT NewFormat, UINT SwapChainFlags);
-	void* oResizeBuffers;
-	fnResizeBuffers oResizeBuffersTramp;
-
-	using fnDrawIndexed = void(__stdcall*)(ID3D11DeviceContext* pContext, UINT IndexCount, UINT StartIndexLocation, INT BaseVertexLocation);
-	void* oDrawIndexed;
-	fnDrawIndexed oDrawIndexedTramp;
+	using fn_present = HRESULT(__stdcall*)(IDXGISwapChain* pThis, UINT SyncInterval, UINT Flags);
+	using fn_resize_buffers = HRESULT(__stdcall*)(IDXGISwapChain* pThis, UINT BufferCount, UINT Width, UINT Height, DXGI_FORMAT NewFormat, UINT SwapChainFlags);
+	using fn_draw_indexed = void(__stdcall*)(ID3D11DeviceContext* pContext, UINT IndexCount, UINT StartIndexLocation, INT BaseVertexLocation);
 
 	bool DummyDeviceGetPresent();
-	bool HookD3D();
-	
+
 	//These are all executed inside InitD3Draw()
 	bool GetDeviceContextRenderTarget(IDXGISwapChain* pSwapchain);
 
 	bool InitD3DDraw(IDXGISwapChain* pSwapchain); //call this inside the Present() hook
 
 	void CleanupD3D();
-	void UnHook();
 
 	~rD3D11();
 };

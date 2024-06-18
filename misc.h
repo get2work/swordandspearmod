@@ -6,6 +6,8 @@ class c_misc
 public:
 	auto run() -> void;
 
+	auto fps_hack() -> void;
+
 	auto speed_hack(SDK::ACharacter* localplayer) -> void;
 
 	auto fly_hack(SDK::ACharacter* localplayer) -> void;
@@ -14,6 +16,7 @@ private:
 	bool b_reset_fly = false;
 	bool b_reset_speedhack = false;
 	int tick_count = false;
+	float old_fps = -1.f;
 };
 
 extern c_misc g_misc;

@@ -16,6 +16,8 @@
 
 #include "../PropertyFixup.hpp"
 #include "../UnrealContainers.hpp"
+#include "../mem.h"
+#include "../hooks.h"
 
 namespace SDK
 {
@@ -43,7 +45,7 @@ namespace InSDKUtils
 {
 	inline uintptr_t GetImageBase()
 	{
-		return reinterpret_cast<uintptr_t>(GetModuleHandle(0));
+		return g_mem.exe_base;
 	}
 
 	template<typename FuncType>
@@ -52,13 +54,6 @@ namespace InSDKUtils
 		void** VTable = *reinterpret_cast<void***>(const_cast<void*>(ObjectInstance));
 
 		return reinterpret_cast<FuncType>(VTable[Index]);
-	}
-
-	template<typename Fn>
-	inline Fn GetVFunction(const void* instance, std::size_t index)
-	{
-		auto vtable = *reinterpret_cast<const void***>(const_cast<void*>(instance));
-		return reinterpret_cast<Fn>(vtable[index]);
 	}
 
 	template<typename FuncType, typename... ParamTypes>
@@ -108,16 +103,6 @@ namespace BasicFilesImpleUtils
 	UObject* GetObjectByIndex(int32 Index);
 
 	UFunction* FindFunctionByFName(const FName* Name);
-
-	inline void ProcessEvent(UObject* caller, class UFunction* function, void* parms)
-	{
-		return InSDKUtils::GetVFunction<void(*)(UObject*, class UFunction*, void*)>(caller, Offsets::ProcessEventIdx)(caller, function, parms);
-	}
-
-	inline void ProcessEvent(const UObject* caller, class UFunction* function, void* parms)
-	{
-		return InSDKUtils::GetVFunction<void(*)(const UObject*, class UFunction*, void*)>(caller, Offsets::ProcessEventIdx)(caller, function, parms);
-	}
 }
 
 template<StringLiteral Name, bool bIsFullName = false>
@@ -876,7 +861,7 @@ enum class EClassFlags : int32
 	Intrinsic						= 0x10000000u,
 	Constructed						= 0x20000000u,
 	ConfigDoNotCheckDefaults		= 0x40000000u,
-	//NewerVersionExists				= 0x80000000u,
+	NewerVersionExists				= INT_MAX,
 };
 
 enum class EClassCastFlags : uint64

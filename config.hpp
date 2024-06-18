@@ -91,6 +91,7 @@ public:
 		pm_node.append_attribute("flyhack") = globals::menu.pm_flyhack;
 		pm_node.append_attribute("flyhackkey") = globals::menu.pm_flyhackkey;
 		pm_node.append_attribute("flyhackkeymode") = globals::menu.pm_flyhackkeymode;
+		pm_node.append_attribute("flyhackspeed") = globals::menu.pm_flyhackspeed;
 
 		pm_node.append_attribute("speedhack") = globals::menu.pm_speedhack;
 		pm_node.append_attribute("speedhackkey") = globals::menu.pm_speedhackkey;
@@ -191,6 +192,7 @@ public:
 			get_val(&globals::menu.pm_flyhack,			pm_node, "flyhack");
 			get_val(&globals::menu.pm_flyhackkey,		pm_node, "flyhackkey");
 			get_val(&globals::menu.pm_flyhackkeymode,	pm_node, "flyhackkeymode");
+			get_val(&globals::menu.pm_flyhackspeed,		pm_node, "flyhackspeed");
 			get_val(&globals::menu.pm_speedhack,		pm_node, "speedhack");
 			get_val(&globals::menu.pm_speedhackkey,		pm_node, "speedhackkey");
 			get_val(&globals::menu.pm_speedhackkeymode, pm_node, "speedhackkeymode");

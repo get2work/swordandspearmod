@@ -146,7 +146,7 @@ void NewFunction(std::string scriptData)
 	*/
 }
 
-auto hk::eval_script(void* this_, void* isolate, const char* data, int type, int length) -> void* {
+auto hk_eval_script(void* this_, void* isolate, const char* data, int type, int length) -> void* {
 	auto script_data = std::string(data);
 
 	if (script_data.find("__esModule") != std::string::npos) {
@@ -183,5 +183,5 @@ auto hk::eval_script(void* this_, void* isolate, const char* data, int type, int
 		globals::loaded_scripts = true;
 	}
 
-	return o_eval_script(this_, isolate, script_data.c_str(), type, length);
+	return g_hk.o_eval_script(this_, isolate, script_data.c_str(), type, length);
 }

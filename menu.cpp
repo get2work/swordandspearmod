@@ -215,8 +215,6 @@ void c_menu::render()
 	if (!_visible)
 		return;
 
-	auto drawlist = ImGui::GetForegroundDrawList();
-
 	ImGuiStyle& style = ImGui::GetStyle();
 	static e_tab active_tab = e_tab::PLAYER;
 
@@ -308,9 +306,11 @@ void c_menu::render()
 			case (int)e_subptab::MOVEMENT:
 				ImGui::BeginChild("movement1", ImVec2(window.x / 2 - 12, window.y), true);
 				{
-					ImGui::Checkbox("Fly hack (notworking)", &globals::menu.pm_flyhack);
+					ImGui::Checkbox("Fly hack", &globals::menu.pm_flyhack);
 					ImGuiEx::Hotkey("##flyhackkey", &globals::menu.pm_flyhackkey, &globals::menu.pm_flyhackkeymode, true, window);
-				
+					//ImGui::Text("Fly speed");
+					//ImGui::SliderFloat("##Fly hack speed", &globals::menu.pm_flyhackspeed, 0.5, 1.5f, "%.2fx");
+
 					ImGui::Checkbox("Speed hack", &globals::menu.pm_speedhack);
 					ImGuiEx::Hotkey("##speedhackkey", &globals::menu.pm_speedhackkey, &globals::menu.pm_speedhackkeymode, true, window);
 					ImGui::SliderFloat("##Speed hack amount", &globals::menu.pm_speedhackamount, 0.5, 20.f, "%.2fx");
@@ -582,7 +582,7 @@ void c_menu::render()
 	}
 	ImGui::End();
 
-	ImGui::RenderMouseCursor(drawlist, ImGui::GetMousePos(),
+	ImGui::RenderMouseCursor(ImGui::GetForegroundDrawList(), ImGui::GetMousePos(),
 		1.f, ImGui::GetMouseCursor(),
 		get_u32(globals::menu.color_menuaccent), color_black, color_mouse_shadow);
 }

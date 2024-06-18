@@ -3,14 +3,15 @@
 #include "menu.h"
 
 #include "SDK/KuroAnim_structs.hpp"
+#include "custom_sdk.h"
 
 #define M_PI 3.14159265358979323846F
 
 c_misc g_misc;
 
-static bool do_once = false;
-
 auto c_misc::run() -> void {
+
+	fps_hack();
 
 	auto engine = SDK::UEngine::GetEngine();
 
@@ -47,12 +48,6 @@ auto c_misc::run() -> void {
 	if (!globals::local)
 		return;
 
-	if (!do_once) {
-		printf("Local player address %p\n", uintptr_t(globals::local));
-		do_once = true;
-	}
-
-
 	globals::controller = globals::local->PlayerController;
 
 	if (!globals::controller) {
@@ -84,9 +79,23 @@ auto c_misc::run() -> void {
 	if (globals::menu.pm_flyhack && globals::menu.pm_flyhackkeystate)
 		fly_hack(character);
 	 else if (b_reset_fly) {
-		character->CharacterMovement->SetMovementMode(SDK::EMovementMode::MOVE_Falling, (UC::uint8)SDK::ECharMoveStateType::Stand);
+		character->CharacterMovement->MovementMode = SDK::EMovementMode::MOVE_Falling;
 		b_reset_fly = false;
 	 }
+}
+
+auto c_misc::fps_hack() -> void {
+	if (old_fps != globals::menu.misc_max_fps) {
+		auto game_data = (c_game_data*)g_mem.offset_fps;
+
+		if (game_data) {
+			auto frame_data = game_data->frame_data;
+
+			if (frame_data)
+				frame_data->fps = globals::menu.misc_max_fps;
+		}
+		old_fps = globals::menu.misc_max_fps;
+	}
 }
 
 auto get_vector_forward(const SDK::FRotator& angles) -> SDK::FVector
@@ -128,12 +137,17 @@ auto c_misc::speed_hack(SDK::ACharacter* localplayer) -> void {
 }
 
 auto c_misc::fly_hack(SDK::ACharacter* localplayer) -> void {
-	localplayer->SetKuroReplicatedMovementMode((UC::uint8)SDK::ECharMoveStateType::Flying);
+	localplayer->CharacterMovement->MovementMode = SDK::EMovementMode::MOVE_Flying;
+
+	auto root = localplayer->RootComponent;
+
+	if (!root)
+		return;
 
 	SDK::FVector sum = { };
 	SDK::FRotator new_rot = { };
 
-	float fly_speed = localplayer->CharacterMovement->MaxFlySpeed / 90.f;
+	float fly_speed = 600.f / 90.f;
 
 	if (GetAsyncKeyState(VK_SHIFT)) {
 		fly_speed *= 1.5;
@@ -141,9 +155,9 @@ auto c_misc::fly_hack(SDK::ACharacter* localplayer) -> void {
 
 	auto camera_manager = globals::local->PlayerController->PlayerCameraManager;
 
+	auto rotation = camera_manager->GetCameraRotation();
 
-	auto rotation = globals::local->PlayerController->PlayerCameraManager->GetCameraRotation();
-
+	/*
 	if (GetAsyncKeyState('W')) {
 
 		sum += get_vector_forward(rotation) * fly_speed;
@@ -176,10 +190,14 @@ auto c_misc::fly_hack(SDK::ACharacter* localplayer) -> void {
 		sum += get_vector_forward(new_rot) * fly_speed;
 	}
 
+	*/
+	
 	if (GetAsyncKeyState(VK_LCONTROL)) // for extra control over our character...
 		sum.Z -= fly_speed;
 	else if (GetAsyncKeyState(VK_SPACE)) // don't go up if we are holding CTRL
 		sum.Z += fly_speed;
+
+	root->K2_AddRelativeLocation(sum, false, nullptr, false);
 
 	b_reset_fly = true;
 }
