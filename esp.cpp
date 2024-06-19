@@ -177,6 +177,11 @@ auto c_esp::main() -> void
 	auto s_item_num = get_itemnum();
 	auto s_creature_num = get_creaturenum();
 
+	if (!s_creature_num) {
+		g_mem.counteratk_notifybegin = 0;
+		g_mem.counteratk_notifyend = 0;
+	}
+
 	if (!s_item_num && !s_creature_num) {
 		globals::bprocevent = false;
 		return;

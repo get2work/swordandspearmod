@@ -24,9 +24,9 @@ public:
 		const auto& result = doc.save_file(file_path.c_str());
 
 		if (result)
-			printf("saved items to: %s\n", file_path.c_str());
+			globals::print("saved items to: %s\n", file_path.c_str());
 		else
-			printf("failed saving items to: %s\n", file_path.c_str());
+			globals::print("failed saving items to: %s\n", file_path.c_str());
 
 		return result;
 	}
@@ -163,9 +163,9 @@ public:
 
 		const auto& result = doc.save_file(file_path.c_str());
 		if (result)
-			printf("saved config to: %s\n", file_path.c_str());
+			globals::print("saved config to: %s\n", file_path.c_str());
 		else
-			printf("failed saving config to: %s\n", file_path.c_str());
+			globals::print("failed saving config to: %s\n", file_path.c_str());
 
 		return result;
 	}

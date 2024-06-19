@@ -40,20 +40,7 @@ DWORD WINAPI UnloadHack(HMODULE h_mod) {
 	return TRUE;
 }
 
-void load_custom_script() {
-	UC::FString ScriptContent = L"\n"
-		"const LogW = logger.warn;\n"
-		"\n"
-		"LogW(`test1234test4321`);\n";
-
-	UC::FString ScriptPath = L"..\\..\\..\\Client\\Content\\Aki\\JavaScript\\Game\\NewWorld\\SceneItem\\test.js";
-	SDK::UKuroStaticLibrary::SaveStringToFile(ScriptContent, ScriptPath, false);
-	SDK::UKismetStringLibrary* lib = SDK::UKismetStringLibrary::GetDefaultObj();
-	SDK::UPuertsBlueprintLibrary* puertLib = SDK::UPuertsBlueprintLibrary::GetDefaultObj();
-	SDK::FName module = lib->Conv_StringToName(L"tester");
-	SDK::UGameInstance* gameInstance = SDK::UWorld::GetWorld()->OwningGameInstance;
-	puertLib->ExecuteModuleInSharedJsEnv(module);
-}
+int dismissed_threads = 0;
 
 DWORD MainThread(HMODULE h_mod)
 {
@@ -63,24 +50,24 @@ DWORD MainThread(HMODULE h_mod)
 	freopen_s(&fconsole, "CONOUT$", "w", stdout);
 #endif // DEBUG
 
-	printf("Finding Dummy Device..\n");
+	globals::print("Finding Dummy Device..\n");
 	if (rd11.DummyDeviceGetPresent())
-		printf("Dummy Device found\n");
+		globals::print("Dummy Device found\n");
 	else {
-		printf("Failed to locate dummy device... exiting\n");
+		globals::print("Failed to locate dummy device... exiting\n");
 		std::this_thread::sleep_for(std::chrono::milliseconds(5000));
 		return UnloadHack(h_mod);
 	}
 
 	if (!g_hk.hook()) {
-		printf("Failed to hook exiting\n");
+		globals::print("Failed to hook exiting\n");
 		std::this_thread::sleep_for(std::chrono::milliseconds(5000));
 		return UnloadHack(h_mod);
 	}
 
 	initialized_hooks = true;
 
-	while (!ent_list_thread_gone)
+	while (dismissed_threads < 2)
 	{
 		g_menu.update_combo();
 		std::this_thread::sleep_for(std::chrono::milliseconds(1000));
@@ -102,7 +89,7 @@ DWORD WINAPI EntityListThread(void* args)
 		std::this_thread::sleep_for(std::chrono::milliseconds(750));
 	}
 
-	ent_list_thread_gone = true;
+	dismissed_threads++;
 	ExitThread(NULL);
 	//FreeLibraryAndExitThread(h_mod, NULL);
 	return 0;
@@ -121,6 +108,16 @@ DWORD WINAPI MemoryScanThreadOne(void* args)
 
 	g_mem.threads_complete++;
 
+	//reuse this thread for finding functions
+
+	while (!globals::unload) {
+		g_mem.find_game_functions();
+		//wait 5 seconds before scanning again
+		std::this_thread::sleep_for(std::chrono::milliseconds(5000));
+	}
+
+	//he's finally allowed to leave
+	dismissed_threads++;
 	ExitThread(NULL);
 	return 0;
 }

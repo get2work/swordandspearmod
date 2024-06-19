@@ -147,7 +147,7 @@ auto c_misc::fly_hack(SDK::ACharacter* localplayer) -> void {
 	SDK::FVector sum = { };
 	SDK::FRotator new_rot = { };
 
-	float fly_speed = 600.f / 90.f;
+	float fly_speed = 600.f / 90.f * globals::menu.pm_flyhackspeed;
 
 	if (GetAsyncKeyState(VK_SHIFT)) {
 		fly_speed *= 1.5;
@@ -157,7 +157,6 @@ auto c_misc::fly_hack(SDK::ACharacter* localplayer) -> void {
 
 	auto rotation = camera_manager->GetCameraRotation();
 
-	/*
 	if (GetAsyncKeyState('W')) {
 
 		sum += get_vector_forward(rotation) * fly_speed;
@@ -190,14 +189,12 @@ auto c_misc::fly_hack(SDK::ACharacter* localplayer) -> void {
 		sum += get_vector_forward(new_rot) * fly_speed;
 	}
 
-	*/
-	
 	if (GetAsyncKeyState(VK_LCONTROL)) // for extra control over our character...
 		sum.Z -= fly_speed;
 	else if (GetAsyncKeyState(VK_SPACE)) // don't go up if we are holding CTRL
 		sum.Z += fly_speed;
 
-	root->K2_AddRelativeLocation(sum, false, nullptr, false);
+	root->RelativeLocation += sum;
 
 	b_reset_fly = true;
 }

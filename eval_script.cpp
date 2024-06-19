@@ -157,28 +157,28 @@ auto hk_eval_script(void* this_, void* isolate, const char* data, int type, int 
 
 		if (pos != std::string::npos) {
 			script_data.replace(pos, std::string("ForceCritical:a.ForceCritical").length(), "ForceCritical:!0");
-			printf("[$] Changed ForceCritical!\n");
+			globals::print("[$] Changed ForceCritical!\n");
 		}
 
 		pos = script_data.find("StartCd(t,e=-1){var i=this.vWo.get(t);return!!i&&(i.StartCd(t,this.fWo,e),!0)}");
 
 		if (pos != std::string::npos) {
 			script_data.replace(pos, std::string("StartCd(t,e=-1){var i=this.vWo.get(t);return!!i&&(i.StartCd(t,this.fWo,e),!0)}").length(), "StartCd(t,e=-1){return true}");
-			printf("[$] Changed StartCd!\n");
+			globals::print("[$] Changed StartCd!\n");
 		}
 
 		pos = script_data.find("this.SkipFallInjure=!1");
 
 		if (pos != std::string::npos) {
 			script_data.replace(pos, std::string("this.SkipFallInjure=!1").length(), "this.SkipFallInjure=!0");
-			printf("[$] Changed SkipFallInjure!\n");
+			globals::print("[$] Changed SkipFallInjure!\n");
 		}
 
 		pos = script_data.find("exports.COOK_SEQUENCE_TIME_LENGTH=3e3");
 
 		if (pos != std::string::npos) {
 			script_data.replace(pos, std::string("exports.COOK_SEQUENCE_TIME_LENGTH=3e3").length(), "exports.COOK_SEQUENCE_TIME_LENGTH=100");
-			printf("[$] Changed COOK_SEQUENCE_TIME_LENGTH!\n");
+			globals::print("[$] Changed COOK_SEQUENCE_TIME_LENGTH!\n");
 		}
 		globals::loaded_scripts = true;
 	}

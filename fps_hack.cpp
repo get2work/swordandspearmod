@@ -68,6 +68,24 @@ Client-Win64-Shipping.exe+44BB7C9: CC                    - int 3
 */
 
 /*
+void load_custom_script() {
+	UC::FString ScriptContent = L"\n"
+		"const LogW = logger.warn;\n"
+		"\n"
+		"LogW(`test1234test4321`);\n";
+
+	UC::FString ScriptPath = L"..\\..\\..\\Client\\Content\\Aki\\JavaScript\\Game\\NewWorld\\SceneItem\\test.js";
+	SDK::UKuroStaticLibrary::SaveStringToFile(ScriptContent, ScriptPath, false);
+	SDK::UKismetStringLibrary* lib = SDK::UKismetStringLibrary::GetDefaultObj();
+	SDK::UPuertsBlueprintLibrary* puertLib = SDK::UPuertsBlueprintLibrary::GetDefaultObj();
+	SDK::FName module = lib->Conv_StringToName(L"tester");
+	SDK::UGameInstance* gameInstance = SDK::UWorld::GetWorld()->OwningGameInstance;
+	puertLib->ExecuteModuleInSharedJsEnv(module);
+}
+
+*/
+
+/*
 * Address of signature = Client-Win64-Shipping.exe + 0x07F29F60
 "\x28\xDF\x05\x00\x00\x00\x00\x00\x78", "xxx????xx"
 "28 DF 05 ? ? ? ? 00 78"

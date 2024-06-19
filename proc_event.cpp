@@ -8,6 +8,7 @@
 #include "SDK/TsAnimNotifyStateCounterAttack_classes.hpp"
 #include "SDK/TsAnimNotifyStateCounterAttack_parameters.hpp"
 #include "SDK/Engine_parameters.hpp"
+#include "mem.h"
 
 auto hk_proc_event(const SDK::UObject* this_, SDK::UFunction* func, void* params) -> void*
 {
@@ -15,32 +16,13 @@ auto hk_proc_event(const SDK::UObject* this_, SDK::UFunction* func, void* params
 		return g_hk.o_proc_event(this_, func, params);
 	}
 
-	//set to NULL to find
-	static int k2notify_reskill = NULL;
-	static int k2notify_sendgameplay = NULL;
-	static int k2notifybegin_counteratk = NULL;
-	static int k2notifyend_counteratk = NULL;
-
 	const auto cur_index = func->Index;
 
-	if (!k2notify_reskill) {
-		k2notify_reskill = SDK::StaticBPGeneratedClassImpl<"TsAnimNotifyReSkillEvent_C">()->GetFunction("TsAnimNotifyReSkillEvent_C", "K2_Notify")->Index;
-		printf("Reskill index: %d\n", k2notify_reskill);
+	if (!cur_index) {
+		return g_hk.o_proc_event(this_, func, params);
 	}
 
-	if (!k2notify_sendgameplay) {
-		k2notify_sendgameplay = SDK::StaticBPGeneratedClassImpl<"TsAnimNotifySendGamePlayEvent_C">()->GetFunction("TsAnimNotifySendGamePlayEvent_C", "K2_Notify")->Index;
-		printf("sendgameplay index: %d\n", k2notify_sendgameplay);
-	}
-
-	if (!k2notifybegin_counteratk || !k2notifyend_counteratk) {
-		k2notifybegin_counteratk = SDK::StaticBPGeneratedClassImpl<"TsAnimNotifyStateCounterAttack_C">()->GetFunction("TsAnimNotifyStateCounterAttack_C", "K2_NotifyBegin")->Index;
-		k2notifyend_counteratk = SDK::StaticBPGeneratedClassImpl<"TsAnimNotifyStateCounterAttack_C">()->GetFunction("TsAnimNotifyStateCounterAttack_C", "K2_NotifyEnd")->Index;
-		printf("k2notifybegin_counteratk index: %d\n", k2notifybegin_counteratk);
-		printf("k2notifyend_counteratk index: %d\n", k2notifyend_counteratk);
-	}
-
-	if (cur_index == k2notify_reskill || cur_index == k2notify_sendgameplay) {
+	if (cur_index == g_mem.reskill_notify || cur_index == g_mem.sendgameplay_notify) {
 		//const auto func_name = func->GetName();
 		auto c_params = (SDK::Params::AnimNotifyEffect_C_K2_Notify*)params;
 
@@ -73,7 +55,7 @@ auto hk_proc_event(const SDK::UObject* this_, SDK::UFunction* func, void* params
 		}
 		return g_hk.o_proc_event(this_, func, params);
 	}
-	else if (cur_index == k2notifybegin_counteratk && globals::menu.pc_godmode) {
+	else if (cur_index == g_mem.counteratk_notifybegin && globals::menu.pc_godmode) {
 		auto c_params = (SDK::Params::TsAnimNotifyStateCounterAttack_C_K2_NotifyBegin*)params;
 
 		if (!c_params)
@@ -82,8 +64,8 @@ auto hk_proc_event(const SDK::UObject* this_, SDK::UFunction* func, void* params
 		c_params->ReturnValue = true;
 		return (void*)true;
 	}
-	else if (cur_index == k2notifyend_counteratk && globals::menu.pc_godmode) {
-		//	printf("Caller: %s Function: %s\n", caller_name.c_str(), func_name.c_str());
+	else if (cur_index == g_mem.counteratk_notifyend && globals::menu.pc_godmode) {
+		//	globals::print("Caller: %s Function: %s\n", caller_name.c_str(), func_name.c_str());
 
 		auto c_params = (SDK::Params::TsAnimNotifyStateCounterAttack_C_K2_NotifyEnd*)params;
 

@@ -23,13 +23,6 @@ namespace globals {
 
 	inline std::unordered_map<std::string, std::string> custom_items;
 
-	inline void print(const char* text)
-	{
-	#ifdef _DEBUG
-			printf(text);
-	#endif
-	}
-
 	inline struct s_settings {
 		// 
 		// Player Combat
@@ -102,6 +95,18 @@ namespace globals {
 		SDK::FColor color_critter_name = SDK::FColor(255, 255, 255, 255);
 
 	} menu;
+
+	inline void print(const char* format, ...)
+	{
+#ifdef _DEBUG
+		va_list argptr;
+		va_start(argptr, format);
+			
+		vprintf(format, argptr);
+
+		va_end(argptr);
+#endif
+	}
 
 	inline ImVec2 menusize{700.f, 750.f};
 }

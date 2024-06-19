@@ -1,13 +1,15 @@
 #include "pch.h"
 #include "mem.h"
 #include "globals.h"
+#include "SDK/Engine_classes.hpp"
+
 c_mem g_mem;
 
 auto c_mem::init() -> BOOL 
 {
-	printf("----------------------------\n");
-	printf("[+] Memory info\n");
-	printf("----------------------------\n");
+	globals::print("----------------------------\n");
+	globals::print("[+] Memory info\n");
+	globals::print("----------------------------\n");
 
 	proc_handle		= GetCurrentProcess( );
 	hmod_proc		= GetModuleHandle(NULL);//current file
@@ -22,7 +24,7 @@ auto c_mem::init() -> BOOL
 		//use module info to get search parameters for our scan
 		exe_size = (uintptr_t)m_info.SizeOfImage;
 
-		printf("Base of exe %p Size of exe %d\n", (void*)exe_base, (int)exe_size);
+		globals::print("Base of exe %p Size of exe %d\n", (void*)exe_base, (int)exe_size);
 	}
 
 	if (proc_handle)
@@ -35,22 +37,104 @@ auto c_mem::init() -> BOOL
 	147CFE4E8
 	*/
 
-	printf("offset_gobjects: %p\n", (void*)(exe_base+SDK::Offsets::GObjects));
-	printf("offset_world: %p\n", (void*)(exe_base + SDK::Offsets::GWorld));
-	printf("offset_appendstring: %p\n", (void*)(exe_base + SDK::Offsets::AppendString));
-	printf("offset_gnames: %p\n", (void*)(exe_base + SDK::Offsets::GNames));
-	printf("waking pattern_scan threads..\n");
+	globals::print("offset_gobjects: %p\n", (void*)(exe_base+SDK::Offsets::GObjects));
+	globals::print("offset_world: %p\n", (void*)(exe_base + SDK::Offsets::GWorld));
+	globals::print("offset_appendstring: %p\n", (void*)(exe_base + SDK::Offsets::AppendString));
+	globals::print("offset_gnames: %p\n", (void*)(exe_base + SDK::Offsets::GNames));
+	globals::print("waking pattern_scan threads..\n");
 	threads_run = true;
 
 	while (threads_complete < 3) {
 		std::this_thread::sleep_for(std::chrono::milliseconds(50));
 	}
 
-	printf("offset_fps: %p\n", (void*)offset_fps);
-	printf("offset_newstring: %p\n", (void*)offset_newstring);
-	printf("offset_procevent: %p\n", (void*)offset_procevent);
+	globals::print("offset_fps: %p\n", (void*)offset_fps);
+	globals::print("offset_newstring: %p\n", (void*)offset_newstring);
+	globals::print("offset_procevent: %p\n", (void*)offset_procevent);
 
 	return ret;
+}
+
+auto c_mem::find_game_functions() -> bool {
+
+	if (!globals::bprocevent)
+		return false;
+
+	if (!reskill_notify) {
+		const auto reskill_class = SDK::StaticBPGeneratedClassImpl<"TsAnimNotifyReSkillEvent_C">();
+
+		if (reskill_class) {
+			const auto k2notify = reskill_class->GetFunction("TsAnimNotifyReSkillEvent_C", "K2_Notify");
+
+			if (k2notify) {
+				reskill_notify = k2notify->Index;
+				globals::print("TsAnimNotifyReSkillEvent_C->K2_Notify index: %d\n", reskill_notify);
+			}
+			else {
+				globals::print("TsAnimNotifyReSkillEvent_C->K2_Notify not found err\n");
+				return false;
+			}
+		}
+		else {
+			globals::print("TsAnimNotifyReSkillEvent_C not found err\n");
+			return false;
+		}
+	}
+
+	if (!sendgameplay_notify) {
+
+		const auto gameplay_class = SDK::StaticBPGeneratedClassImpl<"TsAnimNotifySendGamePlayEvent_C">();
+
+		if (gameplay_class) {
+			const auto k2notify = gameplay_class->GetFunction("TsAnimNotifySendGamePlayEvent_C", "K2_Notify");
+
+			if (k2notify) {
+				sendgameplay_notify = k2notify->Index;
+				globals::print("TsAnimNotifySendGamePlayEvent_C->K2_Notify index: %d\n", sendgameplay_notify);
+			}
+			else {
+				globals::print("TsAnimNotifySendGamePlayEvent_C->K2_Notify not found err\n");
+				return false;
+			}
+		}
+		else {
+			globals::print("TsAnimNotifySendGamePlayEvent_C not found err\n");
+			return false;
+		}
+	}
+
+	if (!counteratk_notifybegin || !counteratk_notifyend) {
+		const auto ca_class = SDK::StaticBPGeneratedClassImpl<"TsAnimNotifyStateCounterAttack_C">();
+
+		if (ca_class) {
+			const auto notify_begin = ca_class->GetFunction("TsAnimNotifyStateCounterAttack_C", "K2_NotifyBegin");
+
+			if (notify_begin) {
+				counteratk_notifybegin = notify_begin->Index;
+				globals::print("TsAnimNotifyStateCounterAttack_C->K2_NotifyBegin index: %d\n", counteratk_notifybegin);
+			}
+			else {
+				globals::print("TsAnimNotifyStateCounterAttack_C->K2_NotifyBegin not found err\n");
+				return false;
+			}
+
+			const auto notify_end = ca_class->GetFunction("TsAnimNotifyStateCounterAttack_C", "K2_NotifyEnd");
+
+			if (notify_end) {
+				counteratk_notifyend = notify_end->Index;
+				globals::print("TsAnimNotifyStateCounterAttack_C->K2_NotifyEnd index: %d\n", counteratk_notifyend);
+			}
+			else {
+				globals::print("TsAnimNotifyStateCounterAttack_C->K2_NotifyEnd not found err\n");
+				return false;
+			}
+		}
+		else {
+			globals::print("TsAnimNotifyStateCounterAttack_C not found err\n");
+			return false;
+		}
+	}
+	return true;
 }
 
 auto c_mem::shutdown() -> void {

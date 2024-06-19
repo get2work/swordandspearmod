@@ -7,6 +7,8 @@ public:
 
 	auto init()->BOOL;
 
+	auto find_game_functions() -> bool;
+
 	auto shutdown() -> void;
 
 	auto find_pattern(const char* pattern, const char* mask)->uintptr_t;
@@ -29,6 +31,12 @@ public:
 	bool threads_run = false;
 
 	int threads_complete = 0;
+
+	//proc event function indexes
+	int reskill_notify = 0;
+	int sendgameplay_notify = 0;
+	int counteratk_notifybegin = 0;
+	int counteratk_notifyend = 0;
 private:
 
 };
