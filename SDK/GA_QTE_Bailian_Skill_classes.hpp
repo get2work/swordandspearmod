@@ -19,16 +19,16 @@ namespace SDK
 {
 
 // BlueprintGeneratedClass GA_QTE_Bailian_Skill.GA_QTE_Bailian_Skill_C
-// 0x0108 (0x0660 - 0x0558)
+// 0x0110 (0x0668 - 0x0558)
 class UGA_QTE_Bailian_Skill_C final : public UGA_Summon_Soul_Father_C
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_QTE_Bailian_Skill_C;             // 0x0558(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	int64                                         ___S_ID_0;                                         // 0x0560(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ______0;                                           // 0x0568(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_37AD[0x7];                                     // 0x0569(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSCameraModifier_Settings              __Mn;                                              // 0x0570(0x00E8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     B_;                                                // 0x0658(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_33FD[0x7];                                     // 0x0569(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSCameraModifier_Settings              __Mn;                                              // 0x0570(0x00F0)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     B_;                                                // 0x0660(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_GA_QTE_Bailian_Skill(int32 EntryPoint);
@@ -53,12 +53,12 @@ public:
 	}
 };
 static_assert(alignof(UGA_QTE_Bailian_Skill_C) == 0x000008, "Wrong alignment on UGA_QTE_Bailian_Skill_C");
-static_assert(sizeof(UGA_QTE_Bailian_Skill_C) == 0x000660, "Wrong size on UGA_QTE_Bailian_Skill_C");
+static_assert(sizeof(UGA_QTE_Bailian_Skill_C) == 0x000668, "Wrong size on UGA_QTE_Bailian_Skill_C");
 static_assert(offsetof(UGA_QTE_Bailian_Skill_C, UberGraphFrame_GA_QTE_Bailian_Skill_C) == 0x000558, "Member 'UGA_QTE_Bailian_Skill_C::UberGraphFrame_GA_QTE_Bailian_Skill_C' has a wrong offset!");
 static_assert(offsetof(UGA_QTE_Bailian_Skill_C, ___S_ID_0) == 0x000560, "Member 'UGA_QTE_Bailian_Skill_C::___S_ID_0' has a wrong offset!");
 static_assert(offsetof(UGA_QTE_Bailian_Skill_C, ______0) == 0x000568, "Member 'UGA_QTE_Bailian_Skill_C::______0' has a wrong offset!");
 static_assert(offsetof(UGA_QTE_Bailian_Skill_C, __Mn) == 0x000570, "Member 'UGA_QTE_Bailian_Skill_C::__Mn' has a wrong offset!");
-static_assert(offsetof(UGA_QTE_Bailian_Skill_C, B_) == 0x000658, "Member 'UGA_QTE_Bailian_Skill_C::B_' has a wrong offset!");
+static_assert(offsetof(UGA_QTE_Bailian_Skill_C, B_) == 0x000660, "Member 'UGA_QTE_Bailian_Skill_C::B_' has a wrong offset!");
 
 }
 

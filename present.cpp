@@ -9,8 +9,10 @@
 #include "esp.h"
 #include "misc.h"
 
+// Flag to check if ImGui has been initialized
 bool ImGui_Initialised = false;
-WNDCLASSEX WindowClass;
+
+// Window class and handle
 HWND WindowHwnd;
 
 namespace Process {
@@ -22,54 +24,33 @@ namespace Process {
     LPCSTR Path;
 }
 
-bool InitWindow() {
-    WindowClass.cbSize = sizeof(WNDCLASSEX);
-    WindowClass.style = CS_HREDRAW | CS_VREDRAW;
-    WindowClass.lpfnWndProc = DefWindowProc;
-    WindowClass.cbClsExtra = 0;
-    WindowClass.cbWndExtra = 0;
-    WindowClass.hInstance = GetModuleHandle(NULL);
-    WindowClass.hIcon = NULL;
-    WindowClass.hCursor = NULL;
-    WindowClass.hbrBackground = NULL;
-    WindowClass.lpszMenuName = NULL;
-    WindowClass.lpszClassName = L"MJ";
-    WindowClass.hIconSm = NULL;
-    RegisterClassEx(&WindowClass);
-    WindowHwnd = CreateWindow(WindowClass.lpszClassName, L"DirectX Window", WS_OVERLAPPEDWINDOW, 0, 0, 100, 100, NULL, NULL, WindowClass.hInstance, NULL);
-    if (WindowHwnd == NULL) {
-        return false;
-    }
-    return true;
-}
-
+// Forward declaration of ImGui WndProc handler
 extern LRESULT ImGui_ImplDX11_WndProcHandler(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam);
 
+// Custom window procedure
 LRESULT CALLBACK hWndProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam) {
-    if (globals::unload)
+    if (g_globals.unload)
         return CallWindowProc(Process::WndProc, hwnd, uMsg, wParam, lParam);
 
-    ImGuiIO& io = ImGui::GetIO();
     ImGui_ImplDX11_WndProcHandler(hwnd, uMsg, wParam, lParam);
-
-    //if (io.WantCaptureMouse && (uMsg == WM_LBUTTONDOWN || uMsg == WM_XBUTTONDOWN || uMsg == WM_XBUTTONUP || uMsg == WM_MOUSELAST || uMsg == WM_MOUSEFIRST || uMsg == WM_LBUTTONUP || uMsg == WM_RBUTTONDOWN || uMsg == WM_RBUTTONUP || uMsg == WM_MBUTTONDOWN || uMsg == WM_MBUTTONUP || uMsg == WM_MOUSEWHEEL || uMsg == WM_MOUSEMOVE))
-    //{
-    //    return TRUE;
-    //}
 
     return CallWindowProc(Process::WndProc, hwnd, uMsg, wParam, lParam);
 }
 
-HRESULT __stdcall hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT Flags)
+// Hooked Present function
+HRESULT WINAPI hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT Flags)
 {
+    // Check if unload key is pressed
     if (GetAsyncKeyState(VK_DELETE) & 1) {
-        globals::unload = true;
+        g_globals.unload = true;
         return g_hk.o_present(pSwapChain, SyncInterval, Flags);
     }
 
-    if (globals::unload)
+    // Check if unload flag is set
+    if (g_globals.unload)
         return g_hk.o_present(pSwapChain, SyncInterval, Flags);
 
+    // Initialize ImGui if not already initialized
     if (!ImGui_Initialised) {
         if (rd11.InitD3DDraw(pSwapChain)) {
             ImGui::CreateContext();
@@ -95,6 +76,7 @@ HRESULT __stdcall hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT
         }
     }
 
+    // Check if toggle key is pressed
     if (GetAsyncKeyState(VK_INSERT) & 1) {
         g_menu.toggle();
     }
@@ -104,12 +86,14 @@ HRESULT __stdcall hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT
 
     ImGui::NewFrame();
 
+    // Check if threads are complete
     if (g_mem.threads_complete >= 3) {
         g_menu.update_key_states();
 
         g_menu.render();
 
-        g_misc.run();
+        g_globals.in_game = g_misc.run();
+
         g_esp.main();
     }
     else {
@@ -121,41 +105,54 @@ HRESULT __stdcall hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT
     rd11.pContext->OMSetRenderTargets(1, &rd11.pRenderTargetView, NULL);
     ImGui_ImplDX11_RenderDrawData(ImGui::GetDrawData());
 
-	return g_hk.o_present(pSwapChain, SyncInterval, Flags);
+    return g_hk.o_present(pSwapChain, SyncInterval, Flags);
 }
 
-void __stdcall hk_draw_indexed(ID3D11DeviceContext* pContext, UINT IndexCount, UINT StartIndexLocation, INT BaseVertexLocation) {
-    //rd11.oDrawIndexedTramp(pContext, IndexCount, StartIndexLocation, BaseVertexLocation);
+// Hooked DrawIndexed function
+void WINAPI hk_draw_indexed(ID3D11DeviceContext* pContext, UINT IndexCount, UINT StartIndexLocation, INT BaseVertexLocation) {
+
 }
 
+// Hooked ResizeBuffers function
 HRESULT hk_resize_buffers(IDXGISwapChain* pThis, UINT BufferCount, UINT Width, UINT Height, DXGI_FORMAT NewFormat, UINT SwapChainFlags) {
+    
     if (rd11.pRenderTargetView) {
         rd11.pContext->OMSetRenderTargets(0, 0, 0);
         rd11.pRenderTargetView->Release();
+        rd11.pRenderTargetView = nullptr; // Set the pointer to null after releasing
     }
 
     HRESULT hr = g_hk.o_resize_buffers(pThis, BufferCount, Width, Height, NewFormat, SwapChainFlags);
 
-    if (!rd11.pDevice || !rd11.pRenderTargetView || !rd11.pContext)
+    if (FAILED(hr)) {
+        // Perform error handling here!
         return hr;
+    }
+
+    if (!rd11.pDevice || !rd11.pContext) {
+        // Perform error handling here!
+        return E_FAIL;
+    }
 
     ID3D11Texture2D* pBuffer;
-    if (FAILED(pThis->GetBuffer(0, __uuidof(ID3D11Texture2D), 
-        (void**)&pBuffer)))
+    hr = pThis->GetBuffer(0, IID_PPV_ARGS(&pBuffer));
+    if (FAILED(hr)) {
+        // Perform error handling here!
         return hr;
-    // Perform error handling here!
+    }
 
-    if (FAILED(rd11.pDevice->CreateRenderTargetView(pBuffer, NULL,
-        &rd11.pRenderTargetView)))
+    hr = rd11.pDevice->CreateRenderTargetView(pBuffer, NULL, &rd11.pRenderTargetView);
+    pBuffer->Release(); // Release the buffer regardless of the result
+
+    if (FAILED(hr)) {
+        // Perform error handling here!
         return hr;
-
-    // Perform error handling here!
-    pBuffer->Release();
+    }
 
     rd11.pContext->OMSetRenderTargets(1, &rd11.pRenderTargetView, NULL);
 
     // Set up the viewport.
-    D3D11_VIEWPORT vp;
+    D3D11_VIEWPORT vp = {};
     vp.Width = (FLOAT)Width;
     vp.Height = (FLOAT)Height;
     vp.MinDepth = 0.0f;

@@ -17,7 +17,7 @@ namespace SDK
 {
 
 // AnimBlueprintGeneratedClass ABP_MO1LeilieMd00301.ABP_MO1LeilieMd00301_C
-// 0x0000 (0x4380 - 0x4380)
+// 0x0000 (0x4500 - 0x4500)
 class UABP_MO1LeilieMd00301_C final : public UABP_MonsterCommon_C
 {
 public:
@@ -31,7 +31,7 @@ public:
 	}
 };
 static_assert(alignof(UABP_MO1LeilieMd00301_C) == 0x000010, "Wrong alignment on UABP_MO1LeilieMd00301_C");
-static_assert(sizeof(UABP_MO1LeilieMd00301_C) == 0x004380, "Wrong size on UABP_MO1LeilieMd00301_C");
+static_assert(sizeof(UABP_MO1LeilieMd00301_C) == 0x004500, "Wrong size on UABP_MO1LeilieMd00301_C");
 
 }
 

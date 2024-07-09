@@ -461,20 +461,6 @@ void ABP_Clouds_C::Zero104__a()
 }
 
 
-// Function BP_Clouds.BP_Clouds_C.=Îo,
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_Clouds_C::___o_()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_Clouds_C", "=Îo,");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_Clouds.BP_Clouds_C.011Äa
 // (Public, BlueprintCallable, BlueprintEvent)
 
@@ -503,15 +489,15 @@ void ABP_Clouds_C::Zero12_Z_a()
 }
 
 
-// Function BP_Clouds.BP_Clouds_C.I
+// Function BP_Clouds.BP_Clouds_C.013Xµqa
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_Clouds_C::_I()
+void ABP_Clouds_C::Zero13X_q_a()
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("BP_Clouds_C", "I");
+		Func = Class->GetFunction("BP_Clouds_C", "013Xµqa");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -526,6 +512,20 @@ void ABP_Clouds_C::Zero5___()
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("BP_Clouds_C", "05(ý");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Clouds.BP_Clouds_C.06Xµq
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Clouds_C::Zero6X_q()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_Clouds_C", "06Xµq");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -548,6 +548,36 @@ void ABP_Clouds_C::GetGIParams(const struct FSGIData& GIData)
 	Parms.GIData = std::move(GIData);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Clouds.BP_Clouds_C.07Ñw¸
+B
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Clouds_C::Zero7_w__B()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_Clouds_C", "07Ñw¸
+B");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_Clouds.BP_Clouds_C.08Ñw¸B
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_Clouds_C::Zero8_w__B()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_Clouds_C", "08Ñw¸B");
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 }

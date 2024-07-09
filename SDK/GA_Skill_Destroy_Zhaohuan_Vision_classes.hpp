@@ -10,40 +10,43 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "GA_Base_classes.hpp"
+#include "Engine_structs.hpp"
 
 
 namespace SDK
 {
 
 // BlueprintGeneratedClass GA_Skill_Destroy_Zhaohuan_Vision.GA_Skill_Destroy_Zhaohuan_Vision_C
-// 0x0038 (0x0568 - 0x0530)
+// 0x0040 (0x0570 - 0x0530)
 class UGA_Skill_Destroy_Zhaohuan_Vision_C final : public UGA_Base_C
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_Skill_Destroy_Zhaohuan_Vision_C; // 0x0530(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	int32                                         ___ID;                                             // 0x0538(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3CF5[0x4];                                     // 0x053C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_22C2[0x4];                                     // 0x053C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     ___;                                               // 0x0540(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         P_Handle;                                          // 0x0548(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3CF6[0x4];                                     // 0x054C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_22C3[0x4];                                     // 0x054C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UPD_CharacterControllerData_C*          P_Mn;                                              // 0x0550(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ____;                                              // 0x0558(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3CF7[0x7];                                     // 0x0559(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_22C4[0x7];                                     // 0x0559(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                ____P_;                                            // 0x0560(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     ___a;                                              // 0x0568(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_GA_Skill_Destroy_Zhaohuan_Vision(int32 EntryPoint);
-	void P___(int32 P_ID);
 	void K2_OnEndAbility(bool bWasCancelled);
 	void K2_ActivateAbility();
+	void EventReceived_18B59F5945020DB23C42FD88C3741FC0(const struct FGameplayEventData& Payload);
+	void EventReceived_18B59F5945020DB23C42FD88ADE7C2AB(const struct FGameplayEventData& Payload);
+	void Added_21071CB943CD992BF8EFD6A38F97C8BA(const struct FGameplayTag& Tag);
 	void OnCompleted_5D118C384AE61F1C80292E81A3FE8FC3();
 	void OnBlendOut_5D118C384AE61F1C80292E81A3FE8FC3();
 	void OnInterrupted_5D118C384AE61F1C80292E81A3FE8FC3();
 	void OnCancelled_5D118C384AE61F1C80292E81A3FE8FC3();
 	void OnTick_5D118C384AE61F1C80292E81A3FE8FC3();
-	void EventReceived_18B59F5945020DB23C42FD88E89070D5(const struct FGameplayEventData& Payload);
+	void Added_21071CB943CD992BF8EFD6A313C14AE3(const struct FGameplayTag& Tag);
 	void ____p();
 	void ___apn(class ATsBaseCharacter_C* Entity, bool* __0, struct FSVisionData* __L);
 	void _______4();
@@ -60,7 +63,7 @@ public:
 	}
 };
 static_assert(alignof(UGA_Skill_Destroy_Zhaohuan_Vision_C) == 0x000008, "Wrong alignment on UGA_Skill_Destroy_Zhaohuan_Vision_C");
-static_assert(sizeof(UGA_Skill_Destroy_Zhaohuan_Vision_C) == 0x000568, "Wrong size on UGA_Skill_Destroy_Zhaohuan_Vision_C");
+static_assert(sizeof(UGA_Skill_Destroy_Zhaohuan_Vision_C) == 0x000570, "Wrong size on UGA_Skill_Destroy_Zhaohuan_Vision_C");
 static_assert(offsetof(UGA_Skill_Destroy_Zhaohuan_Vision_C, UberGraphFrame_GA_Skill_Destroy_Zhaohuan_Vision_C) == 0x000530, "Member 'UGA_Skill_Destroy_Zhaohuan_Vision_C::UberGraphFrame_GA_Skill_Destroy_Zhaohuan_Vision_C' has a wrong offset!");
 static_assert(offsetof(UGA_Skill_Destroy_Zhaohuan_Vision_C, ___ID) == 0x000538, "Member 'UGA_Skill_Destroy_Zhaohuan_Vision_C::___ID' has a wrong offset!");
 static_assert(offsetof(UGA_Skill_Destroy_Zhaohuan_Vision_C, ___) == 0x000540, "Member 'UGA_Skill_Destroy_Zhaohuan_Vision_C::___' has a wrong offset!");
@@ -68,6 +71,7 @@ static_assert(offsetof(UGA_Skill_Destroy_Zhaohuan_Vision_C, P_Handle) == 0x00054
 static_assert(offsetof(UGA_Skill_Destroy_Zhaohuan_Vision_C, P_Mn) == 0x000550, "Member 'UGA_Skill_Destroy_Zhaohuan_Vision_C::P_Mn' has a wrong offset!");
 static_assert(offsetof(UGA_Skill_Destroy_Zhaohuan_Vision_C, ____) == 0x000558, "Member 'UGA_Skill_Destroy_Zhaohuan_Vision_C::____' has a wrong offset!");
 static_assert(offsetof(UGA_Skill_Destroy_Zhaohuan_Vision_C, ____P_) == 0x000560, "Member 'UGA_Skill_Destroy_Zhaohuan_Vision_C::____P_' has a wrong offset!");
+static_assert(offsetof(UGA_Skill_Destroy_Zhaohuan_Vision_C, ___a) == 0x000568, "Member 'UGA_Skill_Destroy_Zhaohuan_Vision_C::___a' has a wrong offset!");
 
 }
 

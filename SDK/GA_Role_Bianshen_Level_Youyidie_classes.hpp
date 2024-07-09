@@ -10,40 +10,40 @@
 
 #include "Basic.hpp"
 
-#include "SVisionData_structs.hpp"
-#include "Engine_structs.hpp"
 #include "GA_Base_classes.hpp"
+#include "Engine_structs.hpp"
+#include "SVisionData_structs.hpp"
 
 
 namespace SDK
 {
 
 // BlueprintGeneratedClass GA_Role_Bianshen_Level_Youyidie.GA_Role_Bianshen_Level_Youyidie_C
-// 0x0100 (0x0630 - 0x0530)
+// 0x0158 (0x0688 - 0x0530)
 class UGA_Role_Bianshen_Level_Youyidie_C final : public UGA_Base_C
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_Role_Bianshen_Level_Youyidie_C;  // 0x0530(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class ATsBaseCharacter_C*                     _r;                                                // 0x0538(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class ABP_BaseVision_C*                       _a;                                                // 0x0540(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	struct FSVisionData                           _apn;                                              // 0x0548(0x0098)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
-	class UBaseAbilitySystemComponent*            AbilitySystemComponent;                            // 0x05E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         _aID;                                              // 0x05E8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         _aLevel;                                           // 0x05EC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         ___SID;                                            // 0x05F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          ____;                                              // 0x05F4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2DB3[0x3];                                     // 0x05F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAbilityTask_WaitGameplayTagRemoved*    _e_______;                                         // 0x05F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAbilityTask_WaitDelay*                 _e________0;                                       // 0x0600(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          ZMinus____;                                        // 0x0608(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          GLzMinus__;                                        // 0x0609(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2DB4[0x2];                                     // 0x060A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         MaterialDataID;                                    // 0x060C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          _____0;                                            // 0x0610(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2DB5[0x7];                                     // 0x0611(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UObject*                                P_____1;                                           // 0x0618(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UObject*                                P______;                                           // 0x0620(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int64                                         ServerID;                                          // 0x0628(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSVisionData                           _apn;                                              // 0x0548(0x00F0)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
+	class UBaseAbilitySystemComponent*            AbilitySystemComponent;                            // 0x0638(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         _aID;                                              // 0x0640(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         _aLevel;                                           // 0x0644(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         ___SID;                                            // 0x0648(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          ____;                                              // 0x064C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3A4C[0x3];                                     // 0x064D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAbilityTask_WaitGameplayTagRemoved*    _e_______;                                         // 0x0650(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UAbilityTask_WaitDelay*                 _e________0;                                       // 0x0658(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          ZMinus____;                                        // 0x0660(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          GLzMinus__;                                        // 0x0661(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3A4D[0x2];                                     // 0x0662(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         MaterialDataID;                                    // 0x0664(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          _____0;                                            // 0x0668(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3A4E[0x7];                                     // 0x0669(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UObject*                                P_____1;                                           // 0x0670(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UObject*                                P______;                                           // 0x0678(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int64                                         ServerID;                                          // 0x0680(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_GA_Role_Bianshen_Level_Youyidie(int32 EntryPoint);
@@ -81,25 +81,25 @@ public:
 	}
 };
 static_assert(alignof(UGA_Role_Bianshen_Level_Youyidie_C) == 0x000008, "Wrong alignment on UGA_Role_Bianshen_Level_Youyidie_C");
-static_assert(sizeof(UGA_Role_Bianshen_Level_Youyidie_C) == 0x000630, "Wrong size on UGA_Role_Bianshen_Level_Youyidie_C");
+static_assert(sizeof(UGA_Role_Bianshen_Level_Youyidie_C) == 0x000688, "Wrong size on UGA_Role_Bianshen_Level_Youyidie_C");
 static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, UberGraphFrame_GA_Role_Bianshen_Level_Youyidie_C) == 0x000530, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::UberGraphFrame_GA_Role_Bianshen_Level_Youyidie_C' has a wrong offset!");
 static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _r) == 0x000538, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_r' has a wrong offset!");
 static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _a) == 0x000540, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_a' has a wrong offset!");
 static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _apn) == 0x000548, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_apn' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, AbilitySystemComponent) == 0x0005E0, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::AbilitySystemComponent' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _aID) == 0x0005E8, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_aID' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _aLevel) == 0x0005EC, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_aLevel' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, ___SID) == 0x0005F0, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::___SID' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, ____) == 0x0005F4, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::____' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _e_______) == 0x0005F8, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_e_______' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _e________0) == 0x000600, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_e________0' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, ZMinus____) == 0x000608, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::ZMinus____' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, GLzMinus__) == 0x000609, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::GLzMinus__' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, MaterialDataID) == 0x00060C, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::MaterialDataID' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _____0) == 0x000610, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_____0' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, P_____1) == 0x000618, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::P_____1' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, P______) == 0x000620, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::P______' has a wrong offset!");
-static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, ServerID) == 0x000628, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::ServerID' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, AbilitySystemComponent) == 0x000638, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::AbilitySystemComponent' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _aID) == 0x000640, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_aID' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _aLevel) == 0x000644, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_aLevel' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, ___SID) == 0x000648, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::___SID' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, ____) == 0x00064C, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::____' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _e_______) == 0x000650, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_e_______' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _e________0) == 0x000658, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_e________0' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, ZMinus____) == 0x000660, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::ZMinus____' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, GLzMinus__) == 0x000661, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::GLzMinus__' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, MaterialDataID) == 0x000664, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::MaterialDataID' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, _____0) == 0x000668, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::_____0' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, P_____1) == 0x000670, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::P_____1' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, P______) == 0x000678, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::P______' has a wrong offset!");
+static_assert(offsetof(UGA_Role_Bianshen_Level_Youyidie_C, ServerID) == 0x000680, "Member 'UGA_Role_Bianshen_Level_Youyidie_C::ServerID' has a wrong offset!");
 
 }
 

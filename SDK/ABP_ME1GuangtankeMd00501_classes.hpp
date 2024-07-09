@@ -18,12 +18,11 @@ namespace SDK
 {
 
 // AnimBlueprintGeneratedClass ABP_ME1GuangtankeMd00501.ABP_ME1GuangtankeMd00501_C
-// 0x0000 (0x4380 - 0x4380)
+// 0x0010 (0x4510 - 0x4500)
 class UABP_ME1GuangtankeMd00501_C final : public UABP_MonsterCommon_C
 {
 public:
-	uint8                                         Pad_2AE8[0x6];                                     // 0x4372(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPointerToUberGraphFrame               UberGraphFrame_ABP_ME1GuangtankeMd00501_C;         // 0x4378(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame_ABP_ME1GuangtankeMd00501_C;         // 0x4500(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_ABP_ME1GuangtankeMd00501(int32 EntryPoint);
@@ -40,8 +39,8 @@ public:
 	}
 };
 static_assert(alignof(UABP_ME1GuangtankeMd00501_C) == 0x000010, "Wrong alignment on UABP_ME1GuangtankeMd00501_C");
-static_assert(sizeof(UABP_ME1GuangtankeMd00501_C) == 0x004380, "Wrong size on UABP_ME1GuangtankeMd00501_C");
-static_assert(offsetof(UABP_ME1GuangtankeMd00501_C, UberGraphFrame_ABP_ME1GuangtankeMd00501_C) == 0x004378, "Member 'UABP_ME1GuangtankeMd00501_C::UberGraphFrame_ABP_ME1GuangtankeMd00501_C' has a wrong offset!");
+static_assert(sizeof(UABP_ME1GuangtankeMd00501_C) == 0x004510, "Wrong size on UABP_ME1GuangtankeMd00501_C");
+static_assert(offsetof(UABP_ME1GuangtankeMd00501_C, UberGraphFrame_ABP_ME1GuangtankeMd00501_C) == 0x004500, "Member 'UABP_ME1GuangtankeMd00501_C::UberGraphFrame_ABP_ME1GuangtankeMd00501_C' has a wrong offset!");
 
 }
 

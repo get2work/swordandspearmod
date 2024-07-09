@@ -15,14 +15,15 @@ namespace SDK
 {
 
 // UserDefinedEnum ESkillTargetPriority.ESkillTargetPriority
-// NumValues: 0x0005
+// NumValues: 0x0006
 enum class ESkillTargetPriority : uint8
 {
 	NewEnumerator0                           = 0,
 	NewEnumerator4                           = 1,
 	NewEnumerator3                           = 2,
 	NewEnumerator7                           = 3,
-	ESkillTargetPriority_MAX                 = 4,
+	NewEnumerator8                           = 4,
+	ESkillTargetPriority_MAX                 = 5,
 };
 
 }

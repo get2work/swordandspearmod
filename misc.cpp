@@ -9,92 +9,108 @@
 
 c_misc g_misc;
 
-auto c_misc::run() -> void {
+auto c_misc::run() -> bool {
 
-	fps_hack();
+	g_globals.engine = SDK::UEngine::GetEngine();
 
-	auto engine = SDK::UEngine::GetEngine();
-
-	if (!engine) {
-		return;
+	if (!g_globals.engine) {
+		return false;
 	}
 
-	auto view_port = engine->GameViewport;
+	g_globals.view_port = g_globals.engine->GameViewport;
 
-	if (!view_port) {
-		return;
+	if (!g_globals.view_port) {
+		return false;
 	}
 
-	auto world = engine->GameViewport->World;
+	g_globals.world = g_globals.view_port->World;
 
-	if (!world) {
-		return;
+	if (!g_globals.world) {
+		return false;
 	}
 
-	const auto game_instance = world->OwningGameInstance;
+	g_globals.game_instance = g_globals.world->OwningGameInstance;
 
-	if (!game_instance) {
-		return;
+	if (!g_globals.game_instance) {
+		return false;
 	}
 
-	const auto local_players = game_instance->LocalPlayers;
+	const auto local_players = g_globals.game_instance->LocalPlayers;
 
 	if (!local_players.Num()) {
-		return;
+		return false;
 	}
 
-	globals::local = local_players[0];
+	g_globals.local = local_players[0];
 
-	if (!globals::local)
-		return;
+	if (!g_globals.local)
+		return false;
 
-	globals::controller = globals::local->PlayerController;
+	g_globals.controller = g_globals.local->PlayerController;
 
-	if (!globals::controller) {
-		return;
+	if (!g_globals.controller) {
+		return false;
 	}
 
-	auto character = globals::controller->Character;
+	g_globals.local_character = g_globals.controller->Character;
 
-	if (!character) {
-		return;
+	if (!g_globals.local_character) {
+		return false;
 	}
 
-	auto local_pawn = globals::controller->K2_GetPawn();
+	g_globals.local_pawn = g_globals.controller->K2_GetPawn();
 
-	if (!local_pawn) {
-		return;
+	if (!g_globals.local_pawn) {
+		return false;
 	}
 
-	auto camera_manager = globals::controller->PlayerCameraManager;
+	g_globals.gameplay_statics = SDK::UGameplayStatics::GetDefaultObj();
 
-	if (globals::menu.pm_speedhack && globals::menu.pm_speedhackkeystate) {
-		speed_hack(character);
+	if (g_globals.gameplay_statics) {
+
+		const auto& input_enabled = g_globals.controller->bShowMouseCursor;
+
+		if (g_globals.menu.world_gamedilation && g_globals.menu.world_gamedilationkeystate && (g_globals.gameplay_statics->IsGamePaused(g_globals.world) || input_enabled)) {
+			g_globals.gameplay_statics->SetGlobalTimeDilation(g_globals.world, g_globals.menu.world_gamedilationamount);
+			b_reset_timedilation = true;
+		}
+		else if (b_reset_timedilation) {
+			g_globals.gameplay_statics->SetGlobalTimeDilation(g_globals.world, 1.f);
+			b_reset_timedilation = false;
+		}
+	}
+
+	auto camera_manager = g_globals.controller->PlayerCameraManager;
+
+	if (g_globals.menu.pm_speedhack && g_globals.menu.pm_speedhackkeystate) {
+		speed_hack(g_globals.local_character);
 	}
 	else if (b_reset_speedhack) {
 
 		b_reset_speedhack = false;
 	}
 	
-	if (globals::menu.pm_flyhack && globals::menu.pm_flyhackkeystate)
-		fly_hack(character);
+	if (g_globals.menu.pm_flyhack && g_globals.menu.pm_flyhackkeystate)
+		fly_hack(g_globals.local_character);
 	 else if (b_reset_fly) {
-		character->CharacterMovement->MovementMode = SDK::EMovementMode::MOVE_Falling;
+		g_globals.local_character->CharacterMovement->MovementMode = SDK::EMovementMode::MOVE_Falling;
 		b_reset_fly = false;
 	 }
+
+	return true;
 }
 
 auto c_misc::fps_hack() -> void {
-	if (old_fps != globals::menu.misc_max_fps) {
+	if (old_fps != g_globals.menu.misc_max_fps) {
 		auto game_data = (c_game_data*)g_mem.offset_fps;
 
 		if (game_data) {
 			auto frame_data = game_data->frame_data;
 
 			if (frame_data)
-				frame_data->fps = globals::menu.misc_max_fps;
+				frame_data->fps = g_globals.menu.misc_max_fps;
 		}
-		old_fps = globals::menu.misc_max_fps;
+		old_fps = g_globals.menu.misc_max_fps;
 	}
 }
 
@@ -123,15 +139,15 @@ auto get_vector_forward(const SDK::FRotator& angles) -> SDK::FVector
 */
 auto c_misc::speed_hack(SDK::ACharacter* localplayer) -> void {
 
-	localplayer->CharacterMovement->MaxAcceleration = (1500.f * globals::menu.pm_speedhackamount);
+	localplayer->CharacterMovement->MaxAcceleration = (1500.f * g_globals.menu.pm_speedhackamount);
 
-	localplayer->CharacterMovement->MaxWalkSpeed = (370.f * globals::menu.pm_speedhackamount);
+	localplayer->CharacterMovement->MaxWalkSpeed = (370.f * g_globals.menu.pm_speedhackamount);
 
-	localplayer->CharacterMovement->MaxFlySpeed = (600.f * globals::menu.pm_speedhackamount);
+	localplayer->CharacterMovement->MaxFlySpeed = (600.f * g_globals.menu.pm_speedhackamount);
 
-	localplayer->CharacterMovement->MaxSwimSpeed = (300.f * globals::menu.pm_speedhackamount);
+	localplayer->CharacterMovement->MaxSwimSpeed = (300.f * g_globals.menu.pm_speedhackamount);
 
-	localplayer->CharacterMovement->MaxCustomMovementSpeed = (600.f * globals::menu.pm_speedhackamount);
+	localplayer->CharacterMovement->MaxCustomMovementSpeed = (600.f * g_globals.menu.pm_speedhackamount);
 
 	b_reset_speedhack = true;
 }
@@ -147,13 +163,13 @@ auto c_misc::fly_hack(SDK::ACharacter* localplayer) -> void {
 	SDK::FVector sum = { };
 	SDK::FRotator new_rot = { };
 
-	float fly_speed = 600.f / 90.f * globals::menu.pm_flyhackspeed;
+	float fly_speed = 600.f / 90.f * g_globals.menu.pm_flyhackspeed;
 
 	if (GetAsyncKeyState(VK_SHIFT)) {
 		fly_speed *= 1.5;
 	}
 
-	auto camera_manager = globals::local->PlayerController->PlayerCameraManager;
+	auto camera_manager = g_globals.local->PlayerController->PlayerCameraManager;
 
 	auto rotation = camera_manager->GetCameraRotation();
 

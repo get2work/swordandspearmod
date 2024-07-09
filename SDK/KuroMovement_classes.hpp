@@ -24,7 +24,7 @@ namespace SDK
 class UKuroClimbObject final : public UObject
 {
 public:
-	uint8                                         Pad_181E[0x1E0];                                   // 0x0030(0x01E0)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1845[0x1E0];                                   // 0x0030(0x01E0)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	bool ClimbBlock();
@@ -66,7 +66,7 @@ public:
 	int32                                         DrawDebugCount;                                    // 0x04E0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         bShowLog : 1;                                      // 0x04E4(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	EKDMDrawDebugType                             bDrawDebug;                                        // 0x04E5(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_182B[0x19A];                                   // 0x04E6(0x019A)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1852[0x19A];                                   // 0x04E6(0x019A)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class FString KuroDebugMovementBaseRecordToString(const struct FBaseRecord& Record);
@@ -99,7 +99,7 @@ class AKuroMoveTrigger : public AActor
 {
 public:
 	ETriggerAreaType                              AreaType;                                          // 0x02A8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_182E[0x7];                                     // 0x02A9(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1855[0x7];                                     // 0x02A9(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void OnEndOverlap(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex);
@@ -168,6 +168,7 @@ static_assert(offsetof(AKuroMoveBrushTrigger, Root) == 0x0002B8, "Member 'AKuroM
 class UKuroMovementBPLibrary final : public UBlueprintFunctionLibrary
 {
 public:
+	static bool KuroSki(float DeltaTime, class UCharacterMovementComponent* CharMoveComp, const struct FVector& PrevBlockNormal, const struct FVector& Direction, const struct FVector& SpeedParams, float IgnoreStepHeight, class UCurveFloat* SpeedReduceCurve);
 	static bool KuroSoar(float DeltaSeconds, class UCharacterMovementComponent* CharMoveComp, float AirFriction, float Aerodynamics, const struct FVector& Gravity, const struct FVector& SoarPlaneNormal);
 
 public:

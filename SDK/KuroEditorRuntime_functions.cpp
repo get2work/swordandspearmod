@@ -141,7 +141,7 @@ bool UEditorRuntimeOperations::IsPortInUse(int32 Port)
 // class FString                           Url                                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // TMap<class FString, class FString>      HeaderParam                                            (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
 // class FString                           Content                                                (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(bool Success, int32 Code, const class FString& Data)>Handler                                                (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(bool Success, int32 Code, const class FString& Data)>Handler                                                (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void UEditorRuntimeOperations::SendHttpRequest(const class FString& Method, const class FString& Url, const TMap<class FString, class FString>& HeaderParam, const class FString& Content, TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handler)
 {

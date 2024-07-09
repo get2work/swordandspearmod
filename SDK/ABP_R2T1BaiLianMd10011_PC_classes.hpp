@@ -24,9 +24,9 @@ namespace SDK
 class UABP_R2T1BaiLianMd10011_PC_C final : public UAnimInstance
 {
 public:
-	uint8                                         Pad_35EE[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3819[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0380(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	uint8                                         Pad_35EF[0x8];                                     // 0x0388(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_381A[0x8];                                     // 0x0388(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FAnimNode_KawaiiPhysicsGroup           AnimGraphNode_KawaiiPhysicsGroup_10;               // 0x0390(0x0270)()
 	struct FAnimNode_KawaiiPhysicsGroup           AnimGraphNode_KawaiiPhysicsGroup_9;                // 0x0600(0x0270)()
 	struct FAnimNode_KawaiiPhysicsGroup           AnimGraphNode_KawaiiPhysicsGroup_8;                // 0x0870(0x0270)()
@@ -47,7 +47,7 @@ public:
 	struct FAnimNode_LinkedAnimGraph              AnimGraphNode_LinkedAnimGraph;                     // 0x2218(0x00A8)()
 	struct FAnimNode_LinkedAnimLayer              AnimGraphNode_LinkedAnimLayer;                     // 0x22C0(0x00C0)()
 	bool                                          PhysicsClothSimulateEnable;                        // 0x2380(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_35F0[0x3];                                     // 0x2381(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_381B[0x3];                                     // 0x2381(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         PhysicsClothSimulateScale;                         // 0x2384(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

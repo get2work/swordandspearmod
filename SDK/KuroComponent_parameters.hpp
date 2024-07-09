@@ -10,12 +10,23 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
 #include "KuroComponent_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 namespace SDK::Params
 {
+
+// Function KuroComponent.KuroCharacterAnimationComponent.AddModelLocation
+// 0x000C (0x000C - 0x0000)
+struct KuroCharacterAnimationComponent_AddModelLocation final
+{
+public:
+	struct FVector                                Offset;                                            // 0x0000(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroCharacterAnimationComponent_AddModelLocation) == 0x000004, "Wrong alignment on KuroCharacterAnimationComponent_AddModelLocation");
+static_assert(sizeof(KuroCharacterAnimationComponent_AddModelLocation) == 0x00000C, "Wrong size on KuroCharacterAnimationComponent_AddModelLocation");
+static_assert(offsetof(KuroCharacterAnimationComponent_AddModelLocation, Offset) == 0x000000, "Member 'KuroCharacterAnimationComponent_AddModelLocation::Offset' has a wrong offset!");
 
 // Function KuroComponent.KuroCharacterAnimationComponent.AddModelQuat
 // 0x0020 (0x0020 - 0x0000)
@@ -24,7 +35,7 @@ struct KuroCharacterAnimationComponent_AddModelQuat final
 public:
 	struct FQuat                                  Quat;                                              // 0x0000(0x0010)(Parm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	bool                                          LockCenter;                                        // 0x0010(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1AEE[0xF];                                     // 0x0011(0x000F)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B3B[0xF];                                     // 0x0011(0x000F)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroCharacterAnimationComponent_AddModelQuat) == 0x000010, "Wrong alignment on KuroCharacterAnimationComponent_AddModelQuat");
 static_assert(sizeof(KuroCharacterAnimationComponent_AddModelQuat) == 0x000020, "Wrong size on KuroCharacterAnimationComponent_AddModelQuat");
@@ -96,10 +107,10 @@ struct KuroRegionDetectComponent_Detect final
 {
 public:
 	struct FVector                                Point;                                             // 0x0000(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1AF2[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B3F[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 RegionName;                                        // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1AF3[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B40[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroRegionDetectComponent_Detect) == 0x000008, "Wrong alignment on KuroRegionDetectComponent_Detect");
 static_assert(sizeof(KuroRegionDetectComponent_Detect) == 0x000028, "Wrong size on KuroRegionDetectComponent_Detect");
@@ -129,19 +140,23 @@ static_assert(offsetof(KuroSceneItemGuidePathComponent_StartTick, TotalCountDown
 static_assert(offsetof(KuroSceneItemGuidePathComponent_StartTick, CurCountDown) == 0x000040, "Member 'KuroSceneItemGuidePathComponent_StartTick::CurCountDown' has a wrong offset!");
 
 // Function KuroComponent.KuroSceneItemMoveComponent.AddMoveTarget
-// 0x0014 (0x0014 - 0x0000)
+// 0x001C (0x001C - 0x0000)
 struct KuroSceneItemMoveComponent_AddMoveTarget final
 {
 public:
 	struct FVector                                Loc;                                               // 0x0000(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         MoveTime;                                          // 0x000C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         WaitTime;                                          // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         MaxSpeed;                                          // 0x0014(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Acceleration;                                      // 0x0018(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(KuroSceneItemMoveComponent_AddMoveTarget) == 0x000004, "Wrong alignment on KuroSceneItemMoveComponent_AddMoveTarget");
-static_assert(sizeof(KuroSceneItemMoveComponent_AddMoveTarget) == 0x000014, "Wrong size on KuroSceneItemMoveComponent_AddMoveTarget");
+static_assert(sizeof(KuroSceneItemMoveComponent_AddMoveTarget) == 0x00001C, "Wrong size on KuroSceneItemMoveComponent_AddMoveTarget");
 static_assert(offsetof(KuroSceneItemMoveComponent_AddMoveTarget, Loc) == 0x000000, "Member 'KuroSceneItemMoveComponent_AddMoveTarget::Loc' has a wrong offset!");
 static_assert(offsetof(KuroSceneItemMoveComponent_AddMoveTarget, MoveTime) == 0x00000C, "Member 'KuroSceneItemMoveComponent_AddMoveTarget::MoveTime' has a wrong offset!");
 static_assert(offsetof(KuroSceneItemMoveComponent_AddMoveTarget, WaitTime) == 0x000010, "Member 'KuroSceneItemMoveComponent_AddMoveTarget::WaitTime' has a wrong offset!");
+static_assert(offsetof(KuroSceneItemMoveComponent_AddMoveTarget, MaxSpeed) == 0x000014, "Member 'KuroSceneItemMoveComponent_AddMoveTarget::MaxSpeed' has a wrong offset!");
+static_assert(offsetof(KuroSceneItemMoveComponent_AddMoveTarget, Acceleration) == 0x000018, "Member 'KuroSceneItemMoveComponent_AddMoveTarget::Acceleration' has a wrong offset!");
 
 // Function KuroComponent.KuroSceneItemMoveComponent.AddRotationStep
 // 0x0030 (0x0030 - 0x0000)
@@ -154,7 +169,7 @@ public:
 	float                                         CdSec;                                             // 0x001C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UCurveFloat*                            RotateCurve;                                       // 0x0020(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0028(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1AFA[0x7];                                     // 0x0029(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B47[0x7];                                     // 0x0029(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroSceneItemMoveComponent_AddRotationStep) == 0x000008, "Wrong alignment on KuroSceneItemMoveComponent_AddRotationStep");
 static_assert(sizeof(KuroSceneItemMoveComponent_AddRotationStep) == 0x000030, "Wrong size on KuroSceneItemMoveComponent_AddRotationStep");
@@ -165,6 +180,22 @@ static_assert(offsetof(KuroSceneItemMoveComponent_AddRotationStep, CdSec) == 0x0
 static_assert(offsetof(KuroSceneItemMoveComponent_AddRotationStep, RotateCurve) == 0x000020, "Member 'KuroSceneItemMoveComponent_AddRotationStep::RotateCurve' has a wrong offset!");
 static_assert(offsetof(KuroSceneItemMoveComponent_AddRotationStep, ReturnValue) == 0x000028, "Member 'KuroSceneItemMoveComponent_AddRotationStep::ReturnValue' has a wrong offset!");
 
+// Function KuroComponent.KuroSceneItemMoveComponent.GetNextMoveTarget
+// 0x001C (0x001C - 0x0000)
+struct KuroSceneItemMoveComponent_GetNextMoveTarget final
+{
+public:
+	struct FVector                                NextTarget;                                        // 0x0000(0x000C)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector                                CurrentVelocity;                                   // 0x000C(0x000C)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1B48[0x3];                                     // 0x0019(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(KuroSceneItemMoveComponent_GetNextMoveTarget) == 0x000004, "Wrong alignment on KuroSceneItemMoveComponent_GetNextMoveTarget");
+static_assert(sizeof(KuroSceneItemMoveComponent_GetNextMoveTarget) == 0x00001C, "Wrong size on KuroSceneItemMoveComponent_GetNextMoveTarget");
+static_assert(offsetof(KuroSceneItemMoveComponent_GetNextMoveTarget, NextTarget) == 0x000000, "Member 'KuroSceneItemMoveComponent_GetNextMoveTarget::NextTarget' has a wrong offset!");
+static_assert(offsetof(KuroSceneItemMoveComponent_GetNextMoveTarget, CurrentVelocity) == 0x00000C, "Member 'KuroSceneItemMoveComponent_GetNextMoveTarget::CurrentVelocity' has a wrong offset!");
+static_assert(offsetof(KuroSceneItemMoveComponent_GetNextMoveTarget, ReturnValue) == 0x000018, "Member 'KuroSceneItemMoveComponent_GetNextMoveTarget::ReturnValue' has a wrong offset!");
+
 // Function KuroComponent.KuroSceneItemMoveComponent.InitRotationData
 // 0x0010 (0x0010 - 0x0000)
 struct KuroSceneItemMoveComponent_InitRotationData final
@@ -173,7 +204,7 @@ public:
 	class AActor*                                 TargetActor;                                       // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          IsLoop;                                            // 0x0008(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0009(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1AFB[0x6];                                     // 0x000A(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B49[0x6];                                     // 0x000A(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroSceneItemMoveComponent_InitRotationData) == 0x000008, "Wrong alignment on KuroSceneItemMoveComponent_InitRotationData");
 static_assert(sizeof(KuroSceneItemMoveComponent_InitRotationData) == 0x000010, "Wrong size on KuroSceneItemMoveComponent_InitRotationData");
@@ -212,7 +243,7 @@ public:
 	bool                                          Repeat;                                            // 0x0008(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Cycle;                                             // 0x0009(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          KeepLookAt;                                        // 0x000A(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1AFC[0x5];                                     // 0x000B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B4A[0x5];                                     // 0x000B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<float>                                 Speeds;                                            // 0x0010(0x0010)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(KuroSceneItemMoveComponent_StartMoveWithSpline) == 0x000008, "Wrong alignment on KuroSceneItemMoveComponent_StartMoveWithSpline");
@@ -246,6 +277,17 @@ static_assert(alignof(KuroSceneItemMoveComponent_StopRotate) == 0x000001, "Wrong
 static_assert(sizeof(KuroSceneItemMoveComponent_StopRotate) == 0x000002, "Wrong size on KuroSceneItemMoveComponent_StopRotate");
 static_assert(offsetof(KuroSceneItemMoveComponent_StopRotate, StopMethod) == 0x000000, "Member 'KuroSceneItemMoveComponent_StopRotate::StopMethod' has a wrong offset!");
 static_assert(offsetof(KuroSceneItemMoveComponent_StopRotate, ReturnValue) == 0x000001, "Member 'KuroSceneItemMoveComponent_StopRotate::ReturnValue' has a wrong offset!");
+
+// Function KuroComponent.KuroSceneItemMoveComponent.GetSimpleRunState
+// 0x0001 (0x0001 - 0x0000)
+struct KuroSceneItemMoveComponent_GetSimpleRunState final
+{
+public:
+	ESimpleRunState                               ReturnValue;                                       // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroSceneItemMoveComponent_GetSimpleRunState) == 0x000001, "Wrong alignment on KuroSceneItemMoveComponent_GetSimpleRunState");
+static_assert(sizeof(KuroSceneItemMoveComponent_GetSimpleRunState) == 0x000001, "Wrong size on KuroSceneItemMoveComponent_GetSimpleRunState");
+static_assert(offsetof(KuroSceneItemMoveComponent_GetSimpleRunState, ReturnValue) == 0x000000, "Member 'KuroSceneItemMoveComponent_GetSimpleRunState::ReturnValue' has a wrong offset!");
 
 // Function KuroComponent.KuroSceneItemMoveComponent.IsMoving
 // 0x0001 (0x0001 - 0x0000)

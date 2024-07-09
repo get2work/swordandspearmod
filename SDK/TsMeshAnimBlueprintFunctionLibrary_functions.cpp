@@ -800,5 +800,32 @@ bool UTsMeshAnimBlueprintFunctionLibrary_C::IsNpcTurning(int32 EntityId, class U
 	return Parms.ReturnValue;
 }
 
+
+// Function TsMeshAnimBlueprintFunctionLibrary.TsMeshAnimBlueprintFunctionLibrary_C.EnableTickUro
+// (Native, Static, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   EntityId                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UTsMeshAnimBlueprintFunctionLibrary_C::EnableTickUro(int32 EntityId, class UObject* __WorldContext)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("TsMeshAnimBlueprintFunctionLibrary_C", "EnableTickUro");
+
+	Params::TsMeshAnimBlueprintFunctionLibrary_C_EnableTickUro Parms{};
+
+	Parms.EntityId = EntityId;
+	Parms.__WorldContext = __WorldContext;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
 }
 

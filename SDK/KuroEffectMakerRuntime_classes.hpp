@@ -21,7 +21,7 @@ namespace SDK
 class AKuroEffectProxyActor final : public AActor
 {
 public:
-	uint8                                         Pad_17B5[0x8];                                     // 0x02A8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17D6[0x8];                                     // 0x02A8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()

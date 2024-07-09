@@ -45,7 +45,7 @@ static_assert(offsetof(AFieldSystemActor, FieldSystemComponent) == 0x0002A8, "Me
 class UFieldSystem final : public UObject
 {
 public:
-	uint8                                         Pad_2892[0x10];                                    // 0x0030(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2893[0x10];                                    // 0x0030(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -66,9 +66,9 @@ class UFieldSystemComponent final : public UPrimitiveComponent
 {
 public:
 	class UFieldSystem*                           FieldSystem;                                       // 0x04E0(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2893[0x10];                                    // 0x04E8(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2894[0x10];                                    // 0x04E8(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<TSoftObjectPtr<class AChaosSolverActor>> SupportedSolvers;                                  // 0x04F8(0x0010)(Edit, ZeroConstructor, UObjectWrapper, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2894[0x18];                                    // 0x0508(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2895[0x18];                                    // 0x0508(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void AddFieldCommand(bool Enabled, EFieldPhysicsType Target, class UFieldSystemMetaData* MetaData, class UFieldNodeBase* Field);
@@ -119,7 +119,7 @@ class UFieldSystemMetaDataIteration final : public UFieldSystemMetaData
 {
 public:
 	int32                                         Iterations;                                        // 0x00C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_289D[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_289E[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UFieldSystemMetaDataIteration* SetMetaDataIteration(int32 Param_Iterations);
@@ -144,7 +144,7 @@ class UFieldSystemMetaDataProcessingResolution final : public UFieldSystemMetaDa
 {
 public:
 	EFieldResolutionType                          ResolutionType;                                    // 0x00C0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_289F[0x7];                                     // 0x00C1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28A0[0x7];                                     // 0x00C1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UFieldSystemMetaDataProcessingResolution* SetMetaDataaProcessingResolutionType(EFieldResolutionType Param_ResolutionType);
@@ -237,7 +237,7 @@ class UUniformInteger final : public UFieldNodeInt
 {
 public:
 	int32                                         Magnitude;                                         // 0x00C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28A1[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28A2[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UUniformInteger* SetUniformInteger(int32 Param_Magnitude);
@@ -266,7 +266,7 @@ public:
 	int32                                         InteriorValue;                                     // 0x00D0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         ExteriorValue;                                     // 0x00D4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ESetMaskConditionType                         SetMaskCondition;                                  // 0x00D8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28A3[0x7];                                     // 0x00D9(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28A4[0x7];                                     // 0x00D9(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class URadialIntMask* SetRadialIntMask(float Param_Radius, const struct FVector& Param_Position, int32 Param_InteriorValue, int32 Param_ExteriorValue, ESetMaskConditionType SetMaskConditionIn);
@@ -295,7 +295,7 @@ class UUniformScalar final : public UFieldNodeFloat
 {
 public:
 	float                                         Magnitude;                                         // 0x00C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28A5[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28A6[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UUniformScalar* SetUniformScalar(float Param_Magnitude);
@@ -326,7 +326,7 @@ public:
 	float                                         Radius;                                            // 0x00D0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                Position;                                          // 0x00D4(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EFieldFalloffType                             Falloff;                                           // 0x00E0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28A7[0x7];                                     // 0x00E1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28A8[0x7];                                     // 0x00E1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class URadialFalloff* SetRadialFalloff(float Param_Magnitude, float Param_MinRange, float Param_MaxRange, float Param_Default, float Param_Radius, const struct FVector& Param_Position, EFieldFalloffType Param_Falloff);
@@ -364,7 +364,7 @@ public:
 	struct FVector                                Position;                                          // 0x00D4(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                Normal;                                            // 0x00E0(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EFieldFalloffType                             Falloff;                                           // 0x00EC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28A9[0x3];                                     // 0x00ED(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28AA[0x3];                                     // 0x00ED(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UPlaneFalloff* SetPlaneFalloff(float Param_Magnitude, float Param_MinRange, float Param_MaxRange, float Param_Default, float Param_Distance, const struct FVector& Param_Position, const struct FVector& Param_Normal, EFieldFalloffType Param_Falloff);
@@ -401,7 +401,7 @@ public:
 	float                                         Default;                                           // 0x00CC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FTransform                             Transform;                                         // 0x00D0(0x0030)(Edit, BlueprintVisible, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	EFieldFalloffType                             Falloff;                                           // 0x0100(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28AB[0xF];                                     // 0x0101(0x000F)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28AC[0xF];                                     // 0x0101(0x000F)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UBoxFalloff* SetBoxFalloff(float Param_Magnitude, float Param_MinRange, float Param_MaxRange, float Param_Default, const struct FTransform& Param_Transform, EFieldFalloffType Param_Falloff);
@@ -432,7 +432,7 @@ class UNoiseField final : public UFieldNodeFloat
 public:
 	float                                         MinRange;                                          // 0x00C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         MaxRange;                                          // 0x00C4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28AD[0x8];                                     // 0x00C8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28AE[0x8];                                     // 0x00C8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             Transform;                                         // 0x00D0(0x0030)(Edit, BlueprintVisible, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 
 public:
@@ -453,26 +453,6 @@ static_assert(sizeof(UNoiseField) == 0x000100, "Wrong size on UNoiseField");
 static_assert(offsetof(UNoiseField, MinRange) == 0x0000C0, "Member 'UNoiseField::MinRange' has a wrong offset!");
 static_assert(offsetof(UNoiseField, MaxRange) == 0x0000C4, "Member 'UNoiseField::MaxRange' has a wrong offset!");
 static_assert(offsetof(UNoiseField, Transform) == 0x0000D0, "Member 'UNoiseField::Transform' has a wrong offset!");
-
-// Class FieldSystemEngine.ReturnResultsTerminal
-// 0x0000 (0x00C0 - 0x00C0)
-class UReturnResultsTerminal final : public UFieldNodeBase
-{
-public:
-	class UReturnResultsTerminal* SetReturnResultsTerminal();
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"ReturnResultsTerminal">();
-	}
-	static class UReturnResultsTerminal* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UReturnResultsTerminal>();
-	}
-};
-static_assert(alignof(UReturnResultsTerminal) == 0x000008, "Wrong alignment on UReturnResultsTerminal");
-static_assert(sizeof(UReturnResultsTerminal) == 0x0000C0, "Wrong size on UReturnResultsTerminal");
 
 // Class FieldSystemEngine.UniformVector
 // 0x0010 (0x00D0 - 0x00C0)
@@ -532,7 +512,7 @@ class URandomVector final : public UFieldNodeVector
 {
 public:
 	float                                         Magnitude;                                         // 0x00C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28B0[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28B1[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class URandomVector* SetRandomVector(float Param_Magnitude);
@@ -557,11 +537,11 @@ class UOperatorField final : public UFieldNodeBase
 {
 public:
 	float                                         Magnitude;                                         // 0x00C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28B2[0x4];                                     // 0x00C4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28B3[0x4];                                     // 0x00C4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UFieldNodeBase*                         RightField;                                        // 0x00C8(0x0008)(Edit, BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UFieldNodeBase*                         LeftField;                                         // 0x00D0(0x0008)(Edit, BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EFieldOperationType                           Operation;                                         // 0x00D8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28B3[0x7];                                     // 0x00D9(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28B4[0x7];                                     // 0x00D9(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UOperatorField* SetOperatorField(float Param_Magnitude, const class UFieldNodeBase* Param_RightField, const class UFieldNodeBase* Param_LeftField, EFieldOperationType Param_Operation);
@@ -639,7 +619,7 @@ public:
 	class UFieldNodeBase*                         Culling;                                           // 0x00C0(0x0008)(Edit, BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UFieldNodeBase*                         Field;                                             // 0x00C8(0x0008)(Edit, BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EFieldCullingOperationType                    Operation;                                         // 0x00D0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28B6[0x7];                                     // 0x00D1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_28B7[0x7];                                     // 0x00D1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UCullingField* SetCullingField(const class UFieldNodeBase* Param_Culling, const class UFieldNodeBase* Param_Field, EFieldCullingOperationType Param_Operation);
@@ -659,6 +639,26 @@ static_assert(sizeof(UCullingField) == 0x0000D8, "Wrong size on UCullingField");
 static_assert(offsetof(UCullingField, Culling) == 0x0000C0, "Member 'UCullingField::Culling' has a wrong offset!");
 static_assert(offsetof(UCullingField, Field) == 0x0000C8, "Member 'UCullingField::Field' has a wrong offset!");
 static_assert(offsetof(UCullingField, Operation) == 0x0000D0, "Member 'UCullingField::Operation' has a wrong offset!");
+
+// Class FieldSystemEngine.ReturnResultsTerminal
+// 0x0000 (0x00C0 - 0x00C0)
+class UReturnResultsTerminal final : public UFieldNodeBase
+{
+public:
+	class UReturnResultsTerminal* SetReturnResultsTerminal();
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"ReturnResultsTerminal">();
+	}
+	static class UReturnResultsTerminal* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UReturnResultsTerminal>();
+	}
+};
+static_assert(alignof(UReturnResultsTerminal) == 0x000008, "Wrong alignment on UReturnResultsTerminal");
+static_assert(sizeof(UReturnResultsTerminal) == 0x0000C0, "Wrong size on UReturnResultsTerminal");
 
 }
 

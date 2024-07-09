@@ -9,259 +9,103 @@
 // FORWARD DECLARATIONS
 
 
-namespace Ani_UnionLevelTips_Close { class USequenceDirector_C; }
+namespace KuroSceneInteraction_55 { class ATPrefab_SM_Pro_FaDian_3_C; }
 
-namespace KuroSceneInteraction_3 { class ATPrefab_SM_MingJing_set_C; }
+namespace TPrefab_SM_DungeonDoor_Base { class ATPrefab_SM_DungeonDoor_Base_C; }
 
-namespace Ani_MissionPnlProcess_Start { class USequenceDirector_C; }
-
-namespace KuroSceneInteraction_60 { class ATPrefab_SM_Pro_Box_08_C; }
-
-namespace KuroSceneInteraction_50 { class ATPrefab_SM_Gat_16A_C; }
-
-namespace KuroSceneInteraction_74 { class ATPrefab_SM_Pro_EMP_RefreshPoint_C; }
-
-namespace TPrefab_SM_MingJing { class ATPrefab_SM_MingJing_C; }
-
-namespace KuroSceneInteraction_6 { class ATPrefab_SM_Gat_20A_C; }
-
-namespace KuroSceneInteraction_97 { class ATPrefab_SM_MingJing_set_C; }
-
-namespace KuroSceneInteraction_31 { class ATPrefab_SM_Gat_16A_C; }
-
-namespace TPrefab_SM_Pro_Tow_02A { class ATPrefab_SM_Pro_Tow_02A_C; }
-
-namespace KuroSceneInteraction_17 { class ATPrefab_SM_Gat_39A_C; }
-
-namespace KuroSceneInteraction_24 { class ATPrefab_SM_Gat_20A_C; }
-
-namespace KuroSceneInteraction_21 { class ATPrefab_SM_Gat_20A_C; }
-
-namespace SC_PlayerMale_Shanghen { class USequenceDirector_C; }
-
-namespace KuroSceneInteraction_84 { class ATPrefab_SM_Pro_HuanXiangBox_03_CBT3_C; }
-
-namespace KuroSceneInteraction_46 { class ATPrefab_SM_Gat_01A_C; }
-
-namespace Ani_NewLevelSequence_Up { class USequenceDirector_C; }
-
-namespace KuroSceneInteraction_100 { class ATPrefab_SM_WYQ_Shengxian_C; }
-
-namespace KuroSceneInteraction_56 { class ATPrefab_SM_Pro_Box_08_C; }
-
-namespace GameplayAbilities { struct FServerAbilityRPCBatch; }
-
-namespace KuroSceneInteraction_29 { class ATPrefab_SM_Gat_16A_C; }
-
-namespace TPrefab_SM_Gat_16A { class ATPrefab_SM_Gat_16A_C; }
-
-namespace Seq_Dajijiguan02_Init { class USequenceDirector_C; }
-
-namespace KuroSceneInteraction_16 { class ATPrefab_SM_Gat_16A_C; }
-
-namespace KuroSceneInteraction_72 { class ATPrefab_SM_ExplosiveRock_C; }
-
-namespace KuroSceneInteraction_25 { class ATPrefab_SM_Pro_Mine_1_C; }
-
-namespace KuroSceneInteraction_68 { class ATPrefab_SM_Pro_EMP_RefreshPoint_C; }
-
-namespace KuroSceneInteraction_93 { class ATPrefab_SM_Pro_HuanXiangBox_03_CBT3_C; }
-
-namespace Seq_Dajijiguan02_End { class USequenceDirector_C; }
-
-namespace TPrefab_SM_Gat_34A { class ATPrefab_SM_Gat_34A_C; }
-
-namespace KuroSceneInteraction_19 { class ATPrefab_SM_Gat_31A_C; }
-
-namespace W5002 { class USequenceDirector_C; }
-
-namespace TPrefab_SM_Pro_Box_08 { class ATPrefab_SM_Pro_Box_08_C; }
-
-namespace KuroSceneInteraction_18 { class ATPrefab_SM_Gat_20A_C; }
-
-namespace TPrefab_SM_WYQ_Middle_Shengxian { class ATPrefab_SM_WYQ_Middle_Shengxian_C; }
-
-namespace TPrefab_SM_Pro_HuanXiangBox_02_CBT3 { class ATPrefab_SM_Pro_HuanXiangBox_02_CBT3_C; }
-
-namespace Seq_Dajijiguan02_Start { class USequenceDirector_C; }
-
-namespace KuroSceneInteraction_20 { class ATPrefab_SM_Gat_31A_C; }
-
-namespace KuroSceneInteraction_96 { class ATPrefab_SM_MingJing_C; }
-
-namespace SC_Bailian_Burst01 { class USequenceDirector_C; }
-
-namespace KuroSceneInteraction_81 { class ATPrefab_SM_Pro_HuanXiangBox_02_CBT3_C; }
-
-namespace TPrefab_SM_Gat_01A { class ATPrefab_SM_Gat_01A_C; }
-
-namespace KuroSceneInteraction_15 { class ATPrefab_SM_Gat_39A_C; }
-
-namespace TPrefab_SM_Pro_HuanXiangBox_03_CBT3 { class ATPrefab_SM_Pro_HuanXiangBox_03_CBT3_C; }
-
-namespace TPrefab_SM_Gat_33A { class ATPrefab_SM_Gat_33A_C; }
-
-namespace KuroSceneInteraction_59 { class ATPrefab_SM_Pro_Mine_1_C; }
-
-namespace TPrefab_SM_WYQ_Shengxian { class ATPrefab_SM_WYQ_Shengxian_C; }
-
-namespace KuroSceneInteraction_98 { class ATPrefab_SM_Pro_Tow_02A_C; }
-
-namespace TPrefab_SM_MingJing_set { class ATPrefab_SM_MingJing_set_C; }
-
-namespace KuroSceneInteraction_48 { class ATPrefab_SM_Gat_39A_C; }
-
-namespace KuroSceneInteraction_42 { class ATPrefab_SM_Pro_Mine_3_C; }
-
-namespace KuroSceneInteraction_49 { class ATPrefab_SM_Gat_16A_C; }
-
-namespace KuroSceneInteraction_47 { class ATPrefab_SM_Gat_39A_C; }
-
-namespace KuroSceneInteraction_45 { class ATPrefab_SM_Gat_38A_C; }
-
-namespace KuroSceneInteraction_87 { class ATPrefab_SM_MingJing_C; }
-
-namespace KuroSceneInteraction_103 { class ATPrefab_SM_WYQ_Middle_Shengxian_C; }
-
-namespace KuroSceneInteraction_88 { class ATPrefab_SM_Pro_Tow_03A_C; }
-
-namespace KuroSceneInteraction_79 { class ATPrefab_SM_WYQ_Middle_Shengxian_C; }
-
-namespace KuroSceneInteraction_51 { class ATPrefab_SM_Gat_30A_C; }
-
-namespace KuroSceneInteraction_1 { class ATPrefab_SM_Pro_Tow_02A_C; }
-
-namespace W5001 { class USequenceDirector_C; }
-
-namespace KuroSceneInteraction_71 { class ATPrefab_SM_ExplosiveRock_Base_C; }
-
-namespace KuroSceneInteraction_40 { class ATPrefab_SM_Gat_30A_C; }
-
-namespace KuroSceneInteraction_7 { class ATPrefab_SM_Gat_39A_C; }
-
-namespace KuroSceneInteraction_8 { class ATPrefab_SM_Gat_16A_C; }
-
-namespace KuroSceneInteraction_54 { class ATPrefab_SM_Pro_Mine_4_C; }
-
-namespace KuroSceneInteraction_43 { class ATPrefab_SM_Gat_34A_C; }
-
-namespace KuroSceneInteraction_4 { class ATPrefab_SM_MingJing_C; }
-
-namespace TPrefab_SM_ExplosiveRock_Base { class ATPrefab_SM_ExplosiveRock_Base_C; }
-
-namespace W1001 { class USequenceDirector_C; }
-
-namespace KuroSceneInteraction_34 { class ATPrefab_SM_Gat_39A_C; }
-
-namespace TPrefab_SM_ExplosiveRock { class ATPrefab_SM_ExplosiveRock_C; }
-
-namespace TPrefab_SM_Pro_Mine_4 { class ATPrefab_SM_Pro_Mine_4_C; }
-
-namespace KuroSceneInteraction_99 { class ATPrefab_SM_WYQ_Middle_Shengxian_C; }
-
-namespace KuroSceneInteraction_27 { class ATPrefab_SM_Gat_20A_C; }
-
-namespace KuroSceneInteraction_23 { class ATPrefab_SM_Gat_27A_C; }
-
-namespace Ani_MissionPnlProcess_StartWithChild { class USequenceDirector_C; }
-
-namespace GA_ChangeCharacterAttack { class UGA_ChangeCharacterAttack_C; }
-
-namespace SC_PlayerMale_Burst01 { class USequenceDirector_C; }
-
-namespace TPrefab_SM_Gat_41A { class ATPrefab_SM_Gat_41A_C; }
-
-namespace KuroSceneInteraction_9 { class ATPrefab_SM_Gat_41A_C; }
-
-namespace KuroSceneInteraction_44 { class ATPrefab_SM_Gat_01A_C; }
-
-namespace SC_PlayerMale_wuguanzhefenshen { class USequenceDirector_C; }
-
-namespace SC_PlayerFemale_wuguanzhefenshe { class USequenceDirector_C; }
-
-namespace SC_Anke_Burst01 { class USequenceDirector_C; }
-
-namespace TPrefab_SM_Pro_EMP_RefreshPoint { class ATPrefab_SM_Pro_EMP_RefreshPoint_C; }
-
-namespace TPrefab_SM_Pro_Tow_03A { class ATPrefab_SM_Pro_Tow_03A_C; }
-
-namespace TPrefab_SM_Pro_EMP_Item { class ATPrefab_SM_Pro_EMP_Item_C; }
-
-namespace TPrefab_SM_Gat_30A { class ATPrefab_SM_Gat_30A_C; }
-
-namespace TPrefab_SM_Pro_Mine_1 { class ATPrefab_SM_Pro_Mine_1_C; }
-
-namespace TPrefab_SM_Gat_20A { class ATPrefab_SM_Gat_20A_C; }
-
-namespace TPrefab_SM_Gat_39A { class ATPrefab_SM_Gat_39A_C; }
-
-namespace TPrefab_SM_Gat_31A { class ATPrefab_SM_Gat_31A_C; }
-
-namespace TPrefab_SM_Gat_38A { class ATPrefab_SM_Gat_38A_C; }
-
-namespace TPrefab_SM_Gat_27A { class ATPrefab_SM_Gat_27A_C; }
-
-namespace TPrefab_SM_Pro_Mine_3 { class ATPrefab_SM_Pro_Mine_3_C; }
-
-namespace KuroSceneInteraction_2 { class ATPrefab_SM_Gat_34A_C; }
-
-namespace KuroSceneInteraction_33 { class ATPrefab_SM_Gat_16A_C; }
+namespace KuroSceneInteraction_58 { class ATPrefab_SM_Pro_HuanXiangBox_02_CBT3_C; }
 
 namespace GA_ChangeCharacterAttack_0 { class UGA_ChangeCharacterAttack_C; }
 
-namespace KuroSceneInteraction_30 { class ATPrefab_SM_Gat_39A_C; }
+namespace TPrefab_SM_WYQ_Middle_Shengxian { class ATPrefab_SM_WYQ_Middle_Shengxian_C; }
 
-namespace KuroSceneInteraction_14 { class ATPrefab_SM_Gat_16A_C; }
+namespace Ani_MissionPnlProcess_StartWithChild { class USequenceDirector_C; }
 
-namespace KuroSceneInteraction_12 { class ATPrefab_SM_Gat_33A_C; }
+namespace TPrefab_SM_Pro_HuanXiangBox_02_CBT3 { class ATPrefab_SM_Pro_HuanXiangBox_02_CBT3_C; }
 
-namespace KuroSceneInteraction_11 { class ATPrefab_SM_Gat_33A_C; }
+namespace Ani_NewLevelSequence_Up { class USequenceDirector_C; }
 
-namespace KuroSceneInteraction_10 { class ATPrefab_SM_Gat_33A_C; }
+namespace SC_Anke_Burst01 { class USequenceDirector_C; }
 
-namespace KuroSceneInteraction_22 { class ATPrefab_SM_Pro_Mine_1_C; }
+namespace KuroSceneInteraction_2 { class ATPrefab_SM_Pro_FaDian_3_C; }
 
-namespace KuroSceneInteraction_58 { class ATPrefab_SM_Pro_Mine_1_C; }
+namespace SC_Bailian_Burst01 { class USequenceDirector_C; }
 
-namespace KuroSceneInteraction_26 { class ATPrefab_SM_Pro_Mine_1_C; }
+namespace TPrefab_SM_Pro_Box_08 { class ATPrefab_SM_Pro_Box_08_C; }
 
-namespace KuroSceneInteraction_28 { class ATPrefab_SM_Pro_Mine_1_C; }
+namespace GameplayAbilities { struct FServerAbilityRPCBatch; }
 
-namespace KuroSceneInteraction_32 { class ATPrefab_SM_Gat_39A_C; }
+namespace TPrefab_SM_MingJing_set { class ATPrefab_SM_MingJing_set_C; }
 
-namespace KuroSceneInteraction_35 { class ATPrefab_SM_Gat_20A_C; }
+namespace KuroSceneInteraction_70 { class ATPrefab_SM_Pro_Tow_02A_C; }
 
-namespace KuroSceneInteraction_36 { class ATPrefab_SM_Gat_16A_C; }
+namespace TPrefab_GhostTrain { class ATPrefab_GhostTrain_C; }
 
-namespace KuroSceneInteraction_37 { class ATPrefab_SM_Gat_39A_C; }
+namespace KuroSceneInteraction_69 { class ATPrefab_SM_Pro_Tow_02A_C; }
 
-namespace KuroSceneInteraction_39 { class ATPrefab_SM_Gat_16A_C; }
+namespace KuroSceneInteraction_31 { class ATPrefab_SM_MingJing_set_C; }
 
-namespace KuroSceneInteraction_38 { class ATPrefab_SM_Gat_39A_C; }
+namespace GA_ChangeCharacterAttack { class UGA_ChangeCharacterAttack_C; }
 
-namespace Ani_UnionLevelTips_Start { class USequenceDirector_C; }
+namespace KuroSceneInteraction_1 { class ATPrefab_SM_Pro_Tow_03A_C; }
 
-namespace KuroSceneInteraction_41 { class ATPrefab_SM_Gat_20A_C; }
+namespace KuroSceneInteraction_13 { class ATPrefab_SM_Pro_Box_08_C; }
 
-namespace KuroSceneInteraction_55 { class ATPrefab_SM_Pro_Mine_3_C; }
+namespace KuroSceneInteraction_34 { class ATPrefab_GhostTrain_C; }
 
-namespace KuroSceneInteraction_61 { class ATPrefab_SM_Gat_20A_C; }
+namespace Ani_MissionPnlProcess_Finish_Close { class USequenceDirector_C; }
 
-namespace KuroSceneInteraction_69 { class ATPrefab_SM_Pro_EMP_Item_C; }
+namespace SC_PlayerMale_Burst01 { class USequenceDirector_C; }
 
-namespace KuroSceneInteraction_70 { class ATPrefab_SM_Pro_HuanXiangBox_03_CBT3_C; }
+namespace Ani_MissionPnlProcess_Start { class USequenceDirector_C; }
 
-namespace KuroSceneInteraction_75 { class ATPrefab_SM_Pro_EMP_Item_C; }
+namespace KuroSceneInteraction_59 { class ATPrefab_SM_DungeonDoor_Base_C; }
 
-namespace KuroSceneInteraction_82 { class ATPrefab_SM_MingJing_C; }
+namespace KuroSceneInteraction_67 { class ATPrefab_SM_Pro_Tow_02A_C; }
 
-namespace KuroSceneInteraction_83 { class ATPrefab_SM_MingJing_set_C; }
+namespace Ani_MissionPnlProcess_Finish { class USequenceDirector_C; }
 
-namespace KuroSceneInteraction_86 { class ATPrefab_SM_MingJing_set_C; }
+namespace Ani_MissionPnlProcess_StartNew { class USequenceDirector_C; }
 
-namespace KuroSceneInteraction_94 { class ATPrefab_SM_Pro_HuanXiangBox_02_CBT3_C; }
+namespace KuroSceneInteraction_30 { class ATPrefab_SM_MingJing_C; }
 
-namespace KuroSceneInteraction_102 { class ATPrefab_SM_Pro_Tow_02A_C; }
+namespace TPrefab_SM_Pro_Tow_03A { class ATPrefab_SM_Pro_Tow_03A_C; }
 
-namespace KuroSceneInteraction_104 { class ATPrefab_SM_Pro_Tow_02A_C; }
+namespace SC_PlayerMale_wuguanzhefenshen { class USequenceDirector_C; }
+
+namespace KuroSceneInteraction_8 { class ATPrefab_SM_Pro_Box_08_C; }
+
+namespace KuroSceneInteraction_61 { class ATPrefab_SM_Pro_Tow_03A_C; }
+
+namespace TPrefab_SM_MingJing { class ATPrefab_SM_MingJing_C; }
+
+namespace SC_PlayerMale_Shanghen { class USequenceDirector_C; }
+
+namespace SC_PlayerFemale_wuguanzhefenshe { class USequenceDirector_C; }
+
+namespace KuroSceneInteraction_54 { class ATPrefab_SM_Pro_FaDian_3_C; }
+
+namespace KuroSceneInteraction_44 { class ATPrefab_SM_Pro_FaDian_3_C; }
+
+namespace KuroSceneInteraction_19 { class ATPrefab_SM_Pro_FaDian_2_C; }
+
+namespace KuroSceneInteraction_22 { class ATPrefab_SM_Pro_FaDian_2_C; }
+
+namespace TPrefab_SM_Pro_FaDian_3 { class ATPrefab_SM_Pro_FaDian_3_C; }
+
+namespace TPrefab_SM_Pro_Tow_02A { class ATPrefab_SM_Pro_Tow_02A_C; }
+
+namespace TPrefab_SM_Pro_FaDian_2 { class ATPrefab_SM_Pro_FaDian_2_C; }
+
+namespace KuroSceneInteraction_12 { class ATPrefab_SM_Pro_HuanXiangBox_02_CBT3_C; }
+
+namespace KuroSceneInteraction_10 { class ATPrefab_SM_Pro_Box_08_C; }
+
+namespace KuroSceneInteraction_9 { class ATPrefab_SM_Pro_Box_08_C; }
+
+namespace KuroSceneInteraction_50 { class ATPrefab_SM_Pro_FaDian_3_C; }
+
+namespace KuroSceneInteraction_52 { class ATPrefab_SM_Pro_FaDian_3_C; }
+
+namespace KuroSceneInteraction_68 { class ATPrefab_SM_WYQ_Middle_Shengxian_C; }
 

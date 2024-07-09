@@ -404,5 +404,225 @@ void ABasePlayerController::StopKuroForceFeedback(class UKuroForceFeedbackEffect
 	Func->FunctionFlags = Flgs;
 }
 
+
+// Function KuroInput.KuroInputFunctionLibrary.ApplyInputMode
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class APlayerController*                InPlayerController                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroInputFunctionLibrary::ApplyInputMode(class APlayerController* InPlayerController)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroInputFunctionLibrary", "ApplyInputMode");
+
+	Params::KuroInputFunctionLibrary_ApplyInputMode Parms{};
+
+	Parms.InPlayerController = InPlayerController;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroInput.KuroInputFunctionLibrary.ClearInputModeReply
+// (Final, Native, Static, Public, BlueprintCallable)
+
+void UKuroInputFunctionLibrary::ClearInputModeReply()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroInputFunctionLibrary", "ClearInputModeReply");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroInput.KuroInputFunctionLibrary.HasInputModeReply
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// struct FInputModeReply                  InputModeReply                                         (Parm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroInputFunctionLibrary::HasInputModeReply(const struct FInputModeReply& InputModeReply)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroInputFunctionLibrary", "HasInputModeReply");
+
+	Params::KuroInputFunctionLibrary_HasInputModeReply Parms{};
+
+	Parms.InputModeReply = std::move(InputModeReply);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroInput.KuroInputFunctionLibrary.ReplyInputMode
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class APlayerController*                InPlayerController                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FInputModeReply                  InputModeReply                                         (Parm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroInputFunctionLibrary::ReplyInputMode(class APlayerController* InPlayerController, const struct FInputModeReply& InputModeReply)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroInputFunctionLibrary", "ReplyInputMode");
+
+	Params::KuroInputFunctionLibrary_ReplyInputMode Parms{};
+
+	Parms.InPlayerController = InPlayerController;
+	Parms.InputModeReply = std::move(InputModeReply);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroInput.KuroInputFunctionLibrary.ResetInputMode
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class APlayerController*                InPlayerController                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroInputFunctionLibrary::ResetInputMode(class APlayerController* InPlayerController)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroInputFunctionLibrary", "ResetInputMode");
+
+	Params::KuroInputFunctionLibrary_ResetInputMode Parms{};
+
+	Parms.InPlayerController = InPlayerController;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroInput.KuroInputFunctionLibrary.SetGameAndUIInputMode
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class APlayerController*                InPlayerController                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           Reason                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    bLockMouseToViewport                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    bHideCursorDuringCapture                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FInputModeReply                  ReturnValue                                            (Parm, OutParm, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FInputModeReply UKuroInputFunctionLibrary::SetGameAndUIInputMode(class APlayerController* InPlayerController, const class FString& Reason, bool bLockMouseToViewport, bool bHideCursorDuringCapture)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroInputFunctionLibrary", "SetGameAndUIInputMode");
+
+	Params::KuroInputFunctionLibrary_SetGameAndUIInputMode Parms{};
+
+	Parms.InPlayerController = InPlayerController;
+	Parms.Reason = std::move(Reason);
+	Parms.bLockMouseToViewport = bLockMouseToViewport;
+	Parms.bHideCursorDuringCapture = bHideCursorDuringCapture;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroInput.KuroInputFunctionLibrary.SetGameOnlyInputMode
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class APlayerController*                InPlayerController                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           Reason                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FInputModeReply                  ReturnValue                                            (Parm, OutParm, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FInputModeReply UKuroInputFunctionLibrary::SetGameOnlyInputMode(class APlayerController* InPlayerController, const class FString& Reason)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroInputFunctionLibrary", "SetGameOnlyInputMode");
+
+	Params::KuroInputFunctionLibrary_SetGameOnlyInputMode Parms{};
+
+	Parms.InPlayerController = InPlayerController;
+	Parms.Reason = std::move(Reason);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroInput.KuroInputFunctionLibrary.SetUIOnlyInputMode
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class APlayerController*                InPlayerController                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           Reason                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    bLockMouseToViewport                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FInputModeReply                  ReturnValue                                            (Parm, OutParm, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FInputModeReply UKuroInputFunctionLibrary::SetUIOnlyInputMode(class APlayerController* InPlayerController, const class FString& Reason, bool bLockMouseToViewport)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroInputFunctionLibrary", "SetUIOnlyInputMode");
+
+	Params::KuroInputFunctionLibrary_SetUIOnlyInputMode Parms{};
+
+	Parms.InPlayerController = InPlayerController;
+	Parms.Reason = std::move(Reason);
+	Parms.bLockMouseToViewport = bLockMouseToViewport;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
 }
 

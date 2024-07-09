@@ -38,6 +38,19 @@ static_assert(alignof(StreamlineLibraryDLSSG_GetDLSSGFrames) == 0x000004, "Wrong
 static_assert(sizeof(StreamlineLibraryDLSSG_GetDLSSGFrames) == 0x000004, "Wrong size on StreamlineLibraryDLSSG_GetDLSSGFrames");
 static_assert(offsetof(StreamlineLibraryDLSSG_GetDLSSGFrames, ReturnValue) == 0x000000, "Member 'StreamlineLibraryDLSSG_GetDLSSGFrames::ReturnValue' has a wrong offset!");
 
+// Function StreamlineBlueprint.StreamlineLibraryDLSSG.GetDLSSGFrameTiming
+// 0x0008 (0x0008 - 0x0000)
+struct StreamlineLibraryDLSSG_GetDLSSGFrameTiming final
+{
+public:
+	float                                         FrameRateInHertz;                                  // 0x0000(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         FramesPresented;                                   // 0x0004(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(StreamlineLibraryDLSSG_GetDLSSGFrameTiming) == 0x000004, "Wrong alignment on StreamlineLibraryDLSSG_GetDLSSGFrameTiming");
+static_assert(sizeof(StreamlineLibraryDLSSG_GetDLSSGFrameTiming) == 0x000008, "Wrong size on StreamlineLibraryDLSSG_GetDLSSGFrameTiming");
+static_assert(offsetof(StreamlineLibraryDLSSG_GetDLSSGFrameTiming, FrameRateInHertz) == 0x000000, "Member 'StreamlineLibraryDLSSG_GetDLSSGFrameTiming::FrameRateInHertz' has a wrong offset!");
+static_assert(offsetof(StreamlineLibraryDLSSG_GetDLSSGFrameTiming, FramesPresented) == 0x000004, "Member 'StreamlineLibraryDLSSG_GetDLSSGFrameTiming::FramesPresented' has a wrong offset!");
+
 // Function StreamlineBlueprint.StreamlineLibraryDLSSG.GetDLSSGMinimumDriverVersion
 // 0x0008 (0x0008 - 0x0000)
 struct StreamlineLibraryDLSSG_GetDLSSGMinimumDriverVersion final

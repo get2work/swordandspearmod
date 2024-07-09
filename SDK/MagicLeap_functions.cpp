@@ -247,7 +247,7 @@ void UMagicLeapRaycastComponent::RaycastResultDelegate__DelegateSignature(const 
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FMagicLeapRaycastQueryParams     RequestParams                                          (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// TDelegate<void(const struct FMagicLeapRaycastHitResult& HitResult)>ResultDelegate                                         (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const struct FMagicLeapRaycastHitResult& HitResult)>ResultDelegate                                         (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 bool UMagicLeapRaycastComponent::RequestRaycast(const struct FMagicLeapRaycastQueryParams& RequestParams, const TDelegate<void(const struct FMagicLeapRaycastHitResult& HitResult)>& ResultDelegate)

@@ -18,11 +18,11 @@ namespace SDK
 {
 
 // AnimBlueprintGeneratedClass ABP_R5Device501.ABP_R5Device501_C
-// 0x0010 (0x1AB0 - 0x1AA0)
+// 0x0010 (0x1AE0 - 0x1AD0)
 class UABP_R5Device501_C final : public UABP_Device_Common_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_ABP_R5Device501_C;                  // 0x1AA0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame_ABP_R5Device501_C;                  // 0x1AD0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_ABP_R5Device501(int32 EntryPoint);
@@ -39,8 +39,8 @@ public:
 	}
 };
 static_assert(alignof(UABP_R5Device501_C) == 0x000010, "Wrong alignment on UABP_R5Device501_C");
-static_assert(sizeof(UABP_R5Device501_C) == 0x001AB0, "Wrong size on UABP_R5Device501_C");
-static_assert(offsetof(UABP_R5Device501_C, UberGraphFrame_ABP_R5Device501_C) == 0x001AA0, "Member 'UABP_R5Device501_C::UberGraphFrame_ABP_R5Device501_C' has a wrong offset!");
+static_assert(sizeof(UABP_R5Device501_C) == 0x001AE0, "Wrong size on UABP_R5Device501_C");
+static_assert(offsetof(UABP_R5Device501_C, UberGraphFrame_ABP_R5Device501_C) == 0x001AD0, "Member 'UABP_R5Device501_C::UberGraphFrame_ABP_R5Device501_C' has a wrong offset!");
 
 }
 

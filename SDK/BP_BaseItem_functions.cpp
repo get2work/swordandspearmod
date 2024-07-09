@@ -17,6 +17,20 @@
 namespace SDK
 {
 
+// Function BP_BaseItem.BP_BaseItem_C.ReceiveBeginPlay
+// (Event, Public, Protected, BlueprintCallable, BlueprintEvent)
+
+void ABP_BaseItem_C::ReceiveBeginPlay()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_BaseItem_C", "ReceiveBeginPlay");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function BP_BaseItem.BP_BaseItem_C.ExecuteUbergraph_BP_BaseItem
 // (Final, UbergraphFunction)
 // Parameters:
@@ -74,20 +88,6 @@ int32 ABP_BaseItem_C::GetEntityId()
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
-}
-
-
-// Function BP_BaseItem.BP_BaseItem_C.ReceiveBeginPlay
-// (Event, Public, Protected, BlueprintCallable, BlueprintEvent)
-
-void ABP_BaseItem_C::ReceiveBeginPlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseItem_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 }

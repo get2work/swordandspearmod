@@ -81,14 +81,15 @@ auto c_menu::initialize() -> void
 
 	g_config.update(&config_names);
 	g_config.load_items();
+	g_globals.username = g_config.load_username();
 }
 
 auto c_menu::shutdown() -> void
 {
-	if (globals::controller && _visible) {
-		globals::controller->EnableInput(globals::controller);
+	if (g_globals.controller && _visible) {
+		g_globals.controller->EnableInput(g_globals.controller);
 		if (_hidingcursor)
-			globals::controller->bShowMouseCursor = 1;
+			g_globals.controller->bShowMouseCursor = 1;
 	}
 	ImGui_ImplDX11_Shutdown();
 	ImGui_ImplWin32_Shutdown();
@@ -124,7 +125,7 @@ void btn_active()
 	style.Colors[ImGuiCol_Text] = ImVec4(0.0f, 0.96f, 0.97f, 1.f);
 }
 
-void draw_line(ImColor color)
+void c_menu::draw_line(ImColor color)
 {
 	ImVec2 p = ImGui::GetCursorScreenPos();
 	ImGui::GetWindowDrawList()->AddRectFilledMultiColor(ImVec2(p.x - 5, p.y - 8), ImVec2(p.x + ImGui::GetWindowWidth() - 5, p.y - 5), color, color, color, color);
@@ -141,9 +142,9 @@ void c_menu::setup_style()
 	style.WindowRounding = 1.f;
 	style.WindowMinSize = ImVec2(500, 550);
 	style.ChildRounding = 1.f;
-	style.ScrollbarRounding = 1.f;
+	style.ScrollbarRounding = 0.f;
 	style.AntiAliasedLines = 1.f;
-	style.ScrollbarSize = 0.5;
+	style.ScrollbarSize = 2.f;
 	style.WindowTitleAlign = ImVec2(0.f, 0.5f);
 }
 
@@ -188,24 +189,88 @@ void c_menu::setup_colors() {
 	style.Colors[ImGuiCol_ButtonHovered] = background;
 }
 
+auto c_menu::draw_console() -> void
+{
+	auto g = ImGui::GetCurrentContext();
+	ImGuiStyle& style = ImGui::GetStyle();
+	ImGui::SetNextWindowSize(m_consolesize, ImGuiCond_Once);
+	ImGui::SetNextWindowBgAlpha(0.7F);
+
+	g_menu.setup_style();
+	style.Colors[ImGuiCol_Text] = accent;
+	ImGui::Begin("crackhack - console", & _visible, ImGuiWindowFlags_NoCollapse |
+		ImGuiWindowFlags_NoFocusOnAppearing | ImGuiWindowFlags_NoBringToFrontOnFocus);
+	{
+		g_menu.draw_line(accent);
+		ImVec2 window = ImGui::GetWindowSize();
+
+		ImGui::BeginChild("console_child", ImVec2(window.x-16.f, window.y-65.f), true);
+		{
+			style.Colors[ImGuiCol_Text] = ImVec4(1.f, 1.f, 1.f, 1.f);
+
+            std::string logs_buffer;
+            for (auto& log : m_logs) {
+                logs_buffer += log;
+            }
+
+			if (!logs_buffer.empty() && logs_buffer[logs_buffer.length() - 1] == '\n') {
+				logs_buffer.erase(logs_buffer.length() - 1);
+			}
+
+            ImGui::InputTextMultiline("##console_output", const_cast<char*>(logs_buffer.c_str()), logs_buffer.size() + 1, ImVec2(-1, -1), ImGuiInputTextFlags_ReadOnly);
+
+			//char child_window_name[256] = { NULL };
+			//ImFormatString(g.TempBuffer, IM_ARRAYSIZE(g.TempBuffer), "%s/%s_%08X", parent_window->Name, name, id);
+			//ImFormatStringToTempBuffer(&child_window_name, NULL, "%s/%s_%08X", g.CurrentWindow->Name, "Edit", ImGui::GetID("Edit"));
+			
+			char* child_window_name = (char*)malloc(3073 * sizeof(char));
+
+			ImFormatString(child_window_name, 3073, "%s/%s_%08X", g->CurrentWindow->Name, "##console_output", ImGui::GetID("##console_output"));
+
+			ImGuiWindow* child_window = ImGui::FindWindowByName(child_window_name);
+
+			free(child_window_name);
+
+			if (child_window) {
+				child_window->ScrollbarY = ImGui::IsItemActive() || ImGui::IsItemHovered();
+
+				if (!child_window->ScrollbarY) {
+					child_window->ScrollTarget.y = child_window->ScrollMax.y;
+				}
+			}
+		}
+		ImGui::EndChild();
+		ImGui::Spacing();
+		ImGui::SetNextItemWidth(window.x - 16.f);
+		if (ImGui::InputText("##console_input", m_inputbuf, ARRAYSIZE(m_inputbuf), ImGuiInputTextFlags_EnterReturnsTrue)) {
+			
+			add_log("> " + std::string(m_inputbuf) + "\n");
+
+			ImGui::SetActiveID(ImGui::GetID("##console_input"), g->CurrentWindow);
+			memset(m_inputbuf, 0, sizeof(m_inputbuf));
+		}
+	}
+	ImGui::End();
+}
 
 void c_menu::render()
 {
-	if (globals::controller) {
+	if (g_globals.controller) {
 		if (_visible != old_menu_visible) {
 			if (_visible) {
-				globals::controller->DisableInput(globals::controller);
+				g_globals.controller->DisableInput(g_globals.controller);
 
-				if (globals::controller->bShowMouseCursor) {
+				if (g_globals.controller->bShowMouseCursor) {
 					_hidingcursor = true;
-					globals::controller->bShowMouseCursor = 0;
+					g_globals.controller->bShowMouseCursor = 0;
 				}
 			}
 			else {
-				globals::controller->EnableInput(globals::controller);
+				g_globals.controller->EnableInput(g_globals.controller);
 
 				if (_hidingcursor) {
-					globals::controller->bShowMouseCursor = 1;
+					g_globals.controller->bShowMouseCursor = 1;
+					_hidingcursor = false;
 				}
 			}
 			old_menu_visible = _visible;
@@ -220,15 +285,15 @@ void c_menu::render()
 
 	ImGui::SetNextWindowPos(ImVec2{ 300, 200 }, ImGuiCond_Once);
 		
-	SDK::FColor macolor = globals::menu.color_menuaccent;
+	SDK::FColor macolor = g_globals.menu.color_menuaccent;
 	ImVec4 menucolor = ImVec4(macolor.R / 255.f, macolor.G / 255.f, macolor.B / 255.f, macolor.A / 255.f);
 	accent = menucolor;
 	setup_colors();
 
-	ImGui::SetNextWindowSize(globals::menusize, ImGuiCond_Once);
+	ImGui::SetNextWindowSize(g_globals.menusize, ImGuiCond_Once);
 	ImGui::SetNextWindowBgAlpha(0.7F);
 
-	ImGui::Begin("crackhack - feel the crackpipe", &_visible, ImGuiWindowFlags_NoCollapse |
+	ImGui::Begin(("crackhack - feel the crackpipe | user: " + g_globals.username).c_str(), &_visible, ImGuiWindowFlags_NoCollapse |
 		ImGuiWindowFlags_NoFocusOnAppearing | ImGuiWindowFlags_NoBringToFrontOnFocus);
 	{
 		//Draw the tabs
@@ -281,39 +346,39 @@ void c_menu::render()
 			case (int)e_subptab::COMBAT:
 				ImGui::BeginChild("Rage 1", ImVec2(window.x / 2 - 12, window.y), true);
 				{
-					if (!globals::loaded_scripts) {
+					if (!g_globals.loaded_scripts) {
 						ImGui::Text("WARNING: Some features not loaded.");
 						ImGui::Text("Return to game main menu and relog.");
 					}
 
-					ImGui::Checkbox("Enable##PlayerCombat", &globals::menu.pc_enable);
-					if (globals::loaded_scripts)
-						ImGui::Checkbox("Force critical hits", &globals::menu.pc_forcecrit);
-					//ImGuiEx::Hotkey("##CritHitKey", &globals::menu.pc_forcecritkey, &globals::menu.pc_forcecritkeymode, true, window);
-					ImGui::Checkbox("Damage multiplier", &globals::menu.pc_dmgmultenable);
-					ImGui::SliderInt("##Hits", &globals::menu.pc_dmgmultnum, 1, 40);
+					ImGui::Checkbox("Enable##PlayerCombat", &g_globals.menu.pc_enable);
+					if (g_globals.loaded_scripts)
+						ImGui::Checkbox("Force critical hits", &g_globals.menu.pc_forcecrit);
+					//ImGuiEx::Hotkey("##CritHitKey", &g_globals.menu.pc_forcecritkey, &g_globals.menu.pc_forcecritkeymode, true, window);
+					ImGui::Checkbox("Damage multiplier", &g_globals.menu.pc_dmgmultenable);
+					ImGui::SliderInt("##Hits", &g_globals.menu.pc_dmgmultnum, 1, 40);
 				}
 				ImGui::EndChild();
 				ImGui::SameLine();
 				ImGui::BeginChild("Rage 2", ImVec2(window.x / 2 - 12, window.y), true);
 				{
-					if (globals::loaded_scripts)
-						ImGui::Checkbox("Disable fall damage", &globals::menu.pc_nofalldmg);
-					ImGui::Checkbox("Godmode", &globals::menu.pc_godmode);
+					if (g_globals.loaded_scripts)
+						ImGui::Checkbox("Disable fall damage", &g_globals.menu.pc_nofalldmg);
+					ImGui::Checkbox("Godmode", &g_globals.menu.pc_godmode);
 				}
 				ImGui::EndChild();
 				break;
 			case (int)e_subptab::MOVEMENT:
 				ImGui::BeginChild("movement1", ImVec2(window.x / 2 - 12, window.y), true);
 				{
-					ImGui::Checkbox("Fly hack", &globals::menu.pm_flyhack);
-					ImGuiEx::Hotkey("##flyhackkey", &globals::menu.pm_flyhackkey, &globals::menu.pm_flyhackkeymode, true, window);
+					ImGui::Checkbox("Fly hack", &g_globals.menu.pm_flyhack);
+					ImGuiEx::Hotkey("##flyhackkey", &g_globals.menu.pm_flyhackkey, &g_globals.menu.pm_flyhackkeymode, true, window);
 					//ImGui::Text("Fly speed");
-					//ImGui::SliderFloat("##Fly hack speed", &globals::menu.pm_flyhackspeed, 0.5, 1.5f, "%.2fx");
+					//ImGui::SliderFloat("##Fly hack speed", &g_globals.menu.pm_flyhackspeed, 0.5, 1.5f, "%.2fx");
 
-					ImGui::Checkbox("Speed hack", &globals::menu.pm_speedhack);
-					ImGuiEx::Hotkey("##speedhackkey", &globals::menu.pm_speedhackkey, &globals::menu.pm_speedhackkeymode, true, window);
-					ImGui::SliderFloat("##Speed hack amount", &globals::menu.pm_speedhackamount, 0.5, 20.f, "%.2fx");
+					ImGui::Checkbox("Speed hack", &g_globals.menu.pm_speedhack);
+					ImGuiEx::Hotkey("##speedhackkey", &g_globals.menu.pm_speedhackkey, &g_globals.menu.pm_speedhackkeymode, true, window);
+					ImGui::SliderFloat("##Speed hack amount", &g_globals.menu.pm_speedhackamount, 0.5, 20.f, "%.2fx");
 				}
 				ImGui::EndChild();
 				ImGui::SameLine();
@@ -342,16 +407,16 @@ void c_menu::render()
 		case e_tab::ESP:
 			ImGui::BeginChild("Esp type selection", ImVec2(window.x - 16, window.y / 13), true);
 			{
-				style.Colors[ImGuiCol_Text] = globals::menu.esp_subtab == e_esp::items ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
-				if (ImGui::Button("Items", ImVec2((window.x - 16.f) / 3.f - 11.f, window.y / 13.f - 16.f))) globals::menu.esp_subtab = e_esp::items;
+				style.Colors[ImGuiCol_Text] = g_globals.menu.esp_subtab == e_esp::items ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+				if (ImGui::Button("Items", ImVec2((window.x - 16.f) / 3.f - 11.f, window.y / 13.f - 16.f))) g_globals.menu.esp_subtab = e_esp::items;
 				ImGui::SameLine();
 
-				style.Colors[ImGuiCol_Text] = globals::menu.esp_subtab == e_esp::critters ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
-				if (ImGui::Button("Critters", ImVec2((window.x - 16.f) / 3.f - 11.f, window.y / 13.f - 16.f))) globals::menu.esp_subtab = e_esp::critters;
+				style.Colors[ImGuiCol_Text] = g_globals.menu.esp_subtab == e_esp::critters ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+				if (ImGui::Button("Critters", ImVec2((window.x - 16.f) / 3.f - 11.f, window.y / 13.f - 16.f))) g_globals.menu.esp_subtab = e_esp::critters;
 				ImGui::SameLine();
 
-				style.Colors[ImGuiCol_Text] = globals::menu.esp_subtab == e_esp::custom ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
-				if (ImGui::Button("Custom esp", ImVec2((window.x - 16.f) / 3.f - 11.f, window.y / 13.f - 16.f))) globals::menu.esp_subtab = e_esp::custom;
+				style.Colors[ImGuiCol_Text] = g_globals.menu.esp_subtab == e_esp::custom ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+				if (ImGui::Button("Custom esp", ImVec2((window.x - 16.f) / 3.f - 11.f, window.y / 13.f - 16.f))) g_globals.menu.esp_subtab = e_esp::custom;
 				ImGui::SameLine();
 
 				style.Colors[ImGuiCol_Text] = ImVec4(1.f, 1.f, 1.f, 1.f);
@@ -361,26 +426,26 @@ void c_menu::render()
 			window.y = window.y * 12 / 13;
 			ImGui::BeginChild("ESP 1", ImVec2(window.x / 2 - 12, window.y), true);
 			{
-				switch (globals::menu.esp_subtab)
+				switch (g_globals.menu.esp_subtab)
 				{
 				case e_esp::items:
 					ImGui::Text("Esp settings");
 					ImGui::Separator();
-					ImGui::Checkbox("Enabled##Itemesp", &globals::menu.esp_item_enabled);
-					ImGui::Checkbox("Show name##Itemesp", &globals::menu.esp_item_name);
-					ImGui::Checkbox("Show distance##Itemesp", &globals::menu.esp_item_dist);
+					ImGui::Checkbox("Enabled##Itemesp", &g_globals.menu.esp_item_enabled);
+					ImGui::Checkbox("Show name##Itemesp", &g_globals.menu.esp_item_name);
+					ImGui::Checkbox("Show distance##Itemesp", &g_globals.menu.esp_item_dist);
 					ImGui::Text("ESP text size");
-					ImGui::SliderInt("##ESP text size", &globals::menu.esp_textsize, 12, 30, "%dpx");
+					ImGui::SliderInt("##ESP text size", &g_globals.menu.esp_textsize, 12, 30, "%dpx");
 					ImGui::Text("ESP draw distance");
-					ImGui::SliderInt("##ESP draw distance", &globals::menu.esp_draw_distance, 50, 500, "%dm");
+					ImGui::SliderInt("##ESP draw distance", &g_globals.menu.esp_draw_distance, 50, 500, "%dm");
 					break;
 				case e_esp::critters:
 					ImGui::Text("Esp settings");
 					ImGui::Separator();
-					ImGui::Checkbox("Enabled##Critteresp", &globals::menu.esp_critter_enabled);
-					ImGui::Checkbox("Show name##Critteresp", &globals::menu.esp_critter_name);
-					ImGuiEx::ColorEdit4("##CritterNameColor", &globals::menu.color_critter_name, window, true);
-					ImGui::Checkbox("Show distance##Critteresp", &globals::menu.esp_critter_dist);
+					ImGui::Checkbox("Enabled##Critteresp", &g_globals.menu.esp_critter_enabled);
+					ImGui::Checkbox("Show name##Critteresp", &g_globals.menu.esp_critter_name);
+					ImGuiEx::ColorEdit4("##CritterNameColor", &g_globals.menu.color_critter_name, window, true);
+					ImGui::Checkbox("Show distance##Critteresp", &g_globals.menu.esp_critter_dist);
 					break;
 				case e_esp::custom:
 					ImGui::Text("Item Codes");
@@ -388,7 +453,7 @@ void c_menu::render()
 					ImGui::BeginListBox("##ItemCodes", ImVec2(window.x / 2.f - 28.f, window.y - 78.f));
 					ImGui::Text("Select an item and enter its name");
 					int item_idx = 0;
-					for (auto& item : globals::custom_items) {
+					for (auto& item : g_globals.custom_items) {
 						if (ImGui::Selectable((std::to_string(item_idx+1) + ". " + item.first).c_str(), selected_item_idx == item_idx)) {
 							selected_item_idx = item_idx;
 						}
@@ -411,23 +476,23 @@ void c_menu::render()
 			ImGui::SameLine();
 			ImGui::BeginChild("ESP 2", ImVec2(window.x / 2 - 12, window.y), true);
 			{
-				switch (globals::menu.esp_subtab)
+				switch (g_globals.menu.esp_subtab)
 				{
 				case e_esp::items:
 					ImGui::Text("Item Filtering");
 					ImGui::Separator();
-					ImGui::Checkbox("Collectables##Itemesp", &globals::menu.esp_item_collect);
-					ImGuiEx::ColorEdit4("##ItemCollectColor", &globals::menu.color_item_collect, window, true);
-					ImGui::Checkbox("Animals##Itemesp", &globals::menu.esp_item_animal);
-					ImGuiEx::ColorEdit4("##ItemAnimalColor", &globals::menu.color_item_animal, window, true);
-					ImGui::Checkbox("Gameplay items##Itemesp", &globals::menu.esp_item_gameplay);
-					ImGuiEx::ColorEdit4("##ItemGameplayColor", &globals::menu.color_item_gameplay, window, true);
-					ImGui::Checkbox("Scene objects##Itemesp", &globals::menu.esp_item_sceneobj);
-					ImGuiEx::ColorEdit4("##ItemSceneobjColor", &globals::menu.color_item_sceneobj, window, true);
-					ImGui::Checkbox("Teleports##Itemesp", &globals::menu.esp_item_teleport);
-					ImGuiEx::ColorEdit4("##ItemTeleportColor", &globals::menu.color_item_teleport, window, true);
-					ImGui::Checkbox("Treasure##Itemesp", &globals::menu.esp_item_treasure);
-					ImGuiEx::ColorEdit4("##ItemTreasureColor", &globals::menu.color_item_treasure, window, true);
+					ImGui::Checkbox("Collectables##Itemesp", &g_globals.menu.esp_item_collect);
+					ImGuiEx::ColorEdit4("##ItemCollectColor", &g_globals.menu.color_item_collect, window, true);
+					ImGui::Checkbox("Animals##Itemesp", &g_globals.menu.esp_item_animal);
+					ImGuiEx::ColorEdit4("##ItemAnimalColor", &g_globals.menu.color_item_animal, window, true);
+					ImGui::Checkbox("Gameplay items##Itemesp", &g_globals.menu.esp_item_gameplay);
+					ImGuiEx::ColorEdit4("##ItemGameplayColor", &g_globals.menu.color_item_gameplay, window, true);
+					ImGui::Checkbox("Scene objects##Itemesp", &g_globals.menu.esp_item_sceneobj);
+					ImGuiEx::ColorEdit4("##ItemSceneobjColor", &g_globals.menu.color_item_sceneobj, window, true);
+					ImGui::Checkbox("Teleports##Itemesp", &g_globals.menu.esp_item_teleport);
+					ImGuiEx::ColorEdit4("##ItemTeleportColor", &g_globals.menu.color_item_teleport, window, true);
+					ImGui::Checkbox("Treasure##Itemesp", &g_globals.menu.esp_item_treasure);
+					ImGuiEx::ColorEdit4("##ItemTreasureColor", &g_globals.menu.color_item_treasure, window, true);
 
 					break;
 				case e_esp::critters:
@@ -439,12 +504,12 @@ void c_menu::render()
 					ImGui::Separator();
 					ImGui::BeginListBox("##ItemNames", ImVec2(window.x/ 2.f - 28.f, window.y - 78.f));
 					if (ImGui::InputText("##itemnameinput", cur_item_name, ARRAYSIZE(cur_item_name), ImGuiInputTextFlags_EnterReturnsTrue)) {
-						auto key = item_ids[selected_item_idx];
+						const auto& key = item_ids[selected_item_idx];
 						auto value = std::string(cur_item_name);
 
 						if (!value.empty()) {
-							if (globals::custom_items.contains(key)) {
-								globals::custom_items[key] = value;
+							if (g_globals.custom_items.contains(key)) {
+								g_globals.custom_items[key] = value;
 							}
 						}
 						memset(cur_item_name, 0, ARRAYSIZE(cur_item_name));
@@ -454,12 +519,12 @@ void c_menu::render()
 					ImGui::SameLine();
 					
 					if (ImGui::Button("ENTER")) {
-						auto key = item_ids[selected_item_idx];
+						const auto& key = item_ids[selected_item_idx];
 						auto value = std::string(cur_item_name);
 
 						if (!value.empty()) {
-							if (globals::custom_items.contains(key)) {
-								globals::custom_items[key] = value;
+							if (g_globals.custom_items.contains(key)) {
+								g_globals.custom_items[key] = value;
 							}
 						}
 						memset(cur_item_name, 0, ARRAYSIZE(cur_item_name));
@@ -468,7 +533,7 @@ void c_menu::render()
 					}
 
 					int item_idx = 1;
-					for (auto& item : globals::custom_items) {
+					for (auto& item : g_globals.custom_items) {
 						ImGui::Text((std::to_string(item_idx)+ ". " + item.second).c_str());
 							item_idx++;
 					}
@@ -488,7 +553,7 @@ void c_menu::render()
 			ImGui::EndChild();
 			break;
 		case e_tab::WORLD:
-			ImGui::BeginChild("WORLD 1", ImVec2(window.x / 2 - 12, (window.y * 3 / 5)), true);
+			ImGui::BeginChild("WORLD 1", ImVec2(window.x / 2 - 12, window.y), true);
 			{
 				ImGui::Text("Crack Vision");
 				ImGui::Separator();
@@ -496,25 +561,13 @@ void c_menu::render()
 			}
 			ImGui::EndChild();
 			ImGui::SameLine();
-			ImGui::BeginChild("WORLD 3", ImVec2(window.x / 2 - 12, (window.y * 3 / 5)), true);
+			ImGui::BeginChild("WORLD 2", ImVec2(window.x / 2 - 12, window.y), true);
 			{
 				ImGui::Text("Crack World");
 				ImGui::Separator();
-				
-			}
-			ImGui::EndChild();
-			ImGui::BeginChild("WORLD 2", ImVec2(window.x / 2 - 12, (window.y * 2 / 5)), true);
-			{
-				ImGui::Text("Crack Models");
-				ImGui::Separator();
-
-			}
-			ImGui::EndChild();
-			ImGui::SameLine();
-			ImGui::BeginChild("WORLD 4", ImVec2(window.x / 2 - 12, (window.y * 2 / 5)), true);
-			{
-				ImGui::Text("Crack Effects");
-				ImGui::Separator();
+				ImGui::Checkbox("Speedup Dialogue##World", &g_globals.menu.world_gamedilation);
+				ImGuiEx::Hotkey("##World Speed Key", &g_globals.menu.world_gamedilationkey, &g_globals.menu.world_gamedilationkeymode, true, window);
+				ImGui::SliderFloat("##World Speed Amount", &g_globals.menu.world_gamedilationamount, 0.1f, 10.f, "%.2fx");
 			}
 			ImGui::EndChild();
 			break;
@@ -525,9 +578,9 @@ void c_menu::render()
 				ImGui::Text("Cracked-out Miscellaneous");
 				ImGui::Separator();
 				ImGui::Text("FOV");
-				ImGui::SliderFloat("##FOV", &globals::menu.misc_fov, 0.f, 120.f, "%.f");
+				ImGui::SliderFloat("##FOV", &g_globals.menu.misc_fov, 0.f, 120.f, "%.f");
 				ImGui::Text("Custom FPS");
-				ImGui::SliderFloat("##Custom FPS", &globals::menu.misc_max_fps, 30.f, 360.f, "%.f");
+				ImGui::SliderFloat("##Custom FPS", &g_globals.menu.misc_max_fps, 30.f, 360.f, "%.f");
 			}
 			ImGui::EndChild();
 			ImGui::SameLine();
@@ -536,7 +589,7 @@ void c_menu::render()
 				ImGui::Text("Cracked-out Settings");
 				ImGui::Separator();
 				ImGui::Text("Menu Accent");
-				ImGuiEx::ColorEdit4("##MenuAccent", &globals::menu.color_menuaccent, window, true);
+				ImGuiEx::ColorEdit4("##MenuAccent", &g_globals.menu.color_menuaccent, window, true);
 				ImGui::Text("Config");
 				ImGui::PushItemWidth(window.x / 2 - 28);
 				ImGui::InputText("Config name", cur_cfg_text, ARRAYSIZE(cur_cfg_text), ImGuiInputTextFlags_CharsNoBlank);
@@ -548,19 +601,19 @@ void c_menu::render()
 
 					call_popup();
 				}
-				ImGui::Combo("##ConfigSelection", &globals::menu.misc_config, config_names);
+				ImGui::Combo("##ConfigSelection", &g_globals.menu.misc_config, config_names);
 
 				if (ImGui::Button("Save", ImVec2(window.x / 2 - 28, 25))) {
-					g_config.save(config_names[globals::menu.misc_config]);
+					g_config.save(config_names[g_globals.menu.misc_config]);
 
-					const auto& result = g_config.save(config_names[globals::menu.misc_config]);
+					const auto& result = g_config.save(config_names[g_globals.menu.misc_config]);
 					cfg_popup_txt = result ? "Config saved!" : "Config save failed!";
 
 					ImGui::OpenPopup("ConfigurationSystem");
 				}
 
 				if (ImGui::Button("Load", ImVec2(window.x / 2 - 28, 25))) {
-					const auto& result = g_config.load(config_names[globals::menu.misc_config]);
+					const auto& result = g_config.load(config_names[g_globals.menu.misc_config]);
 
 					cfg_popup_txt = result ? "Config loaded!" : "Config save failed!";
 
@@ -573,7 +626,10 @@ void c_menu::render()
 					g_config.update(&config_names);
 				}
 				if (ImGui::Button("Uninject", ImVec2(window.x / 2 - 28, 25)))
-					globals::unload = true;
+					g_globals.unload = true;
+				if (ImGui::Button("Remove UID", ImVec2(window.x / 2 - 28, 25))) {
+					run_custom_script();
+				}
 				ImGui::PopItemWidth();
 			}
 			ImGui::EndChild();
@@ -582,9 +638,11 @@ void c_menu::render()
 	}
 	ImGui::End();
 
+	draw_console();
+
 	ImGui::RenderMouseCursor(ImGui::GetForegroundDrawList(), ImGui::GetMousePos(),
 		1.f, ImGui::GetMouseCursor(),
-		get_u32(globals::menu.color_menuaccent), color_black, color_mouse_shadow);
+		get_u32(g_globals.menu.color_menuaccent), color_black, color_mouse_shadow);
 }
 
 auto c_menu::call_popup() -> void {
@@ -622,19 +680,21 @@ auto c_menu::update_key(int keymode, bool* state, int k) -> void
 
 auto c_menu::update_key_states() -> void
 {
-	update_key(globals::menu.pm_flyhackkeymode, &globals::menu.pm_flyhackkeystate, globals::menu.pm_flyhackkey);
-	update_key(globals::menu.pm_speedhackkeymode, &globals::menu.pm_speedhackkeystate, globals::menu.pm_speedhackkey);
+	update_key(g_globals.menu.pm_flyhackkeymode, &g_globals.menu.pm_flyhackkeystate, g_globals.menu.pm_flyhackkey);
+	update_key(g_globals.menu.pm_speedhackkeymode, &g_globals.menu.pm_speedhackkeystate, g_globals.menu.pm_speedhackkey);
+	update_key(g_globals.menu.pc_forcecritkeymode, &g_globals.menu.pc_forcecritkeystate, g_globals.menu.pc_forcecritkey);
+	update_key(g_globals.menu.world_gamedilationkeymode, &g_globals.menu.world_gamedilationkeystate, g_globals.menu.world_gamedilationkey);
 }
 
 auto c_menu::update_combo(bool force_update) -> void {
-	if (globals::custom_items.size() == old_custom_item_size && !force_update)
+	if (g_globals.custom_items.size() == old_custom_item_size && !force_update)
 		return;
 
 	item_ids.clear();
-	for (const auto& [key, value] : globals::custom_items) {
+	for (const auto& [key, value] : g_globals.custom_items) {
 		if (value.empty())
 			item_ids.push_back(key);
 	}
 
-	old_custom_item_size = globals::custom_items.size();
+	old_custom_item_size = g_globals.custom_items.size();
 }

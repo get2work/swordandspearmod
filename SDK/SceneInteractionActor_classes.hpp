@@ -10,20 +10,20 @@
 
 #include "Basic.hpp"
 
+#include "SScenePropertyEffect_structs.hpp"
+#include "SSceneInteractionTags_structs.hpp"
+#include "ESceneInteractionEffect_structs.hpp"
 #include "KuroRenderingRuntimeBPPlugin_structs.hpp"
 #include "KuroRenderingRuntimeBPPlugin_classes.hpp"
 #include "GameplayTags_structs.hpp"
 #include "SSceneInteractionitem_structs.hpp"
-#include "SScenePropertyEffect_structs.hpp"
-#include "ESceneInteractionEffect_structs.hpp"
-#include "SSceneInteractionTags_structs.hpp"
 
 
 namespace SDK
 {
 
 // TypeScriptGeneratedClass SceneInteractionActor.SceneInteractionActor_C
-// 0x0260 (0x0508 - 0x02A8)
+// 0x0268 (0x0510 - 0x02A8)
 class ASceneInteractionActor_C final : public AKuroSceneInteractionActor
 {
 public:
@@ -33,7 +33,7 @@ public:
 	TArray<class AActor*>                         CollisionActors;                                   // 0x0350(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate)
 	class FString                                 LevelName;                                         // 0x0360(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
 	float                                         HandleId;                                          // 0x0370(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_35E7[0x4];                                     // 0x0374(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3BF6[0x4];                                     // 0x0374(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TMap<ESceneInteractionEffect, class ABP_EffectActor_C*> EndEffects;                                        // 0x0378(0x0050)(Edit, BlueprintVisible)
 	TMap<ESceneInteractionEffect, struct FSScenePropertyEffect> Effects;                                           // 0x03C8(0x0050)(Edit, BlueprintVisible)
 	TArray<class AActor*>                         InteractionEffectHookActors;                       // 0x0418(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate)
@@ -44,6 +44,7 @@ public:
 	class UMaterialInstance*                      MaterialForProjection;                             // 0x04E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TArray<class ASkeletalMeshActor*>             SkeletalMeshActors;                                // 0x04E8(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate)
 	TArray<class AActor*>                         ReceivingDecalsActors;                             // 0x04F8(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate)
+	class ABP_InteractionMaterialController_C*    InteractionMaterialController;                     // 0x0508(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void AddNewEffect();
@@ -67,7 +68,7 @@ public:
 	}
 };
 static_assert(alignof(ASceneInteractionActor_C) == 0x000008, "Wrong alignment on ASceneInteractionActor_C");
-static_assert(sizeof(ASceneInteractionActor_C) == 0x000508, "Wrong size on ASceneInteractionActor_C");
+static_assert(sizeof(ASceneInteractionActor_C) == 0x000510, "Wrong size on ASceneInteractionActor_C");
 static_assert(offsetof(ASceneInteractionActor_C, DefaultSceneRoot) == 0x0002A8, "Member 'ASceneInteractionActor_C::DefaultSceneRoot' has a wrong offset!");
 static_assert(offsetof(ASceneInteractionActor_C, States) == 0x0002B0, "Member 'ASceneInteractionActor_C::States' has a wrong offset!");
 static_assert(offsetof(ASceneInteractionActor_C, ReferenceActors) == 0x000300, "Member 'ASceneInteractionActor_C::ReferenceActors' has a wrong offset!");
@@ -84,6 +85,7 @@ static_assert(offsetof(ASceneInteractionActor_C, PartCollisionActorsAndCorrespon
 static_assert(offsetof(ASceneInteractionActor_C, MaterialForProjection) == 0x0004E0, "Member 'ASceneInteractionActor_C::MaterialForProjection' has a wrong offset!");
 static_assert(offsetof(ASceneInteractionActor_C, SkeletalMeshActors) == 0x0004E8, "Member 'ASceneInteractionActor_C::SkeletalMeshActors' has a wrong offset!");
 static_assert(offsetof(ASceneInteractionActor_C, ReceivingDecalsActors) == 0x0004F8, "Member 'ASceneInteractionActor_C::ReceivingDecalsActors' has a wrong offset!");
+static_assert(offsetof(ASceneInteractionActor_C, InteractionMaterialController) == 0x000508, "Member 'ASceneInteractionActor_C::InteractionMaterialController' has a wrong offset!");
 
 }
 

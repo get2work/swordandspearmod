@@ -18,26 +18,28 @@ namespace SDK::Params
 {
 
 // Function BPL_BulletPreview.BPL_BulletPreview_C.ShowBulletPreview
-// 0x0E60 (0x0E60 - 0x0000)
+// 0x0E90 (0x0E90 - 0x0000)
 struct BPL_BulletPreview_C_ShowBulletPreview final
 {
 public:
 	class FString                                 P9h__;                                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class FName                                   P9ID;                                              // 0x0010(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_31B7[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2EFD[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 ___;                                               // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class USkeletalMeshComponent*                 MeshComp;                                          // 0x0028(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0030(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 Ret;                                               // 0x0038(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSReBulletDataMain                     P9MnL;                                             // 0x0040(0x06E8)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	class UDataTable*                             CallFunc_GetDataTableOnEditor_Return;              // 0x0728(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FTransform                             CallFunc_GetTransform_ReturnValue;                 // 0x0730(0x0030)(ConstParm, IsPlainOldData, NoDestructor)
-	class ABP_ActorBulletPreview_C*               CallFunc_SpawnActorFromClass_ReturnValue;          // 0x0760(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSReBulletDataMain                     CallFunc_GetDataTableRowFromName_OutRow;           // 0x0768(0x06E8)(HasGetValueTypeHash)
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0E50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FSReBulletDataMain                     P9MnL;                                             // 0x0040(0x06F8)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	class UDataTable*                             CallFunc_GetDataTableOnEditor_Return;              // 0x0738(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsEditor_ReturnValue;                     // 0x0740(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2EFE[0xF];                                     // 0x0741(0x000F)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FTransform                             CallFunc_GetTransform_ReturnValue;                 // 0x0750(0x0030)(ConstParm, IsPlainOldData, NoDestructor)
+	class ABP_ActorBulletPreview_C*               CallFunc_SpawnActorFromClass_ReturnValue;          // 0x0780(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSReBulletDataMain                     CallFunc_GetDataTableRowFromName_OutRow;           // 0x0788(0x06F8)(HasGetValueTypeHash)
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0E80(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BPL_BulletPreview_C_ShowBulletPreview) == 0x000010, "Wrong alignment on BPL_BulletPreview_C_ShowBulletPreview");
-static_assert(sizeof(BPL_BulletPreview_C_ShowBulletPreview) == 0x000E60, "Wrong size on BPL_BulletPreview_C_ShowBulletPreview");
+static_assert(sizeof(BPL_BulletPreview_C_ShowBulletPreview) == 0x000E90, "Wrong size on BPL_BulletPreview_C_ShowBulletPreview");
 static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, P9h__) == 0x000000, "Member 'BPL_BulletPreview_C_ShowBulletPreview::P9h__' has a wrong offset!");
 static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, P9ID) == 0x000010, "Member 'BPL_BulletPreview_C_ShowBulletPreview::P9ID' has a wrong offset!");
 static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, ___) == 0x000020, "Member 'BPL_BulletPreview_C_ShowBulletPreview::___' has a wrong offset!");
@@ -45,11 +47,12 @@ static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, MeshComp) == 0x000
 static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, __WorldContext) == 0x000030, "Member 'BPL_BulletPreview_C_ShowBulletPreview::__WorldContext' has a wrong offset!");
 static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, Ret) == 0x000038, "Member 'BPL_BulletPreview_C_ShowBulletPreview::Ret' has a wrong offset!");
 static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, P9MnL) == 0x000040, "Member 'BPL_BulletPreview_C_ShowBulletPreview::P9MnL' has a wrong offset!");
-static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, CallFunc_GetDataTableOnEditor_Return) == 0x000728, "Member 'BPL_BulletPreview_C_ShowBulletPreview::CallFunc_GetDataTableOnEditor_Return' has a wrong offset!");
-static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, CallFunc_GetTransform_ReturnValue) == 0x000730, "Member 'BPL_BulletPreview_C_ShowBulletPreview::CallFunc_GetTransform_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, CallFunc_SpawnActorFromClass_ReturnValue) == 0x000760, "Member 'BPL_BulletPreview_C_ShowBulletPreview::CallFunc_SpawnActorFromClass_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, CallFunc_GetDataTableRowFromName_OutRow) == 0x000768, "Member 'BPL_BulletPreview_C_ShowBulletPreview::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
-static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000E50, "Member 'BPL_BulletPreview_C_ShowBulletPreview::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, CallFunc_GetDataTableOnEditor_Return) == 0x000738, "Member 'BPL_BulletPreview_C_ShowBulletPreview::CallFunc_GetDataTableOnEditor_Return' has a wrong offset!");
+static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, CallFunc_IsEditor_ReturnValue) == 0x000740, "Member 'BPL_BulletPreview_C_ShowBulletPreview::CallFunc_IsEditor_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, CallFunc_GetTransform_ReturnValue) == 0x000750, "Member 'BPL_BulletPreview_C_ShowBulletPreview::CallFunc_GetTransform_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, CallFunc_SpawnActorFromClass_ReturnValue) == 0x000780, "Member 'BPL_BulletPreview_C_ShowBulletPreview::CallFunc_SpawnActorFromClass_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, CallFunc_GetDataTableRowFromName_OutRow) == 0x000788, "Member 'BPL_BulletPreview_C_ShowBulletPreview::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
+static_assert(offsetof(BPL_BulletPreview_C_ShowBulletPreview, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000E80, "Member 'BPL_BulletPreview_C_ShowBulletPreview::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
 
 }
 

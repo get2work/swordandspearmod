@@ -10,28 +10,28 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
-#include "SCameraModifier_Settings_structs.hpp"
 #include "GA_Base_classes.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "SCameraModifier_Settings_structs.hpp"
 
 
 namespace SDK
 {
 
 // BlueprintGeneratedClass GA_Hook_Swinging.GA_Hook_Swinging_C
-// 0x0118 (0x0648 - 0x0530)
+// 0x0120 (0x0650 - 0x0530)
 class UGA_Hook_Swinging_C final : public UGA_Base_C
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_Hook_Swinging_C;                 // 0x0530(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class UObject*                                Rope;                                              // 0x0538(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Distance;                                          // 0x0540(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D2B[0x4];                                     // 0x0544(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2A21[0x4];                                     // 0x0544(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTimerHandle                           SwingingTimer;                                     // 0x0548(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                ___e;                                              // 0x0550(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D2C[0x4];                                     // 0x055C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSCameraModifier_Settings              CameraModifySettings;                              // 0x0560(0x00E8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	uint8                                         Pad_2A22[0x4];                                     // 0x055C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSCameraModifier_Settings              CameraModifySettings;                              // 0x0560(0x00F0)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_GA_Hook_Swinging(int32 EntryPoint);
@@ -53,7 +53,7 @@ public:
 	}
 };
 static_assert(alignof(UGA_Hook_Swinging_C) == 0x000008, "Wrong alignment on UGA_Hook_Swinging_C");
-static_assert(sizeof(UGA_Hook_Swinging_C) == 0x000648, "Wrong size on UGA_Hook_Swinging_C");
+static_assert(sizeof(UGA_Hook_Swinging_C) == 0x000650, "Wrong size on UGA_Hook_Swinging_C");
 static_assert(offsetof(UGA_Hook_Swinging_C, UberGraphFrame_GA_Hook_Swinging_C) == 0x000530, "Member 'UGA_Hook_Swinging_C::UberGraphFrame_GA_Hook_Swinging_C' has a wrong offset!");
 static_assert(offsetof(UGA_Hook_Swinging_C, Rope) == 0x000538, "Member 'UGA_Hook_Swinging_C::Rope' has a wrong offset!");
 static_assert(offsetof(UGA_Hook_Swinging_C, Distance) == 0x000540, "Member 'UGA_Hook_Swinging_C::Distance' has a wrong offset!");

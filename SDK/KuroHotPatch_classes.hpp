@@ -18,11 +18,11 @@ namespace SDK
 {
 
 // Class KuroHotPatch.DownloaderProxy
-// 0x0070 (0x00A0 - 0x0030)
+// 0x0098 (0x00C8 - 0x0030)
 class UDownloaderProxy final : public UObject
 {
 public:
-	uint8                                         Pad_1DA1[0x70];                                    // 0x0030(0x0070)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E01[0x98];                                    // 0x0030(0x0098)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void Cancel();
@@ -47,7 +47,7 @@ public:
 	}
 };
 static_assert(alignof(UDownloaderProxy) == 0x000008, "Wrong alignment on UDownloaderProxy");
-static_assert(sizeof(UDownloaderProxy) == 0x0000A0, "Wrong size on UDownloaderProxy");
+static_assert(sizeof(UDownloaderProxy) == 0x0000C8, "Wrong size on UDownloaderProxy");
 
 // Class KuroHotPatch.KuroAppSetting
 // 0x0058 (0x0088 - 0x0030)
@@ -61,7 +61,7 @@ public:
 	class FString                                 ParallelApp;                                       // 0x0070(0x0010)(Edit, ZeroConstructor, Config, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bLocalPackaging;                                   // 0x0080(0x0001)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bNeedHotPatch;                                     // 0x0081(0x0001)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DA4[0x6];                                     // 0x0082(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E04[0x6];                                     // 0x0082(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -167,6 +167,7 @@ static_assert(offsetof(UKuroLauncherLibrary, PreloadBp) == 0x000030, "Member 'UK
 class UKuroPakMountStatic final : public UBlueprintFunctionLibrary
 {
 public:
+	static bool MakePakPatch(const class FString& OldPakPath, const class FString& DiffPath, const class FString& NewPatchPath);
 	static void MountFromManifest(const class FString& Path);
 	static void MountGamePaks();
 	static void MountMultiLangPaks();

@@ -17,75 +17,158 @@
 namespace SDK
 {
 
-// Function BP_ThunderGenerator.BP_ThunderGenerator_C.ExecuteUbergraph_BP_ThunderGenerator
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.UpdateCloudThunderParameter
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_ThunderGenerator_C::ExecuteUbergraph_BP_ThunderGenerator(int32 EntryPoint)
+void ABP_ThunderGenerator_C::UpdateCloudThunderParameter()
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("BP_ThunderGenerator_C", "ExecuteUbergraph_BP_ThunderGenerator");
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "UpdateCloudThunderParameter");
 
-	Params::BP_ThunderGenerator_C_ExecuteUbergraph_BP_ThunderGenerator Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_ThunderGenerator.BP_ThunderGenerator_C.ReceiveEndPlay
-// (Event, Protected, BlueprintEvent)
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.CalculateThunderPosition_Cloud
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// EEndPlayReason                          EndPlayReason                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// struct FTransform                       CameraTransform                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor)
+// bool                                    bAttack                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// struct FVector                          OutPosition                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 
-void ABP_ThunderGenerator_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
+bool ABP_ThunderGenerator_C::CalculateThunderPosition_Cloud(const struct FTransform& CameraTransform, bool bAttack, struct FVector* OutPosition)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("BP_ThunderGenerator_C", "ReceiveEndPlay");
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "CalculateThunderPosition_Cloud");
 
-	Params::BP_ThunderGenerator_C_ReceiveEndPlay Parms{};
+	Params::BP_ThunderGenerator_C_CalculateThunderPosition_Cloud Parms{};
 
-	Parms.EndPlayReason = EndPlayReason;
+	Parms.CameraTransform = std::move(CameraTransform);
+	Parms.bAttack = bAttack;
 
 	UObject::ProcessEvent(Func, &Parms);
+
+	if (OutPosition != nullptr)
+		*OutPosition = std::move(Parms.OutPosition);
+
+	return Parms.ReturnValue;
 }
 
 
-// Function BP_ThunderGenerator.BP_ThunderGenerator_C.OnUpdateThunderEffect
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.ForceUpdate
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void ABP_ThunderGenerator_C::OnUpdateThunderEffect(float DeltaSeconds)
+void ABP_ThunderGenerator_C::ForceUpdate()
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("BP_ThunderGenerator_C", "OnUpdateThunderEffect");
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "ForceUpdate");
 
-	Params::BP_ThunderGenerator_C_OnUpdateThunderEffect Parms{};
-
-	Parms.DeltaSeconds = DeltaSeconds;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_ThunderGenerator.BP_ThunderGenerator_C.OnThunderTypeChanged
-// (Event, Protected, BlueprintEvent)
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.CalculateThunderPosition_Common
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FTransform                       CameraTransform                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor)
+// bool                                    bAttack                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// struct FVector                          OutPosition                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 
-void ABP_ThunderGenerator_C::OnThunderTypeChanged()
+bool ABP_ThunderGenerator_C::CalculateThunderPosition_Common(const struct FTransform& CameraTransform, bool bAttack, struct FVector* OutPosition)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("BP_ThunderGenerator_C", "OnThunderTypeChanged");
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "CalculateThunderPosition_Common");
+
+	Params::BP_ThunderGenerator_C_CalculateThunderPosition_Common Parms{};
+
+	Parms.CameraTransform = std::move(CameraTransform);
+	Parms.bAttack = bAttack;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (OutPosition != nullptr)
+		*OutPosition = std::move(Parms.OutPosition);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.CalculateThunderPosition
+// (Event, Protected, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FTransform                       CameraTransform                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor)
+// struct FVector                          OutPosition                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    bAttack                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
+
+bool ABP_ThunderGenerator_C::CalculateThunderPosition(const struct FTransform& CameraTransform, struct FVector* OutPosition, bool bAttack)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "CalculateThunderPosition");
+
+	Params::BP_ThunderGenerator_C_CalculateThunderPosition Parms{};
+
+	Parms.CameraTransform = std::move(CameraTransform);
+	Parms.bAttack = bAttack;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (OutPosition != nullptr)
+		*OutPosition = std::move(Parms.OutPosition);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.ClearThunder
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ThunderGenerator_C::ClearThunder()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "ClearThunder");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.UpdateAudio2D
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ThunderGenerator_C::UpdateAudio2D()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "UpdateAudio2D");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.UserConstructionScript
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_ThunderGenerator_C::UserConstructionScript()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "UserConstructionScript");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,31 +196,77 @@ void ABP_ThunderGenerator_C::OnReceiveThunderAttack(const struct FVector& Locati
 }
 
 
-// Function BP_ThunderGenerator.BP_ThunderGenerator_C.UpdateAudio2D
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.OnThunderTypeChanged
+// (Event, Protected, BlueprintEvent)
 
-void ABP_ThunderGenerator_C::UpdateAudio2D()
+void ABP_ThunderGenerator_C::OnThunderTypeChanged()
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("BP_ThunderGenerator_C", "UpdateAudio2D");
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "OnThunderTypeChanged");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function BP_ThunderGenerator.BP_ThunderGenerator_C.ClearThunder
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.OnUpdateThunderEffect
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_ThunderGenerator_C::ClearThunder()
+void ABP_ThunderGenerator_C::OnUpdateThunderEffect(float DeltaSeconds)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("BP_ThunderGenerator_C", "ClearThunder");
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "OnUpdateThunderEffect");
 
-	UObject::ProcessEvent(Func, nullptr);
+	Params::BP_ThunderGenerator_C_OnUpdateThunderEffect Parms{};
+
+	Parms.DeltaSeconds = DeltaSeconds;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.ReceiveEndPlay
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// EEndPlayReason                          EndPlayReason                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ThunderGenerator_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "ReceiveEndPlay");
+
+	Params::BP_ThunderGenerator_C_ReceiveEndPlay Parms{};
+
+	Parms.EndPlayReason = EndPlayReason;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_ThunderGenerator.BP_ThunderGenerator_C.ExecuteUbergraph_BP_ThunderGenerator
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_ThunderGenerator_C::ExecuteUbergraph_BP_ThunderGenerator(int32 EntryPoint)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_ThunderGenerator_C", "ExecuteUbergraph_BP_ThunderGenerator");
+
+	Params::BP_ThunderGenerator_C_ExecuteUbergraph_BP_ThunderGenerator Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 }

@@ -14,28 +14,18 @@
 namespace SDK::Params
 {
 
-// Function TsTaskWait.TsTaskWait_C.ExecuteUbergraph_TsTaskWait
-// 0x0030 (0x0030 - 0x0000)
-struct TsTaskWait_C_ExecuteUbergraph_TsTaskWait final
+// Function TsTaskWait.TsTaskWait_C.ReceiveExecuteAI
+// 0x0010 (0x0010 - 0x0000)
+struct TsTaskWait_C_ReceiveExecuteAI final
 {
 public:
-	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_38FE[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AAIController*                          K2Node_Event_OwnerController;                      // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_Event_ControlledPawn;                       // 0x0010(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         K2Node_Event_DeltaSeconds;                         // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_38FF[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AAIController*                          K2Node_Event_OwnerController_1;                    // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  K2Node_Event_ControlledPawn_1;                     // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AAIController*                          OwnerController;                                   // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  ControlledPawn;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-static_assert(alignof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait) == 0x000008, "Wrong alignment on TsTaskWait_C_ExecuteUbergraph_TsTaskWait");
-static_assert(sizeof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait) == 0x000030, "Wrong size on TsTaskWait_C_ExecuteUbergraph_TsTaskWait");
-static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, EntryPoint) == 0x000000, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::EntryPoint' has a wrong offset!");
-static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, K2Node_Event_OwnerController) == 0x000008, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::K2Node_Event_OwnerController' has a wrong offset!");
-static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, K2Node_Event_ControlledPawn) == 0x000010, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::K2Node_Event_ControlledPawn' has a wrong offset!");
-static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, K2Node_Event_DeltaSeconds) == 0x000018, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::K2Node_Event_DeltaSeconds' has a wrong offset!");
-static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, K2Node_Event_OwnerController_1) == 0x000020, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::K2Node_Event_OwnerController_1' has a wrong offset!");
-static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, K2Node_Event_ControlledPawn_1) == 0x000028, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::K2Node_Event_ControlledPawn_1' has a wrong offset!");
+static_assert(alignof(TsTaskWait_C_ReceiveExecuteAI) == 0x000008, "Wrong alignment on TsTaskWait_C_ReceiveExecuteAI");
+static_assert(sizeof(TsTaskWait_C_ReceiveExecuteAI) == 0x000010, "Wrong size on TsTaskWait_C_ReceiveExecuteAI");
+static_assert(offsetof(TsTaskWait_C_ReceiveExecuteAI, OwnerController) == 0x000000, "Member 'TsTaskWait_C_ReceiveExecuteAI::OwnerController' has a wrong offset!");
+static_assert(offsetof(TsTaskWait_C_ReceiveExecuteAI, ControlledPawn) == 0x000008, "Member 'TsTaskWait_C_ReceiveExecuteAI::ControlledPawn' has a wrong offset!");
 
 // Function TsTaskWait.TsTaskWait_C.ReceiveTickAI
 // 0x0018 (0x0018 - 0x0000)
@@ -52,18 +42,28 @@ static_assert(offsetof(TsTaskWait_C_ReceiveTickAI, OwnerController) == 0x000000,
 static_assert(offsetof(TsTaskWait_C_ReceiveTickAI, ControlledPawn) == 0x000008, "Member 'TsTaskWait_C_ReceiveTickAI::ControlledPawn' has a wrong offset!");
 static_assert(offsetof(TsTaskWait_C_ReceiveTickAI, DeltaSeconds) == 0x000010, "Member 'TsTaskWait_C_ReceiveTickAI::DeltaSeconds' has a wrong offset!");
 
-// Function TsTaskWait.TsTaskWait_C.ReceiveExecuteAI
-// 0x0010 (0x0010 - 0x0000)
-struct TsTaskWait_C_ReceiveExecuteAI final
+// Function TsTaskWait.TsTaskWait_C.ExecuteUbergraph_TsTaskWait
+// 0x0030 (0x0030 - 0x0000)
+struct TsTaskWait_C_ExecuteUbergraph_TsTaskWait final
 {
 public:
-	class AAIController*                          OwnerController;                                   // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class APawn*                                  ControlledPawn;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2F6C[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AAIController*                          K2Node_Event_OwnerController;                      // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_Event_ControlledPawn;                       // 0x0010(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         K2Node_Event_DeltaSeconds;                         // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2F6D[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AAIController*                          K2Node_Event_OwnerController_1;                    // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APawn*                                  K2Node_Event_ControlledPawn_1;                     // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-static_assert(alignof(TsTaskWait_C_ReceiveExecuteAI) == 0x000008, "Wrong alignment on TsTaskWait_C_ReceiveExecuteAI");
-static_assert(sizeof(TsTaskWait_C_ReceiveExecuteAI) == 0x000010, "Wrong size on TsTaskWait_C_ReceiveExecuteAI");
-static_assert(offsetof(TsTaskWait_C_ReceiveExecuteAI, OwnerController) == 0x000000, "Member 'TsTaskWait_C_ReceiveExecuteAI::OwnerController' has a wrong offset!");
-static_assert(offsetof(TsTaskWait_C_ReceiveExecuteAI, ControlledPawn) == 0x000008, "Member 'TsTaskWait_C_ReceiveExecuteAI::ControlledPawn' has a wrong offset!");
+static_assert(alignof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait) == 0x000008, "Wrong alignment on TsTaskWait_C_ExecuteUbergraph_TsTaskWait");
+static_assert(sizeof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait) == 0x000030, "Wrong size on TsTaskWait_C_ExecuteUbergraph_TsTaskWait");
+static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, EntryPoint) == 0x000000, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::EntryPoint' has a wrong offset!");
+static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, K2Node_Event_OwnerController) == 0x000008, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::K2Node_Event_OwnerController' has a wrong offset!");
+static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, K2Node_Event_ControlledPawn) == 0x000010, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::K2Node_Event_ControlledPawn' has a wrong offset!");
+static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, K2Node_Event_DeltaSeconds) == 0x000018, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::K2Node_Event_DeltaSeconds' has a wrong offset!");
+static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, K2Node_Event_OwnerController_1) == 0x000020, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::K2Node_Event_OwnerController_1' has a wrong offset!");
+static_assert(offsetof(TsTaskWait_C_ExecuteUbergraph_TsTaskWait, K2Node_Event_ControlledPawn_1) == 0x000028, "Member 'TsTaskWait_C_ExecuteUbergraph_TsTaskWait::K2Node_Event_ControlledPawn_1' has a wrong offset!");
 
 }
 

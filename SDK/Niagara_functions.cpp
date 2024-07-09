@@ -632,6 +632,33 @@ void UNiagaraComponent::SetKuroCustomTexture(class FName InVariableName, class U
 }
 
 
+// Function Niagara.NiagaraComponent.SetKuroMaterial
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class FName                             InEmitterName                                          (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UMaterialInterface*               Mat                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UNiagaraComponent::SetKuroMaterial(class FName InEmitterName, class UMaterialInterface* Mat)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("NiagaraComponent", "SetKuroMaterial");
+
+	Params::NiagaraComponent_SetKuroMaterial Parms{};
+
+	Parms.InEmitterName = InEmitterName;
+	Parms.Mat = Mat;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function Niagara.NiagaraComponent.SetKuroMaterialScalarParametre
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:

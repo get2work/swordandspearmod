@@ -10,70 +10,13 @@
 
 #include "Basic.hpp"
 
-#include "Engine_classes.hpp"
 #include "HeadMountedDisplay_structs.hpp"
+#include "Engine_classes.hpp"
 #include "InputCore_structs.hpp"
 
 
 namespace SDK
 {
-
-// Class HeadMountedDisplay.MotionControllerComponent
-// 0x00C0 (0x05A0 - 0x04E0)
-class UMotionControllerComponent final : public UPrimitiveComponent
-{
-public:
-	int32                                         PlayerIndex;                                       // 0x04E0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EControllerHand                               Hand;                                              // 0x04E4(0x0001)(BlueprintVisible, ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_23B5[0x3];                                     // 0x04E5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   MotionSource;                                      // 0x04E8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         bDisableLowLatencyUpdate : 1;                      // 0x04F4(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_23B6[0x3];                                     // 0x04F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	ETrackingStatus                               CurrentTrackingStatus;                             // 0x04F8(0x0001)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bDisplayDeviceModel;                               // 0x04F9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_23B7[0x2];                                     // 0x04FA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   DisplayModelSource;                                // 0x04FC(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UStaticMesh*                            CustomDisplayMesh;                                 // 0x0508(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UMaterialInterface*>             DisplayMeshMaterialOverrides;                      // 0x0510(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_23B8[0x60];                                    // 0x0520(0x0060)(Fixing Size After Last Property [ Dumper-7 ])
-	class UPrimitiveComponent*                    DisplayComponent;                                  // 0x0580(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_23B9[0x18];                                    // 0x0588(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	struct FVector GetHandJointPosition(int32 JointIndex, bool* bValueFound);
-	float GetParameterValue(class FName InName, bool* bValueFound);
-	void OnMotionControllerUpdated();
-	void SetAssociatedPlayerIndex(const int32 NewPlayer);
-	void SetCustomDisplayMesh(class UStaticMesh* NewDisplayMesh);
-	void SetDisplayModelSource(const class FName NewDisplayModelSource);
-	void SetShowDeviceModel(const bool bShowControllerModel);
-	void SetTrackingMotionSource(const class FName NewSource);
-	void SetTrackingSource(const EControllerHand NewSource);
-
-	EControllerHand GetTrackingSource() const;
-	bool IsTracked() const;
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"MotionControllerComponent">();
-	}
-	static class UMotionControllerComponent* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMotionControllerComponent>();
-	}
-};
-static_assert(alignof(UMotionControllerComponent) == 0x000010, "Wrong alignment on UMotionControllerComponent");
-static_assert(sizeof(UMotionControllerComponent) == 0x0005A0, "Wrong size on UMotionControllerComponent");
-static_assert(offsetof(UMotionControllerComponent, PlayerIndex) == 0x0004E0, "Member 'UMotionControllerComponent::PlayerIndex' has a wrong offset!");
-static_assert(offsetof(UMotionControllerComponent, Hand) == 0x0004E4, "Member 'UMotionControllerComponent::Hand' has a wrong offset!");
-static_assert(offsetof(UMotionControllerComponent, MotionSource) == 0x0004E8, "Member 'UMotionControllerComponent::MotionSource' has a wrong offset!");
-static_assert(offsetof(UMotionControllerComponent, CurrentTrackingStatus) == 0x0004F8, "Member 'UMotionControllerComponent::CurrentTrackingStatus' has a wrong offset!");
-static_assert(offsetof(UMotionControllerComponent, bDisplayDeviceModel) == 0x0004F9, "Member 'UMotionControllerComponent::bDisplayDeviceModel' has a wrong offset!");
-static_assert(offsetof(UMotionControllerComponent, DisplayModelSource) == 0x0004FC, "Member 'UMotionControllerComponent::DisplayModelSource' has a wrong offset!");
-static_assert(offsetof(UMotionControllerComponent, CustomDisplayMesh) == 0x000508, "Member 'UMotionControllerComponent::CustomDisplayMesh' has a wrong offset!");
-static_assert(offsetof(UMotionControllerComponent, DisplayMeshMaterialOverrides) == 0x000510, "Member 'UMotionControllerComponent::DisplayMeshMaterialOverrides' has a wrong offset!");
-static_assert(offsetof(UMotionControllerComponent, DisplayComponent) == 0x000580, "Member 'UMotionControllerComponent::DisplayComponent' has a wrong offset!");
 
 // Class HeadMountedDisplay.VRNotificationsComponent
 // 0x0090 (0x0150 - 0x00C0)
@@ -174,6 +117,63 @@ public:
 static_assert(alignof(UHeadMountedDisplayFunctionLibrary) == 0x000008, "Wrong alignment on UHeadMountedDisplayFunctionLibrary");
 static_assert(sizeof(UHeadMountedDisplayFunctionLibrary) == 0x000030, "Wrong size on UHeadMountedDisplayFunctionLibrary");
 
+// Class HeadMountedDisplay.MotionControllerComponent
+// 0x00C0 (0x05A0 - 0x04E0)
+class UMotionControllerComponent final : public UPrimitiveComponent
+{
+public:
+	int32                                         PlayerIndex;                                       // 0x04E0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EControllerHand                               Hand;                                              // 0x04E4(0x0001)(BlueprintVisible, ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_24EE[0x3];                                     // 0x04E5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   MotionSource;                                      // 0x04E8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bDisableLowLatencyUpdate : 1;                      // 0x04F4(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_24EF[0x3];                                     // 0x04F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	ETrackingStatus                               CurrentTrackingStatus;                             // 0x04F8(0x0001)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bDisplayDeviceModel;                               // 0x04F9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_24F0[0x2];                                     // 0x04FA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   DisplayModelSource;                                // 0x04FC(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UStaticMesh*                            CustomDisplayMesh;                                 // 0x0508(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class UMaterialInterface*>             DisplayMeshMaterialOverrides;                      // 0x0510(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_24F1[0x60];                                    // 0x0520(0x0060)(Fixing Size After Last Property [ Dumper-7 ])
+	class UPrimitiveComponent*                    DisplayComponent;                                  // 0x0580(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_24F2[0x18];                                    // 0x0588(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	struct FVector GetHandJointPosition(int32 JointIndex, bool* bValueFound);
+	float GetParameterValue(class FName InName, bool* bValueFound);
+	void OnMotionControllerUpdated();
+	void SetAssociatedPlayerIndex(const int32 NewPlayer);
+	void SetCustomDisplayMesh(class UStaticMesh* NewDisplayMesh);
+	void SetDisplayModelSource(const class FName NewDisplayModelSource);
+	void SetShowDeviceModel(const bool bShowControllerModel);
+	void SetTrackingMotionSource(const class FName NewSource);
+	void SetTrackingSource(const EControllerHand NewSource);
+
+	EControllerHand GetTrackingSource() const;
+	bool IsTracked() const;
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"MotionControllerComponent">();
+	}
+	static class UMotionControllerComponent* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UMotionControllerComponent>();
+	}
+};
+static_assert(alignof(UMotionControllerComponent) == 0x000010, "Wrong alignment on UMotionControllerComponent");
+static_assert(sizeof(UMotionControllerComponent) == 0x0005A0, "Wrong size on UMotionControllerComponent");
+static_assert(offsetof(UMotionControllerComponent, PlayerIndex) == 0x0004E0, "Member 'UMotionControllerComponent::PlayerIndex' has a wrong offset!");
+static_assert(offsetof(UMotionControllerComponent, Hand) == 0x0004E4, "Member 'UMotionControllerComponent::Hand' has a wrong offset!");
+static_assert(offsetof(UMotionControllerComponent, MotionSource) == 0x0004E8, "Member 'UMotionControllerComponent::MotionSource' has a wrong offset!");
+static_assert(offsetof(UMotionControllerComponent, CurrentTrackingStatus) == 0x0004F8, "Member 'UMotionControllerComponent::CurrentTrackingStatus' has a wrong offset!");
+static_assert(offsetof(UMotionControllerComponent, bDisplayDeviceModel) == 0x0004F9, "Member 'UMotionControllerComponent::bDisplayDeviceModel' has a wrong offset!");
+static_assert(offsetof(UMotionControllerComponent, DisplayModelSource) == 0x0004FC, "Member 'UMotionControllerComponent::DisplayModelSource' has a wrong offset!");
+static_assert(offsetof(UMotionControllerComponent, CustomDisplayMesh) == 0x000508, "Member 'UMotionControllerComponent::CustomDisplayMesh' has a wrong offset!");
+static_assert(offsetof(UMotionControllerComponent, DisplayMeshMaterialOverrides) == 0x000510, "Member 'UMotionControllerComponent::DisplayMeshMaterialOverrides' has a wrong offset!");
+static_assert(offsetof(UMotionControllerComponent, DisplayComponent) == 0x000580, "Member 'UMotionControllerComponent::DisplayComponent' has a wrong offset!");
+
 // Class HeadMountedDisplay.MotionTrackedDeviceFunctionLibrary
 // 0x0000 (0x0030 - 0x0030)
 class UMotionTrackedDeviceFunctionLibrary final : public UBlueprintFunctionLibrary
@@ -239,7 +239,7 @@ class UAsyncTask_LoadXRDeviceVisComponent final : public UBlueprintAsyncActionBa
 public:
 	FMulticastInlineDelegateProperty_             OnModelLoaded;                                     // 0x0038(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
 	FMulticastInlineDelegateProperty_             OnLoadFailure;                                     // 0x0048(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	uint8                                         Pad_23DB[0x8];                                     // 0x0058(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2501[0x8];                                     // 0x0058(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	class UPrimitiveComponent*                    SpawnedComponent;                                  // 0x0060(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 
 public:

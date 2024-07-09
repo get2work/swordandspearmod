@@ -5,7 +5,6 @@
 #include <d3dcompiler.h>
 #include <DirectXMath.h>
 #include <DirectXColors.h> // color https://github.com/microsoft/DirectXMath/
-#include "shader.h"
 #include "rD3D11_VMT_Indices.h"
 #include "rD3D11helpers.h"
 #include "MinHook.h"

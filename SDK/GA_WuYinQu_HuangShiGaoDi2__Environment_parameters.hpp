@@ -10,8 +10,6 @@
 
 #include "Basic.hpp"
 
-#include "GameplayAbilities_structs.hpp"
-#include "GameplayTags_structs.hpp"
 #include "CoreUObject_structs.hpp"
 
 
@@ -26,13 +24,13 @@ public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_RandomFloatInRange_ReturnValue;           // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_RandomBool_ReturnValue;                   // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_26AB[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3A3E[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_RandomFloatInRange_ReturnValue_1;         // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_RandomBool_ReturnValue_1;                 // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_26AC[0x3];                                     // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3A3F[0x3];                                     // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_RandomFloatInRange_ReturnValue_2;         // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_RandomFloatInRange_ReturnValue_3;         // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_26AD[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3A40[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     CallFunc__________;                                // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue;          // 0x0028(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_BreakVector_X;                            // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -44,7 +42,7 @@ public:
 	class APawn*                                  CallFunc_GetPlayerPawn_ReturnValue;                // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_MakeVector_ReturnValue;                   // 0x0058(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_ObjectObject_ReturnValue;      // 0x0064(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_26AE[0xB];                                     // 0x0065(0x000B)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3A41[0xB];                                     // 0x0065(0x000B)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x0070(0x0030)(IsPlainOldData, NoDestructor)
 	int32                                         CallFunc________;                                  // 0x00A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -70,33 +68,6 @@ static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_ExecuteUbergraph
 static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_ExecuteUbergraph_GA_WuYinQu_HuangShiGaoDi2__Environment, CallFunc_EqualEqual_ObjectObject_ReturnValue) == 0x000064, "Member 'GA_WuYinQu_HuangShiGaoDi2__Environment_C_ExecuteUbergraph_GA_WuYinQu_HuangShiGaoDi2__Environment::CallFunc_EqualEqual_ObjectObject_ReturnValue' has a wrong offset!");
 static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_ExecuteUbergraph_GA_WuYinQu_HuangShiGaoDi2__Environment, CallFunc_MakeTransform_ReturnValue) == 0x000070, "Member 'GA_WuYinQu_HuangShiGaoDi2__Environment_C_ExecuteUbergraph_GA_WuYinQu_HuangShiGaoDi2__Environment::CallFunc_MakeTransform_ReturnValue' has a wrong offset!");
 static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_ExecuteUbergraph_GA_WuYinQu_HuangShiGaoDi2__Environment, CallFunc________) == 0x0000A0, "Member 'GA_WuYinQu_HuangShiGaoDi2__Environment_C_ExecuteUbergraph_GA_WuYinQu_HuangShiGaoDi2__Environment::CallFunc________' has a wrong offset!");
-
-// Function GA_WuYinQu_HuangShiGaoDi2__Environment.GA_WuYinQu_HuangShiGaoDi2__Environment_C.K2_CanActivateAbility
-// 0x00B0 (0x00B0 - 0x0000)
-struct GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility final
-{
-public:
-	struct FGameplayAbilityActorInfo              ActorInfo;                                         // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, ContainsInstancedReference)
-	struct FGameplayTagContainer                  RelevantTags;                                      // 0x0050(0x0020)(Parm, OutParm)
-	bool                                          ReturnValue;                                       // 0x0070(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_26AF[0x7];                                     // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayTagContainer                  CallFunc_K2_CanActivateAbility_RelevantTags;       // 0x0078(0x0020)()
-	bool                                          CallFunc_K2_CanActivateAbility_ReturnValue;        // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_26B0[0x7];                                     // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue;    // 0x00A0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_GetTagCount_ReturnValue;                  // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x00AC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-};
-static_assert(alignof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility) == 0x000008, "Wrong alignment on GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility");
-static_assert(sizeof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility) == 0x0000B0, "Wrong size on GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility");
-static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility, ActorInfo) == 0x000000, "Member 'GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility::ActorInfo' has a wrong offset!");
-static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility, RelevantTags) == 0x000050, "Member 'GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility::RelevantTags' has a wrong offset!");
-static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility, ReturnValue) == 0x000070, "Member 'GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility::ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility, CallFunc_K2_CanActivateAbility_RelevantTags) == 0x000078, "Member 'GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility::CallFunc_K2_CanActivateAbility_RelevantTags' has a wrong offset!");
-static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility, CallFunc_K2_CanActivateAbility_ReturnValue) == 0x000098, "Member 'GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility::CallFunc_K2_CanActivateAbility_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility, CallFunc_GetAbilitySystemComponent_ReturnValue) == 0x0000A0, "Member 'GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility::CallFunc_GetAbilitySystemComponent_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility, CallFunc_GetTagCount_ReturnValue) == 0x0000A8, "Member 'GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility::CallFunc_GetTagCount_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility, CallFunc_EqualEqual_IntInt_ReturnValue) == 0x0000AC, "Member 'GA_WuYinQu_HuangShiGaoDi2__Environment_C_K2_CanActivateAbility::CallFunc_EqualEqual_IntInt_ReturnValue' has a wrong offset!");
 
 }
 

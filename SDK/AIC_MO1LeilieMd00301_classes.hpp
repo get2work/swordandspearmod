@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "AIC_AICommon_classes.hpp"
 #include "SAiConditions_structs.hpp"
+#include "AIC_AICommon_classes.hpp"
 
 
 namespace SDK

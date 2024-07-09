@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "KawaiiPhysics_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "KawaiiPhysics_structs.hpp"
 
 
 namespace SDK
@@ -23,7 +23,7 @@ namespace SDK
 class UABP_SwordSwordCommon_PC_C final : public UAnimInstance
 {
 public:
-	uint8                                         Pad_3900[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3E49[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0380(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x0388(0x0038)()
 	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace;               // 0x03C0(0x0020)()
@@ -32,13 +32,13 @@ public:
 	struct FAnimNode_LinkedAnimGraph              AnimGraphNode_LinkedAnimGraph;                     // 0x0670(0x00A8)()
 	class ATsBaseCharacter_C*                     _r__;                                              // 0x0718(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          WeaponOpen;                                        // 0x0720(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3901[0x3];                                     // 0x0721(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3E4A[0x3];                                     // 0x0721(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Open_Delay;                                        // 0x0724(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Delta_Time;                                        // 0x0728(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Fh___;                                             // 0x072C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          __s_fh;                                            // 0x072D(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          IsUI;                                              // 0x072E(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3902[0x1];                                     // 0x072F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3E4B[0x1];                                     // 0x072F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Fh_4I_;                                            // 0x0730(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

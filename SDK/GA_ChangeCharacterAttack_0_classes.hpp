@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "GA_Base_classes.hpp"
+#include "Engine_structs.hpp"
 
 
 namespace SDK
@@ -24,7 +24,7 @@ class GA_ChangeCharacterAttack_0::UGA_ChangeCharacterAttack_C final : public UGA
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_ChangeCharacterAttack_C;         // 0x0530(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	float                                         __;                                                // 0x0538(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3D18[0x4];                                     // 0x053C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3CC9[0x4];                                     // 0x053C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     ___0;                                              // 0x0540(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

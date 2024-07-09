@@ -10,19 +10,20 @@
 
 #include "Basic.hpp"
 
-#include "SCameraModifier_Settings_structs.hpp"
-#include "GameplayTags_structs.hpp"
 #include "SBaseCurve_structs.hpp"
-#include "ECameraAnsEffectiveClientType_structs.hpp"
-#include "SCameraDebugTool_ControllerModification_structs.hpp"
-#include "SCameraModifier_Condition_structs.hpp"
-#include "EAimAssistMode_structs.hpp"
-#include "SCameraDebugTool_CameraModeInfo_structs.hpp"
-#include "SCameraDebugTool_SubCameraModification_structs.hpp"
+#include "ESequenceCameraAnsEffectiveClientType_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "ECustomCameraMode_structs.hpp"
-#include "Engine_structs.hpp"
 #include "SSequenceCamera_Settings_structs.hpp"
+#include "GameplayTags_structs.hpp"
+#include "ECameraAnsEffectiveClientType_structs.hpp"
+#include "SCameraModifier_Settings_structs.hpp"
+#include "SCameraModifier_Condition_structs.hpp"
+#include "SCameraDebugTool_CameraModeInfo_structs.hpp"
+#include "EAimAssistMode_structs.hpp"
+#include "SCameraDebugTool_ControllerModification_structs.hpp"
+#include "SCameraDebugTool_SubCameraModification_structs.hpp"
+#include "Engine_structs.hpp"
+#include "ECustomCameraMode_structs.hpp"
 
 
 namespace SDK::Params
@@ -60,7 +61,7 @@ struct CameraBlueprintFunctionLibrary_C_SetCameraRotation final
 {
 public:
 	struct FRotator                               Rotator;                                           // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2C12[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_397F[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CameraBlueprintFunctionLibrary_C_SetCameraRotation) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_SetCameraRotation");
@@ -88,19 +89,19 @@ struct CameraBlueprintFunctionLibrary_C_SetWidgetCameraBlendParams final
 public:
 	float                                         blendTime;                                         // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 	EViewTargetBlendFunction                      blendFunction;                                     // 0x0004(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C13[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3980[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         blendExp;                                          // 0x0008(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          blendLocation;                                     // 0x000C(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          IsRelativeLocation;                                // 0x000D(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          OverrideLocation;                                  // 0x000E(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2C14[0x1];                                     // 0x000F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3981[0x1];                                     // 0x000F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                NewLocation;                                       // 0x0010(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          blendRotation;                                     // 0x001C(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          IsRelativeRotation;                                // 0x001D(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          OverrideRotation;                                  // 0x001E(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2C15[0x1];                                     // 0x001F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3982[0x1];                                     // 0x001F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FRotator                               NewRotation;                                       // 0x0020(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2C16[0x4];                                     // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3983[0x4];                                     // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0030(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CameraBlueprintFunctionLibrary_C_SetWidgetCameraBlendParams) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_SetWidgetCameraBlendParams");
@@ -137,7 +138,7 @@ struct CameraBlueprintFunctionLibrary_C_SetFightCameraFollow final
 {
 public:
 	bool                                          Follow;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
-	uint8                                         Pad_2C17[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3984[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CameraBlueprintFunctionLibrary_C_SetFightCameraFollow) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_SetFightCameraFollow");
@@ -168,7 +169,7 @@ public:
 	float                                         FadeDistance;                                      // 0x0020(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         ArmLengthMin;                                      // 0x0024(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         ArmLengthMax;                                      // 0x0028(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C18[0x4];                                     // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3985[0x4];                                     // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0030(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CameraBlueprintFunctionLibrary_C_EnterCameraExplore) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_EnterCameraExplore");
@@ -188,7 +189,7 @@ struct CameraBlueprintFunctionLibrary_C_ExitCameraExplore final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C19[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3986[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CameraBlueprintFunctionLibrary_C_ExitCameraExplore) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_ExitCameraExplore");
@@ -220,49 +221,16 @@ static_assert(alignof(CameraBlueprintFunctionLibrary_C_ExitSequenceDialogue) == 
 static_assert(sizeof(CameraBlueprintFunctionLibrary_C_ExitSequenceDialogue) == 0x000008, "Wrong size on CameraBlueprintFunctionLibrary_C_ExitSequenceDialogue");
 static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ExitSequenceDialogue, __WorldContext) == 0x000000, "Member 'CameraBlueprintFunctionLibrary_C_ExitSequenceDialogue::__WorldContext' has a wrong offset!");
 
-// Function CameraBlueprintFunctionLibrary.CameraBlueprintFunctionLibrary_C.PlayCameraSequence
-// 0x0090 (0x0090 - 0x0000)
-struct CameraBlueprintFunctionLibrary_C_PlayCameraSequence final
-{
-public:
-	struct FSSequenceCamera_Settings              Settings;                                          // 0x0000(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, UObjectWrapper, HasGetValueTypeHash)
-	bool                                          ResetFightCamera;                                  // 0x0030(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
-	uint8                                         Pad_2C1A[0x3];                                     // 0x0031(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FRotator                               AdditiveRotation;                                  // 0x0034(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
-	class ATsBaseCharacter_C*                     Target;                                            // 0x0040(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 SocketName1;                                       // 0x0048(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 LockSocketName1;                                   // 0x0058(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	struct FVector                                RelativeLocation;                                  // 0x0068(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Radius;                                            // 0x0074(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	bool                                          IsShowLine;                                        // 0x0078(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
-	uint8                                         Pad_2C1B[0x7];                                     // 0x0079(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UObject*                                __WorldContext;                                    // 0x0080(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          ReturnValue;                                       // 0x0088(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
-};
-static_assert(alignof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_PlayCameraSequence");
-static_assert(sizeof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence) == 0x000090, "Wrong size on CameraBlueprintFunctionLibrary_C_PlayCameraSequence");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, Settings) == 0x000000, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::Settings' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, ResetFightCamera) == 0x000030, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::ResetFightCamera' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, AdditiveRotation) == 0x000034, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::AdditiveRotation' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, Target) == 0x000040, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::Target' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, SocketName1) == 0x000048, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::SocketName1' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, LockSocketName1) == 0x000058, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::LockSocketName1' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, RelativeLocation) == 0x000068, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::RelativeLocation' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, Radius) == 0x000074, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::Radius' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, IsShowLine) == 0x000078, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::IsShowLine' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, __WorldContext) == 0x000080, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::__WorldContext' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, ReturnValue) == 0x000088, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::ReturnValue' has a wrong offset!");
-
 // Function CameraBlueprintFunctionLibrary.CameraBlueprintFunctionLibrary_C.EnterCameraMode
 // 0x0018 (0x0018 - 0x0000)
 struct CameraBlueprintFunctionLibrary_C_EnterCameraMode final
 {
 public:
 	ECustomCameraMode                             CameraMode;                                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C1C[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3987[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         blendTime;                                         // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EViewTargetBlendFunction                      blendFunction;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C1D[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3988[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         blendExp;                                          // 0x000C(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -280,10 +248,10 @@ struct CameraBlueprintFunctionLibrary_C_ExitCameraMode final
 {
 public:
 	ECustomCameraMode                             CameraMode;                                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C1E[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3989[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         blendTime;                                         // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EViewTargetBlendFunction                      blendFunction;                                     // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C1F[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_398A[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         blendExp;                                          // 0x000C(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -370,7 +338,7 @@ struct CameraBlueprintFunctionLibrary_C_SetCameraDebugToolEnabled final
 {
 public:
 	bool                                          InEnable;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2C20[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_398B[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CameraBlueprintFunctionLibrary_C_SetCameraDebugToolEnabled) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_SetCameraDebugToolEnabled");
@@ -443,7 +411,7 @@ struct CameraBlueprintFunctionLibrary_C_SetAimAssistMode final
 {
 public:
 	EAimAssistMode                                Mode;                                              // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_2C21[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_398C[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CameraBlueprintFunctionLibrary_C_SetAimAssistMode) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_SetAimAssistMode");
@@ -524,7 +492,7 @@ static_assert(sizeof(CameraBlueprintFunctionLibrary_C_SwitchCameraDebugToolDrawL
 static_assert(offsetof(CameraBlueprintFunctionLibrary_C_SwitchCameraDebugToolDrawLockCameraMoveLine, __WorldContext) == 0x000000, "Member 'CameraBlueprintFunctionLibrary_C_SwitchCameraDebugToolDrawLockCameraMoveLine::__WorldContext' has a wrong offset!");
 
 // Function CameraBlueprintFunctionLibrary.CameraBlueprintFunctionLibrary_C.ApplyCameraModify
-// 0x0150 (0x0150 - 0x0000)
+// 0x0158 (0x0158 - 0x0000)
 struct CameraBlueprintFunctionLibrary_C_ApplyCameraModify final
 {
 public:
@@ -533,34 +501,34 @@ public:
 	float                                         blendInTime;                                       // 0x0010(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         blendOutTime;                                      // 0x0014(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         breakBlendOutTime;                                 // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C22[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSCameraModifier_Settings              CameraModifySettings;                              // 0x0020(0x00E8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-	class UAnimMontage*                           Montage;                                           // 0x0108(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSBaseCurve                            blendInCurve;                                      // 0x0110(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSBaseCurve                            blendOutCurve;                                     // 0x0118(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 CameraAttachSocket;                                // 0x0120(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	int32                                         EntityId;                                          // 0x0130(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	ECameraAnsEffectiveClientType                 CameraEffectiveClientType;                         // 0x0134(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C23[0x3];                                     // 0x0135(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FSCameraModifier_Condition>     CameraModifierContions;                            // 0x0138(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-	class UObject*                                __WorldContext;                                    // 0x0148(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_398D[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSCameraModifier_Settings              CameraModifySettings;                              // 0x0020(0x00F0)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	class UAnimMontage*                           Montage;                                           // 0x0110(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSBaseCurve                            blendInCurve;                                      // 0x0118(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSBaseCurve                            blendOutCurve;                                     // 0x0120(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 CameraAttachSocket;                                // 0x0128(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+	int32                                         EntityId;                                          // 0x0138(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	ECameraAnsEffectiveClientType                 CameraEffectiveClientType;                         // 0x013C(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_398E[0x3];                                     // 0x013D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FSCameraModifier_Condition>     CameraModifierContions;                            // 0x0140(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	class UObject*                                __WorldContext;                                    // 0x0150(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_ApplyCameraModify");
-static_assert(sizeof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify) == 0x000150, "Wrong size on CameraBlueprintFunctionLibrary_C_ApplyCameraModify");
+static_assert(sizeof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify) == 0x000158, "Wrong size on CameraBlueprintFunctionLibrary_C_ApplyCameraModify");
 static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, Tag) == 0x000000, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::Tag' has a wrong offset!");
 static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, Duration) == 0x00000C, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::Duration' has a wrong offset!");
 static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, blendInTime) == 0x000010, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::blendInTime' has a wrong offset!");
 static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, blendOutTime) == 0x000014, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::blendOutTime' has a wrong offset!");
 static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, breakBlendOutTime) == 0x000018, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::breakBlendOutTime' has a wrong offset!");
 static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, CameraModifySettings) == 0x000020, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::CameraModifySettings' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, Montage) == 0x000108, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::Montage' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, blendInCurve) == 0x000110, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::blendInCurve' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, blendOutCurve) == 0x000118, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::blendOutCurve' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, CameraAttachSocket) == 0x000120, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::CameraAttachSocket' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, EntityId) == 0x000130, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::EntityId' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, CameraEffectiveClientType) == 0x000134, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::CameraEffectiveClientType' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, CameraModifierContions) == 0x000138, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::CameraModifierContions' has a wrong offset!");
-static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, __WorldContext) == 0x000148, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::__WorldContext' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, Montage) == 0x000110, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::Montage' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, blendInCurve) == 0x000118, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::blendInCurve' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, blendOutCurve) == 0x000120, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::blendOutCurve' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, CameraAttachSocket) == 0x000128, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::CameraAttachSocket' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, EntityId) == 0x000138, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::EntityId' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, CameraEffectiveClientType) == 0x00013C, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::CameraEffectiveClientType' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, CameraModifierContions) == 0x000140, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::CameraModifierContions' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_ApplyCameraModify, __WorldContext) == 0x000150, "Member 'CameraBlueprintFunctionLibrary_C_ApplyCameraModify::__WorldContext' has a wrong offset!");
 
 // Function CameraBlueprintFunctionLibrary.CameraBlueprintFunctionLibrary_C.GetSequenceCameraActor
 // 0x0010 (0x0010 - 0x0000)
@@ -594,7 +562,7 @@ struct CameraBlueprintFunctionLibrary_C_EnterSpecialGameplayCamera final
 {
 public:
 	int32                                         GameplayId;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C24[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_398F[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class ACameraActor*                           ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -636,6 +604,63 @@ public:
 static_assert(alignof(CameraBlueprintFunctionLibrary_C_SwitchCameraDebugToolDrawSettlementCamera) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_SwitchCameraDebugToolDrawSettlementCamera");
 static_assert(sizeof(CameraBlueprintFunctionLibrary_C_SwitchCameraDebugToolDrawSettlementCamera) == 0x000008, "Wrong size on CameraBlueprintFunctionLibrary_C_SwitchCameraDebugToolDrawSettlementCamera");
 static_assert(offsetof(CameraBlueprintFunctionLibrary_C_SwitchCameraDebugToolDrawSettlementCamera, __WorldContext) == 0x000000, "Member 'CameraBlueprintFunctionLibrary_C_SwitchCameraDebugToolDrawSettlementCamera::__WorldContext' has a wrong offset!");
+
+// Function CameraBlueprintFunctionLibrary.CameraBlueprintFunctionLibrary_C.PlayCameraSequence
+// 0x0098 (0x0098 - 0x0000)
+struct CameraBlueprintFunctionLibrary_C_PlayCameraSequence final
+{
+public:
+	ESequenceCameraAnsEffectiveClientType         _H_7_;                                             // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3990[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         EntityId;                                          // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSSequenceCamera_Settings              Settings;                                          // 0x0008(0x0038)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	bool                                          ResetLockOnCamera;                                 // 0x0040(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3991[0x3];                                     // 0x0041(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FRotator                               AdditiveRotation;                                  // 0x0044(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	class FString                                 CameraAttachSocket;                                // 0x0050(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CameraDetectSocket;                                // 0x0060(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+	struct FVector                                ExtraSphereLocation;                               // 0x0070(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         ExtraDetectSphereRadius;                           // 0x007C(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          IsShowExtraSphere;                                 // 0x0080(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          IsIgnoreCharacterCollision;                        // 0x0081(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          DisableMovementInput;                              // 0x0082(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          DisableLookAtInput;                                // 0x0083(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          DisableMotionBlur;                                 // 0x0084(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3992[0x3];                                     // 0x0085(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class UObject*                                __WorldContext;                                    // 0x0088(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          ReturnValue;                                       // 0x0090(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
+};
+static_assert(alignof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_PlayCameraSequence");
+static_assert(sizeof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence) == 0x000098, "Wrong size on CameraBlueprintFunctionLibrary_C_PlayCameraSequence");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, _H_7_) == 0x000000, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::_H_7_' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, EntityId) == 0x000004, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::EntityId' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, Settings) == 0x000008, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::Settings' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, ResetLockOnCamera) == 0x000040, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::ResetLockOnCamera' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, AdditiveRotation) == 0x000044, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::AdditiveRotation' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, CameraAttachSocket) == 0x000050, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::CameraAttachSocket' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, CameraDetectSocket) == 0x000060, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::CameraDetectSocket' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, ExtraSphereLocation) == 0x000070, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::ExtraSphereLocation' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, ExtraDetectSphereRadius) == 0x00007C, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::ExtraDetectSphereRadius' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, IsShowExtraSphere) == 0x000080, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::IsShowExtraSphere' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, IsIgnoreCharacterCollision) == 0x000081, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::IsIgnoreCharacterCollision' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, DisableMovementInput) == 0x000082, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::DisableMovementInput' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, DisableLookAtInput) == 0x000083, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::DisableLookAtInput' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, DisableMotionBlur) == 0x000084, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::DisableMotionBlur' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, __WorldContext) == 0x000088, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::__WorldContext' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_PlayCameraSequence, ReturnValue) == 0x000090, "Member 'CameraBlueprintFunctionLibrary_C_PlayCameraSequence::ReturnValue' has a wrong offset!");
+
+// Function CameraBlueprintFunctionLibrary.CameraBlueprintFunctionLibrary_C.IsTargetSocketLocationValid
+// 0x0010 (0x0010 - 0x0000)
+struct CameraBlueprintFunctionLibrary_C_IsTargetSocketLocationValid final
+{
+public:
+	class UObject*                                __WorldContext;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          ReturnValue;                                       // 0x0008(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
+};
+static_assert(alignof(CameraBlueprintFunctionLibrary_C_IsTargetSocketLocationValid) == 0x000008, "Wrong alignment on CameraBlueprintFunctionLibrary_C_IsTargetSocketLocationValid");
+static_assert(sizeof(CameraBlueprintFunctionLibrary_C_IsTargetSocketLocationValid) == 0x000010, "Wrong size on CameraBlueprintFunctionLibrary_C_IsTargetSocketLocationValid");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_IsTargetSocketLocationValid, __WorldContext) == 0x000000, "Member 'CameraBlueprintFunctionLibrary_C_IsTargetSocketLocationValid::__WorldContext' has a wrong offset!");
+static_assert(offsetof(CameraBlueprintFunctionLibrary_C_IsTargetSocketLocationValid, ReturnValue) == 0x000008, "Member 'CameraBlueprintFunctionLibrary_C_IsTargetSocketLocationValid::ReturnValue' has a wrong offset!");
 
 }
 

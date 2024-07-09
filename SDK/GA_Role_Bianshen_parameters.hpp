@@ -25,7 +25,7 @@ struct GA_Role_Bianshen_C_ExecuteUbergraph_GA_Role_Bianshen final
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_Event_bWasCancelled;                        // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D82[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3B2E[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     CallFunc__________;                                // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_____ID___ID;                              // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_ActivateAbilityVision_ReturnValue;        // 0x0014(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -52,29 +52,29 @@ static_assert(sizeof(GA_Role_Bianshen_C_K2_OnEndAbility) == 0x000001, "Wrong siz
 static_assert(offsetof(GA_Role_Bianshen_C_K2_OnEndAbility, bWasCancelled) == 0x000000, "Member 'GA_Role_Bianshen_C_K2_OnEndAbility::bWasCancelled' has a wrong offset!");
 
 // Function GA_Role_Bianshen.GA_Role_Bianshen_C.·Ö{apn
-// 0x01F8 (0x01F8 - 0x0000)
+// 0x0300 (0x0300 - 0x0000)
 struct GA_Role_Bianshen_C____apn final
 {
 public:
 	int32                                         Param__aID;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D83[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSVisionData                           Param__apn;                                        // 0x0008(0x0098)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
-	struct FSVisionData                           _0__apn;                                           // 0x00A0(0x0098)(Edit, BlueprintVisible, ContainsInstancedReference, HasGetValueTypeHash)
-	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x0138(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0148(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D84[0x4];                                     // 0x0154(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSVisionData                           CallFunc_GetDataTableRowFromName_OutRow;           // 0x0158(0x0098)(ContainsInstancedReference, HasGetValueTypeHash)
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x01F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3B2F[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSVisionData                           Param__apn;                                        // 0x0008(0x00F0)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+	struct FSVisionData                           _0__apn;                                           // 0x00F8(0x00F0)(Edit, BlueprintVisible, ContainsInstancedReference, HasGetValueTypeHash)
+	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x01E8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x01F8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3B30[0x4];                                     // 0x0204(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSVisionData                           CallFunc_GetDataTableRowFromName_OutRow;           // 0x0208(0x00F0)(ContainsInstancedReference, HasGetValueTypeHash)
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x02F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(GA_Role_Bianshen_C____apn) == 0x000008, "Wrong alignment on GA_Role_Bianshen_C____apn");
-static_assert(sizeof(GA_Role_Bianshen_C____apn) == 0x0001F8, "Wrong size on GA_Role_Bianshen_C____apn");
+static_assert(sizeof(GA_Role_Bianshen_C____apn) == 0x000300, "Wrong size on GA_Role_Bianshen_C____apn");
 static_assert(offsetof(GA_Role_Bianshen_C____apn, Param__aID) == 0x000000, "Member 'GA_Role_Bianshen_C____apn::Param__aID' has a wrong offset!");
 static_assert(offsetof(GA_Role_Bianshen_C____apn, Param__apn) == 0x000008, "Member 'GA_Role_Bianshen_C____apn::Param__apn' has a wrong offset!");
-static_assert(offsetof(GA_Role_Bianshen_C____apn, _0__apn) == 0x0000A0, "Member 'GA_Role_Bianshen_C____apn::_0__apn' has a wrong offset!");
-static_assert(offsetof(GA_Role_Bianshen_C____apn, CallFunc_Conv_IntToString_ReturnValue) == 0x000138, "Member 'GA_Role_Bianshen_C____apn::CallFunc_Conv_IntToString_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Role_Bianshen_C____apn, CallFunc_Conv_StringToName_ReturnValue) == 0x000148, "Member 'GA_Role_Bianshen_C____apn::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Role_Bianshen_C____apn, CallFunc_GetDataTableRowFromName_OutRow) == 0x000158, "Member 'GA_Role_Bianshen_C____apn::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
-static_assert(offsetof(GA_Role_Bianshen_C____apn, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x0001F0, "Member 'GA_Role_Bianshen_C____apn::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Bianshen_C____apn, _0__apn) == 0x0000F8, "Member 'GA_Role_Bianshen_C____apn::_0__apn' has a wrong offset!");
+static_assert(offsetof(GA_Role_Bianshen_C____apn, CallFunc_Conv_IntToString_ReturnValue) == 0x0001E8, "Member 'GA_Role_Bianshen_C____apn::CallFunc_Conv_IntToString_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Bianshen_C____apn, CallFunc_Conv_StringToName_ReturnValue) == 0x0001F8, "Member 'GA_Role_Bianshen_C____apn::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Bianshen_C____apn, CallFunc_GetDataTableRowFromName_OutRow) == 0x000208, "Member 'GA_Role_Bianshen_C____apn::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
+static_assert(offsetof(GA_Role_Bianshen_C____apn, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x0002F8, "Member 'GA_Role_Bianshen_C____apn::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
 
 // Function GA_Role_Bianshen.GA_Role_Bianshen_C.¡—½Õ€ýID
 // 0x0038 (0x0038 - 0x0000)
@@ -142,7 +142,7 @@ struct GA_Role_Bianshen_C____aMn final
 {
 public:
 	class ACharacter*                             ___a;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D85[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3B31[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             NewParam;                                          // 0x0010(0x0030)(Parm, OutParm, IsPlainOldData, NoDestructor)
 	struct FTransform                             CallFunc_GetTransform_ReturnValue;                 // 0x0040(0x0030)(ConstParm, IsPlainOldData, NoDestructor)
 	float                                         CallFunc_GetScaledCapsuleHalfHeight_ReturnValue;   // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -157,7 +157,7 @@ public:
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue;          // 0x00B4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x00B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_MakeVector_ReturnValue;                   // 0x00BC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D86[0x8];                                     // 0x00C8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3B32[0x8];                                     // 0x00C8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x00D0(0x0030)(IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(GA_Role_Bianshen_C____aMn) == 0x000010, "Wrong alignment on GA_Role_Bianshen_C____aMn");
@@ -185,7 +185,7 @@ struct GA_Role_Bianshen_C__rs___ final
 {
 public:
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D87[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3B33[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_GetObjectName_ReturnValue;                // 0x0008(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0018(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0030(0x0040)(HasGetValueTypeHash)
@@ -207,7 +207,7 @@ struct GA_Role_Bianshen_C___ final
 {
 public:
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D88[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3B34[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_GetObjectName_ReturnValue;                // 0x0008(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0018(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0030(0x0040)(HasGetValueTypeHash)
@@ -232,7 +232,7 @@ public:
 	class UCharacterMovementComponent*            Target;                                            // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_1;        // 0x0011(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D89[0x6];                                     // 0x0012(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3B35[0x6];                                     // 0x0012(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UPrimitiveComponent*                    CallFunc_GetMovementBase_ReturnValue;              // 0x0018(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(GA_Role_Bianshen_C_______) == 0x000008, "Wrong alignment on GA_Role_Bianshen_C_______");

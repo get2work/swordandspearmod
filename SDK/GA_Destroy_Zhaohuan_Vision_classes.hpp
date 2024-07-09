@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "GA_Base_classes.hpp"
+#include "Engine_structs.hpp"
 
 
 namespace SDK
@@ -24,22 +24,20 @@ class UGA_Destroy_Zhaohuan_Vision_C final : public UGA_Base_C
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_Destroy_Zhaohuan_Vision_C;       // 0x0530(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	int32                                         ___ID;                                             // 0x0538(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_367B[0x4];                                     // 0x053C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_39B5[0x4];                                     // 0x053C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     ___;                                               // 0x0540(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         P_Handle;                                          // 0x0548(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_367C[0x4];                                     // 0x054C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_39B6[0x4];                                     // 0x054C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UPD_CharacterControllerData_C*          P_Mn;                                              // 0x0550(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ____;                                              // 0x0558(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_367D[0x7];                                     // 0x0559(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_39B7[0x7];                                     // 0x0559(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TMap<int32, class ATsBaseCharacter_C*>        Four_i__P_Handle;                                  // 0x0560(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
 	int32                                         Four_ip_;                                          // 0x05B0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_367E[0x4];                                     // 0x05B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_39B8[0x4];                                     // 0x05B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                ____P_;                                            // 0x05B8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision(int32 EntryPoint);
-	void Four_iP___(int32 P_ID);
-	void P___(int32 P_ID);
 	void K2_OnEndAbility(bool bWasCancelled);
 	void K2_ActivateAbility();
 	void OnCompleted_5D118C384AE61F1C80292E81FBB8B5B5();

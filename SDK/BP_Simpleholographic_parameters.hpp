@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "SMaterialControllerColorParameter_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "SMaterialParamCache_structs.hpp"
-#include "SHolographicData_structs.hpp"
 #include "KuroRenderingRuntimeBPPlugin_structs.hpp"
-#include "SHolographicMaterialsCache_structs.hpp"
-#include "SMaterialControllerFloatParameter_structs.hpp"
+#include "SHolographicData_structs.hpp"
 #include "KuroCurve_structs.hpp"
+#include "SMaterialControllerFloatParameter_structs.hpp"
+#include "SHolographicMaterialsCache_structs.hpp"
+#include "SMaterialControllerColorParameter_structs.hpp"
 
 
 namespace SDK::Params
@@ -60,7 +60,7 @@ static_assert(sizeof(BP_SimpleHolographic_C_ReceiveTick) == 0x000004, "Wrong siz
 static_assert(offsetof(BP_SimpleHolographic_C_ReceiveTick, DeltaSeconds) == 0x000000, "Member 'BP_SimpleHolographic_C_ReceiveTick::DeltaSeconds' has a wrong offset!");
 
 // Function BP_Simpleholographic.BP_SimpleHolographic_C.StartEffect
-// 0x01E0 (0x01E0 - 0x0000)
+// 0x01F0 (0x01F0 - 0x0000)
 struct BP_SimpleHolographic_C_StartEffect final
 {
 public:
@@ -71,44 +71,44 @@ public:
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Array_Index_Variable;                       // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_321C[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F38[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInstanceDynamic*               ___wildcard_Variable;                              // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_GetObjectName_ReturnValue;                // 0x0040(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EndsWith_ReturnValue;                     // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_321D[0x7];                                     // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F39[0x7];                                     // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSHolographicMaterialsCache            K2Node_MakeStruct_SHolographicMaterialsCache;      // 0x0058(0x0010)(HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0068(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0069(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_321E[0x6];                                     // 0x006A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F3A[0x6];                                     // 0x006A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class USkeletalMeshComponent*>         CallFunc_K2_GetComponentsByClass_ReturnValue;      // 0x0070(0x0010)(ReferenceParm, ContainsInstancedReference)
 	class USceneComponent*                        CallFunc_Array_Get_Item;                           // 0x0080(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0088(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsVisible_ReturnValue;                    // 0x008C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x008D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_321F[0x2];                                     // 0x008E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F3B[0x2];                                     // 0x008E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 K2Node_DynamicCast_As_______;                      // 0x0090(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3220[0x3];                                     // 0x0099(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F3C[0x3];                                     // 0x0099(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         ___int_Array_Index_Variable_1;                     // 0x009C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x00A0(0x0010)(ReferenceParm)
 	class UMaterialInterface*                     CallFunc_Array_Get_Item_1;                         // 0x00B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInstanceDynamic*               CallFunc_CreateDynamicMaterialInstance_ReturnValue; // 0x00B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInstanceDynamic*               K2Node_DynamicCast_As______;                       // 0x00C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x00C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3221[0x3];                                     // 0x00C9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F3D[0x3];                                     // 0x00C9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00CC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSHolographicData                      ___wildcard_Variable_1;                            // 0x00D0(0x0040)(HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x0110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3222[0x7];                                     // 0x0111(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UMaterialInstanceDynamic*               CallFunc_CacheAndReplace_ReturnValue;              // 0x0118(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSMaterialParamCache                   CallFunc_CacheAndReplace_CacheResult;              // 0x0120(0x00B0)(HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x01D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Add_ReturnValue_1;                  // 0x01D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Add_ReturnValue_2;                  // 0x01D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x01DC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FSHolographicData                      ___wildcard_Variable_1;                            // 0x00D0(0x0050)(HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x0120(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2F3E[0x7];                                     // 0x0121(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UMaterialInstanceDynamic*               CallFunc_CacheAndReplace_ReturnValue;              // 0x0128(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSMaterialParamCache                   CallFunc_CacheAndReplace_CacheResult;              // 0x0130(0x00B0)(HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x01E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Add_ReturnValue_1;                  // 0x01E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Add_ReturnValue_2;                  // 0x01E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x01EC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_SimpleHolographic_C_StartEffect) == 0x000008, "Wrong alignment on BP_SimpleHolographic_C_StartEffect");
-static_assert(sizeof(BP_SimpleHolographic_C_StartEffect) == 0x0001E0, "Wrong size on BP_SimpleHolographic_C_StartEffect");
+static_assert(sizeof(BP_SimpleHolographic_C_StartEffect) == 0x0001F0, "Wrong size on BP_SimpleHolographic_C_StartEffect");
 static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, TempMaterialCaches) == 0x000000, "Member 'BP_SimpleHolographic_C_StartEffect::TempMaterialCaches' has a wrong offset!");
 static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, Caches) == 0x000010, "Member 'BP_SimpleHolographic_C_StartEffect::Caches' has a wrong offset!");
 static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, ___int_Loop_Counter_Variable) == 0x000020, "Member 'BP_SimpleHolographic_C_StartEffect::___int_Loop_Counter_Variable' has a wrong offset!");
@@ -137,13 +137,13 @@ static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, K2Node_DynamicCast_As
 static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, K2Node_DynamicCast_bSuccess_1) == 0x0000C8, "Member 'BP_SimpleHolographic_C_StartEffect::K2Node_DynamicCast_bSuccess_1' has a wrong offset!");
 static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_Array_Length_ReturnValue_1) == 0x0000CC, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_Array_Length_ReturnValue_1' has a wrong offset!");
 static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, ___wildcard_Variable_1) == 0x0000D0, "Member 'BP_SimpleHolographic_C_StartEffect::___wildcard_Variable_1' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_Less_IntInt_ReturnValue_1) == 0x000110, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_Less_IntInt_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_CacheAndReplace_ReturnValue) == 0x000118, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_CacheAndReplace_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_CacheAndReplace_CacheResult) == 0x000120, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_CacheAndReplace_CacheResult' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_Array_Add_ReturnValue) == 0x0001D0, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_Array_Add_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_Array_Add_ReturnValue_1) == 0x0001D4, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_Array_Add_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_Array_Add_ReturnValue_2) == 0x0001D8, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_Array_Add_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_IsValid_ReturnValue_1) == 0x0001DC, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_Less_IntInt_ReturnValue_1) == 0x000120, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_Less_IntInt_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_CacheAndReplace_ReturnValue) == 0x000128, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_CacheAndReplace_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_CacheAndReplace_CacheResult) == 0x000130, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_CacheAndReplace_CacheResult' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_Array_Add_ReturnValue) == 0x0001E0, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_Array_Add_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_Array_Add_ReturnValue_1) == 0x0001E4, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_Array_Add_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_Array_Add_ReturnValue_2) == 0x0001E8, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_Array_Add_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_StartEffect, CallFunc_IsValid_ReturnValue_1) == 0x0001EC, "Member 'BP_SimpleHolographic_C_StartEffect::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
 
 // Function BP_Simpleholographic.BP_SimpleHolographic_C.EndEffect
 // 0x0001 (0x0001 - 0x0000)
@@ -157,76 +157,76 @@ static_assert(sizeof(BP_SimpleHolographic_C_EndEffect) == 0x000001, "Wrong size 
 static_assert(offsetof(BP_SimpleHolographic_C_EndEffect, K2Node_SwitchEnum_CmpSuccess) == 0x000000, "Member 'BP_SimpleHolographic_C_EndEffect::K2Node_SwitchEnum_CmpSuccess' has a wrong offset!");
 
 // Function BP_Simpleholographic.BP_SimpleHolographic_C.UpdateMaterialsWithDa
-// 0x0BB0 (0x0BB0 - 0x0000)
+// 0x0BC0 (0x0BC0 - 0x0000)
 struct BP_SimpleHolographic_C_UpdateMaterialsWithDa final
 {
 public:
 	TArray<class UMaterialInstanceDynamic*>       Materials;                                         // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-	struct FSHolographicData                      SHolographicData;                                  // 0x0010(0x0040)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	struct FKuroCurveLinearColor                  TempColor;                                         // 0x0050(0x0220)(Edit, BlueprintVisible)
-	struct FKuroCurveFloat                        TempFloat;                                         // 0x0270(0x0090)(Edit, BlueprintVisible)
-	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0300(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0304(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x0308(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         ___int_Loop_Counter_Variable;                      // 0x030C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0310(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3223[0x3];                                     // 0x0311(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0314(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         ___int_Array_Index_Variable;                       // 0x0318(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         ___int_Loop_Counter_Variable_1;                    // 0x031C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSMaterialControllerFloatParameter     CallFunc_Array_Get_Item;                           // 0x0320(0x01C0)(HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x04E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3224[0x3];                                     // 0x04E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x04E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         ___wildcard_Variable;                              // 0x04E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         ___int_Loop_Counter_Variable_2;                    // 0x04EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_2;                // 0x04F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3225[0x3];                                     // 0x04F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue_2;                 // 0x04F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         ___int_Array_Index_Variable_1;                     // 0x04F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FLinearColor                           ___wildcard_Variable_1;                            // 0x04FC(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3226[0x4];                                     // 0x050C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UMaterialInstanceDynamic*               CallFunc_Array_Get_Item_1;                         // 0x0510(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         ___int_Array_Index_Variable_2;                     // 0x0518(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3227[0x4];                                     // 0x051C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSMaterialControllerColorParameter     CallFunc_Array_Get_Item_2;                         // 0x0520(0x0670)(HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0B90(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3228[0x3];                                     // 0x0B91(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FLinearColor                           CallFunc_GetValue_LinearColor_ReturnValue;         // 0x0B94(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_SwitchEnum_CmpSuccess_1;                    // 0x0BA4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3229[0x3];                                     // 0x0BA5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetValue_Float_ReturnValue;               // 0x0BA8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSHolographicData                      SHolographicData;                                  // 0x0010(0x0050)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	struct FKuroCurveLinearColor                  TempColor;                                         // 0x0060(0x0220)(Edit, BlueprintVisible)
+	struct FKuroCurveFloat                        TempFloat;                                         // 0x0280(0x0090)(Edit, BlueprintVisible)
+	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0310(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0314(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x0318(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         ___int_Loop_Counter_Variable;                      // 0x031C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0320(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2F3F[0x3];                                     // 0x0321(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0324(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         ___int_Array_Index_Variable;                       // 0x0328(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         ___int_Loop_Counter_Variable_1;                    // 0x032C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSMaterialControllerFloatParameter     CallFunc_Array_Get_Item;                           // 0x0330(0x01C0)(HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x04F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2F40[0x3];                                     // 0x04F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x04F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         ___wildcard_Variable;                              // 0x04F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         ___int_Loop_Counter_Variable_2;                    // 0x04FC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_2;                // 0x0500(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2F41[0x3];                                     // 0x0501(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue_2;                 // 0x0504(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         ___int_Array_Index_Variable_1;                     // 0x0508(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FLinearColor                           ___wildcard_Variable_1;                            // 0x050C(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2F42[0x4];                                     // 0x051C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UMaterialInstanceDynamic*               CallFunc_Array_Get_Item_1;                         // 0x0520(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         ___int_Array_Index_Variable_2;                     // 0x0528(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2F43[0x4];                                     // 0x052C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSMaterialControllerColorParameter     CallFunc_Array_Get_Item_2;                         // 0x0530(0x0670)(HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0BA0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2F44[0x3];                                     // 0x0BA1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FLinearColor                           CallFunc_GetValue_LinearColor_ReturnValue;         // 0x0BA4(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_SwitchEnum_CmpSuccess_1;                    // 0x0BB4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2F45[0x3];                                     // 0x0BB5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetValue_Float_ReturnValue;               // 0x0BB8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_SimpleHolographic_C_UpdateMaterialsWithDa) == 0x000008, "Wrong alignment on BP_SimpleHolographic_C_UpdateMaterialsWithDa");
-static_assert(sizeof(BP_SimpleHolographic_C_UpdateMaterialsWithDa) == 0x000BB0, "Wrong size on BP_SimpleHolographic_C_UpdateMaterialsWithDa");
+static_assert(sizeof(BP_SimpleHolographic_C_UpdateMaterialsWithDa) == 0x000BC0, "Wrong size on BP_SimpleHolographic_C_UpdateMaterialsWithDa");
 static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, Materials) == 0x000000, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::Materials' has a wrong offset!");
 static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, SHolographicData) == 0x000010, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::SHolographicData' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, TempColor) == 0x000050, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::TempColor' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, TempFloat) == 0x000270, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::TempFloat' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Length_ReturnValue) == 0x000300, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Length_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Length_ReturnValue_1) == 0x000304, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Length_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Length_ReturnValue_2) == 0x000308, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Length_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Loop_Counter_Variable) == 0x00030C, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Loop_Counter_Variable' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Less_IntInt_ReturnValue) == 0x000310, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Less_IntInt_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Add_IntInt_ReturnValue) == 0x000314, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Add_IntInt_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Array_Index_Variable) == 0x000318, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Array_Index_Variable' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Loop_Counter_Variable_1) == 0x00031C, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Loop_Counter_Variable_1' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Get_Item) == 0x000320, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Get_Item' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Less_IntInt_ReturnValue_1) == 0x0004E0, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Less_IntInt_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Add_IntInt_ReturnValue_1) == 0x0004E4, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Add_IntInt_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___wildcard_Variable) == 0x0004E8, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___wildcard_Variable' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Loop_Counter_Variable_2) == 0x0004EC, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Loop_Counter_Variable_2' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Less_IntInt_ReturnValue_2) == 0x0004F0, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Less_IntInt_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Add_IntInt_ReturnValue_2) == 0x0004F4, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Add_IntInt_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Array_Index_Variable_1) == 0x0004F8, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Array_Index_Variable_1' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___wildcard_Variable_1) == 0x0004FC, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___wildcard_Variable_1' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Get_Item_1) == 0x000510, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Get_Item_1' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Array_Index_Variable_2) == 0x000518, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Array_Index_Variable_2' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Get_Item_2) == 0x000520, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Get_Item_2' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, K2Node_SwitchEnum_CmpSuccess) == 0x000B90, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::K2Node_SwitchEnum_CmpSuccess' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_GetValue_LinearColor_ReturnValue) == 0x000B94, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_GetValue_LinearColor_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, K2Node_SwitchEnum_CmpSuccess_1) == 0x000BA4, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::K2Node_SwitchEnum_CmpSuccess_1' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_GetValue_Float_ReturnValue) == 0x000BA8, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_GetValue_Float_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, TempColor) == 0x000060, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::TempColor' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, TempFloat) == 0x000280, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::TempFloat' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Length_ReturnValue) == 0x000310, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Length_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Length_ReturnValue_1) == 0x000314, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Length_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Length_ReturnValue_2) == 0x000318, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Length_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Loop_Counter_Variable) == 0x00031C, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Loop_Counter_Variable' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Less_IntInt_ReturnValue) == 0x000320, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Less_IntInt_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Add_IntInt_ReturnValue) == 0x000324, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Add_IntInt_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Array_Index_Variable) == 0x000328, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Array_Index_Variable' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Loop_Counter_Variable_1) == 0x00032C, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Loop_Counter_Variable_1' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Get_Item) == 0x000330, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Get_Item' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Less_IntInt_ReturnValue_1) == 0x0004F0, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Less_IntInt_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Add_IntInt_ReturnValue_1) == 0x0004F4, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Add_IntInt_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___wildcard_Variable) == 0x0004F8, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___wildcard_Variable' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Loop_Counter_Variable_2) == 0x0004FC, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Loop_Counter_Variable_2' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Less_IntInt_ReturnValue_2) == 0x000500, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Less_IntInt_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Add_IntInt_ReturnValue_2) == 0x000504, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Add_IntInt_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Array_Index_Variable_1) == 0x000508, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Array_Index_Variable_1' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___wildcard_Variable_1) == 0x00050C, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___wildcard_Variable_1' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Get_Item_1) == 0x000520, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Get_Item_1' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, ___int_Array_Index_Variable_2) == 0x000528, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::___int_Array_Index_Variable_2' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_Array_Get_Item_2) == 0x000530, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_Array_Get_Item_2' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, K2Node_SwitchEnum_CmpSuccess) == 0x000BA0, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::K2Node_SwitchEnum_CmpSuccess' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_GetValue_LinearColor_ReturnValue) == 0x000BA4, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_GetValue_LinearColor_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, K2Node_SwitchEnum_CmpSuccess_1) == 0x000BB4, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::K2Node_SwitchEnum_CmpSuccess_1' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_UpdateMaterialsWithDa, CallFunc_GetValue_Float_ReturnValue) == 0x000BB8, "Member 'BP_SimpleHolographic_C_UpdateMaterialsWithDa::CallFunc_GetValue_Float_ReturnValue' has a wrong offset!");
 
 // Function BP_Simpleholographic.BP_SimpleHolographic_C.RemoveNpcEffect
 // 0x0118 (0x0118 - 0x0000)
@@ -238,17 +238,17 @@ public:
 	int32                                         ___int_Array_Index_Variable;                       // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Array_Index_Variable_1;                     // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Loop_Counter_Variable_1;                    // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_322A[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F46[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class USkeletalMeshComponent*>         CallFunc_Map_Keys_Keys;                            // 0x0018(0x0010)(ReferenceParm, ContainsInstancedReference)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_322B[0x4];                                     // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F47[0x4];                                     // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item;                           // 0x0030(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSHolographicMaterialsCache            CallFunc_Map_Find_Value;                           // 0x0038(0x0010)(HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_322C[0x3];                                     // 0x0049(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F48[0x3];                                     // 0x0049(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x004C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_322D[0x7];                                     // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F49[0x7];                                     // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSMaterialParamCache                   CallFunc_Array_Get_Item_1;                         // 0x0058(0x00B0)(HasGetValueTypeHash)
 	class UMaterialInstanceDynamic*               CallFunc_RevertMaterialParamters_result;           // 0x0108(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0110(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -282,29 +282,29 @@ public:
 	TArray<struct FSMaterialControllerColorParameter> Colors;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 	class UMaterialInstanceDynamic*               Material;                                          // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bReplaceMaterial;                                  // 0x0028(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_322E[0x3];                                     // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F4A[0x3];                                     // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Param_Index;                                       // 0x002C(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSMaterialParamCache                   Result;                                            // 0x0030(0x00B0)(Parm, OutParm, HasGetValueTypeHash)
 	TMap<class FName, struct FLinearColor>        ColorCaches;                                       // 0x00E0(0x0050)(Edit, BlueprintVisible)
 	TMap<class FName, float>                      FloatCaches;                                       // 0x0130(0x0050)(Edit, BlueprintVisible)
 	int32                                         ___int_Array_Index_Variable;                       // 0x0180(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_322F[0x4];                                     // 0x0184(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F4B[0x4];                                     // 0x0184(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSMaterialControllerColorParameter     CallFunc_Array_Get_Item;                           // 0x0188(0x0670)(HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x07F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FLinearColor                           CallFunc_K2_GetVectorParameterValue_ReturnValue;   // 0x07FC(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x080C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Loop_Counter_Variable;                      // 0x0810(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0814(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3230[0x3];                                     // 0x0815(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F4C[0x3];                                     // 0x0815(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0818(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Array_Index_Variable_1;                     // 0x081C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSMaterialControllerFloatParameter     CallFunc_Array_Get_Item_1;                         // 0x0820(0x01C0)(HasGetValueTypeHash)
 	float                                         CallFunc_K2_GetScalarParameterValue_ReturnValue;   // 0x09E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3231[0x4];                                     // 0x09E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F4D[0x4];                                     // 0x09E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSMaterialParamCache                   K2Node_MakeStruct_SMaterialParamCache;             // 0x09E8(0x00B0)(HasGetValueTypeHash)
 	int32                                         ___int_Loop_Counter_Variable_1;                    // 0x0A98(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x0A9C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3232[0x3];                                     // 0x0A9D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F4E[0x3];                                     // 0x0A9D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0AA0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_SimpleHolographic_C_CacheMaterialParameters) == 0x000008, "Wrong alignment on BP_SimpleHolographic_C_CacheMaterialParameters");
@@ -334,41 +334,41 @@ static_assert(offsetof(BP_SimpleHolographic_C_CacheMaterialParameters, CallFunc_
 static_assert(offsetof(BP_SimpleHolographic_C_CacheMaterialParameters, CallFunc_Add_IntInt_ReturnValue_1) == 0x000AA0, "Member 'BP_SimpleHolographic_C_CacheMaterialParameters::CallFunc_Add_IntInt_ReturnValue_1' has a wrong offset!");
 
 // Function BP_Simpleholographic.BP_SimpleHolographic_C.CacheAndReplace
-// 0x01D8 (0x01D8 - 0x0000)
+// 0x01E8 (0x01E8 - 0x0000)
 struct BP_SimpleHolographic_C_CacheAndReplace final
 {
 public:
-	struct FSHolographicData                      SHolographicData;                                  // 0x0000(0x0040)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	class UPrimitiveComponent*                    Self2;                                             // 0x0040(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	int32                                         ElementIndex;                                      // 0x0048(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3233[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UMaterialInstanceDynamic*               Material;                                          // 0x0050(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UMaterialInstanceDynamic*               ReturnValue;                                       // 0x0058(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSMaterialParamCache                   CacheResult;                                       // 0x0060(0x00B0)(Parm, OutParm, HasGetValueTypeHash)
-	class UMaterialInterface*                     ReplaceMaterial;                                   // 0x0110(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EKuroFeatureLevel                             CallFunc_GetWorldFeatureLevel_ReturnValue;         // 0x0118(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0119(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x011A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x011B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3234[0x4];                                     // 0x011C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UMaterialInstanceDynamic*               CallFunc_CreateDynamicMaterialInstance_ReturnValue; // 0x0120(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSMaterialParamCache                   CallFunc_CacheMaterialParameters_result;           // 0x0128(0x00B0)(HasGetValueTypeHash)
+	struct FSHolographicData                      SHolographicData;                                  // 0x0000(0x0050)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	class UPrimitiveComponent*                    Self2;                                             // 0x0050(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
+	int32                                         ElementIndex;                                      // 0x0058(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2F4F[0x4];                                     // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UMaterialInstanceDynamic*               Material;                                          // 0x0060(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UMaterialInstanceDynamic*               ReturnValue;                                       // 0x0068(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSMaterialParamCache                   CacheResult;                                       // 0x0070(0x00B0)(Parm, OutParm, HasGetValueTypeHash)
+	class UMaterialInterface*                     ReplaceMaterial;                                   // 0x0120(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EKuroFeatureLevel                             CallFunc_GetWorldFeatureLevel_ReturnValue;         // 0x0128(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0129(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x012A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x012B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2F50[0x4];                                     // 0x012C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UMaterialInstanceDynamic*               CallFunc_CreateDynamicMaterialInstance_ReturnValue; // 0x0130(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSMaterialParamCache                   CallFunc_CacheMaterialParameters_result;           // 0x0138(0x00B0)(HasGetValueTypeHash)
 };
 static_assert(alignof(BP_SimpleHolographic_C_CacheAndReplace) == 0x000008, "Wrong alignment on BP_SimpleHolographic_C_CacheAndReplace");
-static_assert(sizeof(BP_SimpleHolographic_C_CacheAndReplace) == 0x0001D8, "Wrong size on BP_SimpleHolographic_C_CacheAndReplace");
+static_assert(sizeof(BP_SimpleHolographic_C_CacheAndReplace) == 0x0001E8, "Wrong size on BP_SimpleHolographic_C_CacheAndReplace");
 static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, SHolographicData) == 0x000000, "Member 'BP_SimpleHolographic_C_CacheAndReplace::SHolographicData' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, Self2) == 0x000040, "Member 'BP_SimpleHolographic_C_CacheAndReplace::Self2' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, ElementIndex) == 0x000048, "Member 'BP_SimpleHolographic_C_CacheAndReplace::ElementIndex' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, Material) == 0x000050, "Member 'BP_SimpleHolographic_C_CacheAndReplace::Material' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, ReturnValue) == 0x000058, "Member 'BP_SimpleHolographic_C_CacheAndReplace::ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CacheResult) == 0x000060, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CacheResult' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, ReplaceMaterial) == 0x000110, "Member 'BP_SimpleHolographic_C_CacheAndReplace::ReplaceMaterial' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_GetWorldFeatureLevel_ReturnValue) == 0x000118, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_GetWorldFeatureLevel_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_EqualEqual_ByteByte_ReturnValue) == 0x000119, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_EqualEqual_ByteByte_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_BooleanAND_ReturnValue) == 0x00011A, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_BooleanAND_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_IsValid_ReturnValue) == 0x00011B, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_CreateDynamicMaterialInstance_ReturnValue) == 0x000120, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_CreateDynamicMaterialInstance_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_CacheMaterialParameters_result) == 0x000128, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_CacheMaterialParameters_result' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, Self2) == 0x000050, "Member 'BP_SimpleHolographic_C_CacheAndReplace::Self2' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, ElementIndex) == 0x000058, "Member 'BP_SimpleHolographic_C_CacheAndReplace::ElementIndex' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, Material) == 0x000060, "Member 'BP_SimpleHolographic_C_CacheAndReplace::Material' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, ReturnValue) == 0x000068, "Member 'BP_SimpleHolographic_C_CacheAndReplace::ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CacheResult) == 0x000070, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CacheResult' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, ReplaceMaterial) == 0x000120, "Member 'BP_SimpleHolographic_C_CacheAndReplace::ReplaceMaterial' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_GetWorldFeatureLevel_ReturnValue) == 0x000128, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_GetWorldFeatureLevel_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_EqualEqual_ByteByte_ReturnValue) == 0x000129, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_EqualEqual_ByteByte_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_BooleanAND_ReturnValue) == 0x00012A, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_BooleanAND_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_IsValid_ReturnValue) == 0x00012B, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_IsValid_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_CreateDynamicMaterialInstance_ReturnValue) == 0x000130, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_CreateDynamicMaterialInstance_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_SimpleHolographic_C_CacheAndReplace, CallFunc_CacheMaterialParameters_result) == 0x000138, "Member 'BP_SimpleHolographic_C_CacheAndReplace::CallFunc_CacheMaterialParameters_result' has a wrong offset!");
 
 // Function BP_Simpleholographic.BP_SimpleHolographic_C.RevertMaterialParamters
 // 0x01D8 (0x01D8 - 0x0000)
@@ -380,27 +380,27 @@ public:
 	TMap<class FName, struct FLinearColor>        ColorCaches;                                       // 0x00B8(0x0050)(Edit, BlueprintVisible)
 	TMap<class FName, float>                      FloatCaches;                                       // 0x0108(0x0050)(Edit, BlueprintVisible)
 	int32                                         ___int_Loop_Counter_Variable;                      // 0x0158(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3235[0x4];                                     // 0x015C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F51[0x4];                                     // 0x015C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class FName>                           CallFunc_Map_Keys_Keys;                            // 0x0160(0x0010)(ReferenceParm)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0170(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0174(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TArray<class FName>                           CallFunc_Map_Keys_Keys_1;                          // 0x0178(0x0010)(ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0188(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x018C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3236[0x3];                                     // 0x018D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F52[0x3];                                     // 0x018D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         ___int_Array_Index_Variable;                       // 0x0190(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x0194(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Map_Find_Value;                           // 0x01A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x01A4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3237[0x3];                                     // 0x01A5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F53[0x3];                                     // 0x01A5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         ___int_Loop_Counter_Variable_1;                    // 0x01A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Array_Index_Variable_1;                     // 0x01AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x01B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3238[0x3];                                     // 0x01B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F54[0x3];                                     // 0x01B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Array_Get_Item_1;                         // 0x01B4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FLinearColor                           CallFunc_Map_Find_Value_1;                         // 0x01C0(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue_1;                   // 0x01D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3239[0x3];                                     // 0x01D1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F55[0x3];                                     // 0x01D1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x01D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_SimpleHolographic_C_RevertMaterialParamters) == 0x000008, "Wrong alignment on BP_SimpleHolographic_C_RevertMaterialParamters");

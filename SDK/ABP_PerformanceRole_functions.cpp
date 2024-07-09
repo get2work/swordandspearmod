@@ -79,6 +79,160 @@ void UABP_PerformanceRole_C::AnimNotify_LeaveCommonNotify()
 }
 
 
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterDocument
+// (BlueprintCallable, BlueprintEvent)
+
+void UABP_PerformanceRole_C::AnimNotify_EnterDocument()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterDocument");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterDocumentVoice
+// (BlueprintCallable, BlueprintEvent)
+
+void UABP_PerformanceRole_C::AnimNotify_EnterDocumentVoice()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterDocumentVoice");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterDocumentAction
+// (BlueprintCallable, BlueprintEvent)
+
+void UABP_PerformanceRole_C::AnimNotify_EnterDocumentAction()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterDocumentAction");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterIdle
+// (BlueprintCallable, BlueprintEvent)
+
+void UABP_PerformanceRole_C::AnimNotify_EnterIdle()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterIdle");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterWeapon
+// (BlueprintCallable, BlueprintEvent)
+
+void UABP_PerformanceRole_C::AnimNotify_EnterWeapon()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterWeapon");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterChip
+// (BlueprintCallable, BlueprintEvent)
+
+void UABP_PerformanceRole_C::AnimNotify_EnterChip()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterChip");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterRoleElement
+// (BlueprintCallable, BlueprintEvent)
+
+void UABP_PerformanceRole_C::AnimNotify_EnterRoleElement()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterRoleElement");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterRoleElementStand
+// (BlueprintCallable, BlueprintEvent)
+
+void UABP_PerformanceRole_C::AnimNotify_EnterRoleElementStand()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterRoleElementStand");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterResonce
+// (BlueprintCallable, BlueprintEvent)
+
+void UABP_PerformanceRole_C::AnimNotify_EnterResonce()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterResonce");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterRoleBreach
+// (BlueprintCallable, BlueprintEvent)
+
+void UABP_PerformanceRole_C::AnimNotify_EnterRoleBreach()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterRoleBreach");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterAttribute
+// (BlueprintCallable, BlueprintEvent)
+
+void UABP_PerformanceRole_C::AnimNotify_EnterAttribute()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterAttribute");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_EnterSkill
 // (BlueprintCallable, BlueprintEvent)
 
@@ -135,20 +289,6 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 }
 
 
-// Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_AppearanceForwardEnd
-// (BlueprintCallable, BlueprintEvent)
-
-void UABP_PerformanceRole_C::AnimNotify_AppearanceForwardEnd()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_AppearanceForwardEnd");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimNotify_LeaveLoop
 // (BlueprintCallable, BlueprintEvent)
 
@@ -177,20 +317,6 @@ void UABP_PerformanceRole_C::AnimNotify_EnterLoop()
 }
 
 
-// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_ED21A98E48FA85555EA0D4A7C2A13D4F
-// (BlueprintEvent)
-
-void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_ED21A98E48FA85555EA0D4A7C2A13D4F()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_ED21A98E48FA85555EA0D4A7C2A13D4F");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_83BA3C6F46EB8037E9C60BB9BDA31608
 // (BlueprintEvent)
 
@@ -200,6 +326,34 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_83BA3C6F46EB8037E9C60BB9BDA31608");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_D7436D7443A480F5FAF15A882087F30F
+// (BlueprintEvent)
+
+void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_D7436D7443A480F5FAF15A882087F30F()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_D7436D7443A480F5FAF15A882087F30F");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_ED21A98E48FA85555EA0D4A7C2A13D4F
+// (BlueprintEvent)
+
+void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_ED21A98E48FA85555EA0D4A7C2A13D4F()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_ED21A98E48FA85555EA0D4A7C2A13D4F");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -228,20 +382,6 @@ void UABP_PerformanceRole_C::AnimNotify_EnterPerformIdle()
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("ABP_PerformanceRole_C", "AnimNotify_EnterPerformIdle");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_D7436D7443A480F5FAF15A882087F30F
-// (BlueprintEvent)
-
-void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_D7436D7443A480F5FAF15A882087F30F()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_D7436D7443A480F5FAF15A882087F30F");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -295,20 +435,6 @@ void UABP_PerformanceRole_C::BlueprintUpdateAnimation(float DeltaTimeX)
 }
 
 
-// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_F6F9F8DC40D588C967DF2B9A41C97C25
-// (BlueprintEvent)
-
-void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_F6F9F8DC40D588C967DF2B9A41C97C25()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_F6F9F8DC40D588C967DF2B9A41C97C25");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2964307E48D5040F742A49B35F13F408
 // (BlueprintEvent)
 
@@ -332,6 +458,20 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_41DFE03F48C3833355C616B28AAF5009");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_F6F9F8DC40D588C967DF2B9A41C97C25
+// (BlueprintEvent)
+
+void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_F6F9F8DC40D588C967DF2B9A41C97C25()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_F6F9F8DC40D588C967DF2B9A41C97C25");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -491,20 +631,6 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 }
 
 
-// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3BAA36394ACE885F5D49E6B207A23E6C
-// (BlueprintEvent)
-
-void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3BAA36394ACE885F5D49E6B207A23E6C()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3BAA36394ACE885F5D49E6B207A23E6C");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_B16644EE4359CE65D1A16BA8DE0E6A01
 // (BlueprintEvent)
 
@@ -528,6 +654,20 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_FA89A36640926C129757FAA49AF6A81A");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3BAA36394ACE885F5D49E6B207A23E6C
+// (BlueprintEvent)
+
+void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3BAA36394ACE885F5D49E6B207A23E6C()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3BAA36394ACE885F5D49E6B207A23E6C");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -561,20 +701,6 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 }
 
 
-// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_DEAF3D294066272ACE060C9862C527BD
-// (BlueprintEvent)
-
-void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_DEAF3D294066272ACE060C9862C527BD()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_DEAF3D294066272ACE060C9862C527BD");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_7331EF0C4FCC8260EC07C4B64D3B1D31
 // (BlueprintEvent)
 
@@ -598,6 +724,20 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3921814044F2A49574F5B4B48102EC67");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_DEAF3D294066272ACE060C9862C527BD
+// (BlueprintEvent)
+
+void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_DEAF3D294066272ACE060C9862C527BD()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_DEAF3D294066272ACE060C9862C527BD");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -687,20 +827,6 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 }
 
 
-// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2A9BD4814CE11A56D9F8B5AD28BCDB54
-// (BlueprintEvent)
-
-void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2A9BD4814CE11A56D9F8B5AD28BCDB54()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2A9BD4814CE11A56D9F8B5AD28BCDB54");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3FE8E3C646A416753DEE2AA221F25FA6
 // (BlueprintEvent)
 
@@ -743,6 +869,20 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 }
 
 
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2A9BD4814CE11A56D9F8B5AD28BCDB54
+// (BlueprintEvent)
+
+void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2A9BD4814CE11A56D9F8B5AD28BCDB54()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2A9BD4814CE11A56D9F8B5AD28BCDB54");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_942EF62C4B629FF8B62DE58BA4978BE1
 // (BlueprintEvent)
 
@@ -752,20 +892,6 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_942EF62C4B629FF8B62DE58BA4978BE1");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_30B0B6454BB641F81FA89F95CA2E7A79
-// (BlueprintEvent)
-
-void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_30B0B6454BB641F81FA89F95CA2E7A79()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_30B0B6454BB641F81FA89F95CA2E7A79");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -855,6 +981,20 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 }
 
 
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_30B0B6454BB641F81FA89F95CA2E7A79
+// (BlueprintEvent)
+
+void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_30B0B6454BB641F81FA89F95CA2E7A79()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_30B0B6454BB641F81FA89F95CA2E7A79");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_5D88DA9A4E6CB0EE56C4F48CD32B926A
 // (BlueprintEvent)
 
@@ -925,20 +1065,6 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 }
 
 
-// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2FC853114BF83C19B08BFA8A8E704810
-// (BlueprintEvent)
-
-void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2FC853114BF83C19B08BFA8A8E704810()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2FC853114BF83C19B08BFA8A8E704810");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_4AEEB993432FEF9CF04A43AFC809B4FC
 // (BlueprintEvent)
 
@@ -948,6 +1074,20 @@ void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Per
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_4AEEB993432FEF9CF04A43AFC809B4FC");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2FC853114BF83C19B08BFA8A8E704810
+// (BlueprintEvent)
+
+void UABP_PerformanceRole_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2FC853114BF83C19B08BFA8A8E704810()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2FC853114BF83C19B08BFA8A8E704810");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1302,6 +1442,26 @@ bool UABP_PerformanceRole_C::Is_Same_State(EPerformanceRoleState NewState, const
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.Set Current State
+// (Private, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// EPerformanceRoleState                   State                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UABP_PerformanceRole_C::Set_Current_State(EPerformanceRoleState State)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ABP_PerformanceRole_C", "Set Current State");
+
+	Params::ABP_PerformanceRole_C_Set_Current_State Parms{};
+
+	Parms.State = State;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

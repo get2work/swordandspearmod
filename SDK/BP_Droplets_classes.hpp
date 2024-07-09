@@ -10,8 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "KuroRenderingRuntimeBPPlugin_structs.hpp"
 #include "KuroRenderingRuntimeBPPlugin_classes.hpp"
 
 
@@ -19,7 +20,7 @@ namespace SDK
 {
 
 // BlueprintGeneratedClass BP_Droplets.BP_Droplets_C
-// 0x00C8 (0x0380 - 0x02B8)
+// 0x00E8 (0x03A0 - 0x02B8)
 class ABP_Droplets_C final : public AKuroEditorTickActor
 {
 public:
@@ -29,15 +30,15 @@ public:
 	float                                         DropletTimeline_Opacity_9099052A40784F2818F181AEB59E1C8F; // 0x02D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         DropletTimeline_Time_9099052A40784F2818F181AEB59E1C8F; // 0x02D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	ETimelineDirection                            DropletTimeline__Direction_9099052A40784F2818F181AEB59E1C8F; // 0x02D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2EA5[0x7];                                     // 0x02D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2345[0x7];                                     // 0x02D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UTimelineComponent*                     DropletTimeline;                                   // 0x02E0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInstanceDynamic*               DropletDMI;                                        // 0x02E8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Time;                                              // 0x02F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Should_Spawn;                                      // 0x02F4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2EA6[0x3];                                     // 0x02F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2346[0x3];                                     // 0x02F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FRandomStream                          RandomStream;                                      // 0x02F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor)
 	struct FVector                                RandPos;                                           // 0x0300(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2EA7[0x4];                                     // 0x030C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2347[0x4];                                     // 0x030C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FVector>                        VertexBuffer;                                      // 0x0310(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 	TArray<struct FVector2D>                      UV0Buffer;                                         // 0x0320(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 	TArray<struct FLinearColor>                   VertexColorBuffer;                                 // 0x0330(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
@@ -46,11 +47,18 @@ public:
 	struct FVector                                PrezCamPos;                                        // 0x0350(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CurrCamVec;                                        // 0x035C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          IsEditor;                                          // 0x0368(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2EA8[0x3];                                     // 0x0369(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2348[0x3];                                     // 0x0369(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         DropletIntensityMul;                               // 0x036C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Speed;                                             // 0x0370(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Gravity;                                           // 0x0374(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
 	float                                         RainIntensity;                                     // 0x0378(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
+	uint8                                         Pad_2349[0x4];                                     // 0x037C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UMaterialInterface*                     DropletMaterial;                                   // 0x0380(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EKuroRainType                                 RainType;                                          // 0x0388(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
+	bool                                          InCave;                                            // 0x0389(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_234A[0x6];                                     // 0x038A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class ABP_LensDropletManager_C*               DropletManager;                                    // 0x0390(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
+	float                                         Boost;                                             // 0x0398(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void UpdateParameters();
@@ -75,7 +83,7 @@ public:
 	}
 };
 static_assert(alignof(ABP_Droplets_C) == 0x000008, "Wrong alignment on ABP_Droplets_C");
-static_assert(sizeof(ABP_Droplets_C) == 0x000380, "Wrong size on ABP_Droplets_C");
+static_assert(sizeof(ABP_Droplets_C) == 0x0003A0, "Wrong size on ABP_Droplets_C");
 static_assert(offsetof(ABP_Droplets_C, UberGraphFrame) == 0x0002B8, "Member 'ABP_Droplets_C::UberGraphFrame' has a wrong offset!");
 static_assert(offsetof(ABP_Droplets_C, Droplets) == 0x0002C0, "Member 'ABP_Droplets_C::Droplets' has a wrong offset!");
 static_assert(offsetof(ABP_Droplets_C, DefaultSceneRoot) == 0x0002C8, "Member 'ABP_Droplets_C::DefaultSceneRoot' has a wrong offset!");
@@ -100,6 +108,11 @@ static_assert(offsetof(ABP_Droplets_C, DropletIntensityMul) == 0x00036C, "Member
 static_assert(offsetof(ABP_Droplets_C, Speed) == 0x000370, "Member 'ABP_Droplets_C::Speed' has a wrong offset!");
 static_assert(offsetof(ABP_Droplets_C, Gravity) == 0x000374, "Member 'ABP_Droplets_C::Gravity' has a wrong offset!");
 static_assert(offsetof(ABP_Droplets_C, RainIntensity) == 0x000378, "Member 'ABP_Droplets_C::RainIntensity' has a wrong offset!");
+static_assert(offsetof(ABP_Droplets_C, DropletMaterial) == 0x000380, "Member 'ABP_Droplets_C::DropletMaterial' has a wrong offset!");
+static_assert(offsetof(ABP_Droplets_C, RainType) == 0x000388, "Member 'ABP_Droplets_C::RainType' has a wrong offset!");
+static_assert(offsetof(ABP_Droplets_C, InCave) == 0x000389, "Member 'ABP_Droplets_C::InCave' has a wrong offset!");
+static_assert(offsetof(ABP_Droplets_C, DropletManager) == 0x000390, "Member 'ABP_Droplets_C::DropletManager' has a wrong offset!");
+static_assert(offsetof(ABP_Droplets_C, Boost) == 0x000398, "Member 'ABP_Droplets_C::Boost' has a wrong offset!");
 
 }
 

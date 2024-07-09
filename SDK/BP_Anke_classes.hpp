@@ -10,22 +10,25 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "TsBaseCharacter_classes.hpp"
+#include "Engine_structs.hpp"
 
 
 namespace SDK
 {
 
 // BlueprintGeneratedClass BP_Anke.BP_Anke_C
-// 0x0010 (0x0790 - 0x0780)
+// 0x0030 (0x07B0 - 0x0780)
 class ABP_Anke_C final : public ATsBaseCharacter_C
 {
 public:
-	uint8                                         Pad_3602[0x7];                                     // 0x0771(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37DA[0x7];                                     // 0x0771(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame_BP_Anke_C;                          // 0x0778(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class USkeletalMeshComponent*                 SkeletalMesh;                                      // 0x0780(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class USkeletalMeshComponent*                 WeaponCase0;                                       // 0x0788(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UKuroAdjustableCapsuleComponent*        Bip001LThighTwist;                                 // 0x0780(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UKuroAdjustableCapsuleComponent*        Bip001RThighTwist;                                 // 0x0788(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UKuroAdjustableCapsuleComponent*        Bip001Spine2;                                      // 0x0790(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USkeletalMeshComponent*                 SkeletalMesh;                                      // 0x0798(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USkeletalMeshComponent*                 WeaponCase0;                                       // 0x07A0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_BP_Anke(int32 EntryPoint);
@@ -43,10 +46,13 @@ public:
 	}
 };
 static_assert(alignof(ABP_Anke_C) == 0x000010, "Wrong alignment on ABP_Anke_C");
-static_assert(sizeof(ABP_Anke_C) == 0x000790, "Wrong size on ABP_Anke_C");
+static_assert(sizeof(ABP_Anke_C) == 0x0007B0, "Wrong size on ABP_Anke_C");
 static_assert(offsetof(ABP_Anke_C, UberGraphFrame_BP_Anke_C) == 0x000778, "Member 'ABP_Anke_C::UberGraphFrame_BP_Anke_C' has a wrong offset!");
-static_assert(offsetof(ABP_Anke_C, SkeletalMesh) == 0x000780, "Member 'ABP_Anke_C::SkeletalMesh' has a wrong offset!");
-static_assert(offsetof(ABP_Anke_C, WeaponCase0) == 0x000788, "Member 'ABP_Anke_C::WeaponCase0' has a wrong offset!");
+static_assert(offsetof(ABP_Anke_C, Bip001LThighTwist) == 0x000780, "Member 'ABP_Anke_C::Bip001LThighTwist' has a wrong offset!");
+static_assert(offsetof(ABP_Anke_C, Bip001RThighTwist) == 0x000788, "Member 'ABP_Anke_C::Bip001RThighTwist' has a wrong offset!");
+static_assert(offsetof(ABP_Anke_C, Bip001Spine2) == 0x000790, "Member 'ABP_Anke_C::Bip001Spine2' has a wrong offset!");
+static_assert(offsetof(ABP_Anke_C, SkeletalMesh) == 0x000798, "Member 'ABP_Anke_C::SkeletalMesh' has a wrong offset!");
+static_assert(offsetof(ABP_Anke_C, WeaponCase0) == 0x0007A0, "Member 'ABP_Anke_C::WeaponCase0' has a wrong offset!");
 
 }
 

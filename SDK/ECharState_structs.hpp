@@ -15,7 +15,7 @@ namespace SDK
 {
 
 // UserDefinedEnum ECharState.ECharState
-// NumValues: 0x0017
+// NumValues: 0x001E
 enum class ECharState : uint8
 {
 	NewEnumerator5                           = 0,
@@ -40,7 +40,14 @@ enum class ECharState : uint8
 	NewEnumerator21                          = 19,
 	NewEnumerator36                          = 20,
 	NewEnumerator37                          = 21,
-	ECharState_MAX                           = 22,
+	NewEnumerator38                          = 22,
+	NewEnumerator39                          = 23,
+	NewEnumerator40                          = 24,
+	NewEnumerator41                          = 25,
+	NewEnumerator42                          = 26,
+	NewEnumerator43                          = 27,
+	NewEnumerator44                          = 28,
+	ECharState_MAX                           = 29,
 };
 
 }

@@ -14,6 +14,39 @@
 namespace SDK::Params
 {
 
+// Function TsCharacterDebugComponent.TsCharacterDebugComponent_C.SetMovementDebug
+// 0x0001 (0x0001 - 0x0000)
+struct TsCharacterDebugComponent_C_SetMovementDebug final
+{
+public:
+	bool                                          NewDebug;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+};
+static_assert(alignof(TsCharacterDebugComponent_C_SetMovementDebug) == 0x000001, "Wrong alignment on TsCharacterDebugComponent_C_SetMovementDebug");
+static_assert(sizeof(TsCharacterDebugComponent_C_SetMovementDebug) == 0x000001, "Wrong size on TsCharacterDebugComponent_C_SetMovementDebug");
+static_assert(offsetof(TsCharacterDebugComponent_C_SetMovementDebug, NewDebug) == 0x000000, "Member 'TsCharacterDebugComponent_C_SetMovementDebug::NewDebug' has a wrong offset!");
+
+// Function TsCharacterDebugComponent.TsCharacterDebugComponent_C.SetDebugRiseEnable
+// 0x0001 (0x0001 - 0x0000)
+struct TsCharacterDebugComponent_C_SetDebugRiseEnable final
+{
+public:
+	bool                                          Enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
+};
+static_assert(alignof(TsCharacterDebugComponent_C_SetDebugRiseEnable) == 0x000001, "Wrong alignment on TsCharacterDebugComponent_C_SetDebugRiseEnable");
+static_assert(sizeof(TsCharacterDebugComponent_C_SetDebugRiseEnable) == 0x000001, "Wrong size on TsCharacterDebugComponent_C_SetDebugRiseEnable");
+static_assert(offsetof(TsCharacterDebugComponent_C_SetDebugRiseEnable, Enable) == 0x000000, "Member 'TsCharacterDebugComponent_C_SetDebugRiseEnable::Enable' has a wrong offset!");
+
+// Function TsCharacterDebugComponent.TsCharacterDebugComponent_C.ActivateDebugSpeed
+// 0x0001 (0x0001 - 0x0000)
+struct TsCharacterDebugComponent_C_ActivateDebugSpeed final
+{
+public:
+	bool                                          Param_Activate;                                    // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+};
+static_assert(alignof(TsCharacterDebugComponent_C_ActivateDebugSpeed) == 0x000001, "Wrong alignment on TsCharacterDebugComponent_C_ActivateDebugSpeed");
+static_assert(sizeof(TsCharacterDebugComponent_C_ActivateDebugSpeed) == 0x000001, "Wrong size on TsCharacterDebugComponent_C_ActivateDebugSpeed");
+static_assert(offsetof(TsCharacterDebugComponent_C_ActivateDebugSpeed, Param_Activate) == 0x000000, "Member 'TsCharacterDebugComponent_C_ActivateDebugSpeed::Param_Activate' has a wrong offset!");
+
 // Function TsCharacterDebugComponent.TsCharacterDebugComponent_C.ExecuteUbergraph_TsCharacterDebugComponent
 // 0x0008 (0x0008 - 0x0000)
 struct TsCharacterDebugComponent_C_ExecuteUbergraph_TsCharacterDebugComponent final
@@ -37,39 +70,6 @@ public:
 static_assert(alignof(TsCharacterDebugComponent_C_ReceiveTick) == 0x000004, "Wrong alignment on TsCharacterDebugComponent_C_ReceiveTick");
 static_assert(sizeof(TsCharacterDebugComponent_C_ReceiveTick) == 0x000004, "Wrong size on TsCharacterDebugComponent_C_ReceiveTick");
 static_assert(offsetof(TsCharacterDebugComponent_C_ReceiveTick, DeltaSeconds) == 0x000000, "Member 'TsCharacterDebugComponent_C_ReceiveTick::DeltaSeconds' has a wrong offset!");
-
-// Function TsCharacterDebugComponent.TsCharacterDebugComponent_C.ActivateDebugSpeed
-// 0x0001 (0x0001 - 0x0000)
-struct TsCharacterDebugComponent_C_ActivateDebugSpeed final
-{
-public:
-	bool                                          Param_Activate;                                    // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-};
-static_assert(alignof(TsCharacterDebugComponent_C_ActivateDebugSpeed) == 0x000001, "Wrong alignment on TsCharacterDebugComponent_C_ActivateDebugSpeed");
-static_assert(sizeof(TsCharacterDebugComponent_C_ActivateDebugSpeed) == 0x000001, "Wrong size on TsCharacterDebugComponent_C_ActivateDebugSpeed");
-static_assert(offsetof(TsCharacterDebugComponent_C_ActivateDebugSpeed, Param_Activate) == 0x000000, "Member 'TsCharacterDebugComponent_C_ActivateDebugSpeed::Param_Activate' has a wrong offset!");
-
-// Function TsCharacterDebugComponent.TsCharacterDebugComponent_C.SetDebugRiseEnable
-// 0x0001 (0x0001 - 0x0000)
-struct TsCharacterDebugComponent_C_SetDebugRiseEnable final
-{
-public:
-	bool                                          Enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
-};
-static_assert(alignof(TsCharacterDebugComponent_C_SetDebugRiseEnable) == 0x000001, "Wrong alignment on TsCharacterDebugComponent_C_SetDebugRiseEnable");
-static_assert(sizeof(TsCharacterDebugComponent_C_SetDebugRiseEnable) == 0x000001, "Wrong size on TsCharacterDebugComponent_C_SetDebugRiseEnable");
-static_assert(offsetof(TsCharacterDebugComponent_C_SetDebugRiseEnable, Enable) == 0x000000, "Member 'TsCharacterDebugComponent_C_SetDebugRiseEnable::Enable' has a wrong offset!");
-
-// Function TsCharacterDebugComponent.TsCharacterDebugComponent_C.SetMovementDebug
-// 0x0001 (0x0001 - 0x0000)
-struct TsCharacterDebugComponent_C_SetMovementDebug final
-{
-public:
-	bool                                          NewDebug;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-};
-static_assert(alignof(TsCharacterDebugComponent_C_SetMovementDebug) == 0x000001, "Wrong alignment on TsCharacterDebugComponent_C_SetMovementDebug");
-static_assert(sizeof(TsCharacterDebugComponent_C_SetMovementDebug) == 0x000001, "Wrong size on TsCharacterDebugComponent_C_SetMovementDebug");
-static_assert(offsetof(TsCharacterDebugComponent_C_SetMovementDebug, NewDebug) == 0x000000, "Member 'TsCharacterDebugComponent_C_SetMovementDebug::NewDebug' has a wrong offset!");
 
 }
 

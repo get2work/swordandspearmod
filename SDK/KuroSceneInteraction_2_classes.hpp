@@ -16,22 +16,22 @@
 namespace SDK
 {
 
-// BlueprintGeneratedClass KuroSceneInteraction_2.TPrefab_SM_Gat_34A_C
+// BlueprintGeneratedClass KuroSceneInteraction_2.TPrefab_SM_Pro_FaDian_3_C
 // 0x0000 (0x02B0 - 0x02B0)
-class KuroSceneInteraction_2::ATPrefab_SM_Gat_34A_C final : public ALevelScriptActor
+class KuroSceneInteraction_2::ATPrefab_SM_Pro_FaDian_3_C final : public ALevelScriptActor
 {
 public:
 	static class UClass* StaticClass()
 	{
-		return StaticBPGeneratedClassImpl<"BlueprintGeneratedClass KuroSceneInteraction_2.TPrefab_SM_Gat_34A_C", true, "TPrefab_SM_Gat_34A_C">();
+		return StaticBPGeneratedClassImpl<"BlueprintGeneratedClass KuroSceneInteraction_2.TPrefab_SM_Pro_FaDian_3_C", true, "TPrefab_SM_Pro_FaDian_3_C">();
 	}
-	static class KuroSceneInteraction_2::ATPrefab_SM_Gat_34A_C* GetDefaultObj()
+	static class KuroSceneInteraction_2::ATPrefab_SM_Pro_FaDian_3_C* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<KuroSceneInteraction_2::ATPrefab_SM_Gat_34A_C>();
+		return GetDefaultObjImpl<KuroSceneInteraction_2::ATPrefab_SM_Pro_FaDian_3_C>();
 	}
 };
-static_assert(alignof(KuroSceneInteraction_2::ATPrefab_SM_Gat_34A_C) == 0x000008, "Wrong alignment on KuroSceneInteraction_2::ATPrefab_SM_Gat_34A_C");
-static_assert(sizeof(KuroSceneInteraction_2::ATPrefab_SM_Gat_34A_C) == 0x0002B0, "Wrong size on KuroSceneInteraction_2::ATPrefab_SM_Gat_34A_C");
+static_assert(alignof(KuroSceneInteraction_2::ATPrefab_SM_Pro_FaDian_3_C) == 0x000008, "Wrong alignment on KuroSceneInteraction_2::ATPrefab_SM_Pro_FaDian_3_C");
+static_assert(sizeof(KuroSceneInteraction_2::ATPrefab_SM_Pro_FaDian_3_C) == 0x0002B0, "Wrong size on KuroSceneInteraction_2::ATPrefab_SM_Pro_FaDian_3_C");
 
 }
 

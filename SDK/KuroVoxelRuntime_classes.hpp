@@ -44,7 +44,7 @@ static_assert(offsetof(AKuroVoxelGlobalActor, KuroVoxelGlobalComp) == 0x0002A8, 
 class UKuroVoxelGlobalComponent final : public USceneComponent
 {
 public:
-	uint8                                         Pad_1ACD[0x78];                                    // 0x0218(0x0078)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B1B[0x78];                                    // 0x0218(0x0078)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -85,7 +85,7 @@ static_assert(offsetof(AKuroVoxelPartitionActor, KuroVoxelPartitionComp) == 0x00
 class UKuroVoxelPartitionComponent final : public UActorComponent
 {
 public:
-	uint8                                         Pad_1ACE[0x18];                                    // 0x00C0(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B1C[0x18];                                    // 0x00C0(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -105,10 +105,10 @@ static_assert(sizeof(UKuroVoxelPartitionComponent) == 0x0000D8, "Wrong size on U
 class UKuroVoxelSystem final : public UWorldSubsystem
 {
 public:
-	uint8                                         Pad_1ACF[0x8];                                     // 0x0038(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B1D[0x8];                                     // 0x0038(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TMap<struct FIntPoint, class AKuroVoxelPartitionActor*> LoadedPartitionActorsMap;                          // 0x0040(0x0050)(Transient, NativeAccessSpecifierPrivate)
 	TSet<class AKuroVoxelPartitionActor*>         ToAddActorSet;                                     // 0x0090(0x0050)(Transient, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1AD0[0x50];                                    // 0x00E0(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B1E[0x50];                                    // 0x00E0(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static uint8 GetMaterialIDAtPos(class UWorld* World, const struct FVector& UEPos);

@@ -26,25 +26,25 @@ enum class EDesiredImageFormat : uint8
 };
 
 // ScriptStruct ImageWriteQueue.ImageWriteOptions
-// 0x0060 (0x0060 - 0x0000)
+// 0x0080 (0x0080 - 0x0000)
 struct alignas(0x10) FImageWriteOptions final
 {
 public:
 	EDesiredImageFormat                           Format;                                            // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2697[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(bool bSuccess)>                OnComplete;                                        // 0x0004(0x0014)(BlueprintVisible, ZeroConstructor, InstancedReference, NoDestructor, NativeAccessSpecifierPublic)
-	int32                                         CompressionQuality;                                // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bOverwriteFile;                                    // 0x001C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bAsync;                                            // 0x001D(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2698[0x42];                                    // 0x001E(0x0042)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1BBC[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(bool bSuccess)>                OnComplete;                                        // 0x0008(0x0028)(BlueprintVisible, ZeroConstructor, InstancedReference, NativeAccessSpecifierPublic)
+	int32                                         CompressionQuality;                                // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bOverwriteFile;                                    // 0x0034(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bAsync;                                            // 0x0035(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1BBD[0x4A];                                    // 0x0036(0x004A)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FImageWriteOptions) == 0x000010, "Wrong alignment on FImageWriteOptions");
-static_assert(sizeof(FImageWriteOptions) == 0x000060, "Wrong size on FImageWriteOptions");
+static_assert(sizeof(FImageWriteOptions) == 0x000080, "Wrong size on FImageWriteOptions");
 static_assert(offsetof(FImageWriteOptions, Format) == 0x000000, "Member 'FImageWriteOptions::Format' has a wrong offset!");
-static_assert(offsetof(FImageWriteOptions, OnComplete) == 0x000004, "Member 'FImageWriteOptions::OnComplete' has a wrong offset!");
-static_assert(offsetof(FImageWriteOptions, CompressionQuality) == 0x000018, "Member 'FImageWriteOptions::CompressionQuality' has a wrong offset!");
-static_assert(offsetof(FImageWriteOptions, bOverwriteFile) == 0x00001C, "Member 'FImageWriteOptions::bOverwriteFile' has a wrong offset!");
-static_assert(offsetof(FImageWriteOptions, bAsync) == 0x00001D, "Member 'FImageWriteOptions::bAsync' has a wrong offset!");
+static_assert(offsetof(FImageWriteOptions, OnComplete) == 0x000008, "Member 'FImageWriteOptions::OnComplete' has a wrong offset!");
+static_assert(offsetof(FImageWriteOptions, CompressionQuality) == 0x000030, "Member 'FImageWriteOptions::CompressionQuality' has a wrong offset!");
+static_assert(offsetof(FImageWriteOptions, bOverwriteFile) == 0x000034, "Member 'FImageWriteOptions::bOverwriteFile' has a wrong offset!");
+static_assert(offsetof(FImageWriteOptions, bAsync) == 0x000035, "Member 'FImageWriteOptions::bAsync' has a wrong offset!");
 
 }
 

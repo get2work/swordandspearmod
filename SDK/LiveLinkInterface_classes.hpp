@@ -10,13 +10,58 @@
 
 #include "Basic.hpp"
 
+#include "LiveLinkInterface_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
-#include "LiveLinkInterface_structs.hpp"
 
 
 namespace SDK
 {
+
+// Class LiveLinkInterface.LiveLinkSourceSettings
+// 0x0078 (0x00A8 - 0x0030)
+class ULiveLinkSourceSettings : public UObject
+{
+public:
+	ELiveLinkSourceMode                           Mode;                                              // 0x0030(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_25A5[0x7];                                     // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FLiveLinkSourceBufferManagementSettings BufferSettings;                                    // 0x0038(0x0058)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+	class FString                                 ConnectionString;                                  // 0x0090(0x0010)(Edit, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TSubclassOf<class ULiveLinkSourceFactory>     Factory;                                           // 0x00A0(0x0008)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, AdvancedDisplay, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"LiveLinkSourceSettings">();
+	}
+	static class ULiveLinkSourceSettings* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<ULiveLinkSourceSettings>();
+	}
+};
+static_assert(alignof(ULiveLinkSourceSettings) == 0x000008, "Wrong alignment on ULiveLinkSourceSettings");
+static_assert(sizeof(ULiveLinkSourceSettings) == 0x0000A8, "Wrong size on ULiveLinkSourceSettings");
+static_assert(offsetof(ULiveLinkSourceSettings, Mode) == 0x000030, "Member 'ULiveLinkSourceSettings::Mode' has a wrong offset!");
+static_assert(offsetof(ULiveLinkSourceSettings, BufferSettings) == 0x000038, "Member 'ULiveLinkSourceSettings::BufferSettings' has a wrong offset!");
+static_assert(offsetof(ULiveLinkSourceSettings, ConnectionString) == 0x000090, "Member 'ULiveLinkSourceSettings::ConnectionString' has a wrong offset!");
+static_assert(offsetof(ULiveLinkSourceSettings, Factory) == 0x0000A0, "Member 'ULiveLinkSourceSettings::Factory' has a wrong offset!");
+
+// Class LiveLinkInterface.LiveLinkSourceFactory
+// 0x0000 (0x0030 - 0x0030)
+class ULiveLinkSourceFactory : public UObject
+{
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"LiveLinkSourceFactory">();
+	}
+	static class ULiveLinkSourceFactory* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<ULiveLinkSourceFactory>();
+	}
+};
+static_assert(alignof(ULiveLinkSourceFactory) == 0x000008, "Wrong alignment on ULiveLinkSourceFactory");
+static_assert(sizeof(ULiveLinkSourceFactory) == 0x000030, "Wrong size on ULiveLinkSourceFactory");
 
 // Class LiveLinkInterface.LiveLinkRole
 // 0x0000 (0x0030 - 0x0030)
@@ -52,40 +97,6 @@ public:
 static_assert(alignof(ULiveLinkBasicRole) == 0x000008, "Wrong alignment on ULiveLinkBasicRole");
 static_assert(sizeof(ULiveLinkBasicRole) == 0x000030, "Wrong size on ULiveLinkBasicRole");
 
-// Class LiveLinkInterface.LiveLinkTransformRole
-// 0x0000 (0x0030 - 0x0030)
-class ULiveLinkTransformRole : public ULiveLinkBasicRole
-{
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"LiveLinkTransformRole">();
-	}
-	static class ULiveLinkTransformRole* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<ULiveLinkTransformRole>();
-	}
-};
-static_assert(alignof(ULiveLinkTransformRole) == 0x000008, "Wrong alignment on ULiveLinkTransformRole");
-static_assert(sizeof(ULiveLinkTransformRole) == 0x000030, "Wrong size on ULiveLinkTransformRole");
-
-// Class LiveLinkInterface.LiveLinkSourceFactory
-// 0x0000 (0x0030 - 0x0030)
-class ULiveLinkSourceFactory : public UObject
-{
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"LiveLinkSourceFactory">();
-	}
-	static class ULiveLinkSourceFactory* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<ULiveLinkSourceFactory>();
-	}
-};
-static_assert(alignof(ULiveLinkSourceFactory) == 0x000008, "Wrong alignment on ULiveLinkSourceFactory");
-static_assert(sizeof(ULiveLinkSourceFactory) == 0x000030, "Wrong size on ULiveLinkSourceFactory");
-
 // Class LiveLinkInterface.LiveLinkAnimationRole
 // 0x0000 (0x0030 - 0x0030)
 class ULiveLinkAnimationRole final : public ULiveLinkBasicRole
@@ -102,6 +113,23 @@ public:
 };
 static_assert(alignof(ULiveLinkAnimationRole) == 0x000008, "Wrong alignment on ULiveLinkAnimationRole");
 static_assert(sizeof(ULiveLinkAnimationRole) == 0x000030, "Wrong size on ULiveLinkAnimationRole");
+
+// Class LiveLinkInterface.LiveLinkTransformRole
+// 0x0000 (0x0030 - 0x0030)
+class ULiveLinkTransformRole : public ULiveLinkBasicRole
+{
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"LiveLinkTransformRole">();
+	}
+	static class ULiveLinkTransformRole* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<ULiveLinkTransformRole>();
+	}
+};
+static_assert(alignof(ULiveLinkTransformRole) == 0x000008, "Wrong alignment on ULiveLinkTransformRole");
+static_assert(sizeof(ULiveLinkTransformRole) == 0x000030, "Wrong size on ULiveLinkTransformRole");
 
 // Class LiveLinkInterface.LiveLinkCameraRole
 // 0x0000 (0x0030 - 0x0030)
@@ -136,34 +164,6 @@ public:
 };
 static_assert(alignof(ULiveLinkController) == 0x000008, "Wrong alignment on ULiveLinkController");
 static_assert(sizeof(ULiveLinkController) == 0x000030, "Wrong size on ULiveLinkController");
-
-// Class LiveLinkInterface.LiveLinkSourceSettings
-// 0x0078 (0x00A8 - 0x0030)
-class ULiveLinkSourceSettings : public UObject
-{
-public:
-	ELiveLinkSourceMode                           Mode;                                              // 0x0030(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_25F1[0x7];                                     // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FLiveLinkSourceBufferManagementSettings BufferSettings;                                    // 0x0038(0x0058)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-	class FString                                 ConnectionString;                                  // 0x0090(0x0010)(Edit, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TSubclassOf<class ULiveLinkSourceFactory>     Factory;                                           // 0x00A0(0x0008)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, AdvancedDisplay, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"LiveLinkSourceSettings">();
-	}
-	static class ULiveLinkSourceSettings* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<ULiveLinkSourceSettings>();
-	}
-};
-static_assert(alignof(ULiveLinkSourceSettings) == 0x000008, "Wrong alignment on ULiveLinkSourceSettings");
-static_assert(sizeof(ULiveLinkSourceSettings) == 0x0000A8, "Wrong size on ULiveLinkSourceSettings");
-static_assert(offsetof(ULiveLinkSourceSettings, Mode) == 0x000030, "Member 'ULiveLinkSourceSettings::Mode' has a wrong offset!");
-static_assert(offsetof(ULiveLinkSourceSettings, BufferSettings) == 0x000038, "Member 'ULiveLinkSourceSettings::BufferSettings' has a wrong offset!");
-static_assert(offsetof(ULiveLinkSourceSettings, ConnectionString) == 0x000090, "Member 'ULiveLinkSourceSettings::ConnectionString' has a wrong offset!");
-static_assert(offsetof(ULiveLinkSourceSettings, Factory) == 0x0000A0, "Member 'ULiveLinkSourceSettings::Factory' has a wrong offset!");
 
 // Class LiveLinkInterface.LiveLinkCurveRemapSettings
 // 0x0050 (0x00F8 - 0x00A8)
@@ -265,7 +265,7 @@ public:
 	TSubclassOf<class ULiveLinkRole>              Role;                                              // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FFrameRate                             FrameRate;                                         // 0x0060(0x0008)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bRebroadcastSubject;                               // 0x0068(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_25F2[0x7];                                     // 0x0069(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_25A6[0x7];                                     // 0x0069(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -291,11 +291,11 @@ static_assert(offsetof(ULiveLinkSubjectSettings, bRebroadcastSubject) == 0x00006
 class ULiveLinkVirtualSubject final : public UObject
 {
 public:
-	uint8                                         Pad_25F3[0x8];                                     // 0x0030(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_25A7[0x8];                                     // 0x0030(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TSubclassOf<class ULiveLinkRole>              Role;                                              // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	TArray<struct FLiveLinkSubjectName>           Subjects;                                          // 0x0040(0x0010)(Edit, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	TArray<class ULiveLinkFrameTranslator*>       FrameTranslators;                                  // 0x0050(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_25F4[0x88];                                    // 0x0060(0x0088)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_25A8[0x88];                                    // 0x0060(0x0088)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()

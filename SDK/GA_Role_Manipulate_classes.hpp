@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "GameplayTags_structs.hpp"
-#include "BPE_ManipulateState_structs.hpp"
 #include "GA_Base_classes.hpp"
+#include "Engine_structs.hpp"
+#include "BPE_ManipulateState_structs.hpp"
 
 
 namespace SDK
@@ -30,13 +30,13 @@ public:
 	class AActor*                                 ISactor;                                           // 0x0548(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TArray<class UMaterialInterface*>             ISP_;                                              // 0x0550(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 	EBPE_ManipulateState                          _i__;                                              // 0x0560(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2FE0[0x7];                                     // 0x0561(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3AC3[0x7];                                     // 0x0561(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UCameraShakeBase*                       SM_4__;                                            // 0x0568(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class APlayerCameraManager*                   SM___4__h;                                         // 0x0570(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TMap<EBPE_ManipulateState, struct FGameplayTag> P_4;                                               // 0x0578(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
 	float                                         __a__;                                             // 0x05C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          C8__eA_;                                           // 0x05CC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2FE1[0x3];                                     // 0x05CD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3AC4[0x3];                                     // 0x05CD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Entity_Id;                                         // 0x05D0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 
 public:

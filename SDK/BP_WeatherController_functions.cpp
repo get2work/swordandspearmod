@@ -31,34 +31,6 @@ void ABP_WeatherController_C::OnRep_GlobalGI()
 }
 
 
-// Function BP_WeatherController.BP_WeatherController_C.TickThunder
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_WeatherController_C::TickThunder()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_WeatherController_C", "TickThunder");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_WeatherController.BP_WeatherController_C.SetupThunder
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_WeatherController_C::SetupThunder()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_WeatherController_C", "SetupThunder");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_WeatherController.BP_WeatherController_C.UserConstructionScript
 // (Event, Public, BlueprintCallable, BlueprintEvent)
 
@@ -127,8 +99,22 @@ void ABP_WeatherController_C::EditorTick(float DeltaSeconds)
 }
 
 
+// Function BP_WeatherController.BP_WeatherController_C.TracingCave
+// (BlueprintCallable, BlueprintEvent)
+
+void ABP_WeatherController_C::TracingCave()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_WeatherController_C", "TracingCave");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function BP_WeatherController.BP_WeatherController_C.ExecuteUbergraph_BP_WeatherController
-// (Final, UbergraphFunction)
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

@@ -46,27 +46,27 @@ public:
 	FMulticastInlineDelegateProperty_             S_____;                                            // 0x0188(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
-	void Lb__h_9___DelegateSignature(uint8 __h___, class UObject* Lb__);
-	void S__r_____DelegateSignature_0(class ATsBaseCharacter_C* _r, const struct FSHitInformation& __pn);
-	void S__LbS____DelegateSignature(class FName InID);
-	void _d_S__DelegateSignature(class AActor* _d__S);
-	void WorldDoneNotify__DelegateSignature();
-	void ___S__DelegateSignature(int32 _SID, class AActor* Entity);
-	void Sb______DelegateSignature();
-	void P9_MinusM__DelegateSignature(int32 BulletId, int32 EntityId);
-	void _r_M_______DelegateSignature(class ATsBaseCharacter_C* _r, const struct FGameplayTag& _MTag, float __M____, float Param________);
-	void _r_M1_S____DelegateSignature(class ATsBaseCharacter_C* _r, const struct FGameplayTag& _MTag, class ATsBaseCharacter_C* Param____);
-	void AI___07a___DelegateSignature(class ATsBaseCharacter_C* _r, int32 Param_Index);
-	void __i____DelegateSignature();
-	void CaughtEntity__DelegateSignature(int32 RoleEntityID, int32 CaughtEntityID, const class FString& CaughtID, ECaughtResultType Result);
-	void _r___b___DelegateSignature(class ATsBaseCharacter_C* _r, ECharacterState Param____, ECharacterState Param_____0, bool __);
-	void S___V_____DelegateSignature(int32 _V__ID, const struct FSHitInformation& __pn);
-	void S__r_____DelegateSignature(class ATsBaseCharacter_C* _r);
-	void ______9____DelegateSignature_0(bool __e__);
-	void ______9____DelegateSignature(class ATsBaseCharacter_C* __);
-	void _________DelegateSignature(int32 RoleEntityId, int32 CaughtEntityId, const class FString& CaughtId);
-	void P________DelegateSignature(int32 P_ID);
 	void S_______DelegateSignature();
+	void P________DelegateSignature(int32 P_ID);
+	void _________DelegateSignature(int32 RoleEntityId, int32 CaughtEntityId, const class FString& CaughtId);
+	void ______9____DelegateSignature(class ATsBaseCharacter_C* __);
+	void ______9____DelegateSignature_0(bool __e__);
+	void S__r_____DelegateSignature(class ATsBaseCharacter_C* _r);
+	void S___V_____DelegateSignature(int32 _V__ID, const struct FSHitInformation& __pn);
+	void _r___b___DelegateSignature(class ATsBaseCharacter_C* _r, ECharacterState Param____, ECharacterState Param_____0, bool __);
+	void CaughtEntity__DelegateSignature(int32 RoleEntityID, int32 CaughtEntityID, const class FString& CaughtID, ECaughtResultType Result);
+	void __i____DelegateSignature();
+	void AI___07a___DelegateSignature(class ATsBaseCharacter_C* _r, int32 Param_Index);
+	void _r_M1_S____DelegateSignature(class ATsBaseCharacter_C* _r, const struct FGameplayTag& _MTag, class ATsBaseCharacter_C* Param____);
+	void _r_M_______DelegateSignature(class ATsBaseCharacter_C* _r, const struct FGameplayTag& _MTag, float __M____, float Param________);
+	void P9_MinusM__DelegateSignature(int32 BulletId, int32 EntityId);
+	void Sb______DelegateSignature();
+	void ___S__DelegateSignature(int32 _SID, class AActor* Entity);
+	void WorldDoneNotify__DelegateSignature();
+	void _d_S__DelegateSignature(class AActor* _d__S);
+	void S__LbS____DelegateSignature(class FName InID);
+	void S__r_____DelegateSignature_0(class ATsBaseCharacter_C* _r, const struct FSHitInformation& __pn);
+	void Lb__h_9___DelegateSignature(uint8 __h___, class UObject* Lb__);
 
 public:
 	static class UClass* StaticClass()

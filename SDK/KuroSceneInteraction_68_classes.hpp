@@ -16,22 +16,22 @@
 namespace SDK
 {
 
-// BlueprintGeneratedClass KuroSceneInteraction_68.TPrefab_SM_Pro_EMP_RefreshPoint_C
+// BlueprintGeneratedClass KuroSceneInteraction_68.TPrefab_SM_WYQ_Middle_Shengxian_C
 // 0x0000 (0x02B0 - 0x02B0)
-class KuroSceneInteraction_68::ATPrefab_SM_Pro_EMP_RefreshPoint_C final : public ALevelScriptActor
+class KuroSceneInteraction_68::ATPrefab_SM_WYQ_Middle_Shengxian_C final : public ALevelScriptActor
 {
 public:
 	static class UClass* StaticClass()
 	{
-		return StaticBPGeneratedClassImpl<"BlueprintGeneratedClass KuroSceneInteraction_68.TPrefab_SM_Pro_EMP_RefreshPoint_C", true, "TPrefab_SM_Pro_EMP_RefreshPoint_C">();
+		return StaticBPGeneratedClassImpl<"BlueprintGeneratedClass KuroSceneInteraction_68.TPrefab_SM_WYQ_Middle_Shengxian_C", true, "TPrefab_SM_WYQ_Middle_Shengxian_C">();
 	}
-	static class KuroSceneInteraction_68::ATPrefab_SM_Pro_EMP_RefreshPoint_C* GetDefaultObj()
+	static class KuroSceneInteraction_68::ATPrefab_SM_WYQ_Middle_Shengxian_C* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<KuroSceneInteraction_68::ATPrefab_SM_Pro_EMP_RefreshPoint_C>();
+		return GetDefaultObjImpl<KuroSceneInteraction_68::ATPrefab_SM_WYQ_Middle_Shengxian_C>();
 	}
 };
-static_assert(alignof(KuroSceneInteraction_68::ATPrefab_SM_Pro_EMP_RefreshPoint_C) == 0x000008, "Wrong alignment on KuroSceneInteraction_68::ATPrefab_SM_Pro_EMP_RefreshPoint_C");
-static_assert(sizeof(KuroSceneInteraction_68::ATPrefab_SM_Pro_EMP_RefreshPoint_C) == 0x0002B0, "Wrong size on KuroSceneInteraction_68::ATPrefab_SM_Pro_EMP_RefreshPoint_C");
+static_assert(alignof(KuroSceneInteraction_68::ATPrefab_SM_WYQ_Middle_Shengxian_C) == 0x000008, "Wrong alignment on KuroSceneInteraction_68::ATPrefab_SM_WYQ_Middle_Shengxian_C");
+static_assert(sizeof(KuroSceneInteraction_68::ATPrefab_SM_WYQ_Middle_Shengxian_C) == 0x0002B0, "Wrong size on KuroSceneInteraction_68::ATPrefab_SM_WYQ_Middle_Shengxian_C");
 
 }
 

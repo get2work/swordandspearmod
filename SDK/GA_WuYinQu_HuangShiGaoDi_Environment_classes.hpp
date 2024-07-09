@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "GA_Base_classes.hpp"
+#include "Engine_structs.hpp"
 
 
 namespace SDK
@@ -28,10 +28,8 @@ public:
 
 public:
 	void ExecuteUbergraph_GA_WuYinQu_HuangShiGaoDi_Environment(int32 EntryPoint);
-	void K2_OnEndAbility(bool bWasCancelled);
 	void K2_ActivateAbility();
-
-	bool K2_CanActivateAbility(const struct FGameplayAbilityActorInfo& ActorInfo, struct FGameplayTagContainer* RelevantTags) const;
+	void K2_OnEndAbility(bool bWasCancelled);
 
 public:
 	static class UClass* StaticClass()

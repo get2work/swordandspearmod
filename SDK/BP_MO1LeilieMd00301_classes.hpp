@@ -21,7 +21,7 @@ namespace SDK
 class ABP_MO1LeilieMd00301_C final : public ATsBaseCharacter_C
 {
 public:
-	uint8                                         Pad_395D[0x7];                                     // 0x0771(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_34FE[0x7];                                     // 0x0771(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UCapsuleComponent*                      Bip001Spine2;                                      // 0x0778(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class UCapsuleComponent*                      Bip001Spine;                                       // 0x0780(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 

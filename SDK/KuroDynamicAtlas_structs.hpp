@@ -10,34 +10,43 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-
 
 namespace SDK
 {
 
+// Enum KuroDynamicAtlas.ExpandMode
+// NumValues: 0x0005
+enum class ExpandMode : uint8
+{
+	None                                     = 0,
+	InPlace                                  = 1,
+	Horizontal                               = 2,
+	Vertical                                 = 3,
+	ExpandMode_MAX                           = 4,
+};
+
 // ScriptStruct KuroDynamicAtlas.DynamicAtlasSlotManagedHandle
-// 0x0040 (0x0040 - 0x0000)
-struct FDynamicAtlasSlotManagedHandle final
+// 0x0010 (0x0010 - 0x0000)
+struct alignas(0x08) FDynamicAtlasSlotManagedHandle final
 {
 public:
-	uint8                                         Pad_1AFE[0x10];                                    // 0x0000(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
-	class UTexture2D*                             AtlasTexture;                                      // 0x0010(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1AFF[0x8];                                     // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector4                               UVRect;                                            // 0x0020(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         Width;                                             // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         Height;                                            // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1B00[0x8];                                     // 0x0038(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B4C[0x10];                                    // 0x0000(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
-static_assert(alignof(FDynamicAtlasSlotManagedHandle) == 0x000010, "Wrong alignment on FDynamicAtlasSlotManagedHandle");
-static_assert(sizeof(FDynamicAtlasSlotManagedHandle) == 0x000040, "Wrong size on FDynamicAtlasSlotManagedHandle");
-static_assert(offsetof(FDynamicAtlasSlotManagedHandle, AtlasTexture) == 0x000010, "Member 'FDynamicAtlasSlotManagedHandle::AtlasTexture' has a wrong offset!");
-static_assert(offsetof(FDynamicAtlasSlotManagedHandle, UVRect) == 0x000020, "Member 'FDynamicAtlasSlotManagedHandle::UVRect' has a wrong offset!");
-static_assert(offsetof(FDynamicAtlasSlotManagedHandle, Width) == 0x000030, "Member 'FDynamicAtlasSlotManagedHandle::Width' has a wrong offset!");
-static_assert(offsetof(FDynamicAtlasSlotManagedHandle, Height) == 0x000034, "Member 'FDynamicAtlasSlotManagedHandle::Height' has a wrong offset!");
+static_assert(alignof(FDynamicAtlasSlotManagedHandle) == 0x000008, "Wrong alignment on FDynamicAtlasSlotManagedHandle");
+static_assert(sizeof(FDynamicAtlasSlotManagedHandle) == 0x000010, "Wrong size on FDynamicAtlasSlotManagedHandle");
+
+// ScriptStruct KuroDynamicAtlas.TextureExpandParam
+// 0x0020 (0x0020 - 0x0000)
+struct alignas(0x08) FTextureExpandParam final
+{
+public:
+	uint8                                         Pad_1B4D[0x20];                                    // 0x0000(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(FTextureExpandParam) == 0x000008, "Wrong alignment on FTextureExpandParam");
+static_assert(sizeof(FTextureExpandParam) == 0x000020, "Wrong size on FTextureExpandParam");
 
 // ScriptStruct KuroDynamicAtlas.DynamicTextureAtlasSetting
-// 0x0028 (0x0028 - 0x0000)
+// 0x0038 (0x0038 - 0x0000)
 struct FDynamicTextureAtlasSetting final
 {
 public:
@@ -47,16 +56,18 @@ public:
 	int32                                         MaxAtlasTextures;                                  // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         MaxUpdateSlotCountInOneFrame;                      // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          InitWithTransparent;                               // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1B01[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	ExpandMode                                    ExpandMode;                                        // 0x0021(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1B4E[0x16];                                    // 0x0022(0x0016)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FDynamicTextureAtlasSetting) == 0x000008, "Wrong alignment on FDynamicTextureAtlasSetting");
-static_assert(sizeof(FDynamicTextureAtlasSetting) == 0x000028, "Wrong size on FDynamicTextureAtlasSetting");
+static_assert(sizeof(FDynamicTextureAtlasSetting) == 0x000038, "Wrong size on FDynamicTextureAtlasSetting");
 static_assert(offsetof(FDynamicTextureAtlasSetting, AtlasTag) == 0x000000, "Member 'FDynamicTextureAtlasSetting::AtlasTag' has a wrong offset!");
 static_assert(offsetof(FDynamicTextureAtlasSetting, DefaultWidth) == 0x000010, "Member 'FDynamicTextureAtlasSetting::DefaultWidth' has a wrong offset!");
 static_assert(offsetof(FDynamicTextureAtlasSetting, DefaultHeight) == 0x000014, "Member 'FDynamicTextureAtlasSetting::DefaultHeight' has a wrong offset!");
 static_assert(offsetof(FDynamicTextureAtlasSetting, MaxAtlasTextures) == 0x000018, "Member 'FDynamicTextureAtlasSetting::MaxAtlasTextures' has a wrong offset!");
 static_assert(offsetof(FDynamicTextureAtlasSetting, MaxUpdateSlotCountInOneFrame) == 0x00001C, "Member 'FDynamicTextureAtlasSetting::MaxUpdateSlotCountInOneFrame' has a wrong offset!");
 static_assert(offsetof(FDynamicTextureAtlasSetting, InitWithTransparent) == 0x000020, "Member 'FDynamicTextureAtlasSetting::InitWithTransparent' has a wrong offset!");
+static_assert(offsetof(FDynamicTextureAtlasSetting, ExpandMode) == 0x000021, "Member 'FDynamicTextureAtlasSetting::ExpandMode' has a wrong offset!");
 
 }
 

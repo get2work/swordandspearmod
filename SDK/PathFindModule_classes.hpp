@@ -12,8 +12,8 @@
 
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
-#include "Engine_classes.hpp"
 #include "NavigationSystem_classes.hpp"
+#include "Engine_classes.hpp"
 
 
 namespace SDK
@@ -33,7 +33,7 @@ public:
 	float                                         DefaultWorldHeight;                                // 0x0048(0x0004)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         MaxWalkableError;                                  // 0x004C(0x0004)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                FinderHalfExtent;                                  // 0x0050(0x000C)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1B07[0x4];                                     // 0x005C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B57[0x4];                                     // 0x005C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -58,14 +58,13 @@ static_assert(offsetof(UKuroNavigationSetting, MaxWalkableError) == 0x00004C, "M
 static_assert(offsetof(UKuroNavigationSetting, FinderHalfExtent) == 0x000050, "Member 'UKuroNavigationSetting::FinderHalfExtent' has a wrong offset!");
 
 // Class PathFindModule.NavigationPartitionSystem
-// 0x0110 (0x0140 - 0x0030)
+// 0x0030 (0x0060 - 0x0030)
 class UNavigationPartitionSystem final : public UNavigationPartitionSystemBase
 {
 public:
-	uint8                                         Pad_1B08[0x20];                                    // 0x0030(0x0020)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<struct FIntPoint, class ANavmeshPartitionActor*> LoadedNavPartitionActorsMap;                       // 0x0050(0x0050)(Transient, NativeAccessSpecifierPrivate)
-	TSet<class ANavmeshPartitionActor*>           ToAddActorSet;                                     // 0x00A0(0x0050)(Transient, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1B09[0x50];                                    // 0x00F0(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B58[0x20];                                    // 0x0030(0x0020)(Fixing Size After Last Property [ Dumper-7 ])
+	class UWorld*                                 OwnerWorld;                                        // 0x0050(0x0008)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_1B59[0x8];                                     // 0x0058(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -78,16 +77,15 @@ public:
 	}
 };
 static_assert(alignof(UNavigationPartitionSystem) == 0x000008, "Wrong alignment on UNavigationPartitionSystem");
-static_assert(sizeof(UNavigationPartitionSystem) == 0x000140, "Wrong size on UNavigationPartitionSystem");
-static_assert(offsetof(UNavigationPartitionSystem, LoadedNavPartitionActorsMap) == 0x000050, "Member 'UNavigationPartitionSystem::LoadedNavPartitionActorsMap' has a wrong offset!");
-static_assert(offsetof(UNavigationPartitionSystem, ToAddActorSet) == 0x0000A0, "Member 'UNavigationPartitionSystem::ToAddActorSet' has a wrong offset!");
+static_assert(sizeof(UNavigationPartitionSystem) == 0x000060, "Wrong size on UNavigationPartitionSystem");
+static_assert(offsetof(UNavigationPartitionSystem, OwnerWorld) == 0x000050, "Member 'UNavigationPartitionSystem::OwnerWorld' has a wrong offset!");
 
 // Class PathFindModule.NavigationPartitionPath
 // 0x0038 (0x0068 - 0x0030)
 class UNavigationPartitionPath final : public UNavigationPartitionPathBase
 {
 public:
-	uint8                                         Pad_1B0A[0x38];                                    // 0x0030(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1B5A[0x38];                                    // 0x0030(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()

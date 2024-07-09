@@ -49,14 +49,14 @@ struct Audio_Multi_Base_C____ final
 public:
 	TArray<struct FTransform>                     MultiPos_Scale_6H;                                 // 0x0000(0x0010)(Edit, BlueprintVisible)
 	int32                                         ___int_Array_Index_Variable;                       // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2E9C[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2AEA[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<int32>                                 CallFunc_AddInstances_ReturnValue;                 // 0x0018(0x0010)(ReferenceParm)
 	class UMaterialInterface*                     CallFunc_GetMaterial_ReturnValue;                  // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FBoxSphereBounds                       CallFunc_GetBounds_ReturnValue;                    // 0x0030(0x001C)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2E9D[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2AEB[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInstanceDynamic*               CallFunc_CreateDynamicMaterialInstance_ReturnValue; // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_SetStaticMesh_ReturnValue;                // 0x0058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2E9E[0x3];                                     // 0x0059(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2AEC[0x3];                                     // 0x0059(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         ___int_Loop_Counter_Variable;                      // 0x005C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FTransform                             CallFunc_Array_Get_Item;                           // 0x0060(0x0030)(IsPlainOldData, NoDestructor)
 	struct FVector                                CallFunc_BreakTransform_Location;                  // 0x0090(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -65,11 +65,11 @@ public:
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x00B4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x00BC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2E9F[0x3];                                     // 0x00BD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2AED[0x3];                                     // 0x00BD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_Divide_FloatFloat_ReturnValue;            // 0x00C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue;          // 0x00C4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue;         // 0x00C8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2EA0[0xC];                                     // 0x00D4(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2AEE[0xC];                                     // 0x00D4(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x00E0(0x0030)(IsPlainOldData, NoDestructor)
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0110(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -131,17 +131,17 @@ static_assert(offsetof(Audio_Multi_Base_C_A_____, CallFunc_FMax_ReturnValue_1) =
 static_assert(offsetof(Audio_Multi_Base_C_A_____, CallFunc_FMin_ReturnValue) == 0x000014, "Member 'Audio_Multi_Base_C_A_____::CallFunc_FMin_ReturnValue' has a wrong offset!");
 
 // Function Audio_Multi_Base.Audio_Multi_Base_C.Play
-// 0x0018 (0x0018 - 0x0000)
-struct Audio_Multi_Base_C_Play final
+// 0x0030 (0x0030 - 0x0000)
+struct alignas(0x08) Audio_Multi_Base_C_Play final
 {
 public:
-	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> ___delegate_Variable;                              // 0x0000(0x0014)(ConstParm, ZeroConstructor, NoDestructor)
-	int32                                         CallFunc_PostAkEvent_ReturnValue;                  // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> ___delegate_Variable;                              // 0x0000(0x0028)(ConstParm, ZeroConstructor)
+	int32                                         CallFunc_PostAkEvent_ReturnValue;                  // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-static_assert(alignof(Audio_Multi_Base_C_Play) == 0x000004, "Wrong alignment on Audio_Multi_Base_C_Play");
-static_assert(sizeof(Audio_Multi_Base_C_Play) == 0x000018, "Wrong size on Audio_Multi_Base_C_Play");
+static_assert(alignof(Audio_Multi_Base_C_Play) == 0x000008, "Wrong alignment on Audio_Multi_Base_C_Play");
+static_assert(sizeof(Audio_Multi_Base_C_Play) == 0x000030, "Wrong size on Audio_Multi_Base_C_Play");
 static_assert(offsetof(Audio_Multi_Base_C_Play, ___delegate_Variable) == 0x000000, "Member 'Audio_Multi_Base_C_Play::___delegate_Variable' has a wrong offset!");
-static_assert(offsetof(Audio_Multi_Base_C_Play, CallFunc_PostAkEvent_ReturnValue) == 0x000014, "Member 'Audio_Multi_Base_C_Play::CallFunc_PostAkEvent_ReturnValue' has a wrong offset!");
+static_assert(offsetof(Audio_Multi_Base_C_Play, CallFunc_PostAkEvent_ReturnValue) == 0x000028, "Member 'Audio_Multi_Base_C_Play::CallFunc_PostAkEvent_ReturnValue' has a wrong offset!");
 
 // Function Audio_Multi_Base.Audio_Multi_Base_C.pœJÑ)>‡P°ó
 // 0x000C (0x000C - 0x0000)
@@ -213,15 +213,15 @@ public:
 	struct FVector                                ___;                                               // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                MMn;                                               // 0x000C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Loop_Counter_Variable;                      // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2EA1[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2AEF[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class USceneComponent*>                CallFunc_GetChildrenComponents_Children;           // 0x0020(0x0010)(ReferenceParm, ContainsInstancedReference)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2EA2[0x3];                                     // 0x0039(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2AF0[0x3];                                     // 0x0039(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                CallFunc__________;                                // 0x003C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Array_Index_Variable;                       // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2EA3[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2AF1[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x0050(0x0030)(IsPlainOldData, NoDestructor)
 	class USceneComponent*                        CallFunc_Array_Get_Item;                           // 0x0080(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FHitResult                             CallFunc_K2_SetWorldTransform_SweepHitResult;      // 0x0088(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
@@ -242,20 +242,20 @@ static_assert(offsetof(Audio_Multi_Base_C___Minus__, CallFunc_Array_Get_Item) ==
 static_assert(offsetof(Audio_Multi_Base_C___Minus__, CallFunc_K2_SetWorldTransform_SweepHitResult) == 0x000088, "Member 'Audio_Multi_Base_C___Minus__::CallFunc_K2_SetWorldTransform_SweepHitResult' has a wrong offset!");
 
 // Function Audio_Multi_Base.Audio_Multi_Base_C.GamePlay
-// 0x001C (0x001C - 0x0000)
-struct Audio_Multi_Base_C_GamePlay final
+// 0x0038 (0x0038 - 0x0000)
+struct alignas(0x08) Audio_Multi_Base_C_GamePlay final
 {
 public:
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2EA4[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> ___delegate_Variable;                              // 0x0004(0x0014)(ConstParm, ZeroConstructor, NoDestructor)
-	int32                                         CallFunc_PostAkEvent_ReturnValue;                  // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2AF2[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> ___delegate_Variable;                              // 0x0008(0x0028)(ConstParm, ZeroConstructor)
+	int32                                         CallFunc_PostAkEvent_ReturnValue;                  // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-static_assert(alignof(Audio_Multi_Base_C_GamePlay) == 0x000004, "Wrong alignment on Audio_Multi_Base_C_GamePlay");
-static_assert(sizeof(Audio_Multi_Base_C_GamePlay) == 0x00001C, "Wrong size on Audio_Multi_Base_C_GamePlay");
+static_assert(alignof(Audio_Multi_Base_C_GamePlay) == 0x000008, "Wrong alignment on Audio_Multi_Base_C_GamePlay");
+static_assert(sizeof(Audio_Multi_Base_C_GamePlay) == 0x000038, "Wrong size on Audio_Multi_Base_C_GamePlay");
 static_assert(offsetof(Audio_Multi_Base_C_GamePlay, CallFunc_IsValid_ReturnValue) == 0x000000, "Member 'Audio_Multi_Base_C_GamePlay::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(Audio_Multi_Base_C_GamePlay, ___delegate_Variable) == 0x000004, "Member 'Audio_Multi_Base_C_GamePlay::___delegate_Variable' has a wrong offset!");
-static_assert(offsetof(Audio_Multi_Base_C_GamePlay, CallFunc_PostAkEvent_ReturnValue) == 0x000018, "Member 'Audio_Multi_Base_C_GamePlay::CallFunc_PostAkEvent_ReturnValue' has a wrong offset!");
+static_assert(offsetof(Audio_Multi_Base_C_GamePlay, ___delegate_Variable) == 0x000008, "Member 'Audio_Multi_Base_C_GamePlay::___delegate_Variable' has a wrong offset!");
+static_assert(offsetof(Audio_Multi_Base_C_GamePlay, CallFunc_PostAkEvent_ReturnValue) == 0x000030, "Member 'Audio_Multi_Base_C_GamePlay::CallFunc_PostAkEvent_ReturnValue' has a wrong offset!");
 
 }
 

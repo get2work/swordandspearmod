@@ -201,6 +201,31 @@ EKuroNiagaraEffectRegularType UKuroEffectLibrary::GetNiagaraSystemEffectRegularT
 }
 
 
+// Function KuroGameplay.KuroEffectLibrary.GetNpcDisappearDistance
+// (Final, Native, Static, Private, BlueprintCallable)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UKuroEffectLibrary::GetNpcDisappearDistance()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroEffectLibrary", "GetNpcDisappearDistance");
+
+	Params::KuroEffectLibrary_GetNpcDisappearDistance Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function KuroGameplay.KuroEffectLibrary.InitModelNiagaraSpec
 // (Final, Native, Static, Private, BlueprintCallable)
 // Parameters:
@@ -343,7 +368,7 @@ bool UKuroEffectLibrary::SetNiagaraFrameDeltaTime(class UNiagaraComponent* Niaga
 // Function KuroGameplay.KuroEffectLibrary.SetOnSystemFinishedDelegate
 // (Final, Native, Static, Private, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class UNiagaraComponent* NiagaraComponent)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class UNiagaraComponent* NiagaraComponent)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UKuroEffectLibrary::SetOnSystemFinishedDelegate(const TDelegate<void(class UNiagaraComponent* NiagaraComponent)>& Delegate)
 {
@@ -368,7 +393,7 @@ void UKuroEffectLibrary::SetOnSystemFinishedDelegate(const TDelegate<void(class 
 // Function KuroGameplay.KuroEffectLibrary.SetOnSystemPausedDelegate
 // (Final, Native, Static, Private, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class UNiagaraComponent* NiagaraComponent, bool IsPaused)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class UNiagaraComponent* NiagaraComponent, bool IsPaused)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UKuroEffectLibrary::SetOnSystemPausedDelegate(const TDelegate<void(class UNiagaraComponent* NiagaraComponent, bool IsPaused)>& Delegate)
 {
@@ -609,21 +634,21 @@ void UGameBudgetAllocator::AfterTickOutside(float DeltaSeconds)
 }
 
 
-// Function KuroGameplay.GameBudgetAllocator.SetCamera
+// Function KuroGameplay.GameBudgetAllocator.SetCenterActor
 // (Final, Native, Public)
 // Parameters:
-// class AActor*                           ActorActAsCamera                                       (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class AActor*                           CenterActor                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UGameBudgetAllocator::SetCamera(class AActor* ActorActAsCamera)
+void UGameBudgetAllocator::SetCenterActor(class AActor* CenterActor)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("GameBudgetAllocator", "SetCamera");
+		Func = Class->GetFunction("GameBudgetAllocator", "SetCenterActor");
 
-	Params::GameBudgetAllocator_SetCamera Parms{};
+	Params::GameBudgetAllocator_SetCenterActor Parms{};
 
-	Parms.ActorActAsCamera = ActorActAsCamera;
+	Parms.CenterActor = CenterActor;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -1275,6 +1300,42 @@ struct FTransform UKuroSequenceRuntimeFunctionLibrary::GetFrameTransform(class U
 	GetDefaultObj()->ProcessEvent(Func, &Parms);
 
 	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroGameplay.KuroSequenceRuntimeFunctionLibrary.GetFrameTransformByTag
+// (Final, Native, Static, Private, HasOutParams, HasDefaults, BlueprintCallable)
+// Parameters:
+// class UMovieSceneSequence*              Sequence                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FName                             Tag                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   OutsideFrame                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FTransform                       OutTransfom                                            (Parm, OutParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroSequenceRuntimeFunctionLibrary::GetFrameTransformByTag(class UMovieSceneSequence* Sequence, class FName Tag, int32 OutsideFrame, struct FTransform* OutTransfom)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroSequenceRuntimeFunctionLibrary", "GetFrameTransformByTag");
+
+	Params::KuroSequenceRuntimeFunctionLibrary_GetFrameTransformByTag Parms{};
+
+	Parms.Sequence = Sequence;
+	Parms.Tag = Tag;
+	Parms.OutsideFrame = OutsideFrame;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (OutTransfom != nullptr)
+		*OutTransfom = std::move(Parms.OutTransfom);
 
 	return Parms.ReturnValue;
 }

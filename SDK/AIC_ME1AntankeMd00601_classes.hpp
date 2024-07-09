@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "AIC_AICommon_classes.hpp"
 #include "SAiConditions_structs.hpp"
+#include "AIC_AICommon_classes.hpp"
 
 
 namespace SDK
@@ -27,10 +27,10 @@ public:
 	struct FSAiConditions                         ___H_K;                                            // 0x0788(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_AIC_ME1AntankeMd00601(int32 EntryPoint);
-	void Func______0(class ATsBaseCharacter_C* _r, const struct FGameplayTag& _MTag, class ATsBaseCharacter_C* ___);
-	void OnStart();
 	void __(bool bContent);
+	void OnStart();
+	void Func______0(class ATsBaseCharacter_C* _r, const struct FGameplayTag& _MTag, class ATsBaseCharacter_C* ___);
+	void ExecuteUbergraph_AIC_ME1AntankeMd00601(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

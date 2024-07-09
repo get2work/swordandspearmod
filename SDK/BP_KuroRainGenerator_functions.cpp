@@ -17,6 +17,44 @@
 namespace SDK
 {
 
+// Function BP_KuroRainGenerator.BP_KuroRainGenerator_C.StartWorldRain
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FSWorldRainComb                  Config                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UBP_WorldRainComponent_Common_C*  Comp                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_KuroRainGenerator_C::StartWorldRain(struct FSWorldRainComb& Config, class UBP_WorldRainComponent_Common_C* Comp)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_KuroRainGenerator_C", "StartWorldRain");
+
+	Params::BP_KuroRainGenerator_C_StartWorldRain Parms{};
+
+	Parms.Config = std::move(Config);
+	Parms.Comp = Comp;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Config = std::move(Parms.Config);
+}
+
+
+// Function BP_KuroRainGenerator.BP_KuroRainGenerator_C.UpdateMPC
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_KuroRainGenerator_C::UpdateMPC()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_KuroRainGenerator_C", "UpdateMPC");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function BP_KuroRainGenerator.BP_KuroRainGenerator_C.StopAll
 // (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 
@@ -26,6 +64,20 @@ void ABP_KuroRainGenerator_C::StopAll()
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("BP_KuroRainGenerator_C", "StopAll");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_KuroRainGenerator.BP_KuroRainGenerator_C.StartSnow_CommonDrop
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_KuroRainGenerator_C::StartSnow_CommonDrop()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_KuroRainGenerator_C", "StartSnow_CommonDrop");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -82,6 +134,20 @@ void ABP_KuroRainGenerator_C::StartRain_CommonReverse_Stable()
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("BP_KuroRainGenerator_C", "StartRain_CommonReverse_Stable");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_KuroRainGenerator.BP_KuroRainGenerator_C.UpdateCameraInfos
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_KuroRainGenerator_C::UpdateCameraInfos()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_KuroRainGenerator_C", "UpdateCameraInfos");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -253,6 +319,26 @@ void ABP_KuroRainGenerator_C::ReceiveBeginPlay()
 }
 
 
+// Function BP_KuroRainGenerator.BP_KuroRainGenerator_C.ReceiveEndPlay
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// EEndPlayReason                          EndPlayReason                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_KuroRainGenerator_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_KuroRainGenerator_C", "ReceiveEndPlay");
+
+	Params::BP_KuroRainGenerator_C_ReceiveEndPlay Parms{};
+
+	Parms.EndPlayReason = EndPlayReason;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function BP_KuroRainGenerator.BP_KuroRainGenerator_C.ExecuteUbergraph_BP_KuroRainGenerator
 // (Final, UbergraphFunction, HasDefaults)
 // Parameters:
@@ -270,20 +356,6 @@ void ABP_KuroRainGenerator_C::ExecuteUbergraph_BP_KuroRainGenerator(int32 EntryP
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_KuroRainGenerator.BP_KuroRainGenerator_C.UpdateCameraInfos
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void ABP_KuroRainGenerator_C::UpdateCameraInfos()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_KuroRainGenerator_C", "UpdateCameraInfos");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 }

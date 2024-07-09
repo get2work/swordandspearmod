@@ -17,7 +17,7 @@ namespace SDK
 {
 
 // AnimBlueprintGeneratedClass ABP_EParagliderMd10011.ABP_EParagliderMd10011_C
-// 0x0000 (0x0840 - 0x0840)
+// 0x0000 (0x0850 - 0x0850)
 class UABP_EParagliderMd10011_C final : public UABP_ParaglidingBase_C
 {
 public:
@@ -31,7 +31,7 @@ public:
 	}
 };
 static_assert(alignof(UABP_EParagliderMd10011_C) == 0x000010, "Wrong alignment on UABP_EParagliderMd10011_C");
-static_assert(sizeof(UABP_EParagliderMd10011_C) == 0x000840, "Wrong size on UABP_EParagliderMd10011_C");
+static_assert(sizeof(UABP_EParagliderMd10011_C) == 0x000850, "Wrong size on UABP_EParagliderMd10011_C");
 
 }
 

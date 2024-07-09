@@ -28,19 +28,18 @@ public:
 	bool                                          DetachWhenSkillEnd;                                // 0x0082(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	ESkillEffectType                              WhenSkillEnd;                                      // 0x0083(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          FasterStop;                                        // 0x0084(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2E69[0x3];                                     // 0x0085(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F7E[0x3];                                     // 0x0085(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	TSoftObjectPtr<class UEffectModelBase>        EffectDataAssetRef;                                // 0x0088(0x0030)(Edit, BlueprintVisible, UObjectWrapper, HasGetValueTypeHash)
 	float                                         AutoDetachTime;                                    // 0x00B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          PlayOnEnd;                                         // 0x00BC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2E6A[0x3];                                     // 0x00BD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F7F[0x3];                                     // 0x00BD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FGameplayTagContainer                  WithOutTag;                                        // 0x00C0(0x0020)(Edit, BlueprintVisible)
 	bool                                          NeedAnyTag;                                        // 0x00E0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
-	uint8                                         Pad_2E6B[0x7];                                     // 0x00E1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F80[0x7];                                     // 0x00E1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TMap<struct FGameplayTag, bool>               PlayNeedTags;                                      // 0x00E8(0x0050)(Edit, BlueprintVisible)
 	bool                                          IsWeaponEffect;                                    // 0x0138(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          RecycleWhenEnd;                                    // 0x0139(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          AlwaysLoop;                                        // 0x013A(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          NeedDelayTrigger;                                  // 0x013B(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 public:
 	bool K2_ValidateAssets();
@@ -79,7 +78,6 @@ static_assert(offsetof(UAnimNotifyStateEffect_C, PlayNeedTags) == 0x0000E8, "Mem
 static_assert(offsetof(UAnimNotifyStateEffect_C, IsWeaponEffect) == 0x000138, "Member 'UAnimNotifyStateEffect_C::IsWeaponEffect' has a wrong offset!");
 static_assert(offsetof(UAnimNotifyStateEffect_C, RecycleWhenEnd) == 0x000139, "Member 'UAnimNotifyStateEffect_C::RecycleWhenEnd' has a wrong offset!");
 static_assert(offsetof(UAnimNotifyStateEffect_C, AlwaysLoop) == 0x00013A, "Member 'UAnimNotifyStateEffect_C::AlwaysLoop' has a wrong offset!");
-static_assert(offsetof(UAnimNotifyStateEffect_C, NeedDelayTrigger) == 0x00013B, "Member 'UAnimNotifyStateEffect_C::NeedDelayTrigger' has a wrong offset!");
 
 }
 

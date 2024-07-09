@@ -13,6 +13,7 @@
 #include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
 #include "ProceduralMeshComponent_structs.hpp"
+#include "KuroRenderingRuntimeBPPlugin_structs.hpp"
 
 
 namespace SDK::Params
@@ -27,7 +28,7 @@ public:
 	bool                                          Param_InOut;                                       // 0x0004(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Less_FloatFloat_ReturnValue;              // 0x0005(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Greater_FloatFloat_ReturnValue;           // 0x0006(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D3B[0x1];                                     // 0x0007(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_370B[0x1];                                     // 0x0007(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue;          // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue;          // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -52,14 +53,14 @@ public:
 	struct FVector                                CallFunc_GetLevelEditorCameraLocationAndForward_Position; // 0x0008(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FRotator                               CallFunc_GetLevelEditorCameraLocationAndForward_Rotation; // 0x0014(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_GetLevelEditorCameraLocationAndForward_ReturnValue; // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D3C[0x3];                                     // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_370C[0x3];                                     // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_FClamp_ReturnValue;                       // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_GreaterGreater_VectorRotator_ReturnValue; // 0x0028(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue;          // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_FInterpTo_ReturnValue;                    // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue;         // 0x003C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Add_VectorVector_ReturnValue;             // 0x0048(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D3D[0x4];                                     // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_370D[0x4];                                     // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerCameraManager*                   CallFunc_GetPlayerCameraManager_ReturnValue;       // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FHitResult                             CallFunc_K2_SetWorldLocation_SweepHitResult;       // 0x0060(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
 	struct FVector                                CallFunc_GetActorForwardVector_ReturnValue;        // 0x00F4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -112,40 +113,40 @@ public:
 	int32                                         Counting;                                          // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TArray<struct FVector>                        RandomPosition;                                    // 0x0010(0x0010)(Edit, BlueprintVisible)
 	bool                                          TempBool;                                          // 0x0020(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D3E[0x3];                                     // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_370E[0x3];                                     // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                RandomNumberVectorBuffer;                          // 0x0024(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         RandomNumberBuffer;                                // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D3F[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_370F[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FLinearColor>                   VertexColorBuffer;                                 // 0x0038(0x0010)(Edit, BlueprintVisible)
 	TArray<struct FVector2D>                      UV0Buffer;                                         // 0x0048(0x0010)(Edit, BlueprintVisible)
 	TArray<int32>                                 TriangleBuffer;                                    // 0x0058(0x0010)(Edit, BlueprintVisible)
 	TArray<struct FVector>                        VertexBuffer;                                      // 0x0068(0x0010)(Edit, BlueprintVisible)
 	TArray<struct FVector>                        ___struct_Variable;                                // 0x0078(0x0010)(ConstParm, ReferenceParm)
 	int32                                         CallFunc_Max_ReturnValue;                          // 0x0088(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D40[0x4];                                     // 0x008C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3710[0x4];                                     // 0x008C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FVector>                        K2Node_MakeArray_Array;                            // 0x0090(0x0010)(ReferenceParm)
 	int32                                         CallFunc_Subtract_IntInt_ReturnValue;              // 0x00A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x00A4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D41[0x3];                                     // 0x00A5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3711[0x3];                                     // 0x00A5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Multiply_IntInt_ReturnValue;              // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Subtract_IntInt_ReturnValue_1;            // 0x00AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue;          // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D42[0x4];                                     // 0x00B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3712[0x4];                                     // 0x00B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FVector2D>                      ___struct_Variable_1;                              // 0x00B8(0x0010)(ConstParm, ReferenceParm)
 	float                                         CallFunc_RandomFloat_ReturnValue;                  // 0x00C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue_1;        // 0x00CC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Loop_Counter_Variable;                      // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x00D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Array_Index_Variable;                       // 0x00D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D43[0x4];                                     // 0x00DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3713[0x4];                                     // 0x00DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FVector2D>                      ___struct_Variable_2;                              // 0x00E0(0x0010)(ConstParm, ReferenceParm)
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue_2;        // 0x00F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Variable;                                   // 0x00F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D44[0x4];                                     // 0x00FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3714[0x4];                                     // 0x00FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x0100(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_LessEqual_IntInt_ReturnValue;             // 0x0110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D45[0x7];                                     // 0x0111(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3715[0x7];                                     // 0x0111(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0118(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x0128(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_2;              // 0x0138(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -155,22 +156,22 @@ public:
 	int32                                         CallFunc_Multiply_IntInt_ReturnValue_1;            // 0x0160(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Multiply_IntInt_ReturnValue_2;            // 0x0164(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_LessEqual_IntInt_ReturnValue_1;           // 0x0168(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D46[0x3];                                     // 0x0169(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3716[0x3];                                     // 0x0169(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_3;                 // 0x016C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Variable_2;                                 // 0x0170(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_4;                 // 0x0174(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_LessEqual_IntInt_ReturnValue_2;           // 0x0178(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D47[0x3];                                     // 0x0179(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3717[0x3];                                     // 0x0179(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_5;                 // 0x017C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Variable_3;                                 // 0x0180(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Percent_IntInt_ReturnValue;               // 0x0184(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Conv_IntToFloat_ReturnValue;              // 0x0188(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Divide_FloatFloat_ReturnValue;            // 0x018C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_LessEqual_IntInt_ReturnValue_3;           // 0x0190(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D48[0x3];                                     // 0x0191(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3718[0x3];                                     // 0x0191(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_FFloor_ReturnValue;                       // 0x0194(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_6;                 // 0x0198(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D49[0x4];                                     // 0x019C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3719[0x4];                                     // 0x019C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FVector2D>                      ___struct_Variable_3;                              // 0x01A0(0x0010)(ConstParm, ReferenceParm)
 	class FString                                 CallFunc_Conv_VectorToString_ReturnValue;          // 0x01B0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	TArray<struct FProcMeshTangent>               ___struct_Variable_4;                              // 0x01C0(0x0010)(ConstParm, ReferenceParm)
@@ -179,7 +180,7 @@ public:
 	class FString                                 CallFunc_Conv_BoolToString_ReturnValue;            // 0x01F0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_IntToString_ReturnValue_1;           // 0x0200(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_RandomInteger_ReturnValue;                // 0x0210(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D4A[0x4];                                     // 0x0214(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_371A[0x4];                                     // 0x0214(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_6;              // 0x0218(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_7;              // 0x0228(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	float                                         CallFunc_RandomFloatFromStream_ReturnValue;        // 0x0238(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -190,7 +191,7 @@ public:
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue_4;        // 0x0254(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Array_Get_Item;                           // 0x0258(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0264(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D4B[0x3];                                     // 0x0265(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_371B[0x3];                                     // 0x0265(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FLinearColor                           CallFunc_Conv_VectorToLinearColor_ReturnValue;     // 0x0268(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_BreakVector_X;                            // 0x0278(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_BreakVector_Y;                            // 0x027C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -201,22 +202,22 @@ public:
 	struct FVector                                ___struct_Variable_5;                              // 0x02A4(0x000C)(ConstParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_7;                 // 0x02B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector2D                              CallFunc_Conv_VectorToVector2D_ReturnValue;        // 0x02B4(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D4C[0x4];                                     // 0x02BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_371C[0x4];                                     // 0x02BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Conv_Vector2dToString_ReturnValue;        // 0x02C0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Array_Get_Item_1;                         // 0x02D0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x02DC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector2D                              CallFunc_Conv_VectorToVector2D_ReturnValue_1;      // 0x02E0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x02E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D4D[0x3];                                     // 0x02E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_371D[0x3];                                     // 0x02E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_Distance2D_ReturnValue;                   // 0x02EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_FloatToString_ReturnValue;           // 0x02F0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_FloatFloat_ReturnValue;           // 0x0300(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D4E[0x7];                                     // 0x0301(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_371E[0x7];                                     // 0x0301(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_8;              // 0x0308(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_BoolToString_ReturnValue_1;          // 0x0318(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_9;              // 0x0328(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue_5;        // 0x0338(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D4F[0x4];                                     // 0x033C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_371F[0x4];                                     // 0x033C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_10;             // 0x0340(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_11;             // 0x0350(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_12;             // 0x0360(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -294,20 +295,20 @@ public:
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_29;       // 0x04E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue_19;       // 0x04EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_30;       // 0x04F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D50[0x4];                                     // 0x04F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3720[0x4];                                     // 0x04F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Conv_FloatToString_ReturnValue_1;         // 0x04F8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_FloatFloat_ReturnValue_1;         // 0x0508(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D51[0x7];                                     // 0x0509(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3721[0x7];                                     // 0x0509(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_14;             // 0x0510(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_BoolToString_ReturnValue_2;          // 0x0520(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_15;             // 0x0530(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x0540(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D52[0x7];                                     // 0x0541(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3722[0x7];                                     // 0x0541(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_16;             // 0x0548(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_BoolToString_ReturnValue_3;          // 0x0558(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_17;             // 0x0568(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_BooleanAND_ReturnValue_1;                 // 0x0578(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D53[0x7];                                     // 0x0579(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3723[0x7];                                     // 0x0579(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_18;             // 0x0580(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_BoolToString_ReturnValue_4;          // 0x0590(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_19;             // 0x05A0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -502,17 +503,21 @@ static_assert(offsetof(BP_LensDropletManager_C_ConstructPolyMesh, CallFunc_Conca
 static_assert(offsetof(BP_LensDropletManager_C_ConstructPolyMesh, CallFunc_Concat_StrStr_ReturnValue_21) == 0x0005C0, "Member 'BP_LensDropletManager_C_ConstructPolyMesh::CallFunc_Concat_StrStr_ReturnValue_21' has a wrong offset!");
 
 // Function BP_LensDropletManager.BP_LensDropletManager_C.SetBasicDropletParameters
-// 0x0008 (0x0008 - 0x0000)
+// 0x000C (0x000C - 0x0000)
 struct BP_LensDropletManager_C_SetBasicDropletParameters final
 {
 public:
 	float                                         RainIntensity;                                     // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Param_Gravity;                                     // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EKuroRainType                                 Param_RainType;                                    // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          IsInCave;                                          // 0x0009(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_LensDropletManager_C_SetBasicDropletParameters) == 0x000004, "Wrong alignment on BP_LensDropletManager_C_SetBasicDropletParameters");
-static_assert(sizeof(BP_LensDropletManager_C_SetBasicDropletParameters) == 0x000008, "Wrong size on BP_LensDropletManager_C_SetBasicDropletParameters");
+static_assert(sizeof(BP_LensDropletManager_C_SetBasicDropletParameters) == 0x00000C, "Wrong size on BP_LensDropletManager_C_SetBasicDropletParameters");
 static_assert(offsetof(BP_LensDropletManager_C_SetBasicDropletParameters, RainIntensity) == 0x000000, "Member 'BP_LensDropletManager_C_SetBasicDropletParameters::RainIntensity' has a wrong offset!");
 static_assert(offsetof(BP_LensDropletManager_C_SetBasicDropletParameters, Param_Gravity) == 0x000004, "Member 'BP_LensDropletManager_C_SetBasicDropletParameters::Param_Gravity' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_SetBasicDropletParameters, Param_RainType) == 0x000008, "Member 'BP_LensDropletManager_C_SetBasicDropletParameters::Param_RainType' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_SetBasicDropletParameters, IsInCave) == 0x000009, "Member 'BP_LensDropletManager_C_SetBasicDropletParameters::IsInCave' has a wrong offset!");
 
 // Function BP_LensDropletManager.BP_LensDropletManager_C.EditorTick
 // 0x0004 (0x0004 - 0x0000)
@@ -537,60 +542,77 @@ static_assert(sizeof(BP_LensDropletManager_C_ReceiveTick) == 0x000004, "Wrong si
 static_assert(offsetof(BP_LensDropletManager_C_ReceiveTick, DeltaSeconds) == 0x000000, "Member 'BP_LensDropletManager_C_ReceiveTick::DeltaSeconds' has a wrong offset!");
 
 // Function BP_LensDropletManager.BP_LensDropletManager_C.ExecuteUbergraph_BP_LensDropletManager
-// 0x00B0 (0x00B0 - 0x0000)
+// 0x00D0 (0x00D0 - 0x0000)
 struct BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         K2Node_Event_DeltaSeconds_1;                       // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         K2Node_Event_DeltaSeconds;                         // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          ___bool_Has_Been_Initd_Variable;                   // 0x000C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D54[0x3];                                     // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          ___bool_IsClosed_Variable;                         // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3724[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         K2Node_Event_DeltaSeconds;                         // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_GetNumSections_ReturnValue;               // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D55[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3725[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x0018(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          ___bool_IsClosed_Variable;                         // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D56[0x7];                                     // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_Conv_FloatToString_ReturnValue;           // 0x0030(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	float                                         CallFunc_Multiply_FloatFloat_ReturnValue;          // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Greater_FloatFloat_ReturnValue;           // 0x0044(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D57[0x3];                                     // 0x0045(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_PerlinNoise1D_ReturnValue;                // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_FClamp_ReturnValue;                       // 0x004C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_1;        // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_2;        // 0x0054(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_3;        // 0x005C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Fraction_ReturnValue;                     // 0x0060(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue;              // 0x0064(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D58[0xB];                                     // 0x0065(0x000B)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x0070(0x0030)(IsPlainOldData, NoDestructor)
-	class AActor*                                 CallFunc_BeginDeferredActorSpawnFromClass_ReturnValue; // 0x00A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Conv_FloatToString_ReturnValue;           // 0x0028(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	float                                         CallFunc_Multiply_FloatFloat_ReturnValue;          // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_FloatFloat_ReturnValue;           // 0x003C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3726[0x3];                                     // 0x003D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_PerlinNoise1D_ReturnValue;                // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_FClamp_ReturnValue;                       // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          ___bool_Has_Been_Initd_Variable;                   // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3727[0x7];                                     // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x0050(0x0030)(IsPlainOldData, NoDestructor)
+	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_1;        // 0x0080(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_2;        // 0x0084(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 CallFunc_GetOwner_ReturnValue;                     // 0x0088(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_Fraction_ReturnValue;                     // 0x0090(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3728[0x4];                                     // 0x0094(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 CallFunc_BeginDeferredActorSpawnFromClass_ReturnValue; // 0x0098(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue;              // 0x00A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3729[0x7];                                     // 0x00A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ABP_Droplets_C*                         CallFunc_FinishSpawningActor_ReturnValue;          // 0x00A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_GetScalarParameterValue_ReturnValue;      // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x00B4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_GetScalarParameterValue_ReturnValue_1;    // 0x00B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_FloatFloat_ReturnValue_1;         // 0x00BC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_372A[0x3];                                     // 0x00BD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetScalarParameterValue_ReturnValue_2;    // 0x00C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_3;        // 0x00C4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_FloatFloat_ReturnValue_2;         // 0x00C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_372B[0x3];                                     // 0x00C9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_Add_FloatFloat_ReturnValue_1;             // 0x00CC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager) == 0x000010, "Wrong alignment on BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager");
-static_assert(sizeof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager) == 0x0000B0, "Wrong size on BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager");
+static_assert(sizeof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager) == 0x0000D0, "Wrong size on BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager");
 static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, EntryPoint) == 0x000000, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::EntryPoint' has a wrong offset!");
 static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, K2Node_Event_DeltaSeconds_1) == 0x000004, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::K2Node_Event_DeltaSeconds_1' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, K2Node_Event_DeltaSeconds) == 0x000008, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::K2Node_Event_DeltaSeconds' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, ___bool_Has_Been_Initd_Variable) == 0x00000C, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::___bool_Has_Been_Initd_Variable' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, ___bool_IsClosed_Variable) == 0x000008, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::___bool_IsClosed_Variable' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, K2Node_Event_DeltaSeconds) == 0x00000C, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::K2Node_Event_DeltaSeconds' has a wrong offset!");
 static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_GetNumSections_ReturnValue) == 0x000010, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_GetNumSections_ReturnValue' has a wrong offset!");
 static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Conv_IntToString_ReturnValue) == 0x000018, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Conv_IntToString_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, ___bool_IsClosed_Variable) == 0x000028, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::___bool_IsClosed_Variable' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Conv_FloatToString_ReturnValue) == 0x000030, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Conv_FloatToString_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Multiply_FloatFloat_ReturnValue) == 0x000040, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Multiply_FloatFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Greater_FloatFloat_ReturnValue) == 0x000044, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Greater_FloatFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_PerlinNoise1D_ReturnValue) == 0x000048, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_PerlinNoise1D_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_FClamp_ReturnValue) == 0x00004C, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_FClamp_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Multiply_FloatFloat_ReturnValue_1) == 0x000050, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Multiply_FloatFloat_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Multiply_FloatFloat_ReturnValue_2) == 0x000054, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Multiply_FloatFloat_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Add_FloatFloat_ReturnValue) == 0x000058, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Add_FloatFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Multiply_FloatFloat_ReturnValue_3) == 0x00005C, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Multiply_FloatFloat_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Fraction_ReturnValue) == 0x000060, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Fraction_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Less_FloatFloat_ReturnValue) == 0x000064, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Less_FloatFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_MakeTransform_ReturnValue) == 0x000070, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_MakeTransform_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_BeginDeferredActorSpawnFromClass_ReturnValue) == 0x0000A0, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_BeginDeferredActorSpawnFromClass_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Conv_FloatToString_ReturnValue) == 0x000028, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Conv_FloatToString_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Multiply_FloatFloat_ReturnValue) == 0x000038, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Multiply_FloatFloat_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Greater_FloatFloat_ReturnValue) == 0x00003C, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Greater_FloatFloat_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_PerlinNoise1D_ReturnValue) == 0x000040, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_PerlinNoise1D_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_FClamp_ReturnValue) == 0x000044, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_FClamp_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, ___bool_Has_Been_Initd_Variable) == 0x000048, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::___bool_Has_Been_Initd_Variable' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_MakeTransform_ReturnValue) == 0x000050, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_MakeTransform_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Multiply_FloatFloat_ReturnValue_1) == 0x000080, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Multiply_FloatFloat_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Multiply_FloatFloat_ReturnValue_2) == 0x000084, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Multiply_FloatFloat_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_GetOwner_ReturnValue) == 0x000088, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_GetOwner_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Fraction_ReturnValue) == 0x000090, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Fraction_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_BeginDeferredActorSpawnFromClass_ReturnValue) == 0x000098, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_BeginDeferredActorSpawnFromClass_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Less_FloatFloat_ReturnValue) == 0x0000A0, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Less_FloatFloat_ReturnValue' has a wrong offset!");
 static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_FinishSpawningActor_ReturnValue) == 0x0000A8, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_FinishSpawningActor_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_GetScalarParameterValue_ReturnValue) == 0x0000B0, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_GetScalarParameterValue_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Add_FloatFloat_ReturnValue) == 0x0000B4, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Add_FloatFloat_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_GetScalarParameterValue_ReturnValue_1) == 0x0000B8, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_GetScalarParameterValue_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Greater_FloatFloat_ReturnValue_1) == 0x0000BC, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Greater_FloatFloat_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_GetScalarParameterValue_ReturnValue_2) == 0x0000C0, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_GetScalarParameterValue_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Multiply_FloatFloat_ReturnValue_3) == 0x0000C4, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Multiply_FloatFloat_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Greater_FloatFloat_ReturnValue_2) == 0x0000C8, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Greater_FloatFloat_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager, CallFunc_Add_FloatFloat_ReturnValue_1) == 0x0000CC, "Member 'BP_LensDropletManager_C_ExecuteUbergraph_BP_LensDropletManager::CallFunc_Add_FloatFloat_ReturnValue_1' has a wrong offset!");
 
 }
 

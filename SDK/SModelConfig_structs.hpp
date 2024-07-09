@@ -11,10 +11,10 @@
 #include "Basic.hpp"
 
 #include "ESceneInteractionEffect_structs.hpp"
-#include "SNiagaraParam_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "GameplayTags_structs.hpp"
 #include "KuroRenderingRuntimeBPPlugin_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "SNiagaraParam_structs.hpp"
+#include "GameplayTags_structs.hpp"
 #include "EBodyType_structs.hpp"
 
 
@@ -27,7 +27,7 @@ struct FSModelConfig final
 {
 public:
 	int32                                         ID_3_6A014D4F486091DDAF9D4D9D32B8C4FF;             // 0x0000(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C57[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_364A[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TSoftClassPtr<class UClass>                   ___164_769F290B4EFC164B65A1599B535666B6;           // 0x0008(0x0030)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	TSoftObjectPtr<class USkeletalMesh>           Q_S_168_BEB7464046E518BA05D4C799C3CC4633;          // 0x0038(0x0030)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	TArray<TSoftObjectPtr<class USkeletalMesh>>   PQ_S_196_D82578F34F1E4A691036E99B5FB78226;         // 0x0068(0x0010)(Edit, BlueprintVisible)
@@ -46,7 +46,7 @@ public:
 	TMap<struct FGameplayTag, EKuroSceneInteractionState> _o__i___h_144_70E5A0E44592B5CC8C81789E5CBAF975;    // 0x02F8(0x0050)(Edit, BlueprintVisible)
 	TMap<struct FGameplayTag, ESceneInteractionEffect> _o__iyH_h_160_269D1C9D465A43640E572894290F2EA9;    // 0x0348(0x0050)(Edit, BlueprintVisible)
 	bool                                          IsHiddenWithCamera_180_E4B768F74ED8490D4EF4F7AC52E7AF3E; // 0x0398(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2C58[0x3];                                     // 0x0399(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_364B[0x3];                                     // 0x0399(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         ModelAlpha_184_38E22542455C4F4C5E1EDE82183BF375;   // 0x039C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         _WZO__188_E8CB9C9A43F04B2BF247FD9E233CBE80;        // 0x03A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         _____G___192_4AFA30A74F0864E1CEE43B930EDB3B36;     // 0x03A4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

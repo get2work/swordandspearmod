@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "KuroRenderingRuntimeBPPlugin_structs.hpp"
 #include "KuroRenderingRuntimeBPPlugin_classes.hpp"
 
@@ -25,15 +25,15 @@ class ABP_KuroRainGenerator_C final : public AKuroRainActorV2
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UNiagaraComponent*                      Niagara_CommonReverse_UrgentTurn;                  // 0x02C8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UBP_RainComponent_CommonReverse_C*      BP_RainComponent_CommonReverse_UrgentTurn;         // 0x02D0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      Niagara_CommonReverse_Fast;                        // 0x02D8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UBP_RainComponent_CommonReverse_C*      BP_RainComponent_CommonReverse_Fast;               // 0x02E0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      Niagara_CommonReverse_Stable;                      // 0x02E8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      Niagara_CommonDrop;                                // 0x02F0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      Niagara_CommonReverse_Lively;                      // 0x02F8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UBP_RainComponent_CommonReverse_C*      BP_RainComponent_CommonReverse_Stable;             // 0x0300(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UBP_RainComponent_CommonDrop_C*         BP_RainComponent_CommonDrop;                       // 0x0308(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBP_WorldRainComponent_Common_C*        BP_WorldRainComponent_RainCommonDrop;              // 0x02C8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBP_WorldRainComponent_Common_C*        BP_WorldRainComponent_Snow_CommonDrop;             // 0x02D0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      Niagara_CommonReverse_UrgentTurn;                  // 0x02D8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBP_RainComponent_CommonReverse_C*      BP_RainComponent_CommonReverse_UrgentTurn;         // 0x02E0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      Niagara_CommonReverse_Fast;                        // 0x02E8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBP_RainComponent_CommonReverse_C*      BP_RainComponent_CommonReverse_Fast;               // 0x02F0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      Niagara_CommonReverse_Stable;                      // 0x02F8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      Niagara_CommonReverse_Lively;                      // 0x0300(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UBP_RainComponent_CommonReverse_C*      BP_RainComponent_CommonReverse_Stable;             // 0x0308(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class UBP_RainComponent_CommonReverse_C*      BP_RainComponent_CommonReverse_Lively;             // 0x0310(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class USceneComponent*                        Scene;                                             // 0x0318(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 Handle;                                            // 0x0320(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -41,7 +41,7 @@ public:
 	float                                         TeleportDistanceToRestart;                         // 0x0330(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EKuroRainType                                 CachedRainType;                                    // 0x0334(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Transient, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EKuroRainType                                 CurrentRainType;                                   // 0x0335(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Transient, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_35AC[0x2];                                     // 0x0336(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_36A4[0x2];                                     // 0x0336(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         RainDensity;                                       // 0x0338(0x0004)(Edit, BlueprintVisible, ZeroConstructor, Transient, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                Wind;                                              // 0x033C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, Transient, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         RainFogDensity;                                    // 0x0348(0x0004)(Edit, BlueprintVisible, ZeroConstructor, Transient, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -50,11 +50,15 @@ public:
 	bool                                          IsEnabled;                                         // 0x0364(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Transient, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:
+	void StartWorldRain(struct FSWorldRainComb& Config, class UBP_WorldRainComponent_Common_C* Comp);
+	void UpdateMPC();
 	void StopAll();
+	void StartSnow_CommonDrop();
 	void StartRain_CommonReverse_UrgentTurn();
 	void StartRain_CommonReverse_Fast();
 	void UpdateRainGlobalParams();
 	void StartRain_CommonReverse_Stable();
+	void UpdateCameraInfos();
 	void StartRain_CommonReverse_Lively();
 	void StartRain_CommonDrop();
 	void DeactivateAll();
@@ -66,8 +70,8 @@ public:
 	void EnableRain();
 	void DisableRain();
 	void ReceiveBeginPlay();
+	void ReceiveEndPlay(EEndPlayReason EndPlayReason);
 	void ExecuteUbergraph_BP_KuroRainGenerator(int32 EntryPoint);
-	void UpdateCameraInfos();
 
 public:
 	static class UClass* StaticClass()
@@ -82,15 +86,15 @@ public:
 static_assert(alignof(ABP_KuroRainGenerator_C) == 0x000008, "Wrong alignment on ABP_KuroRainGenerator_C");
 static_assert(sizeof(ABP_KuroRainGenerator_C) == 0x000368, "Wrong size on ABP_KuroRainGenerator_C");
 static_assert(offsetof(ABP_KuroRainGenerator_C, UberGraphFrame) == 0x0002C0, "Member 'ABP_KuroRainGenerator_C::UberGraphFrame' has a wrong offset!");
-static_assert(offsetof(ABP_KuroRainGenerator_C, Niagara_CommonReverse_UrgentTurn) == 0x0002C8, "Member 'ABP_KuroRainGenerator_C::Niagara_CommonReverse_UrgentTurn' has a wrong offset!");
-static_assert(offsetof(ABP_KuroRainGenerator_C, BP_RainComponent_CommonReverse_UrgentTurn) == 0x0002D0, "Member 'ABP_KuroRainGenerator_C::BP_RainComponent_CommonReverse_UrgentTurn' has a wrong offset!");
-static_assert(offsetof(ABP_KuroRainGenerator_C, Niagara_CommonReverse_Fast) == 0x0002D8, "Member 'ABP_KuroRainGenerator_C::Niagara_CommonReverse_Fast' has a wrong offset!");
-static_assert(offsetof(ABP_KuroRainGenerator_C, BP_RainComponent_CommonReverse_Fast) == 0x0002E0, "Member 'ABP_KuroRainGenerator_C::BP_RainComponent_CommonReverse_Fast' has a wrong offset!");
-static_assert(offsetof(ABP_KuroRainGenerator_C, Niagara_CommonReverse_Stable) == 0x0002E8, "Member 'ABP_KuroRainGenerator_C::Niagara_CommonReverse_Stable' has a wrong offset!");
-static_assert(offsetof(ABP_KuroRainGenerator_C, Niagara_CommonDrop) == 0x0002F0, "Member 'ABP_KuroRainGenerator_C::Niagara_CommonDrop' has a wrong offset!");
-static_assert(offsetof(ABP_KuroRainGenerator_C, Niagara_CommonReverse_Lively) == 0x0002F8, "Member 'ABP_KuroRainGenerator_C::Niagara_CommonReverse_Lively' has a wrong offset!");
-static_assert(offsetof(ABP_KuroRainGenerator_C, BP_RainComponent_CommonReverse_Stable) == 0x000300, "Member 'ABP_KuroRainGenerator_C::BP_RainComponent_CommonReverse_Stable' has a wrong offset!");
-static_assert(offsetof(ABP_KuroRainGenerator_C, BP_RainComponent_CommonDrop) == 0x000308, "Member 'ABP_KuroRainGenerator_C::BP_RainComponent_CommonDrop' has a wrong offset!");
+static_assert(offsetof(ABP_KuroRainGenerator_C, BP_WorldRainComponent_RainCommonDrop) == 0x0002C8, "Member 'ABP_KuroRainGenerator_C::BP_WorldRainComponent_RainCommonDrop' has a wrong offset!");
+static_assert(offsetof(ABP_KuroRainGenerator_C, BP_WorldRainComponent_Snow_CommonDrop) == 0x0002D0, "Member 'ABP_KuroRainGenerator_C::BP_WorldRainComponent_Snow_CommonDrop' has a wrong offset!");
+static_assert(offsetof(ABP_KuroRainGenerator_C, Niagara_CommonReverse_UrgentTurn) == 0x0002D8, "Member 'ABP_KuroRainGenerator_C::Niagara_CommonReverse_UrgentTurn' has a wrong offset!");
+static_assert(offsetof(ABP_KuroRainGenerator_C, BP_RainComponent_CommonReverse_UrgentTurn) == 0x0002E0, "Member 'ABP_KuroRainGenerator_C::BP_RainComponent_CommonReverse_UrgentTurn' has a wrong offset!");
+static_assert(offsetof(ABP_KuroRainGenerator_C, Niagara_CommonReverse_Fast) == 0x0002E8, "Member 'ABP_KuroRainGenerator_C::Niagara_CommonReverse_Fast' has a wrong offset!");
+static_assert(offsetof(ABP_KuroRainGenerator_C, BP_RainComponent_CommonReverse_Fast) == 0x0002F0, "Member 'ABP_KuroRainGenerator_C::BP_RainComponent_CommonReverse_Fast' has a wrong offset!");
+static_assert(offsetof(ABP_KuroRainGenerator_C, Niagara_CommonReverse_Stable) == 0x0002F8, "Member 'ABP_KuroRainGenerator_C::Niagara_CommonReverse_Stable' has a wrong offset!");
+static_assert(offsetof(ABP_KuroRainGenerator_C, Niagara_CommonReverse_Lively) == 0x000300, "Member 'ABP_KuroRainGenerator_C::Niagara_CommonReverse_Lively' has a wrong offset!");
+static_assert(offsetof(ABP_KuroRainGenerator_C, BP_RainComponent_CommonReverse_Stable) == 0x000308, "Member 'ABP_KuroRainGenerator_C::BP_RainComponent_CommonReverse_Stable' has a wrong offset!");
 static_assert(offsetof(ABP_KuroRainGenerator_C, BP_RainComponent_CommonReverse_Lively) == 0x000310, "Member 'ABP_KuroRainGenerator_C::BP_RainComponent_CommonReverse_Lively' has a wrong offset!");
 static_assert(offsetof(ABP_KuroRainGenerator_C, Scene) == 0x000318, "Member 'ABP_KuroRainGenerator_C::Scene' has a wrong offset!");
 static_assert(offsetof(ABP_KuroRainGenerator_C, Handle) == 0x000320, "Member 'ABP_KuroRainGenerator_C::Handle' has a wrong offset!");

@@ -10,21 +10,21 @@
 
 #include "Basic.hpp"
 
+#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "EWeaponViewName_structs.hpp"
-#include "AnimGraphRuntime_structs.hpp"
 
 
 namespace SDK
 {
 
 // AnimBlueprintGeneratedClass ABP_Device_Common.ABP_Device_Common_C
-// 0x1720 (0x1AA0 - 0x0380)
+// 0x1750 (0x1AD0 - 0x0380)
 class UABP_Device_Common_C : public UAnimInstance
 {
 public:
-	uint8                                         Pad_35F1[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_35D3[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0380(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x0388(0x0038)()
 	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_35;                 // 0x03C0(0x0028)()
@@ -63,61 +63,61 @@ public:
 	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_12;                      // 0x0C30(0x0038)()
 	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_8;                    // 0x0C68(0x0090)()
 	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_11;                      // 0x0CF8(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_2;                      // 0x0D30(0x0138)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_10;                      // 0x0E68(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_16;                 // 0x0EA0(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_15;                 // 0x0EC8(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_14;                 // 0x0EF0(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_13;                 // 0x0F18(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_12;                 // 0x0F40(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_11;                 // 0x0F68(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_10;                 // 0x0F90(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_9;                  // 0x0FB8(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_8;                  // 0x0FE0(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_7;                  // 0x1008(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_6;                  // 0x1030(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_5;                  // 0x1058(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_4;                  // 0x1080(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_3;                  // 0x10A8(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_2;                  // 0x10D0(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_1;                  // 0x10F8(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult;                    // 0x1120(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_7;                    // 0x1148(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_9;                       // 0x11D8(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_6;                    // 0x1210(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_8;                       // 0x12A0(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_5;                    // 0x12D8(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_7;                       // 0x1368(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_4;                    // 0x13A0(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_6;                       // 0x1430(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_3;                    // 0x1468(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_5;                       // 0x14F8(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_2;                    // 0x1530(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_4;                       // 0x15C0(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_1;                    // 0x15F8(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_3;                       // 0x1688(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer;                      // 0x16C0(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_2;                       // 0x1750(0x0038)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_1;                       // 0x1788(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_1;                      // 0x17C0(0x0138)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult;                         // 0x18F8(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine;                        // 0x1930(0x0138)()
-	class ATsBaseCharacter_C*                     _r__;                                              // 0x1A68(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	bool                                          Weapon_Fire;                                       // 0x1A70(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_35F2[0x3];                                     // 0x1A71(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         BlendSpacePriority;                                // 0x1A74(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          ____;                                              // 0x1A78(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          IsUI;                                              // 0x1A79(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_35F3[0x2];                                     // 0x1A7A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         Open_delay;                                        // 0x1A7C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Delta_Time;                                        // 0x1A80(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          __s_fh;                                            // 0x1A84(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_35F4[0x3];                                     // 0x1A85(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         Fh_____4I_;                                        // 0x1A88(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         SMfh_4I_;                                          // 0x1A8C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsUiSceneRoleActor_C*                  UILb__;                                            // 0x1A90(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	EWeaponViewName                               UILb;                                              // 0x1A98(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          _c_____yH;                                         // 0x1A99(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_2;                      // 0x0D30(0x0148)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_10;                      // 0x0E78(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_16;                 // 0x0EB0(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_15;                 // 0x0ED8(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_14;                 // 0x0F00(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_13;                 // 0x0F28(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_12;                 // 0x0F50(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_11;                 // 0x0F78(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_10;                 // 0x0FA0(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_9;                  // 0x0FC8(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_8;                  // 0x0FF0(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_7;                  // 0x1018(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_6;                  // 0x1040(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_5;                  // 0x1068(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_4;                  // 0x1090(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_3;                  // 0x10B8(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_2;                  // 0x10E0(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_1;                  // 0x1108(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult;                    // 0x1130(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_7;                    // 0x1158(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_9;                       // 0x11E8(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_6;                    // 0x1220(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_8;                       // 0x12B0(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_5;                    // 0x12E8(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_7;                       // 0x1378(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_4;                    // 0x13B0(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_6;                       // 0x1440(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_3;                    // 0x1478(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_5;                       // 0x1508(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_2;                    // 0x1540(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_4;                       // 0x15D0(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_1;                    // 0x1608(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_3;                       // 0x1698(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer;                      // 0x16D0(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_2;                       // 0x1760(0x0038)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_1;                       // 0x1798(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_1;                      // 0x17D0(0x0148)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult;                         // 0x1918(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine;                        // 0x1950(0x0148)()
+	class ATsBaseCharacter_C*                     _r__;                                              // 0x1A98(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
+	bool                                          Weapon_Fire;                                       // 0x1AA0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_35D4[0x3];                                     // 0x1AA1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         BlendSpacePriority;                                // 0x1AA4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          ____;                                              // 0x1AA8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          IsUI;                                              // 0x1AA9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_35D5[0x2];                                     // 0x1AAA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         Open_delay;                                        // 0x1AAC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Delta_Time;                                        // 0x1AB0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          __s_fh;                                            // 0x1AB4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_35D6[0x3];                                     // 0x1AB5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         Fh_____4I_;                                        // 0x1AB8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         SMfh_4I_;                                          // 0x1ABC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsUiSceneRoleActor_C*                  UILb__;                                            // 0x1AC0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
+	EWeaponViewName                               UILb;                                              // 0x1AC8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          _c_____yH;                                         // 0x1AC9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:
 	void ExecuteUbergraph_ABP_Device_Common(int32 EntryPoint);
@@ -165,7 +165,7 @@ public:
 	}
 };
 static_assert(alignof(UABP_Device_Common_C) == 0x000010, "Wrong alignment on UABP_Device_Common_C");
-static_assert(sizeof(UABP_Device_Common_C) == 0x001AA0, "Wrong size on UABP_Device_Common_C");
+static_assert(sizeof(UABP_Device_Common_C) == 0x001AD0, "Wrong size on UABP_Device_Common_C");
 static_assert(offsetof(UABP_Device_Common_C, UberGraphFrame) == 0x000380, "Member 'UABP_Device_Common_C::UberGraphFrame' has a wrong offset!");
 static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_Root) == 0x000388, "Member 'UABP_Device_Common_C::AnimGraphNode_Root' has a wrong offset!");
 static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_35) == 0x0003C0, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_35' has a wrong offset!");
@@ -205,57 +205,57 @@ static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_12) == 0x
 static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_8) == 0x000C68, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_8' has a wrong offset!");
 static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_11) == 0x000CF8, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_11' has a wrong offset!");
 static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateMachine_2) == 0x000D30, "Member 'UABP_Device_Common_C::AnimGraphNode_StateMachine_2' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_10) == 0x000E68, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_10' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_16) == 0x000EA0, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_16' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_15) == 0x000EC8, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_15' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_14) == 0x000EF0, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_14' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_13) == 0x000F18, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_13' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_12) == 0x000F40, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_12' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_11) == 0x000F68, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_11' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_10) == 0x000F90, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_10' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_9) == 0x000FB8, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_9' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_8) == 0x000FE0, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_8' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_7) == 0x001008, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_7' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_6) == 0x001030, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_6' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_5) == 0x001058, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_5' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_4) == 0x001080, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_4' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_3) == 0x0010A8, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_3' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_2) == 0x0010D0, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_2' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_1) == 0x0010F8, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_1' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult) == 0x001120, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_7) == 0x001148, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_7' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_9) == 0x0011D8, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_9' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_6) == 0x001210, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_6' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_8) == 0x0012A0, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_8' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_5) == 0x0012D8, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_5' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_7) == 0x001368, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_7' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_4) == 0x0013A0, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_4' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_6) == 0x001430, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_6' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_3) == 0x001468, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_3' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_5) == 0x0014F8, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_5' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_2) == 0x001530, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_2' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_4) == 0x0015C0, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_4' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_1) == 0x0015F8, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_1' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_3) == 0x001688, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_3' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer) == 0x0016C0, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_2) == 0x001750, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_2' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_1) == 0x001788, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_1' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateMachine_1) == 0x0017C0, "Member 'UABP_Device_Common_C::AnimGraphNode_StateMachine_1' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult) == 0x0018F8, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateMachine) == 0x001930, "Member 'UABP_Device_Common_C::AnimGraphNode_StateMachine' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, _r__) == 0x001A68, "Member 'UABP_Device_Common_C::_r__' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, Weapon_Fire) == 0x001A70, "Member 'UABP_Device_Common_C::Weapon_Fire' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, BlendSpacePriority) == 0x001A74, "Member 'UABP_Device_Common_C::BlendSpacePriority' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, ____) == 0x001A78, "Member 'UABP_Device_Common_C::____' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, IsUI) == 0x001A79, "Member 'UABP_Device_Common_C::IsUI' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, Open_delay) == 0x001A7C, "Member 'UABP_Device_Common_C::Open_delay' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, Delta_Time) == 0x001A80, "Member 'UABP_Device_Common_C::Delta_Time' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, __s_fh) == 0x001A84, "Member 'UABP_Device_Common_C::__s_fh' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, Fh_____4I_) == 0x001A88, "Member 'UABP_Device_Common_C::Fh_____4I_' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, SMfh_4I_) == 0x001A8C, "Member 'UABP_Device_Common_C::SMfh_4I_' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, UILb__) == 0x001A90, "Member 'UABP_Device_Common_C::UILb__' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, UILb) == 0x001A98, "Member 'UABP_Device_Common_C::UILb' has a wrong offset!");
-static_assert(offsetof(UABP_Device_Common_C, _c_____yH) == 0x001A99, "Member 'UABP_Device_Common_C::_c_____yH' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_10) == 0x000E78, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_10' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_16) == 0x000EB0, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_16' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_15) == 0x000ED8, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_15' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_14) == 0x000F00, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_14' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_13) == 0x000F28, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_13' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_12) == 0x000F50, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_12' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_11) == 0x000F78, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_11' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_10) == 0x000FA0, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_10' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_9) == 0x000FC8, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_9' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_8) == 0x000FF0, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_8' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_7) == 0x001018, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_7' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_6) == 0x001040, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_6' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_5) == 0x001068, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_5' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_4) == 0x001090, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_4' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_3) == 0x0010B8, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_3' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_2) == 0x0010E0, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_2' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult_1) == 0x001108, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult_1' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_TransitionResult) == 0x001130, "Member 'UABP_Device_Common_C::AnimGraphNode_TransitionResult' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_7) == 0x001158, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_7' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_9) == 0x0011E8, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_9' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_6) == 0x001220, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_6' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_8) == 0x0012B0, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_8' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_5) == 0x0012E8, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_5' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_7) == 0x001378, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_7' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_4) == 0x0013B0, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_4' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_6) == 0x001440, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_6' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_3) == 0x001478, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_3' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_5) == 0x001508, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_5' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_2) == 0x001540, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_2' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_4) == 0x0015D0, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_4' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer_1) == 0x001608, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer_1' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_3) == 0x001698, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_3' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_SequencePlayer) == 0x0016D0, "Member 'UABP_Device_Common_C::AnimGraphNode_SequencePlayer' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_2) == 0x001760, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_2' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult_1) == 0x001798, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult_1' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateMachine_1) == 0x0017D0, "Member 'UABP_Device_Common_C::AnimGraphNode_StateMachine_1' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateResult) == 0x001918, "Member 'UABP_Device_Common_C::AnimGraphNode_StateResult' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, AnimGraphNode_StateMachine) == 0x001950, "Member 'UABP_Device_Common_C::AnimGraphNode_StateMachine' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, _r__) == 0x001A98, "Member 'UABP_Device_Common_C::_r__' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, Weapon_Fire) == 0x001AA0, "Member 'UABP_Device_Common_C::Weapon_Fire' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, BlendSpacePriority) == 0x001AA4, "Member 'UABP_Device_Common_C::BlendSpacePriority' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, ____) == 0x001AA8, "Member 'UABP_Device_Common_C::____' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, IsUI) == 0x001AA9, "Member 'UABP_Device_Common_C::IsUI' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, Open_delay) == 0x001AAC, "Member 'UABP_Device_Common_C::Open_delay' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, Delta_Time) == 0x001AB0, "Member 'UABP_Device_Common_C::Delta_Time' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, __s_fh) == 0x001AB4, "Member 'UABP_Device_Common_C::__s_fh' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, Fh_____4I_) == 0x001AB8, "Member 'UABP_Device_Common_C::Fh_____4I_' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, SMfh_4I_) == 0x001ABC, "Member 'UABP_Device_Common_C::SMfh_4I_' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, UILb__) == 0x001AC0, "Member 'UABP_Device_Common_C::UILb__' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, UILb) == 0x001AC8, "Member 'UABP_Device_Common_C::UILb' has a wrong offset!");
+static_assert(offsetof(UABP_Device_Common_C, _c_____yH) == 0x001AC9, "Member 'UABP_Device_Common_C::_c_____yH' has a wrong offset!");
 
 }
 

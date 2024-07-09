@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "ECharacterState_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "ECharacterState_structs.hpp"
 #include "SAiConditions_structs.hpp"
 
 
@@ -201,7 +201,7 @@ struct TsAiController_C_SetAiEnable final
 {
 public:
 	bool                                          Enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2BC1[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2812[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 Key;                                               // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 };
 static_assert(alignof(TsAiController_C_SetAiEnable) == 0x000008, "Wrong alignment on TsAiController_C_SetAiEnable");
@@ -313,7 +313,7 @@ struct TsAiController_C_AddSceneItemDestroyEventBinder final
 {
 public:
 	float                                         Distance;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2BC2[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2813[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UKuroActorEventBinder*                  EventBinder;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 };
 static_assert(alignof(TsAiController_C_AddSceneItemDestroyEventBinder) == 0x000008, "Wrong alignment on TsAiController_C_AddSceneItemDestroyEventBinder");
@@ -399,7 +399,7 @@ struct TsAiController_C_InitCooldownEvent final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2BC3[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2814[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UKuroBooleanEventBinder*                EventBinder;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 };
 static_assert(alignof(TsAiController_C_InitCooldownEvent) == 0x000008, "Wrong alignment on TsAiController_C_InitCooldownEvent");
@@ -491,6 +491,20 @@ public:
 static_assert(alignof(TsAiController_C_GetDebugStateMachine) == 0x000008, "Wrong alignment on TsAiController_C_GetDebugStateMachine");
 static_assert(sizeof(TsAiController_C_GetDebugStateMachine) == 0x000010, "Wrong size on TsAiController_C_GetDebugStateMachine");
 static_assert(offsetof(TsAiController_C_GetDebugStateMachine, Output) == 0x000000, "Member 'TsAiController_C_GetDebugStateMachine::Output' has a wrong offset!");
+
+// Function TsAiController.TsAiController_C.AicApplyBuffToTarget
+// 0x0010 (0x0010 - 0x0000)
+struct TsAiController_C_AicApplyBuffToTarget final
+{
+public:
+	int32                                         TargetId;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2815[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	int64                                         buffId;                                            // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(TsAiController_C_AicApplyBuffToTarget) == 0x000008, "Wrong alignment on TsAiController_C_AicApplyBuffToTarget");
+static_assert(sizeof(TsAiController_C_AicApplyBuffToTarget) == 0x000010, "Wrong size on TsAiController_C_AicApplyBuffToTarget");
+static_assert(offsetof(TsAiController_C_AicApplyBuffToTarget, TargetId) == 0x000000, "Member 'TsAiController_C_AicApplyBuffToTarget::TargetId' has a wrong offset!");
+static_assert(offsetof(TsAiController_C_AicApplyBuffToTarget, buffId) == 0x000008, "Member 'TsAiController_C_AicApplyBuffToTarget::buffId' has a wrong offset!");
 
 }
 

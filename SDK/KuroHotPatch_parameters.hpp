@@ -70,25 +70,25 @@ static_assert(sizeof(DownloaderProxy_HasComplete) == 0x000001, "Wrong size on Do
 static_assert(offsetof(DownloaderProxy_HasComplete, ReturnValue) == 0x000000, "Member 'DownloaderProxy_HasComplete::ReturnValue' has a wrong offset!");
 
 // Function KuroHotPatch.DownloaderProxy.SetCompleteCallback
-// 0x0014 (0x0014 - 0x0000)
+// 0x0028 (0x0028 - 0x0000)
 struct DownloaderProxy_SetCompleteCallback final
 {
 public:
-	TDelegate<void(uint8 DownloadState, int32 HttpState)> InCb;                                              // 0x0000(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+	TDelegate<void(uint8 DownloadState, int32 HttpState)> InCb;                                              // 0x0000(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(DownloaderProxy_SetCompleteCallback) == 0x000004, "Wrong alignment on DownloaderProxy_SetCompleteCallback");
-static_assert(sizeof(DownloaderProxy_SetCompleteCallback) == 0x000014, "Wrong size on DownloaderProxy_SetCompleteCallback");
+static_assert(sizeof(DownloaderProxy_SetCompleteCallback) == 0x000028, "Wrong size on DownloaderProxy_SetCompleteCallback");
 static_assert(offsetof(DownloaderProxy_SetCompleteCallback, InCb) == 0x000000, "Member 'DownloaderProxy_SetCompleteCallback::InCb' has a wrong offset!");
 
 // Function KuroHotPatch.DownloaderProxy.SetProgressCallback
-// 0x0014 (0x0014 - 0x0000)
+// 0x0028 (0x0028 - 0x0000)
 struct DownloaderProxy_SetProgressCallback final
 {
 public:
-	TDelegate<void(int64 ThisTimeReceiveSize, int64 ReceivedSize, int64 SavedSize)> InCb;                                              // 0x0000(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+	TDelegate<void(int64 ThisTimeReceiveSize, int64 ReceivedSize, int64 SavedSize)> InCb;                                              // 0x0000(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(DownloaderProxy_SetProgressCallback) == 0x000004, "Wrong alignment on DownloaderProxy_SetProgressCallback");
-static_assert(sizeof(DownloaderProxy_SetProgressCallback) == 0x000014, "Wrong size on DownloaderProxy_SetProgressCallback");
+static_assert(sizeof(DownloaderProxy_SetProgressCallback) == 0x000028, "Wrong size on DownloaderProxy_SetProgressCallback");
 static_assert(offsetof(DownloaderProxy_SetProgressCallback, InCb) == 0x000000, "Member 'DownloaderProxy_SetProgressCallback::InCb' has a wrong offset!");
 
 // Function KuroHotPatch.DownloaderProxy.Start
@@ -103,10 +103,10 @@ public:
 	float                                         InLimitTime;                                       // 0x0038(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bForceNew;                                         // 0x003C(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          InCache;                                           // 0x003D(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DA2[0x2];                                     // 0x003E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E02[0x2];                                     // 0x003E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 Sha1;                                              // 0x0040(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         InTimeout;                                         // 0x0050(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DA3[0x4];                                     // 0x0054(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E03[0x4];                                     // 0x0054(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(DownloaderProxy_Start) == 0x000008, "Wrong alignment on DownloaderProxy_Start");
 static_assert(sizeof(DownloaderProxy_Start) == 0x000058, "Wrong size on DownloaderProxy_Start");
@@ -150,7 +150,7 @@ public:
 	class FString                                 FilePath;                                          // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 CheckSha1Hash;                                     // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DA5[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E05[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroLauncherLibrary_CheckFileSha1) == 0x000008, "Wrong alignment on KuroLauncherLibrary_CheckFileSha1");
 static_assert(sizeof(KuroLauncherLibrary_CheckFileSha1) == 0x000028, "Wrong size on KuroLauncherLibrary_CheckFileSha1");
@@ -166,7 +166,7 @@ public:
 	class FString                                 InCipher;                                          // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 OutPlain;                                          // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DA6[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E06[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroLauncherLibrary_Decrypt) == 0x000008, "Wrong alignment on KuroLauncherLibrary_Decrypt");
 static_assert(sizeof(KuroLauncherLibrary_Decrypt) == 0x000028, "Wrong size on KuroLauncherLibrary_Decrypt");
@@ -181,7 +181,7 @@ struct KuroLauncherLibrary_DeleteDirectory final
 public:
 	class FString                                 DirPath;                                           // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DA7[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E07[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroLauncherLibrary_DeleteDirectory) == 0x000008, "Wrong alignment on KuroLauncherLibrary_DeleteDirectory");
 static_assert(sizeof(KuroLauncherLibrary_DeleteDirectory) == 0x000018, "Wrong size on KuroLauncherLibrary_DeleteDirectory");
@@ -195,7 +195,7 @@ struct KuroLauncherLibrary_DeleteFile final
 public:
 	class FString                                 FilePath;                                          // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DA8[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E08[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroLauncherLibrary_DeleteFile) == 0x000008, "Wrong alignment on KuroLauncherLibrary_DeleteFile");
 static_assert(sizeof(KuroLauncherLibrary_DeleteFile) == 0x000018, "Wrong size on KuroLauncherLibrary_DeleteFile");
@@ -210,7 +210,7 @@ public:
 	class FString                                 CheckPath;                                         // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int64                                         CheckSize;                                         // 0x0010(0x0008)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DA9[0x7];                                     // 0x0019(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E09[0x7];                                     // 0x0019(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroLauncherLibrary_DoesDiskHaveEnoughSpace) == 0x000008, "Wrong alignment on KuroLauncherLibrary_DoesDiskHaveEnoughSpace");
 static_assert(sizeof(KuroLauncherLibrary_DoesDiskHaveEnoughSpace) == 0x000020, "Wrong size on KuroLauncherLibrary_DoesDiskHaveEnoughSpace");
@@ -226,7 +226,7 @@ public:
 	class FString                                 InPlain;                                           // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 OutCipher;                                         // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DAA[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E0A[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroLauncherLibrary_Encrypt) == 0x000008, "Wrong alignment on KuroLauncherLibrary_Encrypt");
 static_assert(sizeof(KuroLauncherLibrary_Encrypt) == 0x000028, "Wrong size on KuroLauncherLibrary_Encrypt");
@@ -298,7 +298,7 @@ public:
 	class FString                                 DefaultValue;                                      // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 OutStr;                                            // 0x0020(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0030(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DAB[0x7];                                     // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E0B[0x7];                                     // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroLauncherLibrary_GetConfig) == 0x000008, "Wrong alignment on KuroLauncherLibrary_GetConfig");
 static_assert(sizeof(KuroLauncherLibrary_GetConfig) == 0x000038, "Wrong size on KuroLauncherLibrary_GetConfig");
@@ -329,7 +329,7 @@ public:
 	class FString                                 Key;                                               // 0x0010(0x0010)(ConstParm, Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 OutStr;                                            // 0x0020(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0030(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DAC[0x7];                                     // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E0C[0x7];                                     // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroLauncherLibrary_GetGConfigString) == 0x000008, "Wrong alignment on KuroLauncherLibrary_GetGConfigString");
 static_assert(sizeof(KuroLauncherLibrary_GetGConfigString) == 0x000038, "Wrong size on KuroLauncherLibrary_GetGConfigString");
@@ -411,7 +411,7 @@ struct KuroLauncherLibrary_MakeDirectory final
 public:
 	class FString                                 DirPath;                                           // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DAD[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E0D[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroLauncherLibrary_MakeDirectory) == 0x000008, "Wrong alignment on KuroLauncherLibrary_MakeDirectory");
 static_assert(sizeof(KuroLauncherLibrary_MakeDirectory) == 0x000018, "Wrong size on KuroLauncherLibrary_MakeDirectory");
@@ -426,7 +426,7 @@ public:
 	class FString                                 DstPath;                                           // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 SrcPath;                                           // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DAE[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E0E[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroLauncherLibrary_MoveFile) == 0x000008, "Wrong alignment on KuroLauncherLibrary_MoveFile");
 static_assert(sizeof(KuroLauncherLibrary_MoveFile) == 0x000028, "Wrong size on KuroLauncherLibrary_MoveFile");
@@ -500,6 +500,24 @@ static_assert(alignof(KuroLauncherLibrary_SetRestartApp) == 0x000001, "Wrong ali
 static_assert(sizeof(KuroLauncherLibrary_SetRestartApp) == 0x000001, "Wrong size on KuroLauncherLibrary_SetRestartApp");
 static_assert(offsetof(KuroLauncherLibrary_SetRestartApp, RestartType) == 0x000000, "Member 'KuroLauncherLibrary_SetRestartApp::RestartType' has a wrong offset!");
 
+// Function KuroHotPatch.KuroPakMountStatic.MakePakPatch
+// 0x0038 (0x0038 - 0x0000)
+struct KuroPakMountStatic_MakePakPatch final
+{
+public:
+	class FString                                 OldPakPath;                                        // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 DiffPath;                                          // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 NewPatchPath;                                      // 0x0020(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0030(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1E0F[0x7];                                     // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(KuroPakMountStatic_MakePakPatch) == 0x000008, "Wrong alignment on KuroPakMountStatic_MakePakPatch");
+static_assert(sizeof(KuroPakMountStatic_MakePakPatch) == 0x000038, "Wrong size on KuroPakMountStatic_MakePakPatch");
+static_assert(offsetof(KuroPakMountStatic_MakePakPatch, OldPakPath) == 0x000000, "Member 'KuroPakMountStatic_MakePakPatch::OldPakPath' has a wrong offset!");
+static_assert(offsetof(KuroPakMountStatic_MakePakPatch, DiffPath) == 0x000010, "Member 'KuroPakMountStatic_MakePakPatch::DiffPath' has a wrong offset!");
+static_assert(offsetof(KuroPakMountStatic_MakePakPatch, NewPatchPath) == 0x000020, "Member 'KuroPakMountStatic_MakePakPatch::NewPatchPath' has a wrong offset!");
+static_assert(offsetof(KuroPakMountStatic_MakePakPatch, ReturnValue) == 0x000030, "Member 'KuroPakMountStatic_MakePakPatch::ReturnValue' has a wrong offset!");
+
 // Function KuroHotPatch.KuroPakMountStatic.MountFromManifest
 // 0x0010 (0x0010 - 0x0000)
 struct KuroPakMountStatic_MountFromManifest final
@@ -518,7 +536,7 @@ struct KuroPakMountStatic_MountPak final
 public:
 	class FString                                 Path;                                              // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Order;                                             // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1DAF[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1E10[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroPakMountStatic_MountPak) == 0x000008, "Wrong alignment on KuroPakMountStatic_MountPak");
 static_assert(sizeof(KuroPakMountStatic_MountPak) == 0x000018, "Wrong size on KuroPakMountStatic_MountPak");

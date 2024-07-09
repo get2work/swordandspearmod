@@ -17,17 +17,30 @@ namespace SDK::Params
 {
 
 // Function BP_VolumetricSphereLightSuperFar.BP_VolumetricSphereLightSuperFar_C.ExecuteUbergraph_BP_VolumetricSphereLightSuperFar
-// 0x0008 (0x0008 - 0x0000)
+// 0x000C (0x000C - 0x0000)
 struct BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         K2Node_Event_DeltaSeconds;                         // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         K2Node_Event_DeltaSeconds_1;                       // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         K2Node_Event_DeltaSeconds;                         // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar) == 0x000004, "Wrong alignment on BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar");
-static_assert(sizeof(BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar) == 0x000008, "Wrong size on BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar");
+static_assert(sizeof(BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar) == 0x00000C, "Wrong size on BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar");
 static_assert(offsetof(BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar, EntryPoint) == 0x000000, "Member 'BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar::EntryPoint' has a wrong offset!");
-static_assert(offsetof(BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar, K2Node_Event_DeltaSeconds) == 0x000004, "Member 'BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar::K2Node_Event_DeltaSeconds' has a wrong offset!");
+static_assert(offsetof(BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar, K2Node_Event_DeltaSeconds_1) == 0x000004, "Member 'BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar::K2Node_Event_DeltaSeconds_1' has a wrong offset!");
+static_assert(offsetof(BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar, K2Node_Event_DeltaSeconds) == 0x000008, "Member 'BP_VolumetricSphereLightSuperFar_C_ExecuteUbergraph_BP_VolumetricSphereLightSuperFar::K2Node_Event_DeltaSeconds' has a wrong offset!");
+
+// Function BP_VolumetricSphereLightSuperFar.BP_VolumetricSphereLightSuperFar_C.EditorTick
+// 0x0004 (0x0004 - 0x0000)
+struct BP_VolumetricSphereLightSuperFar_C_EditorTick final
+{
+public:
+	float                                         DeltaSeconds;                                      // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(BP_VolumetricSphereLightSuperFar_C_EditorTick) == 0x000004, "Wrong alignment on BP_VolumetricSphereLightSuperFar_C_EditorTick");
+static_assert(sizeof(BP_VolumetricSphereLightSuperFar_C_EditorTick) == 0x000004, "Wrong size on BP_VolumetricSphereLightSuperFar_C_EditorTick");
+static_assert(offsetof(BP_VolumetricSphereLightSuperFar_C_EditorTick, DeltaSeconds) == 0x000000, "Member 'BP_VolumetricSphereLightSuperFar_C_EditorTick::DeltaSeconds' has a wrong offset!");
 
 // Function BP_VolumetricSphereLightSuperFar.BP_VolumetricSphereLightSuperFar_C.ReceiveTick
 // 0x0004 (0x0004 - 0x0000)
@@ -67,7 +80,7 @@ public:
 	class UWorld*                                 CallFunc_GetWorld_ReturnValue;                     // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_GetWorldCameraLocation_OutCameraLocation; // 0x0008(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GetWorldCameraLocation_ReturnValue;       // 0x0014(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_396E[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3BC0[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue;          // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_GetActorLocationRef_RefLocation;          // 0x001C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Vector_Distance_ReturnValue;              // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

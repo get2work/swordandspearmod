@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "AnimGraphRuntime_structs.hpp"
 
 
 namespace SDK
@@ -27,15 +27,6 @@ enum class ECombineCurveMode : uint8
 	Override                                 = 2,
 	CleanAndOverride                         = 3,
 	ECombineCurveMode_MAX                    = 4,
-};
-
-// Enum KuroAnim.EEyeBlinkMode
-// NumValues: 0x0003
-enum class EEyeBlinkMode : uint8
-{
-	Texture                                  = 0,
-	Morph                                    = 1,
-	EEyeBlinkMode_MAX                        = 2,
 };
 
 // Enum KuroAnim.ECollisionType
@@ -182,20 +173,21 @@ enum class ECharMoveStateType : uint8
 	Flying                                   = 23,
 	EnterClimb                               = 24,
 	ExitClimb                                = 25,
-	Ski                                      = 26,
+	NormalSki                                = 26,
 	StandUp                                  = 27,
 	ECharMoveStateType_MAX                   = 28,
 };
 
 // Enum KuroAnim.ECharPositionStateType
-// NumValues: 0x0005
+// NumValues: 0x0006
 enum class ECharPositionStateType : uint8
 {
 	Ground                                   = 0,
 	Climb                                    = 1,
 	Air                                      = 2,
 	Water                                    = 3,
-	ECharPositionStateType_MAX               = 4,
+	Ski                                      = 4,
+	ECharPositionStateType_MAX               = 5,
 };
 
 // Enum KuroAnim.SightLockTurnMode
@@ -249,179 +241,6 @@ enum class EKuroHumanIKMode : uint8
 	SlideMode                                = 3,
 	KuroHumanIKMode_MAX                      = 4,
 };
-
-// ScriptStruct KuroAnim.AnimNode_EyeBlink
-// 0x0078 (0x0088 - 0x0010)
-struct FAnimNode_EyeBlink final : public FAnimNode_Base
-{
-public:
-	struct FPoseLink                              Base;                                              // 0x0010(0x0010)(Edit, BlueprintVisible, NoDestructor, Protected, NativeAccessSpecifierProtected)
-	struct FPoseLink                              CurveAnim;                                         // 0x0020(0x0010)(Edit, BlueprintVisible, NoDestructor, Protected, NativeAccessSpecifierProtected)
-	EEyeBlinkMode                                 BlinkMode;                                         // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1A48[0x3];                                     // 0x0031(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         TexEyeOpenId;                                      // 0x0034(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	float                                         TexEyeCloseId;                                     // 0x0038(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	float                                         Alpha;                                             // 0x003C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	float                                         TexEyeCloseThreshold;                              // 0x0040(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1A49[0x4];                                     // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class USkeletalMeshComponent*                 TexFaceMeshComp;                                   // 0x0048(0x0008)(Edit, BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	class FName                                   TexMatSlotName;                                    // 0x0050(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	class FName                                   TexFaceSwitchKey;                                  // 0x005C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	class FName                                   TexTargetCurveName;                                // 0x0068(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1A4A[0x14];                                    // 0x0074(0x0014)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-static_assert(alignof(FAnimNode_EyeBlink) == 0x000008, "Wrong alignment on FAnimNode_EyeBlink");
-static_assert(sizeof(FAnimNode_EyeBlink) == 0x000088, "Wrong size on FAnimNode_EyeBlink");
-static_assert(offsetof(FAnimNode_EyeBlink, Base) == 0x000010, "Member 'FAnimNode_EyeBlink::Base' has a wrong offset!");
-static_assert(offsetof(FAnimNode_EyeBlink, CurveAnim) == 0x000020, "Member 'FAnimNode_EyeBlink::CurveAnim' has a wrong offset!");
-static_assert(offsetof(FAnimNode_EyeBlink, BlinkMode) == 0x000030, "Member 'FAnimNode_EyeBlink::BlinkMode' has a wrong offset!");
-static_assert(offsetof(FAnimNode_EyeBlink, TexEyeOpenId) == 0x000034, "Member 'FAnimNode_EyeBlink::TexEyeOpenId' has a wrong offset!");
-static_assert(offsetof(FAnimNode_EyeBlink, TexEyeCloseId) == 0x000038, "Member 'FAnimNode_EyeBlink::TexEyeCloseId' has a wrong offset!");
-static_assert(offsetof(FAnimNode_EyeBlink, Alpha) == 0x00003C, "Member 'FAnimNode_EyeBlink::Alpha' has a wrong offset!");
-static_assert(offsetof(FAnimNode_EyeBlink, TexEyeCloseThreshold) == 0x000040, "Member 'FAnimNode_EyeBlink::TexEyeCloseThreshold' has a wrong offset!");
-static_assert(offsetof(FAnimNode_EyeBlink, TexFaceMeshComp) == 0x000048, "Member 'FAnimNode_EyeBlink::TexFaceMeshComp' has a wrong offset!");
-static_assert(offsetof(FAnimNode_EyeBlink, TexMatSlotName) == 0x000050, "Member 'FAnimNode_EyeBlink::TexMatSlotName' has a wrong offset!");
-static_assert(offsetof(FAnimNode_EyeBlink, TexFaceSwitchKey) == 0x00005C, "Member 'FAnimNode_EyeBlink::TexFaceSwitchKey' has a wrong offset!");
-static_assert(offsetof(FAnimNode_EyeBlink, TexTargetCurveName) == 0x000068, "Member 'FAnimNode_EyeBlink::TexTargetCurveName' has a wrong offset!");
-
-// ScriptStruct KuroAnim.AdditiveBlendAlpha
-// 0x000C (0x000C - 0x0000)
-struct FAdditiveBlendAlpha final
-{
-public:
-	float                                         MeshSpaceAlpha;                                    // 0x0000(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         AdditiveAlpha;                                     // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         OverlayAlpha;                                      // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-static_assert(alignof(FAdditiveBlendAlpha) == 0x000004, "Wrong alignment on FAdditiveBlendAlpha");
-static_assert(sizeof(FAdditiveBlendAlpha) == 0x00000C, "Wrong size on FAdditiveBlendAlpha");
-static_assert(offsetof(FAdditiveBlendAlpha, MeshSpaceAlpha) == 0x000000, "Member 'FAdditiveBlendAlpha::MeshSpaceAlpha' has a wrong offset!");
-static_assert(offsetof(FAdditiveBlendAlpha, AdditiveAlpha) == 0x000004, "Member 'FAdditiveBlendAlpha::AdditiveAlpha' has a wrong offset!");
-static_assert(offsetof(FAdditiveBlendAlpha, OverlayAlpha) == 0x000008, "Member 'FAdditiveBlendAlpha::OverlayAlpha' has a wrong offset!");
-
-// ScriptStruct KuroAnim.BranchBlendFilter
-// 0x0018 (0x0018 - 0x0000)
-struct FBranchBlendFilter final
-{
-public:
-	struct FBoneReference                         BoneConfig;                                        // 0x0000(0x0014)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-	int32                                         BlendDepth;                                        // 0x0014(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-static_assert(alignof(FBranchBlendFilter) == 0x000004, "Wrong alignment on FBranchBlendFilter");
-static_assert(sizeof(FBranchBlendFilter) == 0x000018, "Wrong size on FBranchBlendFilter");
-static_assert(offsetof(FBranchBlendFilter, BoneConfig) == 0x000000, "Member 'FBranchBlendFilter::BoneConfig' has a wrong offset!");
-static_assert(offsetof(FBranchBlendFilter, BlendDepth) == 0x000014, "Member 'FBranchBlendFilter::BlendDepth' has a wrong offset!");
-
-// ScriptStruct KuroAnim.MaskLayer
-// 0x0010 (0x0010 - 0x0000)
-struct FMaskLayer final
-{
-public:
-	TArray<struct FBranchBlendFilter>             MaskLayer;                                         // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
-};
-static_assert(alignof(FMaskLayer) == 0x000008, "Wrong alignment on FMaskLayer");
-static_assert(sizeof(FMaskLayer) == 0x000010, "Wrong size on FMaskLayer");
-static_assert(offsetof(FMaskLayer, MaskLayer) == 0x000000, "Member 'FMaskLayer::MaskLayer' has a wrong offset!");
-
-// ScriptStruct KuroAnim.AnimNode_AdditiveBoneBlend
-// 0x01B0 (0x01C0 - 0x0010)
-struct FAnimNode_AdditiveBoneBlend final : public FAnimNode_Base
-{
-public:
-	struct FPoseLink                              BaseLayer;                                         // 0x0010(0x0010)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-	struct FPoseLink                              OverlayLayer;                                      // 0x0020(0x0010)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-	struct FPoseLink                              AdditiveBasePose;                                  // 0x0030(0x0010)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-	TArray<struct FAdditiveBlendAlpha>            AdditiveBlendAlpha;                                // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
-	bool                                          bMeshSpaceAdd;                                     // 0x0050(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A4B[0x7];                                     // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FMaskLayer>                     LayerSetup;                                        // 0x0058(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
-	float                                         Alpha;                                             // 0x0068(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         ChestBlendDepth;                                   // 0x006C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bDebug;                                            // 0x0070(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A4C[0x7];                                     // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FBoneReference>                 SupperotBoneConfigs;                               // 0x0078(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
-	TMap<class FName, int32>                      SpecialCurves;                                     // 0x0088(0x0050)(Edit, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A4D[0xE8];                                    // 0x00D8(0x00E8)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-static_assert(alignof(FAnimNode_AdditiveBoneBlend) == 0x000008, "Wrong alignment on FAnimNode_AdditiveBoneBlend");
-static_assert(sizeof(FAnimNode_AdditiveBoneBlend) == 0x0001C0, "Wrong size on FAnimNode_AdditiveBoneBlend");
-static_assert(offsetof(FAnimNode_AdditiveBoneBlend, BaseLayer) == 0x000010, "Member 'FAnimNode_AdditiveBoneBlend::BaseLayer' has a wrong offset!");
-static_assert(offsetof(FAnimNode_AdditiveBoneBlend, OverlayLayer) == 0x000020, "Member 'FAnimNode_AdditiveBoneBlend::OverlayLayer' has a wrong offset!");
-static_assert(offsetof(FAnimNode_AdditiveBoneBlend, AdditiveBasePose) == 0x000030, "Member 'FAnimNode_AdditiveBoneBlend::AdditiveBasePose' has a wrong offset!");
-static_assert(offsetof(FAnimNode_AdditiveBoneBlend, AdditiveBlendAlpha) == 0x000040, "Member 'FAnimNode_AdditiveBoneBlend::AdditiveBlendAlpha' has a wrong offset!");
-static_assert(offsetof(FAnimNode_AdditiveBoneBlend, bMeshSpaceAdd) == 0x000050, "Member 'FAnimNode_AdditiveBoneBlend::bMeshSpaceAdd' has a wrong offset!");
-static_assert(offsetof(FAnimNode_AdditiveBoneBlend, LayerSetup) == 0x000058, "Member 'FAnimNode_AdditiveBoneBlend::LayerSetup' has a wrong offset!");
-static_assert(offsetof(FAnimNode_AdditiveBoneBlend, Alpha) == 0x000068, "Member 'FAnimNode_AdditiveBoneBlend::Alpha' has a wrong offset!");
-static_assert(offsetof(FAnimNode_AdditiveBoneBlend, ChestBlendDepth) == 0x00006C, "Member 'FAnimNode_AdditiveBoneBlend::ChestBlendDepth' has a wrong offset!");
-static_assert(offsetof(FAnimNode_AdditiveBoneBlend, bDebug) == 0x000070, "Member 'FAnimNode_AdditiveBoneBlend::bDebug' has a wrong offset!");
-static_assert(offsetof(FAnimNode_AdditiveBoneBlend, SupperotBoneConfigs) == 0x000078, "Member 'FAnimNode_AdditiveBoneBlend::SupperotBoneConfigs' has a wrong offset!");
-static_assert(offsetof(FAnimNode_AdditiveBoneBlend, SpecialCurves) == 0x000088, "Member 'FAnimNode_AdditiveBoneBlend::SpecialCurves' has a wrong offset!");
-
-// ScriptStruct KuroAnim.AnimNode_BoneRotateToLocation
-// 0x0050 (0x0120 - 0x00D0)
-struct FAnimNode_BoneRotateToLocation final : public FAnimNode_SkeletalControlBase
-{
-public:
-	class FName                                   BoneName;                                          // 0x00D0(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         TurnAngle;                                         // 0x00DC(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         LookUpAngle;                                       // 0x00E0(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector                                ForwardLocation;                                   // 0x00E4(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector2D                              TurnLimit;                                         // 0x00F0(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector2D                              LookUpLimit;                                       // 0x00F8(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         LookUpOffset;                                      // 0x0100(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         TurnUpOffset;                                      // 0x0104(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bRollBackToOrigin;                                 // 0x0108(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bStopRoll;                                         // 0x0109(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bDebug;                                            // 0x010A(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A4E[0x15];                                    // 0x010B(0x0015)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-static_assert(alignof(FAnimNode_BoneRotateToLocation) == 0x000008, "Wrong alignment on FAnimNode_BoneRotateToLocation");
-static_assert(sizeof(FAnimNode_BoneRotateToLocation) == 0x000120, "Wrong size on FAnimNode_BoneRotateToLocation");
-static_assert(offsetof(FAnimNode_BoneRotateToLocation, BoneName) == 0x0000D0, "Member 'FAnimNode_BoneRotateToLocation::BoneName' has a wrong offset!");
-static_assert(offsetof(FAnimNode_BoneRotateToLocation, TurnAngle) == 0x0000DC, "Member 'FAnimNode_BoneRotateToLocation::TurnAngle' has a wrong offset!");
-static_assert(offsetof(FAnimNode_BoneRotateToLocation, LookUpAngle) == 0x0000E0, "Member 'FAnimNode_BoneRotateToLocation::LookUpAngle' has a wrong offset!");
-static_assert(offsetof(FAnimNode_BoneRotateToLocation, ForwardLocation) == 0x0000E4, "Member 'FAnimNode_BoneRotateToLocation::ForwardLocation' has a wrong offset!");
-static_assert(offsetof(FAnimNode_BoneRotateToLocation, TurnLimit) == 0x0000F0, "Member 'FAnimNode_BoneRotateToLocation::TurnLimit' has a wrong offset!");
-static_assert(offsetof(FAnimNode_BoneRotateToLocation, LookUpLimit) == 0x0000F8, "Member 'FAnimNode_BoneRotateToLocation::LookUpLimit' has a wrong offset!");
-static_assert(offsetof(FAnimNode_BoneRotateToLocation, LookUpOffset) == 0x000100, "Member 'FAnimNode_BoneRotateToLocation::LookUpOffset' has a wrong offset!");
-static_assert(offsetof(FAnimNode_BoneRotateToLocation, TurnUpOffset) == 0x000104, "Member 'FAnimNode_BoneRotateToLocation::TurnUpOffset' has a wrong offset!");
-static_assert(offsetof(FAnimNode_BoneRotateToLocation, bRollBackToOrigin) == 0x000108, "Member 'FAnimNode_BoneRotateToLocation::bRollBackToOrigin' has a wrong offset!");
-static_assert(offsetof(FAnimNode_BoneRotateToLocation, bStopRoll) == 0x000109, "Member 'FAnimNode_BoneRotateToLocation::bStopRoll' has a wrong offset!");
-static_assert(offsetof(FAnimNode_BoneRotateToLocation, bDebug) == 0x00010A, "Member 'FAnimNode_BoneRotateToLocation::bDebug' has a wrong offset!");
-
-// ScriptStruct KuroAnim.AnimNode_CombineCurves
-// 0x0050 (0x0060 - 0x0010)
-struct FAnimNode_CombineCurves final : public FAnimNode_Base
-{
-public:
-	struct FPoseLink                              Base;                                              // 0x0010(0x0010)(Edit, BlueprintVisible, NoDestructor, Protected, NativeAccessSpecifierProtected)
-	struct FPoseLink                              CurveAnim;                                         // 0x0020(0x0010)(Edit, BlueprintVisible, NoDestructor, Protected, NativeAccessSpecifierProtected)
-	ECombineCurveMode                             CombineMode;                                       // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1A4F[0x3];                                     // 0x0031(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         Alpha;                                             // 0x0034(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	class FName                                   CleanAlphaCurveName;                               // 0x0038(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1A50[0x4];                                     // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CleanCurves;                                       // 0x0048(0x0010)(Edit, BlueprintVisible, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1A51[0x8];                                     // 0x0058(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-static_assert(alignof(FAnimNode_CombineCurves) == 0x000008, "Wrong alignment on FAnimNode_CombineCurves");
-static_assert(sizeof(FAnimNode_CombineCurves) == 0x000060, "Wrong size on FAnimNode_CombineCurves");
-static_assert(offsetof(FAnimNode_CombineCurves, Base) == 0x000010, "Member 'FAnimNode_CombineCurves::Base' has a wrong offset!");
-static_assert(offsetof(FAnimNode_CombineCurves, CurveAnim) == 0x000020, "Member 'FAnimNode_CombineCurves::CurveAnim' has a wrong offset!");
-static_assert(offsetof(FAnimNode_CombineCurves, CombineMode) == 0x000030, "Member 'FAnimNode_CombineCurves::CombineMode' has a wrong offset!");
-static_assert(offsetof(FAnimNode_CombineCurves, Alpha) == 0x000034, "Member 'FAnimNode_CombineCurves::Alpha' has a wrong offset!");
-static_assert(offsetof(FAnimNode_CombineCurves, CleanAlphaCurveName) == 0x000038, "Member 'FAnimNode_CombineCurves::CleanAlphaCurveName' has a wrong offset!");
-static_assert(offsetof(FAnimNode_CombineCurves, CleanCurves) == 0x000048, "Member 'FAnimNode_CombineCurves::CleanCurves' has a wrong offset!");
-
-// ScriptStruct KuroAnim.AnimNode_ExtraFollowAnims
-// 0x0A00 (0x0A10 - 0x0010)
-struct alignas(0x10) FAnimNode_ExtraFollowAnims final : public FAnimNode_Base
-{
-public:
-	uint8                                         Pad_1A52[0xA00];                                   // 0x0010(0x0A00)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-static_assert(alignof(FAnimNode_ExtraFollowAnims) == 0x000010, "Wrong alignment on FAnimNode_ExtraFollowAnims");
-static_assert(sizeof(FAnimNode_ExtraFollowAnims) == 0x000A10, "Wrong size on FAnimNode_ExtraFollowAnims");
 
 // ScriptStruct KuroAnim.BoneBlock
 // 0x0060 (0x0060 - 0x0000)
@@ -485,12 +304,12 @@ public:
 	float                                         UnitTime;                                          // 0x00F4(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Hit;                                               // 0x00F8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          NotEffectToChild;                                  // 0x00F9(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A53[0x2];                                     // 0x00FA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1A96[0x2];                                     // 0x00FA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         ShakeRate;                                         // 0x00FC(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FHitBones                              HitBoneNames;                                      // 0x0100(0x0010)(Edit, NativeAccessSpecifierPublic)
 	class UCurveFloat*                            Curve;                                             // 0x0110(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bDebug;                                            // 0x0118(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A54[0x147];                                   // 0x0119(0x0147)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1A97[0x147];                                   // 0x0119(0x0147)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_Feedback) == 0x000008, "Wrong alignment on FAnimNode_Feedback");
 static_assert(sizeof(FAnimNode_Feedback) == 0x000260, "Wrong size on FAnimNode_Feedback");
@@ -503,6 +322,145 @@ static_assert(offsetof(FAnimNode_Feedback, ShakeRate) == 0x0000FC, "Member 'FAni
 static_assert(offsetof(FAnimNode_Feedback, HitBoneNames) == 0x000100, "Member 'FAnimNode_Feedback::HitBoneNames' has a wrong offset!");
 static_assert(offsetof(FAnimNode_Feedback, Curve) == 0x000110, "Member 'FAnimNode_Feedback::Curve' has a wrong offset!");
 static_assert(offsetof(FAnimNode_Feedback, bDebug) == 0x000118, "Member 'FAnimNode_Feedback::bDebug' has a wrong offset!");
+
+// ScriptStruct KuroAnim.AdditiveBlendAlpha
+// 0x000C (0x000C - 0x0000)
+struct FAdditiveBlendAlpha final
+{
+public:
+	float                                         MeshSpaceAlpha;                                    // 0x0000(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         AdditiveAlpha;                                     // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         OverlayAlpha;                                      // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FAdditiveBlendAlpha) == 0x000004, "Wrong alignment on FAdditiveBlendAlpha");
+static_assert(sizeof(FAdditiveBlendAlpha) == 0x00000C, "Wrong size on FAdditiveBlendAlpha");
+static_assert(offsetof(FAdditiveBlendAlpha, MeshSpaceAlpha) == 0x000000, "Member 'FAdditiveBlendAlpha::MeshSpaceAlpha' has a wrong offset!");
+static_assert(offsetof(FAdditiveBlendAlpha, AdditiveAlpha) == 0x000004, "Member 'FAdditiveBlendAlpha::AdditiveAlpha' has a wrong offset!");
+static_assert(offsetof(FAdditiveBlendAlpha, OverlayAlpha) == 0x000008, "Member 'FAdditiveBlendAlpha::OverlayAlpha' has a wrong offset!");
+
+// ScriptStruct KuroAnim.BranchBlendFilter
+// 0x0018 (0x0018 - 0x0000)
+struct FBranchBlendFilter final
+{
+public:
+	struct FBoneReference                         BoneConfig;                                        // 0x0000(0x0014)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+	int32                                         BlendDepth;                                        // 0x0014(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FBranchBlendFilter) == 0x000004, "Wrong alignment on FBranchBlendFilter");
+static_assert(sizeof(FBranchBlendFilter) == 0x000018, "Wrong size on FBranchBlendFilter");
+static_assert(offsetof(FBranchBlendFilter, BoneConfig) == 0x000000, "Member 'FBranchBlendFilter::BoneConfig' has a wrong offset!");
+static_assert(offsetof(FBranchBlendFilter, BlendDepth) == 0x000014, "Member 'FBranchBlendFilter::BlendDepth' has a wrong offset!");
+
+// ScriptStruct KuroAnim.MaskLayer
+// 0x0010 (0x0010 - 0x0000)
+struct FMaskLayer final
+{
+public:
+	TArray<struct FBranchBlendFilter>             MaskLayer;                                         // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FMaskLayer) == 0x000008, "Wrong alignment on FMaskLayer");
+static_assert(sizeof(FMaskLayer) == 0x000010, "Wrong size on FMaskLayer");
+static_assert(offsetof(FMaskLayer, MaskLayer) == 0x000000, "Member 'FMaskLayer::MaskLayer' has a wrong offset!");
+
+// ScriptStruct KuroAnim.AnimNode_AdditiveBoneBlend
+// 0x01B0 (0x01C0 - 0x0010)
+struct FAnimNode_AdditiveBoneBlend final : public FAnimNode_Base
+{
+public:
+	struct FPoseLink                              BaseLayer;                                         // 0x0010(0x0010)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
+	struct FPoseLink                              OverlayLayer;                                      // 0x0020(0x0010)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
+	struct FPoseLink                              AdditiveBasePose;                                  // 0x0030(0x0010)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
+	TArray<struct FAdditiveBlendAlpha>            AdditiveBlendAlpha;                                // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	bool                                          bMeshSpaceAdd;                                     // 0x0050(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1A98[0x7];                                     // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FMaskLayer>                     LayerSetup;                                        // 0x0058(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
+	float                                         Alpha;                                             // 0x0068(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         ChestBlendDepth;                                   // 0x006C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bDebug;                                            // 0x0070(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1A99[0x7];                                     // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FBoneReference>                 SupperotBoneConfigs;                               // 0x0078(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
+	TMap<class FName, int32>                      SpecialCurves;                                     // 0x0088(0x0050)(Edit, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1A9A[0xE8];                                    // 0x00D8(0x00E8)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(FAnimNode_AdditiveBoneBlend) == 0x000008, "Wrong alignment on FAnimNode_AdditiveBoneBlend");
+static_assert(sizeof(FAnimNode_AdditiveBoneBlend) == 0x0001C0, "Wrong size on FAnimNode_AdditiveBoneBlend");
+static_assert(offsetof(FAnimNode_AdditiveBoneBlend, BaseLayer) == 0x000010, "Member 'FAnimNode_AdditiveBoneBlend::BaseLayer' has a wrong offset!");
+static_assert(offsetof(FAnimNode_AdditiveBoneBlend, OverlayLayer) == 0x000020, "Member 'FAnimNode_AdditiveBoneBlend::OverlayLayer' has a wrong offset!");
+static_assert(offsetof(FAnimNode_AdditiveBoneBlend, AdditiveBasePose) == 0x000030, "Member 'FAnimNode_AdditiveBoneBlend::AdditiveBasePose' has a wrong offset!");
+static_assert(offsetof(FAnimNode_AdditiveBoneBlend, AdditiveBlendAlpha) == 0x000040, "Member 'FAnimNode_AdditiveBoneBlend::AdditiveBlendAlpha' has a wrong offset!");
+static_assert(offsetof(FAnimNode_AdditiveBoneBlend, bMeshSpaceAdd) == 0x000050, "Member 'FAnimNode_AdditiveBoneBlend::bMeshSpaceAdd' has a wrong offset!");
+static_assert(offsetof(FAnimNode_AdditiveBoneBlend, LayerSetup) == 0x000058, "Member 'FAnimNode_AdditiveBoneBlend::LayerSetup' has a wrong offset!");
+static_assert(offsetof(FAnimNode_AdditiveBoneBlend, Alpha) == 0x000068, "Member 'FAnimNode_AdditiveBoneBlend::Alpha' has a wrong offset!");
+static_assert(offsetof(FAnimNode_AdditiveBoneBlend, ChestBlendDepth) == 0x00006C, "Member 'FAnimNode_AdditiveBoneBlend::ChestBlendDepth' has a wrong offset!");
+static_assert(offsetof(FAnimNode_AdditiveBoneBlend, bDebug) == 0x000070, "Member 'FAnimNode_AdditiveBoneBlend::bDebug' has a wrong offset!");
+static_assert(offsetof(FAnimNode_AdditiveBoneBlend, SupperotBoneConfigs) == 0x000078, "Member 'FAnimNode_AdditiveBoneBlend::SupperotBoneConfigs' has a wrong offset!");
+static_assert(offsetof(FAnimNode_AdditiveBoneBlend, SpecialCurves) == 0x000088, "Member 'FAnimNode_AdditiveBoneBlend::SpecialCurves' has a wrong offset!");
+
+// ScriptStruct KuroAnim.AnimNode_BoneRotateToLocation
+// 0x0050 (0x0120 - 0x00D0)
+struct FAnimNode_BoneRotateToLocation final : public FAnimNode_SkeletalControlBase
+{
+public:
+	class FName                                   BoneName;                                          // 0x00D0(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         TurnAngle;                                         // 0x00DC(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         LookUpAngle;                                       // 0x00E0(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector                                ForwardLocation;                                   // 0x00E4(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector2D                              TurnLimit;                                         // 0x00F0(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector2D                              LookUpLimit;                                       // 0x00F8(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         LookUpOffset;                                      // 0x0100(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         TurnUpOffset;                                      // 0x0104(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bRollBackToOrigin;                                 // 0x0108(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bStopRoll;                                         // 0x0109(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bDebug;                                            // 0x010A(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1A9B[0x15];                                    // 0x010B(0x0015)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(FAnimNode_BoneRotateToLocation) == 0x000008, "Wrong alignment on FAnimNode_BoneRotateToLocation");
+static_assert(sizeof(FAnimNode_BoneRotateToLocation) == 0x000120, "Wrong size on FAnimNode_BoneRotateToLocation");
+static_assert(offsetof(FAnimNode_BoneRotateToLocation, BoneName) == 0x0000D0, "Member 'FAnimNode_BoneRotateToLocation::BoneName' has a wrong offset!");
+static_assert(offsetof(FAnimNode_BoneRotateToLocation, TurnAngle) == 0x0000DC, "Member 'FAnimNode_BoneRotateToLocation::TurnAngle' has a wrong offset!");
+static_assert(offsetof(FAnimNode_BoneRotateToLocation, LookUpAngle) == 0x0000E0, "Member 'FAnimNode_BoneRotateToLocation::LookUpAngle' has a wrong offset!");
+static_assert(offsetof(FAnimNode_BoneRotateToLocation, ForwardLocation) == 0x0000E4, "Member 'FAnimNode_BoneRotateToLocation::ForwardLocation' has a wrong offset!");
+static_assert(offsetof(FAnimNode_BoneRotateToLocation, TurnLimit) == 0x0000F0, "Member 'FAnimNode_BoneRotateToLocation::TurnLimit' has a wrong offset!");
+static_assert(offsetof(FAnimNode_BoneRotateToLocation, LookUpLimit) == 0x0000F8, "Member 'FAnimNode_BoneRotateToLocation::LookUpLimit' has a wrong offset!");
+static_assert(offsetof(FAnimNode_BoneRotateToLocation, LookUpOffset) == 0x000100, "Member 'FAnimNode_BoneRotateToLocation::LookUpOffset' has a wrong offset!");
+static_assert(offsetof(FAnimNode_BoneRotateToLocation, TurnUpOffset) == 0x000104, "Member 'FAnimNode_BoneRotateToLocation::TurnUpOffset' has a wrong offset!");
+static_assert(offsetof(FAnimNode_BoneRotateToLocation, bRollBackToOrigin) == 0x000108, "Member 'FAnimNode_BoneRotateToLocation::bRollBackToOrigin' has a wrong offset!");
+static_assert(offsetof(FAnimNode_BoneRotateToLocation, bStopRoll) == 0x000109, "Member 'FAnimNode_BoneRotateToLocation::bStopRoll' has a wrong offset!");
+static_assert(offsetof(FAnimNode_BoneRotateToLocation, bDebug) == 0x00010A, "Member 'FAnimNode_BoneRotateToLocation::bDebug' has a wrong offset!");
+
+// ScriptStruct KuroAnim.AnimNode_CombineCurves
+// 0x0050 (0x0060 - 0x0010)
+struct FAnimNode_CombineCurves final : public FAnimNode_Base
+{
+public:
+	struct FPoseLink                              Base;                                              // 0x0010(0x0010)(Edit, BlueprintVisible, NoDestructor, Protected, NativeAccessSpecifierProtected)
+	struct FPoseLink                              CurveAnim;                                         // 0x0020(0x0010)(Edit, BlueprintVisible, NoDestructor, Protected, NativeAccessSpecifierProtected)
+	ECombineCurveMode                             CombineMode;                                       // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1A9C[0x3];                                     // 0x0031(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         Alpha;                                             // 0x0034(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	class FName                                   CleanAlphaCurveName;                               // 0x0038(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1A9D[0x4];                                     // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class FName>                           CleanCurves;                                       // 0x0048(0x0010)(Edit, BlueprintVisible, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1A9E[0x8];                                     // 0x0058(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(FAnimNode_CombineCurves) == 0x000008, "Wrong alignment on FAnimNode_CombineCurves");
+static_assert(sizeof(FAnimNode_CombineCurves) == 0x000060, "Wrong size on FAnimNode_CombineCurves");
+static_assert(offsetof(FAnimNode_CombineCurves, Base) == 0x000010, "Member 'FAnimNode_CombineCurves::Base' has a wrong offset!");
+static_assert(offsetof(FAnimNode_CombineCurves, CurveAnim) == 0x000020, "Member 'FAnimNode_CombineCurves::CurveAnim' has a wrong offset!");
+static_assert(offsetof(FAnimNode_CombineCurves, CombineMode) == 0x000030, "Member 'FAnimNode_CombineCurves::CombineMode' has a wrong offset!");
+static_assert(offsetof(FAnimNode_CombineCurves, Alpha) == 0x000034, "Member 'FAnimNode_CombineCurves::Alpha' has a wrong offset!");
+static_assert(offsetof(FAnimNode_CombineCurves, CleanAlphaCurveName) == 0x000038, "Member 'FAnimNode_CombineCurves::CleanAlphaCurveName' has a wrong offset!");
+static_assert(offsetof(FAnimNode_CombineCurves, CleanCurves) == 0x000048, "Member 'FAnimNode_CombineCurves::CleanCurves' has a wrong offset!");
+
+// ScriptStruct KuroAnim.AnimNode_ExtraFollowAnims
+// 0x0A40 (0x0A50 - 0x0010)
+struct alignas(0x10) FAnimNode_ExtraFollowAnims final : public FAnimNode_Base
+{
+public:
+	uint8                                         Pad_1A9F[0xA40];                                   // 0x0010(0x0A40)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(FAnimNode_ExtraFollowAnims) == 0x000010, "Wrong alignment on FAnimNode_ExtraFollowAnims");
+static_assert(sizeof(FAnimNode_ExtraFollowAnims) == 0x000A50, "Wrong size on FAnimNode_ExtraFollowAnims");
 
 // ScriptStruct KuroAnim.AnimNode_FeedbackRotate
 // 0x0238 (0x0308 - 0x00D0)
@@ -520,13 +478,13 @@ public:
 	float                                         MaxDistance;                                       // 0x0124(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         AnimChangeOptizimeParameter;                       // 0x0128(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          NewHit;                                            // 0x012C(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A55[0x3];                                     // 0x012D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AA0[0x3];                                     // 0x012D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                HitPos;                                            // 0x0130(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                HitVector;                                         // 0x013C(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         FeedbackTimeLength;                                // 0x0148(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A56[0x4];                                     // 0x014C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AA1[0x4];                                     // 0x014C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UCurveFloat*                            Curve;                                             // 0x0150(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A57[0x1B0];                                   // 0x0158(0x01B0)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AA2[0x1B0];                                   // 0x0158(0x01B0)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_FeedbackRotate) == 0x000008, "Wrong alignment on FAnimNode_FeedbackRotate");
 static_assert(sizeof(FAnimNode_FeedbackRotate) == 0x000308, "Wrong size on FAnimNode_FeedbackRotate");
@@ -554,7 +512,7 @@ public:
 	struct FPoseLink                              Base;                                              // 0x0010(0x0010)(Edit, BlueprintVisible, NoDestructor, Protected, NativeAccessSpecifierProtected)
 	TMap<class FString, class UAnimSequenceBase*> AnimMap;                                           // 0x0020(0x0050)(Edit, BlueprintVisible, Protected, NativeAccessSpecifierProtected)
 	TSet<class FName>                             Slots;                                             // 0x0070(0x0050)(Edit, BlueprintVisible, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1A58[0x68];                                    // 0x00C0(0x0068)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AA3[0x68];                                    // 0x00C0(0x0068)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_FollowAnims) == 0x000008, "Wrong alignment on FAnimNode_FollowAnims");
 static_assert(sizeof(FAnimNode_FollowAnims) == 0x000128, "Wrong size on FAnimNode_FollowAnims");
@@ -569,21 +527,21 @@ struct FAnimNode_HumanTwoBoneIK final : public FAnimNode_SkeletalControlBase
 public:
 	struct FBoneReference                         IKBone;                                            // 0x00D0(0x0014)(Edit, NoDestructor, NativeAccessSpecifierPublic)
 	EKuroAnimIKMode                               bMode;                                             // 0x00E4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A59[0x3];                                     // 0x00E5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AA4[0x3];                                     // 0x00E5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   BaseAngleCurveName;                                // 0x00E8(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A5A[0x4];                                     // 0x00F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AA5[0x4];                                     // 0x00F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 LocationCurveName;                                 // 0x00F8(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                IKLocalPos;                                        // 0x0108(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         LowerLimit[0x2];                                   // 0x0114(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                OffsetOrTargetPosition;                            // 0x011C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EndBoneIKMode                                 bEndBoneMode;                                      // 0x0128(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A5B[0x3];                                     // 0x0129(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AA6[0x3];                                     // 0x0129(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                EndBoneBaseAxis;                                   // 0x012C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                EndBoneTargetAxis;                                 // 0x0138(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A5C[0xC];                                     // 0x0144(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AA7[0xC];                                     // 0x0144(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FQuat                                  EndBoneTargetRotation;                             // 0x0150(0x0010)(Edit, BlueprintVisible, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	float                                         EndBoneLimit[0x6];                                 // 0x0160(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A5D[0x48];                                    // 0x0178(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AA8[0x48];                                    // 0x0178(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_HumanTwoBoneIK) == 0x000010, "Wrong alignment on FAnimNode_HumanTwoBoneIK");
 static_assert(sizeof(FAnimNode_HumanTwoBoneIK) == 0x0001C0, "Wrong size on FAnimNode_HumanTwoBoneIK");
@@ -607,9 +565,9 @@ struct FKuroHumanIKPart final
 public:
 	struct FBoneReference                         IKBone;                                            // 0x0000(0x0014)(Edit, NoDestructor, NativeAccessSpecifierPublic)
 	bool                                          bUseCurve;                                         // 0x0014(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A5E[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AA9[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   BaseAngleCurveName;                                // 0x0018(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A5F[0x4];                                     // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AAA[0x4];                                     // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 LocationCurveName;                                 // 0x0028(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FName                                   AlphaCurveName;                                    // 0x0038(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         MaxIkDist;                                         // 0x0044(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -617,7 +575,7 @@ public:
 	float                                         EndBoneLimits[0x6];                                // 0x0050(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EndBoneIKMode                                 EndBoneIKMode;                                     // 0x0068(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          DebugPrint;                                        // 0x0069(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A60[0x6];                                     // 0x006A(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AAB[0x6];                                     // 0x006A(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKuroHumanIKPart) == 0x000008, "Wrong alignment on FKuroHumanIKPart");
 static_assert(sizeof(FKuroHumanIKPart) == 0x000070, "Wrong size on FKuroHumanIKPart");
@@ -640,15 +598,15 @@ public:
 	TArray<struct FKuroHumanIKPart>               FootParts;                                         // 0x00D0(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	TArray<struct FKuroHumanIKPart>               HandParts;                                         // 0x00E0(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	EKuroHumanIKMode                              Mode;                                              // 0x00F0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A61[0x3];                                     // 0x00F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AAC[0x3];                                     // 0x00F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CapsuleRadius;                                     // 0x00F4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIsMoving;                                         // 0x00F8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIsComplexIk;                                      // 0x00F9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A62[0x2];                                     // 0x00FA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AAD[0x2];                                     // 0x00FA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         DeltaSeconds;                                      // 0x00FC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bForbiddenCurvePosition;                           // 0x0100(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bNoLerp;                                           // 0x0101(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A63[0x2];                                     // 0x0102(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AAE[0x2];                                     // 0x0102(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         GroundDepth;                                       // 0x0104(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         MaxIKFootDetectDepth;                              // 0x0108(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         MovingSpeed;                                       // 0x010C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -659,7 +617,7 @@ public:
 	float                                         SlideRadius;                                       // 0x0128(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bStandSlide;                                       // 0x012C(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bDrawDebug;                                        // 0x012D(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A64[0xD2];                                    // 0x012E(0x00D2)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AAF[0xD2];                                    // 0x012E(0x00D2)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_KuroHumanIK) == 0x000010, "Wrong alignment on FAnimNode_KuroHumanIK");
 static_assert(sizeof(FAnimNode_KuroHumanIK) == 0x000200, "Wrong size on FAnimNode_KuroHumanIK");
@@ -693,7 +651,7 @@ public:
 	float                                         AirResistance;                                     // 0x00E8(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         MetaDeltaTime;                                     // 0x00EC(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         InertanceIntensity;                                // 0x00F0(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A65[0xDC];                                    // 0x00F4(0x00DC)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AB0[0xDC];                                    // 0x00F4(0x00DC)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_MountBuffer) == 0x000010, "Wrong alignment on FAnimNode_MountBuffer");
 static_assert(sizeof(FAnimNode_MountBuffer) == 0x0001D0, "Wrong size on FAnimNode_MountBuffer");
@@ -713,9 +671,9 @@ public:
 	struct FBoneReference                         BeginBone;                                         // 0x00F0(0x0014)(Edit, NoDestructor, NativeAccessSpecifierPublic)
 	struct FBoneReference                         EndBone;                                           // 0x0104(0x0014)(Edit, NoDestructor, NativeAccessSpecifierPublic)
 	EKuroAnimIKMode                               bMode;                                             // 0x0118(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A66[0x3];                                     // 0x0119(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AB1[0x3];                                     // 0x0119(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                OffsetOrTargetPosition;                            // 0x011C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A67[0x20];                                    // 0x0128(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AB2[0x20];                                    // 0x0128(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_MultiBonesIK) == 0x000008, "Wrong alignment on FAnimNode_MultiBonesIK");
 static_assert(sizeof(FAnimNode_MultiBonesIK) == 0x000148, "Wrong size on FAnimNode_MultiBonesIK");
@@ -774,7 +732,7 @@ struct FPhyClothCollision final
 {
 public:
 	ECollisionType                                Type;                                              // 0x0000(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A68[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AB3[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FBoneReference                         BindBone;                                          // 0x0004(0x0014)(Edit, NoDestructor, NativeAccessSpecifierPublic)
 	struct FVector                                CenterPos;                                         // 0x0018(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FRotator                               Rotation;                                          // 0x0024(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
@@ -795,11 +753,11 @@ struct FPhyClothGroup final
 public:
 	TArray<struct FPhyClothLine>                  RootBones;                                         // 0x0000(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	EClothType                                    Type;                                              // 0x0010(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A69[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AB4[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FBoneReference>                 ExceptBones;                                       // 0x0018(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	TArray<struct FBoneReference>                 HelperLinkBones;                                   // 0x0028(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	struct FPhyClothConfig                        Config;                                            // 0x0038(0x002C)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A6A[0x4];                                     // 0x0064(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AB5[0x4];                                     // 0x0064(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FPhyClothCollision>             Collisions;                                        // 0x0068(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	struct FVector                                CenterLineStart;                                   // 0x0078(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                CenterLineDirect;                                  // 0x0084(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -824,7 +782,7 @@ public:
 	bool                                          OpenCollateralRotation;                            // 0x00E0(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          MultiThread;                                       // 0x00E1(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Transport;                                         // 0x00E2(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A6B[0x1];                                     // 0x00E3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AB6[0x1];                                     // 0x00E3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         TransportThreadHold;                               // 0x00E4(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         MinIterTimes;                                      // 0x00E8(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         MaxIterTimes;                                      // 0x00EC(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -833,12 +791,12 @@ public:
 	float                                         AirDrag;                                           // 0x0100(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         DisturbPeriodic;                                   // 0x0104(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         DisturbStrMul;                                     // 0x0108(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A6C[0x4];                                     // 0x010C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AB7[0x4];                                     // 0x010C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UCurveFloat*                            DisturbStr;                                        // 0x0110(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UCurveFloat*                            DisturbSplit;                                      // 0x0118(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A6D[0x10];                                    // 0x0120(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AB8[0x10];                                    // 0x0120(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   OriginAlphaCurveName;                              // 0x0130(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A6E[0x304];                                   // 0x013C(0x0304)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AB9[0x304];                                   // 0x013C(0x0304)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_PhyCloth) == 0x000010, "Wrong alignment on FAnimNode_PhyCloth");
 static_assert(sizeof(FAnimNode_PhyCloth) == 0x000440, "Wrong size on FAnimNode_PhyCloth");
@@ -865,7 +823,7 @@ struct FAnimNode_SightLock final : public FAnimNode_SkeletalControlBase
 public:
 	int32                                         Increment;                                         // 0x00D0(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ESightLockMode                                Mode;                                              // 0x00D4(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A6F[0x3];                                     // 0x00D5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1ABA[0x3];                                     // 0x00D5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                SightDirectInSightBone;                            // 0x00D8(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                UpAxisInSightBone;                                 // 0x00E4(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                SightBoneBaseEuler;                                // 0x00F0(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -876,7 +834,7 @@ public:
 	class FName                                   SightBoneName;                                     // 0x0120(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FName                                   BeginBoneName;                                     // 0x012C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FName                                   EndBoneName;                                       // 0x0138(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A70[0x74];                                    // 0x0144(0x0074)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1ABB[0x74];                                    // 0x0144(0x0074)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_SightLock) == 0x000008, "Wrong alignment on FAnimNode_SightLock");
 static_assert(sizeof(FAnimNode_SightLock) == 0x0001B8, "Wrong size on FAnimNode_SightLock");
@@ -900,11 +858,11 @@ struct FAnimNode_SlotBlend final : public FAnimNode_Base
 public:
 	struct FPoseLink                              A;                                                 // 0x0010(0x0010)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
 	struct FPoseLink                              B;                                                 // 0x0020(0x0010)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A71[0x10];                                    // 0x0030(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1ABC[0x10];                                    // 0x0030(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
 	uint8                                         bResetChildOnActivation : 1;                       // 0x0040(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected))
-	uint8                                         Pad_1A72[0x3];                                     // 0x0041(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1ABD[0x3];                                     // 0x0041(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   SlotName;                                          // 0x0044(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A73[0x8];                                     // 0x0050(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1ABE[0x8];                                     // 0x0050(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_SlotBlend) == 0x000008, "Wrong alignment on FAnimNode_SlotBlend");
 static_assert(sizeof(FAnimNode_SlotBlend) == 0x000058, "Wrong size on FAnimNode_SlotBlend");
@@ -932,7 +890,7 @@ struct FAnimNode_StatureScale final : public FAnimNode_Base
 public:
 	struct FPoseLink                              Base;                                              // 0x0010(0x0010)(Edit, BlueprintVisible, NoDestructor, Protected, NativeAccessSpecifierProtected)
 	TArray<struct FStatureConfig>                 StatureConfigs;                                    // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1A74[0x50];                                    // 0x0030(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1ABF[0x50];                                    // 0x0030(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_StatureScale) == 0x000008, "Wrong alignment on FAnimNode_StatureScale");
 static_assert(sizeof(FAnimNode_StatureScale) == 0x000080, "Wrong size on FAnimNode_StatureScale");
@@ -968,12 +926,12 @@ struct FAnimNode_SuiguangTailRotate final : public FAnimNode_SkeletalControlBase
 {
 public:
 	struct FVector                                TargetLocation;                                    // 0x00D0(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A75[0x4];                                     // 0x00DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AC0[0x4];                                     // 0x00DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FSuiguangTailBoneConfig>        SuiguangTailBoneConfig;                            // 0x00E0(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	bool                                          bRollBackToOrigin;                                 // 0x00F0(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bStopRoll;                                         // 0x00F1(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bDebug;                                            // 0x00F2(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A76[0x15];                                    // 0x00F3(0x0015)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AC1[0x15];                                    // 0x00F3(0x0015)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_SuiguangTailRotate) == 0x000008, "Wrong alignment on FAnimNode_SuiguangTailRotate");
 static_assert(sizeof(FAnimNode_SuiguangTailRotate) == 0x000108, "Wrong size on FAnimNode_SuiguangTailRotate");
@@ -982,6 +940,51 @@ static_assert(offsetof(FAnimNode_SuiguangTailRotate, SuiguangTailBoneConfig) == 
 static_assert(offsetof(FAnimNode_SuiguangTailRotate, bRollBackToOrigin) == 0x0000F0, "Member 'FAnimNode_SuiguangTailRotate::bRollBackToOrigin' has a wrong offset!");
 static_assert(offsetof(FAnimNode_SuiguangTailRotate, bStopRoll) == 0x0000F1, "Member 'FAnimNode_SuiguangTailRotate::bStopRoll' has a wrong offset!");
 static_assert(offsetof(FAnimNode_SuiguangTailRotate, bDebug) == 0x0000F2, "Member 'FAnimNode_SuiguangTailRotate::bDebug' has a wrong offset!");
+
+// ScriptStruct KuroAnim.AnimNode_TextureFace
+// 0x00B0 (0x00C0 - 0x0010)
+struct FAnimNode_TextureFace final : public FAnimNode_Base
+{
+public:
+	struct FPoseLink                              Base;                                              // 0x0010(0x0010)(Edit, BlueprintVisible, NoDestructor, Protected, NativeAccessSpecifierProtected)
+	struct FPoseLink                              CurveAnim;                                         // 0x0020(0x0010)(Edit, BlueprintVisible, NoDestructor, Protected, NativeAccessSpecifierProtected)
+	float                                         TexEyeOpenId;                                      // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         TexEyeCloseId;                                     // 0x0034(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         Alpha;                                             // 0x0038(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         TexEyeCloseThreshold;                              // 0x003C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	class USkeletalMeshComponent*                 TexFaceMeshComp;                                   // 0x0040(0x0008)(Edit, BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	class FName                                   TexMatSlotName;                                    // 0x0048(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	class FName                                   TexFaceSwitchKey;                                  // 0x0054(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	class FName                                   TexTargetCurveName;                                // 0x0060(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	class FName                                   FaceSwitchRowName;                                 // 0x006C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         FaceSwitchRowNum;                                  // 0x0078(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1AC2[0x4];                                     // 0x007C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class FName>                           MouthCurves;                                       // 0x0080(0x0010)(Edit, BlueprintVisible, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	class FName                                   MouthAlpha;                                        // 0x0090(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         MouthAlphaThreshold;                               // 0x009C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         OpenMouthThreshold;                                // 0x00A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         OpenMouthTexId;                                    // 0x00A4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1AC3[0x18];                                    // 0x00A8(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(FAnimNode_TextureFace) == 0x000008, "Wrong alignment on FAnimNode_TextureFace");
+static_assert(sizeof(FAnimNode_TextureFace) == 0x0000C0, "Wrong size on FAnimNode_TextureFace");
+static_assert(offsetof(FAnimNode_TextureFace, Base) == 0x000010, "Member 'FAnimNode_TextureFace::Base' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, CurveAnim) == 0x000020, "Member 'FAnimNode_TextureFace::CurveAnim' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, TexEyeOpenId) == 0x000030, "Member 'FAnimNode_TextureFace::TexEyeOpenId' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, TexEyeCloseId) == 0x000034, "Member 'FAnimNode_TextureFace::TexEyeCloseId' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, Alpha) == 0x000038, "Member 'FAnimNode_TextureFace::Alpha' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, TexEyeCloseThreshold) == 0x00003C, "Member 'FAnimNode_TextureFace::TexEyeCloseThreshold' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, TexFaceMeshComp) == 0x000040, "Member 'FAnimNode_TextureFace::TexFaceMeshComp' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, TexMatSlotName) == 0x000048, "Member 'FAnimNode_TextureFace::TexMatSlotName' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, TexFaceSwitchKey) == 0x000054, "Member 'FAnimNode_TextureFace::TexFaceSwitchKey' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, TexTargetCurveName) == 0x000060, "Member 'FAnimNode_TextureFace::TexTargetCurveName' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, FaceSwitchRowName) == 0x00006C, "Member 'FAnimNode_TextureFace::FaceSwitchRowName' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, FaceSwitchRowNum) == 0x000078, "Member 'FAnimNode_TextureFace::FaceSwitchRowNum' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, MouthCurves) == 0x000080, "Member 'FAnimNode_TextureFace::MouthCurves' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, MouthAlpha) == 0x000090, "Member 'FAnimNode_TextureFace::MouthAlpha' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, MouthAlphaThreshold) == 0x00009C, "Member 'FAnimNode_TextureFace::MouthAlphaThreshold' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, OpenMouthThreshold) == 0x0000A0, "Member 'FAnimNode_TextureFace::OpenMouthThreshold' has a wrong offset!");
+static_assert(offsetof(FAnimNode_TextureFace, OpenMouthTexId) == 0x0000A4, "Member 'FAnimNode_TextureFace::OpenMouthTexId' has a wrong offset!");
 
 // ScriptStruct KuroAnim.ClimbStateStruct
 // 0x0003 (0x0003 - 0x0000)
@@ -1004,7 +1007,7 @@ struct FClimbInfoStruct final
 {
 public:
 	bool                                          IsClimbMoving;                                     // 0x0000(0x0001)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A77[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1AC4[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector2D                              ClimbInput;                                        // 0x0004(0x0008)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         OnWallAngle;                                       // 0x000C(0x0004)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };

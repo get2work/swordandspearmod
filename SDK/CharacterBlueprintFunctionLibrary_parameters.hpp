@@ -26,7 +26,7 @@ public:
 	bool                                          IsBlockPawn;                                       // 0x0018(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
 	bool                                          IsBulletDetect;                                    // 0x0019(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
 	bool                                          IsBlockCamera;                                     // 0x001A(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
-	uint8                                         Pad_30BF[0x5];                                     // 0x001B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B47[0x5];                                     // 0x001B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CharacterBlueprintFunctionLibrary_C_SetPartCollisionSwitch) == 0x000008, "Wrong alignment on CharacterBlueprintFunctionLibrary_C_SetPartCollisionSwitch");
@@ -44,7 +44,7 @@ struct CharacterBlueprintFunctionLibrary_C_GetCharacterActorByEntityId final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_30C0[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B48[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class ATsBaseCharacter_C*                     ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -60,7 +60,7 @@ struct CharacterBlueprintFunctionLibrary_C_CharacterOperationRecord final
 {
 public:
 	bool                                          Open;                                              // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_30C1[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B49[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CharacterBlueprintFunctionLibrary_C_CharacterOperationRecord) == 0x000008, "Wrong alignment on CharacterBlueprintFunctionLibrary_C_CharacterOperationRecord");
@@ -111,7 +111,7 @@ struct CharacterBlueprintFunctionLibrary_C_SetHalfLengthRecord final
 {
 public:
 	float                                         SideLenHalf;                                       // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_30C2[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B4A[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CharacterBlueprintFunctionLibrary_C_SetHalfLengthRecord) == 0x000008, "Wrong alignment on CharacterBlueprintFunctionLibrary_C_SetHalfLengthRecord");
@@ -147,21 +147,6 @@ static_assert(offsetof(CharacterBlueprintFunctionLibrary_C_ResetPartCollisionSwi
 static_assert(offsetof(CharacterBlueprintFunctionLibrary_C_ResetPartCollisionSwitch, CompName) == 0x000008, "Member 'CharacterBlueprintFunctionLibrary_C_ResetPartCollisionSwitch::CompName' has a wrong offset!");
 static_assert(offsetof(CharacterBlueprintFunctionLibrary_C_ResetPartCollisionSwitch, __WorldContext) == 0x000018, "Member 'CharacterBlueprintFunctionLibrary_C_ResetPartCollisionSwitch::__WorldContext' has a wrong offset!");
 
-// Function CharacterBlueprintFunctionLibrary.CharacterBlueprintFunctionLibrary_C.TestEnterSplineMove
-// 0x0018 (0x0018 - 0x0000)
-struct CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove final
-{
-public:
-	class ATsBaseCharacter_C*                     Actor;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class USplineComponent*                       Spline;                                            // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-static_assert(alignof(CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove) == 0x000008, "Wrong alignment on CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove");
-static_assert(sizeof(CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove) == 0x000018, "Wrong size on CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove");
-static_assert(offsetof(CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove, Actor) == 0x000000, "Member 'CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove::Actor' has a wrong offset!");
-static_assert(offsetof(CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove, Spline) == 0x000008, "Member 'CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove::Spline' has a wrong offset!");
-static_assert(offsetof(CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove, __WorldContext) == 0x000010, "Member 'CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove::__WorldContext' has a wrong offset!");
-
 // Function CharacterBlueprintFunctionLibrary.CharacterBlueprintFunctionLibrary_C.TestLeaveSplineMove
 // 0x0010 (0x0010 - 0x0000)
 struct CharacterBlueprintFunctionLibrary_C_TestLeaveSplineMove final
@@ -181,7 +166,7 @@ struct CharacterBlueprintFunctionLibrary_C_SetCurrentAttacker final
 {
 public:
 	int32                                         Param_Index;                                       // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_30C3[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B4B[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CharacterBlueprintFunctionLibrary_C_SetCurrentAttacker) == 0x000008, "Wrong alignment on CharacterBlueprintFunctionLibrary_C_SetCurrentAttacker");
@@ -238,7 +223,7 @@ struct CharacterBlueprintFunctionLibrary_C_SetCombatStarted final
 {
 public:
 	bool                                          Started;                                           // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_30C4[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B4C[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         AttackerIndex1;                                    // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 	int32                                         TargetIndex1;                                      // 0x0008(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 	bool                                          IsDamage;                                          // 0x000C(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -247,7 +232,7 @@ public:
 	bool                                          IsState;                                           // 0x000F(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          IsKill;                                            // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          IsReborn;                                          // 0x0011(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_30C5[0x6];                                     // 0x0012(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B4D[0x6];                                     // 0x0012(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CharacterBlueprintFunctionLibrary_C_SetCombatStarted) == 0x000008, "Wrong alignment on CharacterBlueprintFunctionLibrary_C_SetCombatStarted");
@@ -274,7 +259,7 @@ public:
 	bool                                          IsState;                                           // 0x0003(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          IsKill;                                            // 0x0004(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          IsReborn;                                          // 0x0005(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_30C6[0x2];                                     // 0x0006(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B4E[0x2];                                     // 0x0006(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CharacterBlueprintFunctionLibrary_C_SetTypeOpen) == 0x000008, "Wrong alignment on CharacterBlueprintFunctionLibrary_C_SetTypeOpen");
@@ -319,7 +304,7 @@ struct CharacterBlueprintFunctionLibrary_C_SetCurrentTarget final
 {
 public:
 	int32                                         Param_Index;                                       // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_30C7[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B4F[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CharacterBlueprintFunctionLibrary_C_SetCurrentTarget) == 0x000008, "Wrong alignment on CharacterBlueprintFunctionLibrary_C_SetCurrentTarget");
@@ -344,13 +329,29 @@ struct CharacterBlueprintFunctionLibrary_C_GetBaseCharacterTransform final
 {
 public:
 	class UObject*                                __WorldContext;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_30C8[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B50[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             ReturnValue;                                       // 0x0010(0x0030)(Parm, OutParm, ReturnParm, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(CharacterBlueprintFunctionLibrary_C_GetBaseCharacterTransform) == 0x000010, "Wrong alignment on CharacterBlueprintFunctionLibrary_C_GetBaseCharacterTransform");
 static_assert(sizeof(CharacterBlueprintFunctionLibrary_C_GetBaseCharacterTransform) == 0x000040, "Wrong size on CharacterBlueprintFunctionLibrary_C_GetBaseCharacterTransform");
 static_assert(offsetof(CharacterBlueprintFunctionLibrary_C_GetBaseCharacterTransform, __WorldContext) == 0x000000, "Member 'CharacterBlueprintFunctionLibrary_C_GetBaseCharacterTransform::__WorldContext' has a wrong offset!");
 static_assert(offsetof(CharacterBlueprintFunctionLibrary_C_GetBaseCharacterTransform, ReturnValue) == 0x000010, "Member 'CharacterBlueprintFunctionLibrary_C_GetBaseCharacterTransform::ReturnValue' has a wrong offset!");
+
+// Function CharacterBlueprintFunctionLibrary.CharacterBlueprintFunctionLibrary_C.SetActorExtraSkeletalMeshComponent
+// 0x0018 (0x0018 - 0x0000)
+struct CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent final
+{
+public:
+	int32                                         EntityId;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2B51[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class USkeletalMeshComponent*                 SkeletalMeshComponent;                             // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent) == 0x000008, "Wrong alignment on CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent");
+static_assert(sizeof(CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent) == 0x000018, "Wrong size on CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent");
+static_assert(offsetof(CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent, EntityId) == 0x000000, "Member 'CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent::EntityId' has a wrong offset!");
+static_assert(offsetof(CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent, SkeletalMeshComponent) == 0x000008, "Member 'CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent::SkeletalMeshComponent' has a wrong offset!");
+static_assert(offsetof(CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent, __WorldContext) == 0x000010, "Member 'CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent::__WorldContext' has a wrong offset!");
 
 }
 

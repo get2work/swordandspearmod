@@ -67,6 +67,36 @@ int32 UStreamlineLibraryDLSSG::GetDLSSGFrames()
 }
 
 
+// Function StreamlineBlueprint.StreamlineLibraryDLSSG.GetDLSSGFrameTiming
+// (Final, RequiredAPI, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
+// Parameters:
+// float                                   FrameRateInHertz                                       (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   FramesPresented                                        (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UStreamlineLibraryDLSSG::GetDLSSGFrameTiming(float* FrameRateInHertz, int32* FramesPresented)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("StreamlineLibraryDLSSG", "GetDLSSGFrameTiming");
+
+	Params::StreamlineLibraryDLSSG_GetDLSSGFrameTiming Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (FrameRateInHertz != nullptr)
+		*FrameRateInHertz = Parms.FrameRateInHertz;
+
+	if (FramesPresented != nullptr)
+		*FramesPresented = Parms.FramesPresented;
+}
+
+
 // Function StreamlineBlueprint.StreamlineLibraryDLSSG.GetDLSSGMinimumDriverVersion
 // (Final, RequiredAPI, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:

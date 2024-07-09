@@ -10,29 +10,29 @@
 
 #include "Basic.hpp"
 
+#include "GA_Base_classes.hpp"
 #include "Engine_structs.hpp"
 #include "SCameraModifier_Settings_structs.hpp"
 #include "SCameraModifier_Condition_structs.hpp"
-#include "GA_Base_classes.hpp"
 
 
 namespace SDK
 {
 
 // BlueprintGeneratedClass GA_Mingzhongzhigui_Vision.GA_Mingzhongzhigui_Vision_C
-// 0x0120 (0x0650 - 0x0530)
+// 0x0128 (0x0658 - 0x0530)
 class UGA_Mingzhongzhigui_Vision_C final : public UGA_Base_C
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_Mingzhongzhigui_Vision_C;        // 0x0530(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class ATsBaseCharacter_C*                     _r;                                                // 0x0538(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CreateBulletDelay;                                 // 0x0540(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_364B[0x4];                                     // 0x0544(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3A7B[0x4];                                     // 0x0544(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UGameplayTask_WaitDelay*                _e_____P9;                                         // 0x0548(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         _aLevel;                                           // 0x0550(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         _aID;                                              // 0x0554(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSCameraModifier_Settings              Camera_Modify_Settings;                            // 0x0558(0x00E8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FSCameraModifier_Condition>     Camera_Modifier_Contions;                          // 0x0640(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
+	struct FSCameraModifier_Settings              Camera_Modify_Settings;                            // 0x0558(0x00F0)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FSCameraModifier_Condition>     Camera_Modifier_Contions;                          // 0x0648(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 
 public:
 	void ExecuteUbergraph_GA_Mingzhongzhigui_Vision(int32 EntryPoint);
@@ -54,7 +54,7 @@ public:
 	}
 };
 static_assert(alignof(UGA_Mingzhongzhigui_Vision_C) == 0x000008, "Wrong alignment on UGA_Mingzhongzhigui_Vision_C");
-static_assert(sizeof(UGA_Mingzhongzhigui_Vision_C) == 0x000650, "Wrong size on UGA_Mingzhongzhigui_Vision_C");
+static_assert(sizeof(UGA_Mingzhongzhigui_Vision_C) == 0x000658, "Wrong size on UGA_Mingzhongzhigui_Vision_C");
 static_assert(offsetof(UGA_Mingzhongzhigui_Vision_C, UberGraphFrame_GA_Mingzhongzhigui_Vision_C) == 0x000530, "Member 'UGA_Mingzhongzhigui_Vision_C::UberGraphFrame_GA_Mingzhongzhigui_Vision_C' has a wrong offset!");
 static_assert(offsetof(UGA_Mingzhongzhigui_Vision_C, _r) == 0x000538, "Member 'UGA_Mingzhongzhigui_Vision_C::_r' has a wrong offset!");
 static_assert(offsetof(UGA_Mingzhongzhigui_Vision_C, CreateBulletDelay) == 0x000540, "Member 'UGA_Mingzhongzhigui_Vision_C::CreateBulletDelay' has a wrong offset!");
@@ -62,7 +62,7 @@ static_assert(offsetof(UGA_Mingzhongzhigui_Vision_C, _e_____P9) == 0x000548, "Me
 static_assert(offsetof(UGA_Mingzhongzhigui_Vision_C, _aLevel) == 0x000550, "Member 'UGA_Mingzhongzhigui_Vision_C::_aLevel' has a wrong offset!");
 static_assert(offsetof(UGA_Mingzhongzhigui_Vision_C, _aID) == 0x000554, "Member 'UGA_Mingzhongzhigui_Vision_C::_aID' has a wrong offset!");
 static_assert(offsetof(UGA_Mingzhongzhigui_Vision_C, Camera_Modify_Settings) == 0x000558, "Member 'UGA_Mingzhongzhigui_Vision_C::Camera_Modify_Settings' has a wrong offset!");
-static_assert(offsetof(UGA_Mingzhongzhigui_Vision_C, Camera_Modifier_Contions) == 0x000640, "Member 'UGA_Mingzhongzhigui_Vision_C::Camera_Modifier_Contions' has a wrong offset!");
+static_assert(offsetof(UGA_Mingzhongzhigui_Vision_C, Camera_Modifier_Contions) == 0x000648, "Member 'UGA_Mingzhongzhigui_Vision_C::Camera_Modifier_Contions' has a wrong offset!");
 
 }
 

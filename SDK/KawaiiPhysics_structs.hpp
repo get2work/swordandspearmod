@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
 #include "AnimGraphRuntime_structs.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 namespace SDK
@@ -108,6 +108,17 @@ static_assert(offsetof(FCollisionLimitBase, OffsetRotation) == 0x000020, "Member
 static_assert(offsetof(FCollisionLimitBase, Location) == 0x00002C, "Member 'FCollisionLimitBase::Location' has a wrong offset!");
 static_assert(offsetof(FCollisionLimitBase, Rotation) == 0x000040, "Member 'FCollisionLimitBase::Rotation' has a wrong offset!");
 
+// ScriptStruct KawaiiPhysics.PlanarLimit
+// 0x0010 (0x0060 - 0x0050)
+struct FPlanarLimit final : public FCollisionLimitBase
+{
+public:
+	struct FPlane                                 Plane;                                             // 0x0050(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FPlanarLimit) == 0x000010, "Wrong alignment on FPlanarLimit");
+static_assert(sizeof(FPlanarLimit) == 0x000060, "Wrong size on FPlanarLimit");
+static_assert(offsetof(FPlanarLimit, Plane) == 0x000050, "Member 'FPlanarLimit::Plane' has a wrong offset!");
+
 // ScriptStruct KawaiiPhysics.SphericalLimit
 // 0x0010 (0x0060 - 0x0050)
 struct FSphericalLimit final : public FCollisionLimitBase
@@ -136,19 +147,8 @@ static_assert(sizeof(FCapsuleLimit) == 0x000060, "Wrong size on FCapsuleLimit");
 static_assert(offsetof(FCapsuleLimit, Radius) == 0x000050, "Member 'FCapsuleLimit::Radius' has a wrong offset!");
 static_assert(offsetof(FCapsuleLimit, Length) == 0x000054, "Member 'FCapsuleLimit::Length' has a wrong offset!");
 
-// ScriptStruct KawaiiPhysics.PlanarLimit
-// 0x0010 (0x0060 - 0x0050)
-struct FPlanarLimit final : public FCollisionLimitBase
-{
-public:
-	struct FPlane                                 Plane;                                             // 0x0050(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-static_assert(alignof(FPlanarLimit) == 0x000010, "Wrong alignment on FPlanarLimit");
-static_assert(sizeof(FPlanarLimit) == 0x000060, "Wrong size on FPlanarLimit");
-static_assert(offsetof(FPlanarLimit, Plane) == 0x000050, "Member 'FPlanarLimit::Plane' has a wrong offset!");
-
 // ScriptStruct KawaiiPhysics.KawaiiPhysicsModifyBone
-// 0x00B0 (0x00B0 - 0x0000)
+// 0x00C0 (0x00C0 - 0x0000)
 struct FKawaiiPhysicsModifyBone final
 {
 public:
@@ -165,11 +165,13 @@ public:
 	struct FVector                                PoseScale;                                         // 0x0090(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         LengthFromRoot;                                    // 0x009C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bDummy;                                            // 0x00A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          IgnoreMechanics;                                   // 0x00A1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_EBD[0xE];                                      // 0x00A2(0x000E)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_EBD[0x3];                                      // 0x00A1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         IgnoreMechanics;                                   // 0x00A4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector                                PrevBasePosition;                                  // 0x00A8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_EBE[0xC];                                      // 0x00B4(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKawaiiPhysicsModifyBone) == 0x000010, "Wrong alignment on FKawaiiPhysicsModifyBone");
-static_assert(sizeof(FKawaiiPhysicsModifyBone) == 0x0000B0, "Wrong size on FKawaiiPhysicsModifyBone");
+static_assert(sizeof(FKawaiiPhysicsModifyBone) == 0x0000C0, "Wrong size on FKawaiiPhysicsModifyBone");
 static_assert(offsetof(FKawaiiPhysicsModifyBone, BoneRef) == 0x000000, "Member 'FKawaiiPhysicsModifyBone::BoneRef' has a wrong offset!");
 static_assert(offsetof(FKawaiiPhysicsModifyBone, ParentIndex) == 0x000014, "Member 'FKawaiiPhysicsModifyBone::ParentIndex' has a wrong offset!");
 static_assert(offsetof(FKawaiiPhysicsModifyBone, ChildIndexs) == 0x000018, "Member 'FKawaiiPhysicsModifyBone::ChildIndexs' has a wrong offset!");
@@ -182,7 +184,8 @@ static_assert(offsetof(FKawaiiPhysicsModifyBone, PoseRotation) == 0x000080, "Mem
 static_assert(offsetof(FKawaiiPhysicsModifyBone, PoseScale) == 0x000090, "Member 'FKawaiiPhysicsModifyBone::PoseScale' has a wrong offset!");
 static_assert(offsetof(FKawaiiPhysicsModifyBone, LengthFromRoot) == 0x00009C, "Member 'FKawaiiPhysicsModifyBone::LengthFromRoot' has a wrong offset!");
 static_assert(offsetof(FKawaiiPhysicsModifyBone, bDummy) == 0x0000A0, "Member 'FKawaiiPhysicsModifyBone::bDummy' has a wrong offset!");
-static_assert(offsetof(FKawaiiPhysicsModifyBone, IgnoreMechanics) == 0x0000A1, "Member 'FKawaiiPhysicsModifyBone::IgnoreMechanics' has a wrong offset!");
+static_assert(offsetof(FKawaiiPhysicsModifyBone, IgnoreMechanics) == 0x0000A4, "Member 'FKawaiiPhysicsModifyBone::IgnoreMechanics' has a wrong offset!");
+static_assert(offsetof(FKawaiiPhysicsModifyBone, PrevBasePosition) == 0x0000A8, "Member 'FKawaiiPhysicsModifyBone::PrevBasePosition' has a wrong offset!");
 
 // ScriptStruct KawaiiPhysics.AnimNode_KawaiiPhysicsBase
 // 0x0190 (0x0260 - 0x00D0)
@@ -193,10 +196,11 @@ public:
 	TArray<struct FBoneReference>                 ExcludeBones;                                      // 0x00D0(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	int32                                         TargetFramerate;                                   // 0x00E0(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          OverrideTargetFramerate;                           // 0x00E4(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_EBE[0x3];                                      // 0x00E5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_EBF[0x3];                                      // 0x00E5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         IgnoreMechanicsLevel;                              // 0x00E8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FKawaiiPhysicsSettings                 PhysicsSettings;                                   // 0x00EC(0x0020)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_EBF[0x4];                                      // 0x010C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          bNewIgnoreMechanics;                               // 0x00EC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_EC0[0x3];                                      // 0x00ED(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FKawaiiPhysicsSettings                 PhysicsSettings;                                   // 0x00F0(0x0020)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
 	class UCurveFloat*                            DampingCurve;                                      // 0x0110(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UCurveFloat*                            WorldDampingLocationCurve;                         // 0x0118(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UCurveFloat*                            WorldDampingRotationCurve;                         // 0x0120(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -205,11 +209,11 @@ public:
 	class UCurveFloat*                            HalfWidthCurve;                                    // 0x0138(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UCurveFloat*                            LimitAngleCurve;                                   // 0x0140(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bUpdatePhysicsSettingsInGame;                      // 0x0148(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_EC0[0x3];                                      // 0x0149(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_EC1[0x3];                                      // 0x0149(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         DummyBoneLength;                                   // 0x014C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EBoneForwardAxis                              BoneForwardAxis;                                   // 0x0150(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EPlanarConstraint                             PlanarConstraint;                                  // 0x0151(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_EC1[0x6];                                      // 0x0152(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_EC2[0x6];                                      // 0x0152(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FSphericalLimit>                SphericalLimits;                                   // 0x0158(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	TArray<struct FCapsuleLimit>                  CapsuleLimits;                                     // 0x0168(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	TArray<struct FPlanarLimit>                   PlanarLimits;                                      // 0x0178(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
@@ -221,18 +225,18 @@ public:
 	float                                         TeleportRotationThreshold;                         // 0x01C4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                Gravity;                                           // 0x01C8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableWind;                                       // 0x01D4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_EC2[0x3];                                      // 0x01D5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_EC3[0x3];                                      // 0x01D5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         WindScale;                                         // 0x01D8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_EC3[0x4];                                      // 0x01DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_EC4[0x4];                                      // 0x01DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FKawaiiPhysicsModifyBone>       ModifyBones;                                       // 0x01E0(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	bool                                          bEnableSimulate;                                   // 0x01F0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_EC4[0x3];                                      // 0x01F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_EC5[0x3];                                      // 0x01F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         AlphaScale;                                        // 0x01F4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         TotalBoneLength;                                   // 0x01F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_EC5[0x4];                                      // 0x01FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_EC6[0x4];                                      // 0x01FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             PreSkelCompTransform;                              // 0x0200(0x0030)(IsPlainOldData, NoDestructor, Protected, NativeAccessSpecifierProtected)
 	bool                                          bInitPhysicsSettings;                              // 0x0230(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_EC6[0x27];                                     // 0x0231(0x0027)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_EC7[0x27];                                     // 0x0231(0x0027)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 #pragma pack(pop)
 static_assert(alignof(FAnimNode_KawaiiPhysicsBase) == 0x000010, "Wrong alignment on FAnimNode_KawaiiPhysicsBase");
@@ -241,7 +245,8 @@ static_assert(offsetof(FAnimNode_KawaiiPhysicsBase, ExcludeBones) == 0x0000D0, "
 static_assert(offsetof(FAnimNode_KawaiiPhysicsBase, TargetFramerate) == 0x0000E0, "Member 'FAnimNode_KawaiiPhysicsBase::TargetFramerate' has a wrong offset!");
 static_assert(offsetof(FAnimNode_KawaiiPhysicsBase, OverrideTargetFramerate) == 0x0000E4, "Member 'FAnimNode_KawaiiPhysicsBase::OverrideTargetFramerate' has a wrong offset!");
 static_assert(offsetof(FAnimNode_KawaiiPhysicsBase, IgnoreMechanicsLevel) == 0x0000E8, "Member 'FAnimNode_KawaiiPhysicsBase::IgnoreMechanicsLevel' has a wrong offset!");
-static_assert(offsetof(FAnimNode_KawaiiPhysicsBase, PhysicsSettings) == 0x0000EC, "Member 'FAnimNode_KawaiiPhysicsBase::PhysicsSettings' has a wrong offset!");
+static_assert(offsetof(FAnimNode_KawaiiPhysicsBase, bNewIgnoreMechanics) == 0x0000EC, "Member 'FAnimNode_KawaiiPhysicsBase::bNewIgnoreMechanics' has a wrong offset!");
+static_assert(offsetof(FAnimNode_KawaiiPhysicsBase, PhysicsSettings) == 0x0000F0, "Member 'FAnimNode_KawaiiPhysicsBase::PhysicsSettings' has a wrong offset!");
 static_assert(offsetof(FAnimNode_KawaiiPhysicsBase, DampingCurve) == 0x000110, "Member 'FAnimNode_KawaiiPhysicsBase::DampingCurve' has a wrong offset!");
 static_assert(offsetof(FAnimNode_KawaiiPhysicsBase, WorldDampingLocationCurve) == 0x000118, "Member 'FAnimNode_KawaiiPhysicsBase::WorldDampingLocationCurve' has a wrong offset!");
 static_assert(offsetof(FAnimNode_KawaiiPhysicsBase, WorldDampingRotationCurve) == 0x000120, "Member 'FAnimNode_KawaiiPhysicsBase::WorldDampingRotationCurve' has a wrong offset!");
@@ -278,7 +283,7 @@ struct FAnimNode_KawaiiPhysics final : public FAnimNode_KawaiiPhysicsBase
 {
 public:
 	struct FBoneReference                         RootBone;                                          // 0x0258(0x0014)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_EC7[0x4];                                      // 0x026C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_EC8[0x4];                                      // 0x026C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_KawaiiPhysics) == 0x000010, "Wrong alignment on FAnimNode_KawaiiPhysics");
 static_assert(sizeof(FAnimNode_KawaiiPhysics) == 0x000270, "Wrong size on FAnimNode_KawaiiPhysics");
@@ -290,7 +295,7 @@ struct FAnimNode_KawaiiPhysicsGroup final : public FAnimNode_KawaiiPhysicsBase
 {
 public:
 	TArray<struct FBoneReference>                 RootBones;                                         // 0x0258(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_EC8[0x8];                                      // 0x0268(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_EC9[0x8];                                      // 0x0268(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAnimNode_KawaiiPhysicsGroup) == 0x000010, "Wrong alignment on FAnimNode_KawaiiPhysicsGroup");
 static_assert(sizeof(FAnimNode_KawaiiPhysicsGroup) == 0x000270, "Wrong size on FAnimNode_KawaiiPhysicsGroup");
@@ -335,7 +340,7 @@ struct FCapsuleLimitData final : public FCollisionLimitDataBase
 public:
 	float                                         Radius;                                            // 0x0050(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Length;                                            // 0x0054(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_EC9[0x8];                                      // 0x0058(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_ECA[0x8];                                      // 0x0058(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FCapsuleLimitData) == 0x000010, "Wrong alignment on FCapsuleLimitData");
 static_assert(sizeof(FCapsuleLimitData) == 0x000060, "Wrong size on FCapsuleLimitData");
@@ -349,7 +354,7 @@ struct FSphericalLimitData final : public FCollisionLimitDataBase
 public:
 	float                                         Radius;                                            // 0x0050(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ESphericalLimitType                           LimitType;                                         // 0x0054(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_ECA[0xB];                                      // 0x0055(0x000B)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_ECB[0xB];                                      // 0x0055(0x000B)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FSphericalLimitData) == 0x000010, "Wrong alignment on FSphericalLimitData");
 static_assert(sizeof(FSphericalLimitData) == 0x000060, "Wrong size on FSphericalLimitData");

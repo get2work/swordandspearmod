@@ -17,18 +17,17 @@ namespace SDK
 {
 
 // TypeScriptGeneratedClass AnimNotifyAddMeshMaterialControllerDataGroup.AnimNotifyAddMeshMaterialControllerDataGroup_C
-// 0x0018 (0x0060 - 0x0048)
+// 0x0010 (0x0058 - 0x0048)
 class UAnimNotifyAddMeshMaterialControllerDataGroup_C final : public UKuroAnimNotifyState
 {
 public:
 	bool                                          HideMeshAfterPlay;                                 // 0x0048(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
-	uint8                                         Pad_2F72[0x7];                                     // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F95[0x7];                                     // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UPD_CharacterControllerDataGroup_C*     MaterialAssetData;                                 // 0x0050(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	class ABP_MaterialControllerRenderActor_C*    RenderActor;                                       // 0x0058(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 
 public:
-	bool K2_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration);
 	bool K2_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation);
+	bool K2_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration);
 
 	class FString GetNotifyName() const;
 
@@ -43,10 +42,9 @@ public:
 	}
 };
 static_assert(alignof(UAnimNotifyAddMeshMaterialControllerDataGroup_C) == 0x000008, "Wrong alignment on UAnimNotifyAddMeshMaterialControllerDataGroup_C");
-static_assert(sizeof(UAnimNotifyAddMeshMaterialControllerDataGroup_C) == 0x000060, "Wrong size on UAnimNotifyAddMeshMaterialControllerDataGroup_C");
+static_assert(sizeof(UAnimNotifyAddMeshMaterialControllerDataGroup_C) == 0x000058, "Wrong size on UAnimNotifyAddMeshMaterialControllerDataGroup_C");
 static_assert(offsetof(UAnimNotifyAddMeshMaterialControllerDataGroup_C, HideMeshAfterPlay) == 0x000048, "Member 'UAnimNotifyAddMeshMaterialControllerDataGroup_C::HideMeshAfterPlay' has a wrong offset!");
 static_assert(offsetof(UAnimNotifyAddMeshMaterialControllerDataGroup_C, MaterialAssetData) == 0x000050, "Member 'UAnimNotifyAddMeshMaterialControllerDataGroup_C::MaterialAssetData' has a wrong offset!");
-static_assert(offsetof(UAnimNotifyAddMeshMaterialControllerDataGroup_C, RenderActor) == 0x000058, "Member 'UAnimNotifyAddMeshMaterialControllerDataGroup_C::RenderActor' has a wrong offset!");
 
 }
 

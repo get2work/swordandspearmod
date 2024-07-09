@@ -30,7 +30,6 @@ public:
 	static void SetHalfLengthRecord(float SideLenHalf, class UObject* __WorldContext);
 	static bool GetStatisticsOpen(class UObject* __WorldContext);
 	static void ResetPartCollisionSwitch(class ATsBaseCharacter_C* Character, const class FString& CompName, class UObject* __WorldContext);
-	static void TestEnterSplineMove(class ATsBaseCharacter_C* Actor, class USplineComponent* Spline, class UObject* __WorldContext);
 	static void TestLeaveSplineMove(class ATsBaseCharacter_C* Actor, class UObject* __WorldContext);
 	static void SetCurrentAttacker(int32 Param_Index, class UObject* __WorldContext);
 	static bool GetItemsReset(class UObject* __WorldContext);
@@ -43,6 +42,7 @@ public:
 	static void SetCurrentTarget(int32 Param_Index, class UObject* __WorldContext);
 	static void OnItemsResetFinished(class UObject* __WorldContext);
 	static struct FTransform GetBaseCharacterTransform(class UObject* __WorldContext);
+	static void SetActorExtraSkeletalMeshComponent(int32 EntityId, class USkeletalMeshComponent* SkeletalMeshComponent, class UObject* __WorldContext);
 
 public:
 	static class UClass* StaticClass()

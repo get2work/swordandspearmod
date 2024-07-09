@@ -18,11 +18,5 @@ struct Vertex
 	D3DCOLORVALUE color;
 };
 
-struct HandleData
-{
-	DWORD pid;
-	HWND hWnd;
-};
-
-HWND FindMainWindow(DWORD dwPID);
-BOOL CALLBACK EnumWindowsCallback(HWND hWnd, LPARAM lParam);
+//HWND FindMainWindow(DWORD dwPID);
+//BOOL CALLBACK EnumWindowsCallback(HWND hWnd, LPARAM lParam);

@@ -18,11 +18,11 @@ namespace SDK
 {
 
 // Class GeometryCacheTracks.MovieSceneGeometryCacheSection
-// 0x0048 (0x0138 - 0x00F0)
+// 0x0048 (0x0140 - 0x00F8)
 class UMovieSceneGeometryCacheSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneGeometryCacheParams         Params;                                            // 0x00F0(0x0048)(Edit, NativeAccessSpecifierPublic)
+	struct FMovieSceneGeometryCacheParams         Params;                                            // 0x00F8(0x0048)(Edit, NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -35,15 +35,15 @@ public:
 	}
 };
 static_assert(alignof(UMovieSceneGeometryCacheSection) == 0x000008, "Wrong alignment on UMovieSceneGeometryCacheSection");
-static_assert(sizeof(UMovieSceneGeometryCacheSection) == 0x000138, "Wrong size on UMovieSceneGeometryCacheSection");
-static_assert(offsetof(UMovieSceneGeometryCacheSection, Params) == 0x0000F0, "Member 'UMovieSceneGeometryCacheSection::Params' has a wrong offset!");
+static_assert(sizeof(UMovieSceneGeometryCacheSection) == 0x000140, "Wrong size on UMovieSceneGeometryCacheSection");
+static_assert(offsetof(UMovieSceneGeometryCacheSection, Params) == 0x0000F8, "Member 'UMovieSceneGeometryCacheSection::Params' has a wrong offset!");
 
 // Class GeometryCacheTracks.MovieSceneGeometryCacheTrack
 // 0x0018 (0x0098 - 0x0080)
 class UMovieSceneGeometryCacheTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_21D5[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_21DE[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             AnimationSections;                                 // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:

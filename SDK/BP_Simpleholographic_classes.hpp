@@ -13,8 +13,8 @@
 #include "SHolographicMaterialsCache_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "EHolographicState_structs.hpp"
 #include "KuroRenderingRuntimeBPPlugin_structs.hpp"
+#include "EHolographicState_structs.hpp"
 
 
 namespace SDK
@@ -32,7 +32,7 @@ public:
 	TArray<class UMaterialInstanceDynamic*>       Other_Materials;                                   // 0x0318(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 	class UPD_HolographicEffect_C*                DATA;                                              // 0x0328(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	float                                         TimeCounter;                                       // 0x0330(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_321B[0x4];                                     // 0x0334(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2F37[0x4];                                     // 0x0334(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 TargetRole;                                        // 0x0338(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	EHolographicState                             State;                                             // 0x0340(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bCached;                                           // 0x0341(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)

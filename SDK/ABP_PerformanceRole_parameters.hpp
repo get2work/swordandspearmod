@@ -12,292 +12,295 @@
 
 #include "Engine_structs.hpp"
 #include "EPerformanceRoleState_structs.hpp"
-#include "SPerformanceRoleInfo_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "SPerformanceRoleInfo_structs.hpp"
 
 
 namespace SDK::Params
 {
 
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.ExecuteUbergraph_ABP_PerformanceRole
-// 0x0108 (0x0108 - 0x0000)
+// 0x0118 (0x0118 - 0x0000)
 struct ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_1;        // 0x0005(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_2;        // 0x0006(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_3;        // 0x0007(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue; // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue;              // 0x000C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_4;        // 0x000D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_5;        // 0x000E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue;            // 0x000F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue; // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue;              // 0x0009(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_1;        // 0x000A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_2;        // 0x000B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue;            // 0x000C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x000D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_3;        // 0x000E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x000F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_4;        // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_1;          // 0x0011(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x0012(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3309[0x1];                                     // 0x0013(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_1; // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanAND_ReturnValue_1;                 // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_1;            // 0x0019(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_2;          // 0x001A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_6;        // 0x001B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_1;                  // 0x001C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_3;          // 0x001D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_4;          // 0x001E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_2;                  // 0x001F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_2; // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_2;            // 0x0024(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_3;                  // 0x0025(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_5;          // 0x0026(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue_2;                 // 0x0027(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_6;          // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_330A[0x3];                                     // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_3; // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_3;            // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_7;        // 0x0031(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_4;                  // 0x0032(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_7;          // 0x0033(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_4; // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_4;            // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_8;          // 0x0039(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_5;                  // 0x003A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue_3;                 // 0x003B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_9;          // 0x003C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_10;         // 0x003D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_11;         // 0x003E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_330B[0x1];                                     // 0x003F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetRelevantAnimLength_ReturnValue;        // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_5; // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_BooleanOR_ReturnValue_1;                  // 0x0012(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_2;          // 0x0013(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_5;        // 0x0014(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_1;                 // 0x0015(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37B2[0x2];                                     // 0x0016(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_1; // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_1;            // 0x001C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_6;        // 0x001D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue_2;                  // 0x001E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_3;          // 0x001F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_4;          // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37B3[0x3];                                     // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_2; // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_2;            // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_5;          // 0x0029(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue_3;                  // 0x002A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_2;                 // 0x002B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_7;        // 0x002C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue_4;                  // 0x002D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_6;          // 0x002E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37B4[0x1];                                     // 0x002F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_3; // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_3;            // 0x0034(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_7;          // 0x0035(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37B5[0x2];                                     // 0x0036(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_4; // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_4;            // 0x003C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_8;          // 0x003D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue_5;                  // 0x003E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_3;                 // 0x003F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_9;          // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_10;         // 0x0041(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37B6[0x2];                                     // 0x0042(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimLength_ReturnValue;        // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_FloatFloat_ReturnValue;           // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_5;            // 0x0049(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_11;         // 0x0049(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_BooleanAND_ReturnValue_4;                 // 0x004A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_6;                  // 0x004B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_7;                  // 0x004C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_330C[0x3];                                     // 0x004D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_6; // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_6;            // 0x0054(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_12;         // 0x0055(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_330D[0x2];                                     // 0x0056(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_7; // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_7;            // 0x005C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_8;        // 0x005D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_8;                  // 0x005E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_GreaterEqual_FloatFloat_ReturnValue;      // 0x005F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_13;         // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_9;        // 0x0061(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_14;         // 0x0062(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_9;                  // 0x0063(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x0064(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_15;         // 0x0065(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue_5;                 // 0x0066(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_16;         // 0x0067(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37B7[0x1];                                     // 0x004B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_5; // 0x004C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_BooleanOR_ReturnValue_6;                  // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_5;            // 0x0051(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue_7;                  // 0x0052(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37B8[0x1];                                     // 0x0053(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_6; // 0x0054(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_6;            // 0x0058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_12;         // 0x0059(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37B9[0x2];                                     // 0x005A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_7; // 0x005C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_7;            // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue_8;                  // 0x0061(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_GreaterEqual_FloatFloat_ReturnValue;      // 0x0062(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_8;        // 0x0063(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_9;        // 0x0064(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue_9;                  // 0x0065(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_13;         // 0x0066(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x0067(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_8; // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_FloatFloat_ReturnValue_8;            // 0x006C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_330E[0x3];                                     // 0x006D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_14;         // 0x006D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_5;                 // 0x006E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_15;         // 0x006F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	struct FSPerformanceRoleInfo                  CallFunc_GetDataTableRowFromName_OutRow;           // 0x0070(0x0008)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0078(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_330F[0x3];                                     // 0x0079(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37BA[0x3];                                     // 0x0079(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_9; // 0x007C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_FloatFloat_ReturnValue_9;            // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_10;       // 0x0081(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3310[0x2];                                     // 0x0082(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_10; // 0x0084(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanAND_ReturnValue_6;                 // 0x0088(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_10;           // 0x0089(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_11;       // 0x008A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3311[0x1];                                     // 0x008B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_11; // 0x008C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_11;           // 0x0090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_12;       // 0x0091(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue_7;                 // 0x0092(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue_8;                 // 0x0093(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_12; // 0x0094(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_12;           // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_13;       // 0x0099(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue_9;                 // 0x009A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3312[0x1];                                     // 0x009B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_13; // 0x009C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_GetCurveValue_ReturnValue;                // 0x00A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_16;         // 0x0082(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_6;                 // 0x0083(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_11;       // 0x0084(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37BB[0x3];                                     // 0x0085(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_10; // 0x0088(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_10;           // 0x008C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_12;       // 0x008D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_7;                 // 0x008E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_13;       // 0x008F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_11; // 0x0090(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_11;           // 0x0094(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37BC[0x3];                                     // 0x0095(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_12; // 0x0098(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_14;       // 0x009C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_12;           // 0x009D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_8;                 // 0x009E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_17;         // 0x009F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_13; // 0x00A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_FloatFloat_ReturnValue_13;           // 0x00A4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Greater_FloatFloat_ReturnValue_1;         // 0x00A5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3313[0x2];                                     // 0x00A6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetCurveValue_ReturnValue_1;              // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_14; // 0x00AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_14;           // 0x00B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_15;           // 0x00B1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_14;       // 0x00B2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_15;       // 0x00B3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_16;       // 0x00B4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_17;         // 0x00B5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_18;         // 0x00B6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_19;         // 0x00B7(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_17;       // 0x00B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue_10;                // 0x00B9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_18;       // 0x00BA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_20;         // 0x00BB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_15; // 0x00BC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_16;           // 0x00C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_19;       // 0x00C1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_20;       // 0x00C2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3314[0x1];                                     // 0x00C3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         K2Node_Event_DeltaTimeX;                           // 0x00C4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_21;       // 0x00C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3315[0x7];                                     // 0x00C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USkeletalMeshComponent*                 CallFunc_GetOwningComponent_ReturnValue;           // 0x00D0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 CallFunc_GetOwningActor_ReturnValue;               // 0x00D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsUiSceneActor_C*                      K2Node_DynamicCast_AsTs_Ui_Scene_Actor;            // 0x00E0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x00E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_21;         // 0x00E9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3316[0x2];                                     // 0x00EA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_16; // 0x00EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_17;           // 0x00F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_22;         // 0x00F1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x00F2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_23;         // 0x00F3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue_11;                // 0x00F4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_24;         // 0x00F5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_25;         // 0x00F6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue_12;                // 0x00F7(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_22;       // 0x00F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3317[0x3];                                     // 0x00F9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_17; // 0x00FC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_23;       // 0x0100(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue_18;           // 0x0101(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_26;         // 0x0102(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_24;       // 0x0103(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37BD[0x3];                                     // 0x00A5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetCurveValue_ReturnValue;                // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_FloatFloat_ReturnValue_1;         // 0x00AC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37BE[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetCurveValue_ReturnValue_1;              // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_14;           // 0x00B4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37BF[0x3];                                     // 0x00B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_14; // 0x00B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_15;           // 0x00BC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_15;       // 0x00BD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_16;       // 0x00BE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_17;       // 0x00BF(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_18;         // 0x00C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_19;         // 0x00C1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_18;       // 0x00C2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_19;       // 0x00C3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_20;         // 0x00C4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_21;         // 0x00C5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_9;                 // 0x00C6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37C0[0x1];                                     // 0x00C7(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_15; // 0x00C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_16;           // 0x00CC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_20;       // 0x00CD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_10;                // 0x00CE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37C1[0x1];                                     // 0x00CF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         K2Node_Event_DeltaTimeX;                           // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_21;       // 0x00D4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37C2[0x3];                                     // 0x00D5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class USkeletalMeshComponent*                 CallFunc_GetOwningComponent_ReturnValue;           // 0x00D8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_22;       // 0x00E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37C3[0x7];                                     // 0x00E1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 CallFunc_GetOwningActor_ReturnValue;               // 0x00E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsUiSceneRoleActor_C*                  K2Node_DynamicCast_AsTs_Ui_Scene_Role_Actor;       // 0x00F0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x00F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_22;         // 0x00F9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37C4[0x2];                                     // 0x00FA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_16; // 0x00FC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_17;           // 0x0100(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_23;         // 0x0101(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_24;         // 0x0102(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_11;                // 0x0103(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_25;         // 0x0104(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue_26;         // 0x0105(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_12;                // 0x0106(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_23;       // 0x0107(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_24;       // 0x0108(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37C5[0x3];                                     // 0x0109(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_17; // 0x010C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue_18;           // 0x0110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole) == 0x000008, "Wrong alignment on ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole");
-static_assert(sizeof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole) == 0x000108, "Wrong size on ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole");
+static_assert(sizeof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole) == 0x000118, "Wrong size on ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, EntryPoint) == 0x000000, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::EntryPoint' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue) == 0x000004, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_1) == 0x000005, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_2) == 0x000006, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_3) == 0x000007, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue) == 0x000008, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue) == 0x00000C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_4) == 0x00000D, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_4' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_5) == 0x00000E, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_5' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue) == 0x00000F, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue) == 0x000010, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue) == 0x000004, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue) == 0x000008, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue) == 0x000009, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_1) == 0x00000A, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_2) == 0x00000B, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue) == 0x00000C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue) == 0x00000D, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_3) == 0x00000E, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue) == 0x00000F, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_4) == 0x000010, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_4' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_1) == 0x000011, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue) == 0x000012, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_1) == 0x000014, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_1) == 0x000018, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_1) == 0x000019, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_2) == 0x00001A, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_6) == 0x00001B, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_6' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_1) == 0x00001C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_3) == 0x00001D, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_4) == 0x00001E, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_4' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_2) == 0x00001F, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_2) == 0x000020, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_2) == 0x000024, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_3) == 0x000025, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_5) == 0x000026, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_5' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_2) == 0x000027, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_6) == 0x000028, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_6' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_3) == 0x00002C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_3) == 0x000030, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_7) == 0x000031, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_7' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_4) == 0x000032, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_4' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_7) == 0x000033, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_7' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_4) == 0x000034, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_4' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_4) == 0x000038, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_4' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_8) == 0x000039, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_8' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_5) == 0x00003A, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_5' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_3) == 0x00003B, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_9) == 0x00003C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_9' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_10) == 0x00003D, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_10' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_11) == 0x00003E, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_11' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimLength_ReturnValue) == 0x000040, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimLength_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_5) == 0x000044, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_5' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_1) == 0x000012, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_2) == 0x000013, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_5) == 0x000014, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_5' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_1) == 0x000015, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_1) == 0x000018, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_1) == 0x00001C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_6) == 0x00001D, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_6' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_2) == 0x00001E, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_3) == 0x00001F, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_4) == 0x000020, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_4' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_2) == 0x000024, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_2) == 0x000028, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_5) == 0x000029, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_5' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_3) == 0x00002A, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_2) == 0x00002B, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_7) == 0x00002C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_7' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_4) == 0x00002D, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_4' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_6) == 0x00002E, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_6' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_3) == 0x000030, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_3) == 0x000034, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_7) == 0x000035, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_7' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_4) == 0x000038, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_4' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_4) == 0x00003C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_4' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_8) == 0x00003D, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_8' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_5) == 0x00003E, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_5' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_3) == 0x00003F, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_9) == 0x000040, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_9' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_10) == 0x000041, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_10' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimLength_ReturnValue) == 0x000044, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimLength_ReturnValue' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Greater_FloatFloat_ReturnValue) == 0x000048, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Greater_FloatFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_5) == 0x000049, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_5' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_11) == 0x000049, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_11' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_4) == 0x00004A, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_4' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_6) == 0x00004B, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_6' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_7) == 0x00004C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_7' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_6) == 0x000050, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_6' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_6) == 0x000054, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_6' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_12) == 0x000055, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_12' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_7) == 0x000058, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_7' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_7) == 0x00005C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_7' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_8) == 0x00005D, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_8' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_8) == 0x00005E, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_8' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GreaterEqual_FloatFloat_ReturnValue) == 0x00005F, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GreaterEqual_FloatFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_13) == 0x000060, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_13' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_9) == 0x000061, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_9' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_14) == 0x000062, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_14' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_9) == 0x000063, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_9' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Not_PreBool_ReturnValue) == 0x000064, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Not_PreBool_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_15) == 0x000065, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_15' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_5) == 0x000066, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_5' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_16) == 0x000067, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_16' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_5) == 0x00004C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_5' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_6) == 0x000050, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_6' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_5) == 0x000051, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_5' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_7) == 0x000052, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_7' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_6) == 0x000054, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_6' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_6) == 0x000058, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_6' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_12) == 0x000059, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_12' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_7) == 0x00005C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_7' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_7) == 0x000060, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_7' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_8) == 0x000061, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_8' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GreaterEqual_FloatFloat_ReturnValue) == 0x000062, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GreaterEqual_FloatFloat_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_8) == 0x000063, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_8' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_9) == 0x000064, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_9' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanOR_ReturnValue_9) == 0x000065, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanOR_ReturnValue_9' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_13) == 0x000066, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_13' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Not_PreBool_ReturnValue) == 0x000067, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Not_PreBool_ReturnValue' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_8) == 0x000068, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_8' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_8) == 0x00006C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_8' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_14) == 0x00006D, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_14' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_5) == 0x00006E, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_5' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_15) == 0x00006F, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_15' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetDataTableRowFromName_OutRow) == 0x000070, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000078, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_9) == 0x00007C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_9' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_9) == 0x000080, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_9' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_10) == 0x000081, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_10' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_10) == 0x000084, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_10' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_6) == 0x000088, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_6' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_10) == 0x000089, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_10' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_11) == 0x00008A, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_11' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_11) == 0x00008C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_11' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_11) == 0x000090, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_11' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_12) == 0x000091, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_12' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_7) == 0x000092, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_7' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_8) == 0x000093, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_8' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_12) == 0x000094, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_12' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_12) == 0x000098, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_12' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_13) == 0x000099, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_13' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_9) == 0x00009A, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_9' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_13) == 0x00009C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_13' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetCurveValue_ReturnValue) == 0x0000A0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetCurveValue_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_16) == 0x000082, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_16' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_6) == 0x000083, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_6' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_11) == 0x000084, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_11' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_10) == 0x000088, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_10' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_10) == 0x00008C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_10' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_12) == 0x00008D, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_12' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_7) == 0x00008E, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_7' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_13) == 0x00008F, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_13' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_11) == 0x000090, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_11' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_11) == 0x000094, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_11' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_12) == 0x000098, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_12' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_14) == 0x00009C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_14' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_12) == 0x00009D, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_12' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_8) == 0x00009E, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_8' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_17) == 0x00009F, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_17' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_13) == 0x0000A0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_13' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_13) == 0x0000A4, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_13' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Greater_FloatFloat_ReturnValue_1) == 0x0000A5, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Greater_FloatFloat_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetCurveValue_ReturnValue_1) == 0x0000A8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetCurveValue_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_14) == 0x0000AC, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_14' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_14) == 0x0000B0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_14' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_15) == 0x0000B1, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_15' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_14) == 0x0000B2, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_14' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_15) == 0x0000B3, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_15' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_16) == 0x0000B4, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_16' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_17) == 0x0000B5, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_17' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_18) == 0x0000B6, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_18' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_19) == 0x0000B7, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_19' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_17) == 0x0000B8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_17' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_10) == 0x0000B9, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_10' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_18) == 0x0000BA, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_18' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_20) == 0x0000BB, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_20' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_15) == 0x0000BC, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_15' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_16) == 0x0000C0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_16' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_19) == 0x0000C1, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_19' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_20) == 0x0000C2, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_20' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, K2Node_Event_DeltaTimeX) == 0x0000C4, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::K2Node_Event_DeltaTimeX' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_21) == 0x0000C8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_21' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetOwningComponent_ReturnValue) == 0x0000D0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetOwningComponent_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetOwningActor_ReturnValue) == 0x0000D8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetOwningActor_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, K2Node_DynamicCast_AsTs_Ui_Scene_Actor) == 0x0000E0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::K2Node_DynamicCast_AsTs_Ui_Scene_Actor' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, K2Node_DynamicCast_bSuccess) == 0x0000E8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::K2Node_DynamicCast_bSuccess' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_21) == 0x0000E9, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_21' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_16) == 0x0000EC, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_16' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_17) == 0x0000F0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_17' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_22) == 0x0000F1, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_22' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_IsValid_ReturnValue) == 0x0000F2, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_23) == 0x0000F3, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_23' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_11) == 0x0000F4, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_11' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_24) == 0x0000F5, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_24' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_25) == 0x0000F6, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_25' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_12) == 0x0000F7, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_12' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_22) == 0x0000F8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_22' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_17) == 0x0000FC, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_17' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_23) == 0x000100, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_23' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_18) == 0x000101, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_18' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_26) == 0x000102, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_26' has a wrong offset!");
-static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_24) == 0x000103, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_24' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetCurveValue_ReturnValue) == 0x0000A8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetCurveValue_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Greater_FloatFloat_ReturnValue_1) == 0x0000AC, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Greater_FloatFloat_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetCurveValue_ReturnValue_1) == 0x0000B0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetCurveValue_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_14) == 0x0000B4, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_14' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_14) == 0x0000B8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_14' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_15) == 0x0000BC, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_15' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_15) == 0x0000BD, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_15' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_16) == 0x0000BE, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_16' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_17) == 0x0000BF, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_17' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_18) == 0x0000C0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_18' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_19) == 0x0000C1, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_19' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_18) == 0x0000C2, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_18' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_19) == 0x0000C3, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_19' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_20) == 0x0000C4, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_20' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_21) == 0x0000C5, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_21' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_9) == 0x0000C6, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_9' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_15) == 0x0000C8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_15' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_16) == 0x0000CC, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_16' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_20) == 0x0000CD, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_20' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_10) == 0x0000CE, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_10' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, K2Node_Event_DeltaTimeX) == 0x0000D0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::K2Node_Event_DeltaTimeX' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_21) == 0x0000D4, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_21' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetOwningComponent_ReturnValue) == 0x0000D8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetOwningComponent_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_22) == 0x0000E0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_22' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetOwningActor_ReturnValue) == 0x0000E8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetOwningActor_ReturnValue' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, K2Node_DynamicCast_AsTs_Ui_Scene_Role_Actor) == 0x0000F0, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::K2Node_DynamicCast_AsTs_Ui_Scene_Role_Actor' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, K2Node_DynamicCast_bSuccess) == 0x0000F8, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::K2Node_DynamicCast_bSuccess' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_22) == 0x0000F9, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_22' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_16) == 0x0000FC, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_16' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_17) == 0x000100, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_17' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_23) == 0x000101, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_23' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_24) == 0x000102, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_24' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_11) == 0x000103, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_11' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_25) == 0x000104, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_25' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_NotEqual_ByteByte_ReturnValue_26) == 0x000105, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_NotEqual_ByteByte_ReturnValue_26' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_BooleanAND_ReturnValue_12) == 0x000106, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_BooleanAND_ReturnValue_12' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_23) == 0x000107, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_23' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_EqualEqual_ByteByte_ReturnValue_24) == 0x000108, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_EqualEqual_ByteByte_ReturnValue_24' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_17) == 0x00010C, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_GetRelevantAnimTimeRemaining_ReturnValue_17' has a wrong offset!");
+static_assert(offsetof(ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole, CallFunc_Less_FloatFloat_ReturnValue_18) == 0x000110, "Member 'ABP_PerformanceRole_C_ExecuteUbergraph_ABP_PerformanceRole::CallFunc_Less_FloatFloat_ReturnValue_18' has a wrong offset!");
 
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.BlueprintUpdateAnimation
 // 0x0004 (0x0004 - 0x0000)
@@ -354,7 +357,7 @@ struct ABP_PerformanceRole_C_GetHeadApha final
 public:
 	float                                         ReturnValue;                                       // 0x0000(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3318[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37C6[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_SelectFloat_ReturnValue;                  // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(ABP_PerformanceRole_C_GetHeadApha) == 0x000004, "Wrong alignment on ABP_PerformanceRole_C_GetHeadApha");
@@ -419,20 +422,20 @@ struct ABP_PerformanceRole_C_UpdateLookAtRotation final
 {
 public:
 	struct FVector                                SocketPosition;                                    // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3319[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37C7[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x0010(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_GetSocketLocation_ReturnValue;            // 0x0018(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector2D                              CallFunc_ProjectWorldToScreen_ScreenPosition;      // 0x0024(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_ProjectWorldToScreen_ReturnValue;         // 0x002C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_331A[0x3];                                     // 0x002D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37C8[0x3];                                     // 0x002D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                CallFunc_GetSocketLocation_ReturnValue_1;          // 0x0030(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_331B[0x4];                                     // 0x003C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37C9[0x4];                                     // 0x003C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             CallFunc_K2_GetComponentToWorld_ReturnValue;       // 0x0040(0x0030)(IsPlainOldData, NoDestructor)
 	struct FVector                                CallFunc_Subtract_VectorVector_ReturnValue;        // 0x0070(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_331C[0x4];                                     // 0x007C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37CA[0x4];                                     // 0x007C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             CallFunc_InvertTransform_ReturnValue;              // 0x0080(0x0030)(IsPlainOldData, NoDestructor)
 	struct FVector                                CallFunc_Normal_ReturnValue;                       // 0x00B0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_331D[0x4];                                     // 0x00BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37CB[0x4];                                     // 0x00BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue_1;        // 0x00C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_TransformDirection_ReturnValue;           // 0x00C8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_DeprojectScreenToWorld_WorldPosition;     // 0x00D4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -489,19 +492,19 @@ public:
 	bool                                          CallFunc_EqualEqual_FloatFloat_ReturnValue;        // 0x0016(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_EqualEqual_FloatFloat_ReturnValue_1;      // 0x0017(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_331E[0x3];                                     // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37CC[0x3];                                     // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                CallFunc_Subtract_VectorVector_ReturnValue;        // 0x001C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue;         // 0x0028(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Divide_FloatFloat_ReturnValue;            // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Add_VectorVector_ReturnValue;             // 0x0038(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FHitResult                             CallFunc_K2_SetActorLocation_SweepHitResult;       // 0x0044(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
 	bool                                          CallFunc_K2_SetActorLocation_ReturnValue;          // 0x00D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_331F[0x3];                                     // 0x00D9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37CD[0x3];                                     // 0x00D9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue;          // 0x00DC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_FClamp_ReturnValue;                       // 0x00E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x00E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x00E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3320[0x3];                                     // 0x00E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37CE[0x3];                                     // 0x00E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_FClamp_ReturnValue_1;                     // 0x00EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(ABP_PerformanceRole_C_UpdateCreateRoleLocation) == 0x000004, "Wrong alignment on ABP_PerformanceRole_C_UpdateCreateRoleLocation");
@@ -546,21 +549,21 @@ public:
 	float                                         CallFunc_MakeLiteralFloat_ReturnValue;             // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FRotator                               CallFunc_MakeRotator_ReturnValue;                  // 0x0010(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x001C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3321[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37CF[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_MakeLiteralFloat_ReturnValue_1;           // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FRotator                               CallFunc_MakeRotator_ReturnValue_1;                // 0x0024(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_K2_SetActorRotation_ReturnValue;          // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_K2_SetActorRotation_ReturnValue_1;        // 0x0031(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3322[0x2];                                     // 0x0032(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37D0[0x2];                                     // 0x0032(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_MakeLiteralFloat_ReturnValue_2;           // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3323[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37D1[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class FName>                           CallFunc_GetMainAnims_Anims;                       // 0x0040(0x0010)(ReferenceParm)
 	TArray<float>                                 CallFunc_GetMainAnims_Weights;                     // 0x0050(0x0010)(ReferenceParm)
 	TArray<float>                                 CallFunc_GetMainAnims_CurrentTimes;                // 0x0060(0x0010)(ReferenceParm)
 	TArray<float>                                 CallFunc_GetMainAnims_PlayRates;                   // 0x0070(0x0010)(ReferenceParm)
 	bool                                          CallFunc_Array_Contains_ReturnValue;               // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3324[0x3];                                     // 0x0081(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37D2[0x3];                                     // 0x0081(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_GetMainAnimsCurveValueWithDelta_ReturnValue; // 0x0084(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue;          // 0x0088(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_MakeLiteralFloat_ReturnValue_3;           // 0x008C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -601,13 +604,13 @@ struct ABP_PerformanceRole_C_UpdateBlinkInfo final
 public:
 	float                                         CallFunc_GetTimeSeconds_ReturnValue;               // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_FloatFloat_ReturnValue;           // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3325[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37D3[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue;          // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetTimeSeconds_ReturnValue_1;             // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_RandomFloatInRange_ReturnValue;           // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GreaterEqual_FloatFloat_ReturnValue;      // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3326[0x3];                                     // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37D4[0x3];                                     // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_GetTimeSeconds_ReturnValue_2;             // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Add_FloatFloat_ReturnValue_1;             // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetCurveValue_ReturnValue;                // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -647,6 +650,17 @@ static_assert(offsetof(ABP_PerformanceRole_C_Is_Same_State, ReturnValue) == 0x00
 static_assert(offsetof(ABP_PerformanceRole_C_Is_Same_State, CallFunc_Array_Contains_ReturnValue) == 0x000003, "Member 'ABP_PerformanceRole_C_Is_Same_State::CallFunc_Array_Contains_ReturnValue' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_Is_Same_State, CallFunc_Array_Contains_ReturnValue_1) == 0x000004, "Member 'ABP_PerformanceRole_C_Is_Same_State::CallFunc_Array_Contains_ReturnValue_1' has a wrong offset!");
 static_assert(offsetof(ABP_PerformanceRole_C_Is_Same_State, CallFunc_BooleanAND_ReturnValue) == 0x000005, "Member 'ABP_PerformanceRole_C_Is_Same_State::CallFunc_BooleanAND_ReturnValue' has a wrong offset!");
+
+// Function ABP_PerformanceRole.ABP_PerformanceRole_C.Set Current State
+// 0x0001 (0x0001 - 0x0000)
+struct ABP_PerformanceRole_C_Set_Current_State final
+{
+public:
+	EPerformanceRoleState                         State;                                             // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(ABP_PerformanceRole_C_Set_Current_State) == 0x000001, "Wrong alignment on ABP_PerformanceRole_C_Set_Current_State");
+static_assert(sizeof(ABP_PerformanceRole_C_Set_Current_State) == 0x000001, "Wrong size on ABP_PerformanceRole_C_Set_Current_State");
+static_assert(offsetof(ABP_PerformanceRole_C_Set_Current_State, State) == 0x000000, "Member 'ABP_PerformanceRole_C_Set_Current_State::State' has a wrong offset!");
 
 // Function ABP_PerformanceRole.ABP_PerformanceRole_C.AnimGraph
 // 0x0010 (0x0010 - 0x0000)

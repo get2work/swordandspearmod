@@ -22,7 +22,7 @@ namespace SDK
 class ABP_ME1GuangtankeMd00501_C final : public ATsBaseCharacter_C
 {
 public:
-	uint8                                         Pad_38D0[0x7];                                     // 0x0771(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2FC9[0x7];                                     // 0x0771(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UKuroAdjustableBoxComponent*            Root;                                              // 0x0778(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class UCapsuleComponent*                      Bip001Spine2;                                      // 0x0780(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class UCapsuleComponent*                      Bip001RForearm;                                    // 0x0788(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)

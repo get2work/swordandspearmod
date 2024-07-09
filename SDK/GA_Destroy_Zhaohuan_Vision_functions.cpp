@@ -37,46 +37,6 @@ void UGA_Destroy_Zhaohuan_Vision_C::ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision(
 }
 
 
-// Function GA_Destroy_Zhaohuan_Vision.GA_Destroy_Zhaohuan_Vision_C.4iP(Ó_
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   P_ID                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UGA_Destroy_Zhaohuan_Vision_C::Four_iP___(int32 P_ID)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Destroy_Zhaohuan_Vision_C", "4iP(Ó_");
-
-	Params::GA_Destroy_Zhaohuan_Vision_C_Four_iP___ Parms{};
-
-	Parms.P_ID = P_ID;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function GA_Destroy_Zhaohuan_Vision.GA_Destroy_Zhaohuan_Vision_C.P(Ó_
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   P_ID                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UGA_Destroy_Zhaohuan_Vision_C::P___(int32 P_ID)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Destroy_Zhaohuan_Vision_C", "P(Ó_");
-
-	Params::GA_Destroy_Zhaohuan_Vision_C_P___ Parms{};
-
-	Parms.P_ID = P_ID;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function GA_Destroy_Zhaohuan_Vision.GA_Destroy_Zhaohuan_Vision_C.K2_OnEndAbility
 // (Event, Protected, BlueprintEvent)
 // Parameters:

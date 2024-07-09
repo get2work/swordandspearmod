@@ -24,7 +24,7 @@ class ALTweenActor final : public AActor
 {
 public:
 	TArray<class ULTweener*>                      TweenerList;                                       // 0x02A8(0x0010)(Edit, ZeroConstructor, EditConst, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_13D8[0x28];                                    // 0x02B8(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13A6[0x28];                                    // 0x02B8(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class ALTweenActor* GetLTweenInstance(class UObject* WorldContextObject);
@@ -118,15 +118,15 @@ static_assert(alignof(ULTweenBPLibrary) == 0x000008, "Wrong alignment on ULTween
 static_assert(sizeof(ULTweenBPLibrary) == 0x000030, "Wrong size on ULTweenBPLibrary");
 
 // Class LTween.LTweener
-// 0x00C0 (0x00F0 - 0x0030)
+// 0x00F8 (0x0128 - 0x0030)
 class ULTweener : public UObject
 {
 public:
-	uint8                                         Pad_1424[0x70];                                    // 0x0030(0x0070)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void()>                             OnStartCallBack;                                   // 0x00A0(0x0014)(Edit, ZeroConstructor, InstancedReference, NoDestructor, Protected, NativeAccessSpecifierProtected)
-	TDelegate<void()>                             OnUpdateCallBack;                                  // 0x00B4(0x0014)(Edit, ZeroConstructor, InstancedReference, NoDestructor, Protected, NativeAccessSpecifierProtected)
-	TDelegate<void()>                             OnCompleteCallBack;                                // 0x00C8(0x0014)(Edit, ZeroConstructor, InstancedReference, NoDestructor, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1425[0x14];                                    // 0x00DC(0x0014)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13F0[0x70];                                    // 0x0030(0x0070)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             OnStartCallBack;                                   // 0x00A0(0x0028)(Edit, ZeroConstructor, InstancedReference, Protected, NativeAccessSpecifierProtected)
+	TDelegate<void()>                             OnUpdateCallBack;                                  // 0x00C8(0x0028)(Edit, ZeroConstructor, InstancedReference, Protected, NativeAccessSpecifierProtected)
+	TDelegate<void()>                             OnCompleteCallBack;                                // 0x00F0(0x0028)(Edit, ZeroConstructor, InstancedReference, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_13F1[0x10];                                    // 0x0118(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void ForceComplete();
@@ -158,17 +158,17 @@ public:
 	}
 };
 static_assert(alignof(ULTweener) == 0x000008, "Wrong alignment on ULTweener");
-static_assert(sizeof(ULTweener) == 0x0000F0, "Wrong size on ULTweener");
+static_assert(sizeof(ULTweener) == 0x000128, "Wrong size on ULTweener");
 static_assert(offsetof(ULTweener, OnStartCallBack) == 0x0000A0, "Member 'ULTweener::OnStartCallBack' has a wrong offset!");
-static_assert(offsetof(ULTweener, OnUpdateCallBack) == 0x0000B4, "Member 'ULTweener::OnUpdateCallBack' has a wrong offset!");
-static_assert(offsetof(ULTweener, OnCompleteCallBack) == 0x0000C8, "Member 'ULTweener::OnCompleteCallBack' has a wrong offset!");
+static_assert(offsetof(ULTweener, OnUpdateCallBack) == 0x0000C8, "Member 'ULTweener::OnUpdateCallBack' has a wrong offset!");
+static_assert(offsetof(ULTweener, OnCompleteCallBack) == 0x0000F0, "Member 'ULTweener::OnCompleteCallBack' has a wrong offset!");
 
 // Class LTween.LTweenerColor
-// 0x0030 (0x0120 - 0x00F0)
+// 0x0030 (0x0158 - 0x0128)
 class ULTweenerColor final : public ULTweener
 {
 public:
-	uint8                                         Pad_142E[0x30];                                    // 0x00F0(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13F6[0x30];                                    // 0x0128(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -181,14 +181,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerColor) == 0x000008, "Wrong alignment on ULTweenerColor");
-static_assert(sizeof(ULTweenerColor) == 0x000120, "Wrong size on ULTweenerColor");
+static_assert(sizeof(ULTweenerColor) == 0x000158, "Wrong size on ULTweenerColor");
 
 // Class LTween.LTweenerFloat
-// 0x0030 (0x0120 - 0x00F0)
+// 0x0030 (0x0158 - 0x0128)
 class ULTweenerFloat final : public ULTweener
 {
 public:
-	uint8                                         Pad_142F[0x30];                                    // 0x00F0(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13F7[0x30];                                    // 0x0128(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -201,14 +201,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerFloat) == 0x000008, "Wrong alignment on ULTweenerFloat");
-static_assert(sizeof(ULTweenerFloat) == 0x000120, "Wrong size on ULTweenerFloat");
+static_assert(sizeof(ULTweenerFloat) == 0x000158, "Wrong size on ULTweenerFloat");
 
 // Class LTween.LTweenerFrame
-// 0x0008 (0x00F8 - 0x00F0)
+// 0x0008 (0x0130 - 0x0128)
 class ULTweenerFrame final : public ULTweener
 {
 public:
-	uint8                                         Pad_1430[0x8];                                     // 0x00F0(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13F8[0x8];                                     // 0x0128(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -221,14 +221,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerFrame) == 0x000008, "Wrong alignment on ULTweenerFrame");
-static_assert(sizeof(ULTweenerFrame) == 0x0000F8, "Wrong size on ULTweenerFrame");
+static_assert(sizeof(ULTweenerFrame) == 0x000130, "Wrong size on ULTweenerFrame");
 
 // Class LTween.LTweenerInteger
-// 0x0030 (0x0120 - 0x00F0)
+// 0x0030 (0x0158 - 0x0128)
 class ULTweenerInteger final : public ULTweener
 {
 public:
-	uint8                                         Pad_1431[0x30];                                    // 0x00F0(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13F9[0x30];                                    // 0x0128(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -241,14 +241,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerInteger) == 0x000008, "Wrong alignment on ULTweenerInteger");
-static_assert(sizeof(ULTweenerInteger) == 0x000120, "Wrong size on ULTweenerInteger");
+static_assert(sizeof(ULTweenerInteger) == 0x000158, "Wrong size on ULTweenerInteger");
 
 // Class LTween.LTweenerLinearColor
-// 0x0048 (0x0138 - 0x00F0)
+// 0x0048 (0x0170 - 0x0128)
 class ULTweenerLinearColor final : public ULTweener
 {
 public:
-	uint8                                         Pad_1432[0x48];                                    // 0x00F0(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13FA[0x48];                                    // 0x0128(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -261,14 +261,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerLinearColor) == 0x000008, "Wrong alignment on ULTweenerLinearColor");
-static_assert(sizeof(ULTweenerLinearColor) == 0x000138, "Wrong size on ULTweenerLinearColor");
+static_assert(sizeof(ULTweenerLinearColor) == 0x000170, "Wrong size on ULTweenerLinearColor");
 
 // Class LTween.LTweenerMaterialScalar
-// 0x0030 (0x0120 - 0x00F0)
+// 0x0030 (0x0158 - 0x0128)
 class ULTweenerMaterialScalar final : public ULTweener
 {
 public:
-	uint8                                         Pad_1433[0x30];                                    // 0x00F0(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13FB[0x30];                                    // 0x0128(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -281,14 +281,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerMaterialScalar) == 0x000008, "Wrong alignment on ULTweenerMaterialScalar");
-static_assert(sizeof(ULTweenerMaterialScalar) == 0x000120, "Wrong size on ULTweenerMaterialScalar");
+static_assert(sizeof(ULTweenerMaterialScalar) == 0x000158, "Wrong size on ULTweenerMaterialScalar");
 
 // Class LTween.LTweenerMaterialVector
-// 0x0050 (0x0140 - 0x00F0)
+// 0x0050 (0x0178 - 0x0128)
 class ULTweenerMaterialVector final : public ULTweener
 {
 public:
-	uint8                                         Pad_1434[0x50];                                    // 0x00F0(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13FC[0x50];                                    // 0x0128(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -301,14 +301,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerMaterialVector) == 0x000008, "Wrong alignment on ULTweenerMaterialVector");
-static_assert(sizeof(ULTweenerMaterialVector) == 0x000140, "Wrong size on ULTweenerMaterialVector");
+static_assert(sizeof(ULTweenerMaterialVector) == 0x000178, "Wrong size on ULTweenerMaterialVector");
 
 // Class LTween.LTweenerPosition
-// 0x0058 (0x0148 - 0x00F0)
+// 0x0058 (0x0180 - 0x0128)
 class ULTweenerPosition final : public ULTweener
 {
 public:
-	uint8                                         Pad_1435[0x58];                                    // 0x00F0(0x0058)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13FD[0x58];                                    // 0x0128(0x0058)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -321,14 +321,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerPosition) == 0x000008, "Wrong alignment on ULTweenerPosition");
-static_assert(sizeof(ULTweenerPosition) == 0x000148, "Wrong size on ULTweenerPosition");
+static_assert(sizeof(ULTweenerPosition) == 0x000180, "Wrong size on ULTweenerPosition");
 
 // Class LTween.LTweenerQuaternion
-// 0x0050 (0x0140 - 0x00F0)
+// 0x0048 (0x0170 - 0x0128)
 class ULTweenerQuaternion final : public ULTweener
 {
 public:
-	uint8                                         Pad_1436[0x50];                                    // 0x00F0(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13FE[0x48];                                    // 0x0128(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -341,14 +341,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerQuaternion) == 0x000008, "Wrong alignment on ULTweenerQuaternion");
-static_assert(sizeof(ULTweenerQuaternion) == 0x000140, "Wrong size on ULTweenerQuaternion");
+static_assert(sizeof(ULTweenerQuaternion) == 0x000170, "Wrong size on ULTweenerQuaternion");
 
 // Class LTween.LTweenerRotationEuler
-// 0x0060 (0x0150 - 0x00F0)
+// 0x0058 (0x0180 - 0x0128)
 class ULTweenerRotationEuler final : public ULTweener
 {
 public:
-	uint8                                         Pad_1437[0x60];                                    // 0x00F0(0x0060)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13FF[0x58];                                    // 0x0128(0x0058)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -361,14 +361,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerRotationEuler) == 0x000008, "Wrong alignment on ULTweenerRotationEuler");
-static_assert(sizeof(ULTweenerRotationEuler) == 0x000150, "Wrong size on ULTweenerRotationEuler");
+static_assert(sizeof(ULTweenerRotationEuler) == 0x000180, "Wrong size on ULTweenerRotationEuler");
 
 // Class LTween.LTweenerRotationQuat
-// 0x0070 (0x0160 - 0x00F0)
+// 0x0068 (0x0190 - 0x0128)
 class ULTweenerRotationQuat final : public ULTweener
 {
 public:
-	uint8                                         Pad_1438[0x70];                                    // 0x00F0(0x0070)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1400[0x68];                                    // 0x0128(0x0068)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -381,14 +381,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerRotationQuat) == 0x000008, "Wrong alignment on ULTweenerRotationQuat");
-static_assert(sizeof(ULTweenerRotationQuat) == 0x000160, "Wrong size on ULTweenerRotationQuat");
+static_assert(sizeof(ULTweenerRotationQuat) == 0x000190, "Wrong size on ULTweenerRotationQuat");
 
 // Class LTween.LTweenerRotator
-// 0x0040 (0x0130 - 0x00F0)
+// 0x0040 (0x0168 - 0x0128)
 class ULTweenerRotator final : public ULTweener
 {
 public:
-	uint8                                         Pad_1439[0x40];                                    // 0x00F0(0x0040)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1401[0x40];                                    // 0x0128(0x0040)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -401,14 +401,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerRotator) == 0x000008, "Wrong alignment on ULTweenerRotator");
-static_assert(sizeof(ULTweenerRotator) == 0x000130, "Wrong size on ULTweenerRotator");
+static_assert(sizeof(ULTweenerRotator) == 0x000168, "Wrong size on ULTweenerRotator");
 
 // Class LTween.LTweenerScale
-// 0x0040 (0x0130 - 0x00F0)
+// 0x0040 (0x0168 - 0x0128)
 class ULTweenerScale final : public ULTweener
 {
 public:
-	uint8                                         Pad_143A[0x40];                                    // 0x00F0(0x0040)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1402[0x40];                                    // 0x0128(0x0040)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -421,14 +421,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerScale) == 0x000008, "Wrong alignment on ULTweenerScale");
-static_assert(sizeof(ULTweenerScale) == 0x000130, "Wrong size on ULTweenerScale");
+static_assert(sizeof(ULTweenerScale) == 0x000168, "Wrong size on ULTweenerScale");
 
 // Class LTween.LTweenerVector
-// 0x0040 (0x0130 - 0x00F0)
+// 0x0040 (0x0168 - 0x0128)
 class ULTweenerVector final : public ULTweener
 {
 public:
-	uint8                                         Pad_143B[0x40];                                    // 0x00F0(0x0040)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1403[0x40];                                    // 0x0128(0x0040)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -441,14 +441,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerVector) == 0x000008, "Wrong alignment on ULTweenerVector");
-static_assert(sizeof(ULTweenerVector) == 0x000130, "Wrong size on ULTweenerVector");
+static_assert(sizeof(ULTweenerVector) == 0x000168, "Wrong size on ULTweenerVector");
 
 // Class LTween.LTweenerVector2D
-// 0x0038 (0x0128 - 0x00F0)
+// 0x0038 (0x0160 - 0x0128)
 class ULTweenerVector2D final : public ULTweener
 {
 public:
-	uint8                                         Pad_143C[0x38];                                    // 0x00F0(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1404[0x38];                                    // 0x0128(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -461,14 +461,14 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerVector2D) == 0x000008, "Wrong alignment on ULTweenerVector2D");
-static_assert(sizeof(ULTweenerVector2D) == 0x000128, "Wrong size on ULTweenerVector2D");
+static_assert(sizeof(ULTweenerVector2D) == 0x000160, "Wrong size on ULTweenerVector2D");
 
 // Class LTween.LTweenerVector4
-// 0x0050 (0x0140 - 0x00F0)
+// 0x0048 (0x0170 - 0x0128)
 class ULTweenerVector4 final : public ULTweener
 {
 public:
-	uint8                                         Pad_143D[0x50];                                    // 0x00F0(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1405[0x48];                                    // 0x0128(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -481,10 +481,10 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerVector4) == 0x000008, "Wrong alignment on ULTweenerVector4");
-static_assert(sizeof(ULTweenerVector4) == 0x000140, "Wrong size on ULTweenerVector4");
+static_assert(sizeof(ULTweenerVector4) == 0x000170, "Wrong size on ULTweenerVector4");
 
 // Class LTween.LTweenerVirtual
-// 0x0000 (0x00F0 - 0x00F0)
+// 0x0000 (0x0128 - 0x0128)
 class ULTweenerVirtual final : public ULTweener
 {
 public:
@@ -498,7 +498,7 @@ public:
 	}
 };
 static_assert(alignof(ULTweenerVirtual) == 0x000008, "Wrong alignment on ULTweenerVirtual");
-static_assert(sizeof(ULTweenerVirtual) == 0x0000F0, "Wrong size on ULTweenerVirtual");
+static_assert(sizeof(ULTweenerVirtual) == 0x000128, "Wrong size on ULTweenerVirtual");
 
 }
 

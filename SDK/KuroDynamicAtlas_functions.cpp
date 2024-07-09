@@ -22,10 +22,10 @@ namespace SDK
 // Parameters:
 // class FString                           InAtlasTag                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // TArray<struct FSoftObjectPath>          InSoftObjectPath                                       (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
-// TDelegate<void(const TArray<struct FDynamicAtlasSlotManagedHandle>& ManagedHandle)>CompleteCallback                                       (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(TArray<struct FDynamicAtlasSlotManagedHandle>& ManagedHandle)>CompleteCallback                                       (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool UDynamicAtlasBlueprintLibrary::AddTextureAsync(const class FString& InAtlasTag, const TArray<struct FSoftObjectPath>& InSoftObjectPath, TDelegate<void(const TArray<struct FDynamicAtlasSlotManagedHandle>& ManagedHandle)> CompleteCallback)
+bool UDynamicAtlasBlueprintLibrary::AddTextureAsync(const class FString& InAtlasTag, const TArray<struct FSoftObjectPath>& InSoftObjectPath, TDelegate<void(TArray<struct FDynamicAtlasSlotManagedHandle>& ManagedHandle)> CompleteCallback)
 {
 	static class UFunction* Func = nullptr;
 
@@ -46,6 +46,31 @@ bool UDynamicAtlasBlueprintLibrary::AddTextureAsync(const class FString& InAtlas
 	Func->FunctionFlags = Flgs;
 
 	return Parms.ReturnValue;
+}
+
+
+// Function KuroDynamicAtlas.DynamicAtlasBlueprintLibrary.CleanAllAtlas
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class FString                           InAtlasTag                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UDynamicAtlasBlueprintLibrary::CleanAllAtlas(const class FString& InAtlasTag)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("DynamicAtlasBlueprintLibrary", "CleanAllAtlas");
+
+	Params::DynamicAtlasBlueprintLibrary_CleanAllAtlas Parms{};
+
+	Parms.InAtlasTag = std::move(InAtlasTag);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
 }
 
 
@@ -74,6 +99,31 @@ bool UDynamicAtlasBlueprintLibrary::HasOverrideSetting(const class FString& InAt
 	Func->FunctionFlags = Flgs;
 
 	return Parms.ReturnValue;
+}
+
+
+// Function KuroDynamicAtlas.DynamicAtlasBlueprintLibrary.RebuildAllAtlas
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class FString                           InAtlasTag                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UDynamicAtlasBlueprintLibrary::RebuildAllAtlas(const class FString& InAtlasTag)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("DynamicAtlasBlueprintLibrary", "RebuildAllAtlas");
+
+	Params::DynamicAtlasBlueprintLibrary_RebuildAllAtlas Parms{};
+
+	Parms.InAtlasTag = std::move(InAtlasTag);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
 }
 
 

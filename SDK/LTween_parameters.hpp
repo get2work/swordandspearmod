@@ -61,7 +61,7 @@ public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TArray<class ULTweener*>                      InTweenerArray;                                    // 0x0008(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	bool                                          CallComplete;                                      // 0x0018(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13D9[0x7];                                     // 0x0019(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13A7[0x7];                                     // 0x0019(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(LTweenBPLibrary_ArrayKillIfIsTweening) == 0x000008, "Wrong alignment on LTweenBPLibrary_ArrayKillIfIsTweening");
 static_assert(sizeof(LTweenBPLibrary_ArrayKillIfIsTweening) == 0x000020, "Wrong size on LTweenBPLibrary_ArrayKillIfIsTweening");
@@ -70,116 +70,118 @@ static_assert(offsetof(LTweenBPLibrary_ArrayKillIfIsTweening, InTweenerArray) ==
 static_assert(offsetof(LTweenBPLibrary_ArrayKillIfIsTweening, CallComplete) == 0x000018, "Member 'LTweenBPLibrary_ArrayKillIfIsTweening::CallComplete' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.ColorTo
-// 0x0038 (0x0038 - 0x0000)
+// 0x0050 (0x0050 - 0x0000)
 struct LTweenBPLibrary_ColorTo final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(struct FColor& Value)>         Setter;                                            // 0x0008(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	struct FColor                                 StartValue;                                        // 0x001C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FColor                                 EndValue;                                          // 0x0020(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Duration;                                          // 0x0024(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Delay;                                             // 0x0028(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ELTweenEase                                   Ease;                                              // 0x002C(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13DA[0x3];                                     // 0x002D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0030(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(struct FColor& Value)>         Setter;                                            // 0x0008(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	struct FColor                                 StartValue;                                        // 0x0030(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FColor                                 EndValue;                                          // 0x0034(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Duration;                                          // 0x0038(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Delay;                                             // 0x003C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ELTweenEase                                   Ease;                                              // 0x0040(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13A8[0x7];                                     // 0x0041(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ULTweener*                              ReturnValue;                                       // 0x0048(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_ColorTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_ColorTo");
-static_assert(sizeof(LTweenBPLibrary_ColorTo) == 0x000038, "Wrong size on LTweenBPLibrary_ColorTo");
+static_assert(sizeof(LTweenBPLibrary_ColorTo) == 0x000050, "Wrong size on LTweenBPLibrary_ColorTo");
 static_assert(offsetof(LTweenBPLibrary_ColorTo, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_ColorTo::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_ColorTo, Setter) == 0x000008, "Member 'LTweenBPLibrary_ColorTo::Setter' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_ColorTo, StartValue) == 0x00001C, "Member 'LTweenBPLibrary_ColorTo::StartValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_ColorTo, EndValue) == 0x000020, "Member 'LTweenBPLibrary_ColorTo::EndValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_ColorTo, Duration) == 0x000024, "Member 'LTweenBPLibrary_ColorTo::Duration' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_ColorTo, Delay) == 0x000028, "Member 'LTweenBPLibrary_ColorTo::Delay' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_ColorTo, Ease) == 0x00002C, "Member 'LTweenBPLibrary_ColorTo::Ease' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_ColorTo, ReturnValue) == 0x000030, "Member 'LTweenBPLibrary_ColorTo::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_ColorTo, StartValue) == 0x000030, "Member 'LTweenBPLibrary_ColorTo::StartValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_ColorTo, EndValue) == 0x000034, "Member 'LTweenBPLibrary_ColorTo::EndValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_ColorTo, Duration) == 0x000038, "Member 'LTweenBPLibrary_ColorTo::Duration' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_ColorTo, Delay) == 0x00003C, "Member 'LTweenBPLibrary_ColorTo::Delay' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_ColorTo, Ease) == 0x000040, "Member 'LTweenBPLibrary_ColorTo::Ease' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_ColorTo, ReturnValue) == 0x000048, "Member 'LTweenBPLibrary_ColorTo::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.DelayCall
-// 0x0028 (0x0028 - 0x0000)
+// 0x0040 (0x0040 - 0x0000)
 struct LTweenBPLibrary_DelayCall final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         DelayTime;                                         // 0x0008(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void()>                             DelayComplete;                                     // 0x000C(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	class ULTweener*                              ReturnValue;                                       // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13A9[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             DelayComplete;                                     // 0x0010(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	class ULTweener*                              ReturnValue;                                       // 0x0038(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_DelayCall) == 0x000008, "Wrong alignment on LTweenBPLibrary_DelayCall");
-static_assert(sizeof(LTweenBPLibrary_DelayCall) == 0x000028, "Wrong size on LTweenBPLibrary_DelayCall");
+static_assert(sizeof(LTweenBPLibrary_DelayCall) == 0x000040, "Wrong size on LTweenBPLibrary_DelayCall");
 static_assert(offsetof(LTweenBPLibrary_DelayCall, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_DelayCall::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_DelayCall, DelayTime) == 0x000008, "Member 'LTweenBPLibrary_DelayCall::DelayTime' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_DelayCall, DelayComplete) == 0x00000C, "Member 'LTweenBPLibrary_DelayCall::DelayComplete' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_DelayCall, ReturnValue) == 0x000020, "Member 'LTweenBPLibrary_DelayCall::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_DelayCall, DelayComplete) == 0x000010, "Member 'LTweenBPLibrary_DelayCall::DelayComplete' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_DelayCall, ReturnValue) == 0x000038, "Member 'LTweenBPLibrary_DelayCall::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.DelayFrameCall
-// 0x0028 (0x0028 - 0x0000)
+// 0x0040 (0x0040 - 0x0000)
 struct LTweenBPLibrary_DelayFrameCall final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         FrameCount;                                        // 0x0008(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void()>                             DelayComplete;                                     // 0x000C(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	class ULTweener*                              ReturnValue;                                       // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13AA[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             DelayComplete;                                     // 0x0010(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	class ULTweener*                              ReturnValue;                                       // 0x0038(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_DelayFrameCall) == 0x000008, "Wrong alignment on LTweenBPLibrary_DelayFrameCall");
-static_assert(sizeof(LTweenBPLibrary_DelayFrameCall) == 0x000028, "Wrong size on LTweenBPLibrary_DelayFrameCall");
+static_assert(sizeof(LTweenBPLibrary_DelayFrameCall) == 0x000040, "Wrong size on LTweenBPLibrary_DelayFrameCall");
 static_assert(offsetof(LTweenBPLibrary_DelayFrameCall, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_DelayFrameCall::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_DelayFrameCall, FrameCount) == 0x000008, "Member 'LTweenBPLibrary_DelayFrameCall::FrameCount' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_DelayFrameCall, DelayComplete) == 0x00000C, "Member 'LTweenBPLibrary_DelayFrameCall::DelayComplete' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_DelayFrameCall, ReturnValue) == 0x000020, "Member 'LTweenBPLibrary_DelayFrameCall::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_DelayFrameCall, DelayComplete) == 0x000010, "Member 'LTweenBPLibrary_DelayFrameCall::DelayComplete' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_DelayFrameCall, ReturnValue) == 0x000038, "Member 'LTweenBPLibrary_DelayFrameCall::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.FloatTo
-// 0x0038 (0x0038 - 0x0000)
+// 0x0050 (0x0050 - 0x0000)
 struct LTweenBPLibrary_FloatTo final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(float Value)>                  Setter;                                            // 0x0008(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	float                                         StartValue;                                        // 0x001C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         EndValue;                                          // 0x0020(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Duration;                                          // 0x0024(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Delay;                                             // 0x0028(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ELTweenEase                                   Ease;                                              // 0x002C(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13DB[0x3];                                     // 0x002D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0030(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(float Value)>                  Setter;                                            // 0x0008(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	float                                         StartValue;                                        // 0x0030(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         EndValue;                                          // 0x0034(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Duration;                                          // 0x0038(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Delay;                                             // 0x003C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ELTweenEase                                   Ease;                                              // 0x0040(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13AB[0x7];                                     // 0x0041(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ULTweener*                              ReturnValue;                                       // 0x0048(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_FloatTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_FloatTo");
-static_assert(sizeof(LTweenBPLibrary_FloatTo) == 0x000038, "Wrong size on LTweenBPLibrary_FloatTo");
+static_assert(sizeof(LTweenBPLibrary_FloatTo) == 0x000050, "Wrong size on LTweenBPLibrary_FloatTo");
 static_assert(offsetof(LTweenBPLibrary_FloatTo, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_FloatTo::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_FloatTo, Setter) == 0x000008, "Member 'LTweenBPLibrary_FloatTo::Setter' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_FloatTo, StartValue) == 0x00001C, "Member 'LTweenBPLibrary_FloatTo::StartValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_FloatTo, EndValue) == 0x000020, "Member 'LTweenBPLibrary_FloatTo::EndValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_FloatTo, Duration) == 0x000024, "Member 'LTweenBPLibrary_FloatTo::Duration' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_FloatTo, Delay) == 0x000028, "Member 'LTweenBPLibrary_FloatTo::Delay' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_FloatTo, Ease) == 0x00002C, "Member 'LTweenBPLibrary_FloatTo::Ease' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_FloatTo, ReturnValue) == 0x000030, "Member 'LTweenBPLibrary_FloatTo::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_FloatTo, StartValue) == 0x000030, "Member 'LTweenBPLibrary_FloatTo::StartValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_FloatTo, EndValue) == 0x000034, "Member 'LTweenBPLibrary_FloatTo::EndValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_FloatTo, Duration) == 0x000038, "Member 'LTweenBPLibrary_FloatTo::Duration' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_FloatTo, Delay) == 0x00003C, "Member 'LTweenBPLibrary_FloatTo::Delay' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_FloatTo, Ease) == 0x000040, "Member 'LTweenBPLibrary_FloatTo::Ease' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_FloatTo, ReturnValue) == 0x000048, "Member 'LTweenBPLibrary_FloatTo::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.IntTo
-// 0x0038 (0x0038 - 0x0000)
+// 0x0050 (0x0050 - 0x0000)
 struct LTweenBPLibrary_IntTo final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(int32 Value)>                  Setter;                                            // 0x0008(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	int32                                         StartValue;                                        // 0x001C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         EndValue;                                          // 0x0020(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Duration;                                          // 0x0024(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Delay;                                             // 0x0028(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ELTweenEase                                   Ease;                                              // 0x002C(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13DC[0x3];                                     // 0x002D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0030(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(int32 Value)>                  Setter;                                            // 0x0008(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	int32                                         StartValue;                                        // 0x0030(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         EndValue;                                          // 0x0034(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Duration;                                          // 0x0038(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Delay;                                             // 0x003C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ELTweenEase                                   Ease;                                              // 0x0040(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13AC[0x7];                                     // 0x0041(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ULTweener*                              ReturnValue;                                       // 0x0048(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_IntTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_IntTo");
-static_assert(sizeof(LTweenBPLibrary_IntTo) == 0x000038, "Wrong size on LTweenBPLibrary_IntTo");
+static_assert(sizeof(LTweenBPLibrary_IntTo) == 0x000050, "Wrong size on LTweenBPLibrary_IntTo");
 static_assert(offsetof(LTweenBPLibrary_IntTo, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_IntTo::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_IntTo, Setter) == 0x000008, "Member 'LTweenBPLibrary_IntTo::Setter' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_IntTo, StartValue) == 0x00001C, "Member 'LTweenBPLibrary_IntTo::StartValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_IntTo, EndValue) == 0x000020, "Member 'LTweenBPLibrary_IntTo::EndValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_IntTo, Duration) == 0x000024, "Member 'LTweenBPLibrary_IntTo::Duration' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_IntTo, Delay) == 0x000028, "Member 'LTweenBPLibrary_IntTo::Delay' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_IntTo, Ease) == 0x00002C, "Member 'LTweenBPLibrary_IntTo::Ease' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_IntTo, ReturnValue) == 0x000030, "Member 'LTweenBPLibrary_IntTo::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_IntTo, StartValue) == 0x000030, "Member 'LTweenBPLibrary_IntTo::StartValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_IntTo, EndValue) == 0x000034, "Member 'LTweenBPLibrary_IntTo::EndValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_IntTo, Duration) == 0x000038, "Member 'LTweenBPLibrary_IntTo::Duration' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_IntTo, Delay) == 0x00003C, "Member 'LTweenBPLibrary_IntTo::Delay' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_IntTo, Ease) == 0x000040, "Member 'LTweenBPLibrary_IntTo::Ease' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_IntTo, ReturnValue) == 0x000048, "Member 'LTweenBPLibrary_IntTo::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.IsTweening
 // 0x0018 (0x0018 - 0x0000)
@@ -189,7 +191,7 @@ public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class ULTweener*                              InTweener;                                         // 0x0008(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13DD[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13AD[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(LTweenBPLibrary_IsTweening) == 0x000008, "Wrong alignment on LTweenBPLibrary_IsTweening");
 static_assert(sizeof(LTweenBPLibrary_IsTweening) == 0x000018, "Wrong size on LTweenBPLibrary_IsTweening");
@@ -205,7 +207,7 @@ public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class ULTweener*                              InTweener;                                         // 0x0008(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          CallComplete;                                      // 0x0010(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13DE[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13AE[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(LTweenBPLibrary_KillIfIsTweening) == 0x000008, "Wrong alignment on LTweenBPLibrary_KillIfIsTweening");
 static_assert(sizeof(LTweenBPLibrary_KillIfIsTweening) == 0x000018, "Wrong size on LTweenBPLibrary_KillIfIsTweening");
@@ -214,30 +216,30 @@ static_assert(offsetof(LTweenBPLibrary_KillIfIsTweening, InTweener) == 0x000008,
 static_assert(offsetof(LTweenBPLibrary_KillIfIsTweening, CallComplete) == 0x000010, "Member 'LTweenBPLibrary_KillIfIsTweening::CallComplete' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.LinearColorTo
-// 0x0050 (0x0050 - 0x0000)
+// 0x0068 (0x0068 - 0x0000)
 struct LTweenBPLibrary_LinearColorTo final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(struct FLinearColor& Value)>   Setter;                                            // 0x0008(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	struct FLinearColor                           StartValue;                                        // 0x001C(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           EndValue;                                          // 0x002C(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Duration;                                          // 0x003C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Delay;                                             // 0x0040(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ELTweenEase                                   Ease;                                              // 0x0044(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13DF[0x3];                                     // 0x0045(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0048(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(struct FLinearColor& Value)>   Setter;                                            // 0x0008(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	struct FLinearColor                           StartValue;                                        // 0x0030(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FLinearColor                           EndValue;                                          // 0x0040(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Duration;                                          // 0x0050(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Delay;                                             // 0x0054(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ELTweenEase                                   Ease;                                              // 0x0058(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13AF[0x7];                                     // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ULTweener*                              ReturnValue;                                       // 0x0060(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LinearColorTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_LinearColorTo");
-static_assert(sizeof(LTweenBPLibrary_LinearColorTo) == 0x000050, "Wrong size on LTweenBPLibrary_LinearColorTo");
+static_assert(sizeof(LTweenBPLibrary_LinearColorTo) == 0x000068, "Wrong size on LTweenBPLibrary_LinearColorTo");
 static_assert(offsetof(LTweenBPLibrary_LinearColorTo, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_LinearColorTo::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_LinearColorTo, Setter) == 0x000008, "Member 'LTweenBPLibrary_LinearColorTo::Setter' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_LinearColorTo, StartValue) == 0x00001C, "Member 'LTweenBPLibrary_LinearColorTo::StartValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_LinearColorTo, EndValue) == 0x00002C, "Member 'LTweenBPLibrary_LinearColorTo::EndValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_LinearColorTo, Duration) == 0x00003C, "Member 'LTweenBPLibrary_LinearColorTo::Duration' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_LinearColorTo, Delay) == 0x000040, "Member 'LTweenBPLibrary_LinearColorTo::Delay' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_LinearColorTo, Ease) == 0x000044, "Member 'LTweenBPLibrary_LinearColorTo::Ease' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_LinearColorTo, ReturnValue) == 0x000048, "Member 'LTweenBPLibrary_LinearColorTo::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_LinearColorTo, StartValue) == 0x000030, "Member 'LTweenBPLibrary_LinearColorTo::StartValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_LinearColorTo, EndValue) == 0x000040, "Member 'LTweenBPLibrary_LinearColorTo::EndValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_LinearColorTo, Duration) == 0x000050, "Member 'LTweenBPLibrary_LinearColorTo::Duration' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_LinearColorTo, Delay) == 0x000054, "Member 'LTweenBPLibrary_LinearColorTo::Delay' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_LinearColorTo, Ease) == 0x000058, "Member 'LTweenBPLibrary_LinearColorTo::Ease' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_LinearColorTo, ReturnValue) == 0x000060, "Member 'LTweenBPLibrary_LinearColorTo::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.LocalPositionTo
 // 0x0028 (0x0028 - 0x0000)
@@ -249,7 +251,7 @@ public:
 	float                                         Duration;                                          // 0x0014(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0018(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x001C(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13E0[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13B0[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalPositionTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalPositionTo");
@@ -271,11 +273,11 @@ public:
 	struct FHitResult                             SweepHitResult;                                    // 0x0014(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00A8(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00A9(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13E1[0x2];                                     // 0x00AA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13B1[0x2];                                     // 0x00AA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00AC(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00B0(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00B4(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13E2[0x3];                                     // 0x00B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13B2[0x3];                                     // 0x00B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00B8(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalPositionTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalPositionTo_Sweep");
@@ -300,7 +302,7 @@ public:
 	float                                         Duration;                                          // 0x000C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0014(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13E3[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13B3[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalPositionXTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalPositionXTo");
@@ -322,11 +324,11 @@ public:
 	struct FHitResult                             SweepHitResult;                                    // 0x000C(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00A0(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00A1(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13E4[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13B4[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00A4(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00A8(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00AC(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13E5[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13B5[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00B0(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalPositionXTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalPositionXTo_Sweep");
@@ -351,7 +353,7 @@ public:
 	float                                         Duration;                                          // 0x000C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0014(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13E6[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13B6[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalPositionYTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalPositionYTo");
@@ -373,11 +375,11 @@ public:
 	struct FHitResult                             SweepHitResult;                                    // 0x000C(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00A0(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00A1(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13E7[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13B7[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00A4(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00A8(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00AC(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13E8[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13B8[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00B0(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalPositionYTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalPositionYTo_Sweep");
@@ -402,7 +404,7 @@ public:
 	float                                         Duration;                                          // 0x000C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0014(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13E9[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13B9[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalPositionZTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalPositionZTo");
@@ -424,11 +426,11 @@ public:
 	struct FHitResult                             SweepHitResult;                                    // 0x000C(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00A0(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00A1(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13EA[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13BA[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00A4(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00A8(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00AC(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13EB[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13BB[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00B0(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalPositionZTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalPositionZTo_Sweep");
@@ -453,7 +455,7 @@ public:
 	float                                         Duration;                                          // 0x0014(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0018(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x001C(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13EC[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13BC[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalRotateEulerAngleTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalRotateEulerAngleTo");
@@ -475,11 +477,11 @@ public:
 	struct FHitResult                             SweepHitResult;                                    // 0x0014(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00A8(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00A9(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13ED[0x2];                                     // 0x00AA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13BD[0x2];                                     // 0x00AA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00AC(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00B0(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00B4(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13EE[0x3];                                     // 0x00B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13BE[0x3];                                     // 0x00B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00B8(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalRotateEulerAngleTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalRotateEulerAngleTo_Sweep");
@@ -500,14 +502,14 @@ struct LTweenBPLibrary_LocalRotationQuaternionTo final
 {
 public:
 	class USceneComponent*                        Target;                                            // 0x0000(0x0008)(Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13EF[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13BF[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FQuat                                  EndValue;                                          // 0x0010(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	float                                         Duration;                                          // 0x0020(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0024(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0028(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13F0[0x7];                                     // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13C0[0x7];                                     // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0030(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13F1[0x8];                                     // 0x0038(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13C1[0x8];                                     // 0x0038(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(LTweenBPLibrary_LocalRotationQuaternionTo) == 0x000010, "Wrong alignment on LTweenBPLibrary_LocalRotationQuaternionTo");
 static_assert(sizeof(LTweenBPLibrary_LocalRotationQuaternionTo) == 0x000040, "Wrong size on LTweenBPLibrary_LocalRotationQuaternionTo");
@@ -524,16 +526,16 @@ struct LTweenBPLibrary_LocalRotationQuaternionTo_Sweep final
 {
 public:
 	class USceneComponent*                        Target;                                            // 0x0000(0x0008)(Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13F2[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13C2[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FQuat                                  EndValue;                                          // 0x0010(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	struct FHitResult                             SweepHitResult;                                    // 0x0020(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00B4(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00B5(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13F3[0x2];                                     // 0x00B6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13C3[0x2];                                     // 0x00B6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00B8(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00BC(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00C0(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13F4[0x7];                                     // 0x00C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13C4[0x7];                                     // 0x00C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00C8(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalRotationQuaternionTo_Sweep) == 0x000010, "Wrong alignment on LTweenBPLibrary_LocalRotationQuaternionTo_Sweep");
@@ -556,11 +558,11 @@ public:
 	class USceneComponent*                        Target;                                            // 0x0000(0x0008)(Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FRotator                               EndValue;                                          // 0x0008(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	bool                                          ShortestPath;                                      // 0x0014(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13F5[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13C5[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x0018(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x001C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0020(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13F6[0x7];                                     // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13C6[0x7];                                     // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0028(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalRotatorTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalRotatorTo");
@@ -581,15 +583,15 @@ public:
 	class USceneComponent*                        Target;                                            // 0x0000(0x0008)(Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FRotator                               EndValue;                                          // 0x0008(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	bool                                          ShortestPath;                                      // 0x0014(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13F7[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13C7[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FHitResult                             SweepHitResult;                                    // 0x0018(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00AC(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00AD(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13F8[0x2];                                     // 0x00AE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13C8[0x2];                                     // 0x00AE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00B0(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00B4(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00B8(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13F9[0x7];                                     // 0x00B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13C9[0x7];                                     // 0x00B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00C0(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalRotatorTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalRotatorTo_Sweep");
@@ -615,7 +617,7 @@ public:
 	float                                         Duration;                                          // 0x0014(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0018(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x001C(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13FA[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13CA[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_LocalScaleTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_LocalScaleTo");
@@ -638,7 +640,7 @@ public:
 	float                                         Duration;                                          // 0x0018(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x001C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0020(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13FB[0x7];                                     // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13CB[0x7];                                     // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0028(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_MaterialScalarParameterTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_MaterialScalarParameterTo");
@@ -662,7 +664,7 @@ public:
 	float                                         Duration;                                          // 0x0024(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0028(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x002C(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13FC[0x3];                                     // 0x002D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13CC[0x3];                                     // 0x002D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0030(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_MaterialVectorParameterTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_MaterialVectorParameterTo");
@@ -687,7 +689,7 @@ public:
 	float                                         Duration;                                          // 0x001C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0020(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0024(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13FD[0x3];                                     // 0x0025(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13CD[0x3];                                     // 0x0025(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0028(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_MeshMaterialScalarParameterTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_MeshMaterialScalarParameterTo");
@@ -713,7 +715,7 @@ public:
 	float                                         Duration;                                          // 0x0028(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x002C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0030(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13FE[0x7];                                     // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13CE[0x7];                                     // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0038(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_MeshMaterialVectorParameterTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_MeshMaterialVectorParameterTo");
@@ -728,74 +730,72 @@ static_assert(offsetof(LTweenBPLibrary_MeshMaterialVectorParameterTo, Ease) == 0
 static_assert(offsetof(LTweenBPLibrary_MeshMaterialVectorParameterTo, ReturnValue) == 0x000038, "Member 'LTweenBPLibrary_MeshMaterialVectorParameterTo::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.QuaternionTo
-// 0x0060 (0x0060 - 0x0000)
+// 0x0070 (0x0070 - 0x0000)
 struct LTweenBPLibrary_QuaternionTo final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(struct FQuat& Value)>          Setter;                                            // 0x0008(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_13FF[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FQuat                                  StartValue;                                        // 0x0020(0x0010)(Parm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	struct FQuat                                  EndValue;                                          // 0x0030(0x0010)(Parm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	float                                         Duration;                                          // 0x0040(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Delay;                                             // 0x0044(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ELTweenEase                                   Ease;                                              // 0x0048(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1400[0x7];                                     // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0050(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1401[0x8];                                     // 0x0058(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	TDelegate<void(struct FQuat& Value)>          Setter;                                            // 0x0008(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	struct FQuat                                  StartValue;                                        // 0x0030(0x0010)(Parm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+	struct FQuat                                  EndValue;                                          // 0x0040(0x0010)(Parm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+	float                                         Duration;                                          // 0x0050(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Delay;                                             // 0x0054(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ELTweenEase                                   Ease;                                              // 0x0058(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13CF[0x7];                                     // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ULTweener*                              ReturnValue;                                       // 0x0060(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13D0[0x8];                                     // 0x0068(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(LTweenBPLibrary_QuaternionTo) == 0x000010, "Wrong alignment on LTweenBPLibrary_QuaternionTo");
-static_assert(sizeof(LTweenBPLibrary_QuaternionTo) == 0x000060, "Wrong size on LTweenBPLibrary_QuaternionTo");
+static_assert(sizeof(LTweenBPLibrary_QuaternionTo) == 0x000070, "Wrong size on LTweenBPLibrary_QuaternionTo");
 static_assert(offsetof(LTweenBPLibrary_QuaternionTo, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_QuaternionTo::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_QuaternionTo, Setter) == 0x000008, "Member 'LTweenBPLibrary_QuaternionTo::Setter' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_QuaternionTo, StartValue) == 0x000020, "Member 'LTweenBPLibrary_QuaternionTo::StartValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_QuaternionTo, EndValue) == 0x000030, "Member 'LTweenBPLibrary_QuaternionTo::EndValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_QuaternionTo, Duration) == 0x000040, "Member 'LTweenBPLibrary_QuaternionTo::Duration' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_QuaternionTo, Delay) == 0x000044, "Member 'LTweenBPLibrary_QuaternionTo::Delay' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_QuaternionTo, Ease) == 0x000048, "Member 'LTweenBPLibrary_QuaternionTo::Ease' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_QuaternionTo, ReturnValue) == 0x000050, "Member 'LTweenBPLibrary_QuaternionTo::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_QuaternionTo, StartValue) == 0x000030, "Member 'LTweenBPLibrary_QuaternionTo::StartValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_QuaternionTo, EndValue) == 0x000040, "Member 'LTweenBPLibrary_QuaternionTo::EndValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_QuaternionTo, Duration) == 0x000050, "Member 'LTweenBPLibrary_QuaternionTo::Duration' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_QuaternionTo, Delay) == 0x000054, "Member 'LTweenBPLibrary_QuaternionTo::Delay' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_QuaternionTo, Ease) == 0x000058, "Member 'LTweenBPLibrary_QuaternionTo::Ease' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_QuaternionTo, ReturnValue) == 0x000060, "Member 'LTweenBPLibrary_QuaternionTo::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.RegisterUpdateEvent
-// 0x0028 (0x0028 - 0x0000)
+// 0x0038 (0x0038 - 0x0000)
 struct LTweenBPLibrary_RegisterUpdateEvent final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(float InProgress)>             Update;                                            // 0x0008(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1402[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FLTweenDelegateHandleWrapper           ReturnValue;                                       // 0x0020(0x0008)(Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+	TDelegate<void(float InProgress)>             Update;                                            // 0x0008(0x0028)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+	struct FLTweenDelegateHandleWrapper           ReturnValue;                                       // 0x0030(0x0008)(Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_RegisterUpdateEvent) == 0x000008, "Wrong alignment on LTweenBPLibrary_RegisterUpdateEvent");
-static_assert(sizeof(LTweenBPLibrary_RegisterUpdateEvent) == 0x000028, "Wrong size on LTweenBPLibrary_RegisterUpdateEvent");
+static_assert(sizeof(LTweenBPLibrary_RegisterUpdateEvent) == 0x000038, "Wrong size on LTweenBPLibrary_RegisterUpdateEvent");
 static_assert(offsetof(LTweenBPLibrary_RegisterUpdateEvent, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_RegisterUpdateEvent::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_RegisterUpdateEvent, Update) == 0x000008, "Member 'LTweenBPLibrary_RegisterUpdateEvent::Update' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_RegisterUpdateEvent, ReturnValue) == 0x000020, "Member 'LTweenBPLibrary_RegisterUpdateEvent::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_RegisterUpdateEvent, ReturnValue) == 0x000030, "Member 'LTweenBPLibrary_RegisterUpdateEvent::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.RotatorTo
-// 0x0048 (0x0048 - 0x0000)
+// 0x0060 (0x0060 - 0x0000)
 struct LTweenBPLibrary_RotatorTo final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(struct FRotator& Value)>       Setter;                                            // 0x0008(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	struct FRotator                               StartValue;                                        // 0x001C(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	struct FRotator                               EndValue;                                          // 0x0028(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	float                                         Duration;                                          // 0x0034(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Delay;                                             // 0x0038(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ELTweenEase                                   Ease;                                              // 0x003C(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1403[0x3];                                     // 0x003D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0040(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(struct FRotator& Value)>       Setter;                                            // 0x0008(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	struct FRotator                               StartValue;                                        // 0x0030(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+	struct FRotator                               EndValue;                                          // 0x003C(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+	float                                         Duration;                                          // 0x0048(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Delay;                                             // 0x004C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ELTweenEase                                   Ease;                                              // 0x0050(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13D1[0x7];                                     // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ULTweener*                              ReturnValue;                                       // 0x0058(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_RotatorTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_RotatorTo");
-static_assert(sizeof(LTweenBPLibrary_RotatorTo) == 0x000048, "Wrong size on LTweenBPLibrary_RotatorTo");
+static_assert(sizeof(LTweenBPLibrary_RotatorTo) == 0x000060, "Wrong size on LTweenBPLibrary_RotatorTo");
 static_assert(offsetof(LTweenBPLibrary_RotatorTo, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_RotatorTo::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_RotatorTo, Setter) == 0x000008, "Member 'LTweenBPLibrary_RotatorTo::Setter' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_RotatorTo, StartValue) == 0x00001C, "Member 'LTweenBPLibrary_RotatorTo::StartValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_RotatorTo, EndValue) == 0x000028, "Member 'LTweenBPLibrary_RotatorTo::EndValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_RotatorTo, Duration) == 0x000034, "Member 'LTweenBPLibrary_RotatorTo::Duration' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_RotatorTo, Delay) == 0x000038, "Member 'LTweenBPLibrary_RotatorTo::Delay' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_RotatorTo, Ease) == 0x00003C, "Member 'LTweenBPLibrary_RotatorTo::Ease' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_RotatorTo, ReturnValue) == 0x000040, "Member 'LTweenBPLibrary_RotatorTo::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_RotatorTo, StartValue) == 0x000030, "Member 'LTweenBPLibrary_RotatorTo::StartValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_RotatorTo, EndValue) == 0x00003C, "Member 'LTweenBPLibrary_RotatorTo::EndValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_RotatorTo, Duration) == 0x000048, "Member 'LTweenBPLibrary_RotatorTo::Duration' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_RotatorTo, Delay) == 0x00004C, "Member 'LTweenBPLibrary_RotatorTo::Delay' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_RotatorTo, Ease) == 0x000050, "Member 'LTweenBPLibrary_RotatorTo::Ease' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_RotatorTo, ReturnValue) == 0x000058, "Member 'LTweenBPLibrary_RotatorTo::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.UnregisterUpdateEvent
 // 0x0010 (0x0010 - 0x0000)
@@ -811,108 +811,106 @@ static_assert(offsetof(LTweenBPLibrary_UnregisterUpdateEvent, WorldContextObject
 static_assert(offsetof(LTweenBPLibrary_UnregisterUpdateEvent, DelegateHandle) == 0x000008, "Member 'LTweenBPLibrary_UnregisterUpdateEvent::DelegateHandle' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.Vector2To
-// 0x0040 (0x0040 - 0x0000)
+// 0x0058 (0x0058 - 0x0000)
 struct LTweenBPLibrary_Vector2To final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(struct FVector2D& Value)>      Setter;                                            // 0x0008(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	struct FVector2D                              StartValue;                                        // 0x001C(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector2D                              EndValue;                                          // 0x0024(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Duration;                                          // 0x002C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Delay;                                             // 0x0030(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ELTweenEase                                   Ease;                                              // 0x0034(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1404[0x3];                                     // 0x0035(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0038(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(struct FVector2D& Value)>      Setter;                                            // 0x0008(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	struct FVector2D                              StartValue;                                        // 0x0030(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector2D                              EndValue;                                          // 0x0038(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Duration;                                          // 0x0040(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Delay;                                             // 0x0044(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ELTweenEase                                   Ease;                                              // 0x0048(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13D2[0x7];                                     // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ULTweener*                              ReturnValue;                                       // 0x0050(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_Vector2To) == 0x000008, "Wrong alignment on LTweenBPLibrary_Vector2To");
-static_assert(sizeof(LTweenBPLibrary_Vector2To) == 0x000040, "Wrong size on LTweenBPLibrary_Vector2To");
+static_assert(sizeof(LTweenBPLibrary_Vector2To) == 0x000058, "Wrong size on LTweenBPLibrary_Vector2To");
 static_assert(offsetof(LTweenBPLibrary_Vector2To, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_Vector2To::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_Vector2To, Setter) == 0x000008, "Member 'LTweenBPLibrary_Vector2To::Setter' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector2To, StartValue) == 0x00001C, "Member 'LTweenBPLibrary_Vector2To::StartValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector2To, EndValue) == 0x000024, "Member 'LTweenBPLibrary_Vector2To::EndValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector2To, Duration) == 0x00002C, "Member 'LTweenBPLibrary_Vector2To::Duration' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector2To, Delay) == 0x000030, "Member 'LTweenBPLibrary_Vector2To::Delay' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector2To, Ease) == 0x000034, "Member 'LTweenBPLibrary_Vector2To::Ease' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector2To, ReturnValue) == 0x000038, "Member 'LTweenBPLibrary_Vector2To::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector2To, StartValue) == 0x000030, "Member 'LTweenBPLibrary_Vector2To::StartValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector2To, EndValue) == 0x000038, "Member 'LTweenBPLibrary_Vector2To::EndValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector2To, Duration) == 0x000040, "Member 'LTweenBPLibrary_Vector2To::Duration' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector2To, Delay) == 0x000044, "Member 'LTweenBPLibrary_Vector2To::Delay' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector2To, Ease) == 0x000048, "Member 'LTweenBPLibrary_Vector2To::Ease' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector2To, ReturnValue) == 0x000050, "Member 'LTweenBPLibrary_Vector2To::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.Vector3To
-// 0x0048 (0x0048 - 0x0000)
+// 0x0060 (0x0060 - 0x0000)
 struct LTweenBPLibrary_Vector3To final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(struct FVector& Value)>        Setter;                                            // 0x0008(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	struct FVector                                StartValue;                                        // 0x001C(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector                                EndValue;                                          // 0x0028(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Duration;                                          // 0x0034(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Delay;                                             // 0x0038(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ELTweenEase                                   Ease;                                              // 0x003C(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1405[0x3];                                     // 0x003D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0040(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(struct FVector& Value)>        Setter;                                            // 0x0008(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	struct FVector                                StartValue;                                        // 0x0030(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector                                EndValue;                                          // 0x003C(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Duration;                                          // 0x0048(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Delay;                                             // 0x004C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ELTweenEase                                   Ease;                                              // 0x0050(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13D3[0x7];                                     // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ULTweener*                              ReturnValue;                                       // 0x0058(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_Vector3To) == 0x000008, "Wrong alignment on LTweenBPLibrary_Vector3To");
-static_assert(sizeof(LTweenBPLibrary_Vector3To) == 0x000048, "Wrong size on LTweenBPLibrary_Vector3To");
+static_assert(sizeof(LTweenBPLibrary_Vector3To) == 0x000060, "Wrong size on LTweenBPLibrary_Vector3To");
 static_assert(offsetof(LTweenBPLibrary_Vector3To, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_Vector3To::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_Vector3To, Setter) == 0x000008, "Member 'LTweenBPLibrary_Vector3To::Setter' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector3To, StartValue) == 0x00001C, "Member 'LTweenBPLibrary_Vector3To::StartValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector3To, EndValue) == 0x000028, "Member 'LTweenBPLibrary_Vector3To::EndValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector3To, Duration) == 0x000034, "Member 'LTweenBPLibrary_Vector3To::Duration' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector3To, Delay) == 0x000038, "Member 'LTweenBPLibrary_Vector3To::Delay' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector3To, Ease) == 0x00003C, "Member 'LTweenBPLibrary_Vector3To::Ease' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector3To, ReturnValue) == 0x000040, "Member 'LTweenBPLibrary_Vector3To::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector3To, StartValue) == 0x000030, "Member 'LTweenBPLibrary_Vector3To::StartValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector3To, EndValue) == 0x00003C, "Member 'LTweenBPLibrary_Vector3To::EndValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector3To, Duration) == 0x000048, "Member 'LTweenBPLibrary_Vector3To::Duration' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector3To, Delay) == 0x00004C, "Member 'LTweenBPLibrary_Vector3To::Delay' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector3To, Ease) == 0x000050, "Member 'LTweenBPLibrary_Vector3To::Ease' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector3To, ReturnValue) == 0x000058, "Member 'LTweenBPLibrary_Vector3To::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.Vector4To
-// 0x0060 (0x0060 - 0x0000)
+// 0x0070 (0x0070 - 0x0000)
 struct LTweenBPLibrary_Vector4To final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(struct FVector4& Value)>       Setter;                                            // 0x0008(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1406[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector4                               StartValue;                                        // 0x0020(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector4                               EndValue;                                          // 0x0030(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Duration;                                          // 0x0040(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         Delay;                                             // 0x0044(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ELTweenEase                                   Ease;                                              // 0x0048(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1407[0x7];                                     // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0050(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1408[0x8];                                     // 0x0058(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	TDelegate<void(struct FVector4& Value)>       Setter;                                            // 0x0008(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	struct FVector4                               StartValue;                                        // 0x0030(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector4                               EndValue;                                          // 0x0040(0x0010)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Duration;                                          // 0x0050(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Delay;                                             // 0x0054(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ELTweenEase                                   Ease;                                              // 0x0058(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13D4[0x7];                                     // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ULTweener*                              ReturnValue;                                       // 0x0060(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_13D5[0x8];                                     // 0x0068(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(LTweenBPLibrary_Vector4To) == 0x000010, "Wrong alignment on LTweenBPLibrary_Vector4To");
-static_assert(sizeof(LTweenBPLibrary_Vector4To) == 0x000060, "Wrong size on LTweenBPLibrary_Vector4To");
+static_assert(sizeof(LTweenBPLibrary_Vector4To) == 0x000070, "Wrong size on LTweenBPLibrary_Vector4To");
 static_assert(offsetof(LTweenBPLibrary_Vector4To, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_Vector4To::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_Vector4To, Setter) == 0x000008, "Member 'LTweenBPLibrary_Vector4To::Setter' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector4To, StartValue) == 0x000020, "Member 'LTweenBPLibrary_Vector4To::StartValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector4To, EndValue) == 0x000030, "Member 'LTweenBPLibrary_Vector4To::EndValue' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector4To, Duration) == 0x000040, "Member 'LTweenBPLibrary_Vector4To::Duration' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector4To, Delay) == 0x000044, "Member 'LTweenBPLibrary_Vector4To::Delay' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector4To, Ease) == 0x000048, "Member 'LTweenBPLibrary_Vector4To::Ease' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_Vector4To, ReturnValue) == 0x000050, "Member 'LTweenBPLibrary_Vector4To::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector4To, StartValue) == 0x000030, "Member 'LTweenBPLibrary_Vector4To::StartValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector4To, EndValue) == 0x000040, "Member 'LTweenBPLibrary_Vector4To::EndValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector4To, Duration) == 0x000050, "Member 'LTweenBPLibrary_Vector4To::Duration' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector4To, Delay) == 0x000054, "Member 'LTweenBPLibrary_Vector4To::Delay' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector4To, Ease) == 0x000058, "Member 'LTweenBPLibrary_Vector4To::Ease' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_Vector4To, ReturnValue) == 0x000060, "Member 'LTweenBPLibrary_Vector4To::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.VirtualCall
-// 0x0058 (0x0058 - 0x0000)
+// 0x0090 (0x0090 - 0x0000)
 struct LTweenBPLibrary_VirtualCall final
 {
 public:
 	class UObject*                                WorldContextObject;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Duration;                                          // 0x0008(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x000C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void()>                             Start;                                             // 0x0010(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	TDelegate<void(float InProgress)>             Update;                                            // 0x0024(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	TDelegate<void()>                             Complete;                                          // 0x0038(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1409[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0050(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void()>                             Start;                                             // 0x0010(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	TDelegate<void(float InProgress)>             Update;                                            // 0x0038(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	TDelegate<void()>                             Complete;                                          // 0x0060(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	class ULTweener*                              ReturnValue;                                       // 0x0088(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_VirtualCall) == 0x000008, "Wrong alignment on LTweenBPLibrary_VirtualCall");
-static_assert(sizeof(LTweenBPLibrary_VirtualCall) == 0x000058, "Wrong size on LTweenBPLibrary_VirtualCall");
+static_assert(sizeof(LTweenBPLibrary_VirtualCall) == 0x000090, "Wrong size on LTweenBPLibrary_VirtualCall");
 static_assert(offsetof(LTweenBPLibrary_VirtualCall, WorldContextObject) == 0x000000, "Member 'LTweenBPLibrary_VirtualCall::WorldContextObject' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_VirtualCall, Duration) == 0x000008, "Member 'LTweenBPLibrary_VirtualCall::Duration' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_VirtualCall, Delay) == 0x00000C, "Member 'LTweenBPLibrary_VirtualCall::Delay' has a wrong offset!");
 static_assert(offsetof(LTweenBPLibrary_VirtualCall, Start) == 0x000010, "Member 'LTweenBPLibrary_VirtualCall::Start' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_VirtualCall, Update) == 0x000024, "Member 'LTweenBPLibrary_VirtualCall::Update' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_VirtualCall, Complete) == 0x000038, "Member 'LTweenBPLibrary_VirtualCall::Complete' has a wrong offset!");
-static_assert(offsetof(LTweenBPLibrary_VirtualCall, ReturnValue) == 0x000050, "Member 'LTweenBPLibrary_VirtualCall::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_VirtualCall, Update) == 0x000038, "Member 'LTweenBPLibrary_VirtualCall::Update' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_VirtualCall, Complete) == 0x000060, "Member 'LTweenBPLibrary_VirtualCall::Complete' has a wrong offset!");
+static_assert(offsetof(LTweenBPLibrary_VirtualCall, ReturnValue) == 0x000088, "Member 'LTweenBPLibrary_VirtualCall::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweenBPLibrary.WorldPositionTo
 // 0x0028 (0x0028 - 0x0000)
@@ -924,7 +922,7 @@ public:
 	float                                         Duration;                                          // 0x0014(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0018(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x001C(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_140A[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13D6[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldPositionTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldPositionTo");
@@ -946,11 +944,11 @@ public:
 	struct FHitResult                             SweepHitResult;                                    // 0x0014(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00A8(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00A9(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_140B[0x2];                                     // 0x00AA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13D7[0x2];                                     // 0x00AA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00AC(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00B0(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00B4(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_140C[0x3];                                     // 0x00B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13D8[0x3];                                     // 0x00B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00B8(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldPositionTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldPositionTo_Sweep");
@@ -975,7 +973,7 @@ public:
 	float                                         Duration;                                          // 0x000C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0014(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_140D[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13D9[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldPositionXTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldPositionXTo");
@@ -997,11 +995,11 @@ public:
 	struct FHitResult                             SweepHitResult;                                    // 0x000C(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00A0(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00A1(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_140E[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13DA[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00A4(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00A8(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00AC(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_140F[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13DB[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00B0(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldPositionXTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldPositionXTo_Sweep");
@@ -1026,7 +1024,7 @@ public:
 	float                                         Duration;                                          // 0x000C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0014(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1410[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13DC[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldPositionYTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldPositionYTo");
@@ -1048,11 +1046,11 @@ public:
 	struct FHitResult                             SweepHitResult;                                    // 0x000C(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00A0(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00A1(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1411[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13DD[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00A4(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00A8(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00AC(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1412[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13DE[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00B0(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldPositionYTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldPositionYTo_Sweep");
@@ -1077,7 +1075,7 @@ public:
 	float                                         Duration;                                          // 0x000C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0014(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1413[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13DF[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldPositionZTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldPositionZTo");
@@ -1099,11 +1097,11 @@ public:
 	struct FHitResult                             SweepHitResult;                                    // 0x000C(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00A0(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00A1(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1414[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13E0[0x2];                                     // 0x00A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00A4(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00A8(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00AC(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1415[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13E1[0x3];                                     // 0x00AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00B0(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldPositionZTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldPositionZTo_Sweep");
@@ -1128,7 +1126,7 @@ public:
 	float                                         Duration;                                          // 0x0014(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0018(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x001C(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1416[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13E2[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldRotateEulerAngleTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldRotateEulerAngleTo");
@@ -1150,11 +1148,11 @@ public:
 	struct FHitResult                             SweepHitResult;                                    // 0x0014(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00A8(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00A9(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1417[0x2];                                     // 0x00AA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13E3[0x2];                                     // 0x00AA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00AC(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00B0(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00B4(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1418[0x3];                                     // 0x00B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13E4[0x3];                                     // 0x00B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00B8(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldRotateEulerAngleTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldRotateEulerAngleTo_Sweep");
@@ -1175,14 +1173,14 @@ struct LTweenBPLibrary_WorldRotationQuaternionTo final
 {
 public:
 	class USceneComponent*                        Target;                                            // 0x0000(0x0008)(Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1419[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13E5[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FQuat                                  EndValue;                                          // 0x0010(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	float                                         Duration;                                          // 0x0020(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x0024(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0028(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_141A[0x7];                                     // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13E6[0x7];                                     // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0030(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_141B[0x8];                                     // 0x0038(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13E7[0x8];                                     // 0x0038(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(LTweenBPLibrary_WorldRotationQuaternionTo) == 0x000010, "Wrong alignment on LTweenBPLibrary_WorldRotationQuaternionTo");
 static_assert(sizeof(LTweenBPLibrary_WorldRotationQuaternionTo) == 0x000040, "Wrong size on LTweenBPLibrary_WorldRotationQuaternionTo");
@@ -1199,16 +1197,16 @@ struct LTweenBPLibrary_WorldRotationQuaternionTo_Sweep final
 {
 public:
 	class USceneComponent*                        Target;                                            // 0x0000(0x0008)(Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_141C[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13E8[0x8];                                     // 0x0008(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FQuat                                  EndValue;                                          // 0x0010(0x0010)(ConstParm, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	struct FHitResult                             SweepHitResult;                                    // 0x0020(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00B4(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00B5(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_141D[0x2];                                     // 0x00B6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13E9[0x2];                                     // 0x00B6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00B8(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00BC(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00C0(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_141E[0x7];                                     // 0x00C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13EA[0x7];                                     // 0x00C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00C8(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldRotationQuaternionTo_Sweep) == 0x000010, "Wrong alignment on LTweenBPLibrary_WorldRotationQuaternionTo_Sweep");
@@ -1231,11 +1229,11 @@ public:
 	class USceneComponent*                        Target;                                            // 0x0000(0x0008)(Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FRotator                               EndValue;                                          // 0x0008(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	bool                                          ShortestPath;                                      // 0x0014(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_141F[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13EB[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x0018(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x001C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x0020(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1420[0x7];                                     // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13EC[0x7];                                     // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0028(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldRotatorTo) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldRotatorTo");
@@ -1256,15 +1254,15 @@ public:
 	class USceneComponent*                        Target;                                            // 0x0000(0x0008)(Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FRotator                               EndValue;                                          // 0x0008(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	bool                                          ShortestPath;                                      // 0x0014(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1421[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13ED[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FHitResult                             SweepHitResult;                                    // 0x0018(0x0094)(Parm, OutParm, IsPlainOldData, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          Sweep;                                             // 0x00AC(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Teleport;                                          // 0x00AD(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1422[0x2];                                     // 0x00AE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13EE[0x2];                                     // 0x00AE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Duration;                                          // 0x00B0(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Delay;                                             // 0x00B4(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ELTweenEase                                   Ease;                                              // 0x00B8(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1423[0x7];                                     // 0x00B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13EF[0x7];                                     // 0x00B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x00C0(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweenBPLibrary_WorldRotatorTo_Sweep) == 0x000008, "Wrong alignment on LTweenBPLibrary_WorldRotatorTo_Sweep");
@@ -1303,60 +1301,56 @@ static_assert(sizeof(LTweener_Kill) == 0x000001, "Wrong size on LTweener_Kill");
 static_assert(offsetof(LTweener_Kill, CallComplete) == 0x000000, "Member 'LTweener_Kill::CallComplete' has a wrong offset!");
 
 // Function LTween.LTweener.OnComplete
-// 0x0020 (0x0020 - 0x0000)
+// 0x0030 (0x0030 - 0x0000)
 struct LTweener_OnComplete final
 {
 public:
-	TDelegate<void()>                             NewComplete;                                       // 0x0000(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1426[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void()>                             NewComplete;                                       // 0x0000(0x0028)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+	class ULTweener*                              ReturnValue;                                       // 0x0028(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweener_OnComplete) == 0x000008, "Wrong alignment on LTweener_OnComplete");
-static_assert(sizeof(LTweener_OnComplete) == 0x000020, "Wrong size on LTweener_OnComplete");
+static_assert(sizeof(LTweener_OnComplete) == 0x000030, "Wrong size on LTweener_OnComplete");
 static_assert(offsetof(LTweener_OnComplete, NewComplete) == 0x000000, "Member 'LTweener_OnComplete::NewComplete' has a wrong offset!");
-static_assert(offsetof(LTweener_OnComplete, ReturnValue) == 0x000018, "Member 'LTweener_OnComplete::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweener_OnComplete, ReturnValue) == 0x000028, "Member 'LTweener_OnComplete::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweener.OnCycleComplete
-// 0x0020 (0x0020 - 0x0000)
+// 0x0030 (0x0030 - 0x0000)
 struct LTweener_OnCycleComplete final
 {
 public:
-	TDelegate<void()>                             NewCycleComplete;                                  // 0x0000(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1427[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void()>                             NewCycleComplete;                                  // 0x0000(0x0028)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+	class ULTweener*                              ReturnValue;                                       // 0x0028(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweener_OnCycleComplete) == 0x000008, "Wrong alignment on LTweener_OnCycleComplete");
-static_assert(sizeof(LTweener_OnCycleComplete) == 0x000020, "Wrong size on LTweener_OnCycleComplete");
+static_assert(sizeof(LTweener_OnCycleComplete) == 0x000030, "Wrong size on LTweener_OnCycleComplete");
 static_assert(offsetof(LTweener_OnCycleComplete, NewCycleComplete) == 0x000000, "Member 'LTweener_OnCycleComplete::NewCycleComplete' has a wrong offset!");
-static_assert(offsetof(LTweener_OnCycleComplete, ReturnValue) == 0x000018, "Member 'LTweener_OnCycleComplete::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweener_OnCycleComplete, ReturnValue) == 0x000028, "Member 'LTweener_OnCycleComplete::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweener.OnStart
-// 0x0020 (0x0020 - 0x0000)
+// 0x0030 (0x0030 - 0x0000)
 struct LTweener_OnStart final
 {
 public:
-	TDelegate<void()>                             NewStart;                                          // 0x0000(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1428[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void()>                             NewStart;                                          // 0x0000(0x0028)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+	class ULTweener*                              ReturnValue;                                       // 0x0028(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweener_OnStart) == 0x000008, "Wrong alignment on LTweener_OnStart");
-static_assert(sizeof(LTweener_OnStart) == 0x000020, "Wrong size on LTweener_OnStart");
+static_assert(sizeof(LTweener_OnStart) == 0x000030, "Wrong size on LTweener_OnStart");
 static_assert(offsetof(LTweener_OnStart, NewStart) == 0x000000, "Member 'LTweener_OnStart::NewStart' has a wrong offset!");
-static_assert(offsetof(LTweener_OnStart, ReturnValue) == 0x000018, "Member 'LTweener_OnStart::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweener_OnStart, ReturnValue) == 0x000028, "Member 'LTweener_OnStart::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweener.OnUpdate
-// 0x0020 (0x0020 - 0x0000)
+// 0x0030 (0x0030 - 0x0000)
 struct LTweener_OnUpdate final
 {
 public:
-	TDelegate<void(float InProgress)>             NewUpdate;                                         // 0x0000(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1429[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ULTweener*                              ReturnValue;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(float InProgress)>             NewUpdate;                                         // 0x0000(0x0028)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+	class ULTweener*                              ReturnValue;                                       // 0x0028(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweener_OnUpdate) == 0x000008, "Wrong alignment on LTweener_OnUpdate");
-static_assert(sizeof(LTweener_OnUpdate) == 0x000020, "Wrong size on LTweener_OnUpdate");
+static_assert(sizeof(LTweener_OnUpdate) == 0x000030, "Wrong size on LTweener_OnUpdate");
 static_assert(offsetof(LTweener_OnUpdate, NewUpdate) == 0x000000, "Member 'LTweener_OnUpdate::NewUpdate' has a wrong offset!");
-static_assert(offsetof(LTweener_OnUpdate, ReturnValue) == 0x000018, "Member 'LTweener_OnUpdate::ReturnValue' has a wrong offset!");
+static_assert(offsetof(LTweener_OnUpdate, ReturnValue) == 0x000028, "Member 'LTweener_OnUpdate::ReturnValue' has a wrong offset!");
 
 // Function LTween.LTweener.SetCurveFloat
 // 0x0010 (0x0010 - 0x0000)
@@ -1377,7 +1371,7 @@ struct LTweener_SetDelay final
 {
 public:
 	float                                         NewDelay;                                          // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_142A[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13F2[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0008(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweener_SetDelay) == 0x000008, "Wrong alignment on LTweener_SetDelay");
@@ -1391,7 +1385,7 @@ struct LTweener_SetEase final
 {
 public:
 	ELTweenEase                                   Easetype;                                          // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_142B[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13F3[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0008(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweener_SetEase) == 0x000008, "Wrong alignment on LTweener_SetEase");
@@ -1418,7 +1412,7 @@ struct LTweener_SetLoop final
 {
 public:
 	ELTweenLoop                                   NewLoopType;                                       // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_142C[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13F4[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         NewLoopCount;                                      // 0x0004(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class ULTweener*                              ReturnValue;                                       // 0x0008(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
@@ -1434,7 +1428,7 @@ struct LTweener_SetLoopType final
 {
 public:
 	ELTweenLoop                                   NewLoopType;                                       // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_142D[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_13F5[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULTweener*                              ReturnValue;                                       // 0x0008(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(LTweener_SetLoopType) == 0x000008, "Wrong alignment on LTweener_SetLoopType");

@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "GA_Base_classes.hpp"
+#include "Engine_structs.hpp"
 
 
 namespace SDK
@@ -24,7 +24,7 @@ class UGA_Change_Attack_Air_Soul_C final : public UGA_Base_C
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_Change_Attack_Air_Soul_C;        // 0x0530(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	bool                                          _0__;                                              // 0x0538(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_347B[0x7];                                     // 0x0539(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2734[0x7];                                     // 0x0539(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     __;                                                // 0x0540(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

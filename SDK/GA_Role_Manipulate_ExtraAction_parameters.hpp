@@ -20,7 +20,7 @@ struct GA_Role_Manipulate_ExtraAction_C_ExecuteUbergraph_GA_Role_Manipulate_Extr
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_366F[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_39DE[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     CallFunc__________;                                // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(GA_Role_Manipulate_ExtraAction_C_ExecuteUbergraph_GA_Role_Manipulate_ExtraAction) == 0x000008, "Wrong alignment on GA_Role_Manipulate_ExtraAction_C_ExecuteUbergraph_GA_Role_Manipulate_ExtraAction");

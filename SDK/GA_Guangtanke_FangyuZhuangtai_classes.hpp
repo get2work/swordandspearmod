@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "GA_Monster_Base_classes.hpp"
+#include "Engine_structs.hpp"
 
 
 namespace SDK
@@ -26,7 +26,7 @@ public:
 	bool                                          _;                                                 // 0x0548(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          _b__;                                              // 0x0549(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          ____;                                              // 0x054A(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3ADA[0x1];                                     // 0x054B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3D1C[0x1];                                     // 0x054B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         _h__;                                              // 0x054C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         _h___0;                                            // 0x0550(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

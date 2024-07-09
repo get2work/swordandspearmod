@@ -23,7 +23,7 @@ class UTsAnimNotifyStateWeaponHang_C final : public UKuroAnimNotifyState
 {
 public:
 	int32                                         Id;                                                // 0x0048(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3615[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_381D[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class FName>                           ______;                                            // 0x0050(0x0010)(Edit, BlueprintVisible)
 	TArray<struct FTransform>                     ____Mn;                                            // 0x0060(0x0010)(Edit, BlueprintVisible)
 	int32                                         _____;                                             // 0x0070(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

@@ -10,9 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "ECustomCameraMode_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "ECustomCameraMode_structs.hpp"
+#include "ESequenceCameraAnsEffectiveClientType_structs.hpp"
 #include "ECameraAnsEffectiveClientType_structs.hpp"
 #include "EAimAssistMode_structs.hpp"
 
@@ -37,7 +38,6 @@ public:
 	static void ExitCameraExplore(int32 Id, class UObject* __WorldContext);
 	static void EnterSequenceDialogue(class AActor* Target, class UObject* __WorldContext);
 	static void ExitSequenceDialogue(class UObject* __WorldContext);
-	static bool PlayCameraSequence(const struct FSSequenceCamera_Settings& Settings, bool ResetFightCamera, const struct FRotator& AdditiveRotation, class ATsBaseCharacter_C* Target, const class FString& SocketName1, const class FString& LockSocketName1, const struct FVector& RelativeLocation, float Radius, bool IsShowLine, class UObject* __WorldContext);
 	static void EnterCameraMode(ECustomCameraMode CameraMode, float blendTime, EViewTargetBlendFunction blendFunction, float blendExp, class UObject* __WorldContext);
 	static void ExitCameraMode(ECustomCameraMode CameraMode, float blendTime, EViewTargetBlendFunction blendFunction, float blendExp, class UObject* __WorldContext);
 	static void ReloadCameraConfig(class UObject* __WorldContext);
@@ -65,6 +65,8 @@ public:
 	static void ExitSpecialGameplayCamera2(class UObject* __WorldContext);
 	static void PlaySettlementCamera(class UObject* __WorldContext);
 	static void SwitchCameraDebugToolDrawSettlementCamera(class UObject* __WorldContext);
+	static bool PlayCameraSequence(ESequenceCameraAnsEffectiveClientType _H_7_, int32 EntityId, const struct FSSequenceCamera_Settings& Settings, bool ResetLockOnCamera, const struct FRotator& AdditiveRotation, const class FString& CameraAttachSocket, const class FString& CameraDetectSocket, const struct FVector& ExtraSphereLocation, float ExtraDetectSphereRadius, bool IsShowExtraSphere, bool IsIgnoreCharacterCollision, bool DisableMovementInput, bool DisableLookAtInput, bool DisableMotionBlur, class UObject* __WorldContext);
+	static bool IsTargetSocketLocationValid(class UObject* __WorldContext);
 
 public:
 	static class UClass* StaticClass()

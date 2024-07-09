@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "SUiAnimNotifyEffect_structs.hpp"
 #include "EPerformanceRoleState_structs.hpp"
 #include "SUiAnimNotifyModel_structs.hpp"
+#include "SUiAnimNotifyEffect_structs.hpp"
 
 
 namespace SDK::Params
@@ -24,7 +24,7 @@ struct BP_UiActorCallBack_C_UiAnimNotifyStateEffectPlay__DelegateSignature final
 {
 public:
 	EPerformanceRoleState                         AnimState;                                         // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2FC0[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3130[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 SocketName;                                        // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class USkeletalMeshComponent*                 Mesh;                                              // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -40,7 +40,7 @@ struct BP_UiActorCallBack_C_UiAnimNotifyStateEffectStop__DelegateSignature final
 {
 public:
 	EPerformanceRoleState                         AnimState;                                         // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2FC1[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3131[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 SocketName;                                        // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class USkeletalMeshComponent*                 Mesh;                                              // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };

@@ -101,6 +101,24 @@
     <ClCompile Include="SDK\AnimNotifyEffect_functions.cpp">
       <Filter>sdk</Filter>
     </ClCompile>
+    <ClCompile Include="win_hooks.cpp">
+      <Filter>hooks</Filter>
+    </ClCompile>
+    <ClCompile Include="minhook\buffer.cpp">
+      <Filter>hooks\minhook\src</Filter>
+    </ClCompile>
+    <ClCompile Include="minhook\hook.cpp">
+      <Filter>hooks\minhook\src</Filter>
+    </ClCompile>
+    <ClCompile Include="minhook\trampoline.cpp">
+      <Filter>hooks\minhook\src</Filter>
+    </ClCompile>
+    <ClCompile Include="minhook\hde\hde32.c">
+      <Filter>hooks\minhook\src\hde</Filter>
+    </ClCompile>
+    <ClCompile Include="minhook\hde\hde64.c">
+      <Filter>hooks\minhook\src\hde</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Filter Include="pch">
@@ -138,6 +156,15 @@
     </Filter>
     <Filter Include="utilities">
       <UniqueIdentifier>{b219e701-4dca-46e3-9fec-3b089417b53f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hooks\minhook">
+      <UniqueIdentifier>{1dff0e99-3faf-4523-a9d9-18cf8c4215b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hooks\minhook\src">
+      <UniqueIdentifier>{4af2613f-aa62-4acc-b1e0-154b1d305a37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hooks\minhook\src\hde">
+      <UniqueIdentifier>{01173075-d4a8-49e1-a5e0-6ef32a8cd1f8}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
@@ -225,6 +252,31 @@
     </ClInclude>
     <ClInclude Include="custom_sdk.h">
       <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="driver.hpp" />
+    <ClInclude Include="MinHook.h">
+      <Filter>hooks\minhook</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\buffer.h">
+      <Filter>hooks\minhook\src</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\trampoline.h">
+      <Filter>hooks\minhook\src</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\hde\hde32.h">
+      <Filter>hooks\minhook\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\hde\hde64.h">
+      <Filter>hooks\minhook\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\hde\pstdint.h">
+      <Filter>hooks\minhook\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\hde\table32.h">
+      <Filter>hooks\minhook\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\hde\table64.h">
+      <Filter>hooks\minhook\src\hde</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "GA_Base_classes.hpp"
 #include "Engine_structs.hpp"
 #include "ECaughtResultType_structs.hpp"
-#include "GA_Base_classes.hpp"
 
 
 namespace SDK
@@ -25,7 +25,7 @@ class UGA_Execution_wuguanzhefenshen_C final : public UGA_Base_C
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_Execution_wuguanzhefenshen_C;    // 0x0530(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	bool                                          _Minus__;                                          // 0x0538(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_38D2[0x7];                                     // 0x0539(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_21A5[0x7];                                     // 0x0539(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     __Stari;                                           // 0x0540(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 
 public:

@@ -16,22 +16,22 @@
 namespace SDK
 {
 
-// BlueprintGeneratedClass KuroSceneInteraction_22.TPrefab_SM_Pro_Mine_1_C
+// BlueprintGeneratedClass KuroSceneInteraction_22.TPrefab_SM_Pro_FaDian_2_C
 // 0x0000 (0x02B0 - 0x02B0)
-class KuroSceneInteraction_22::ATPrefab_SM_Pro_Mine_1_C final : public ALevelScriptActor
+class KuroSceneInteraction_22::ATPrefab_SM_Pro_FaDian_2_C final : public ALevelScriptActor
 {
 public:
 	static class UClass* StaticClass()
 	{
-		return StaticBPGeneratedClassImpl<"BlueprintGeneratedClass KuroSceneInteraction_22.TPrefab_SM_Pro_Mine_1_C", true, "TPrefab_SM_Pro_Mine_1_C">();
+		return StaticBPGeneratedClassImpl<"BlueprintGeneratedClass KuroSceneInteraction_22.TPrefab_SM_Pro_FaDian_2_C", true, "TPrefab_SM_Pro_FaDian_2_C">();
 	}
-	static class KuroSceneInteraction_22::ATPrefab_SM_Pro_Mine_1_C* GetDefaultObj()
+	static class KuroSceneInteraction_22::ATPrefab_SM_Pro_FaDian_2_C* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<KuroSceneInteraction_22::ATPrefab_SM_Pro_Mine_1_C>();
+		return GetDefaultObjImpl<KuroSceneInteraction_22::ATPrefab_SM_Pro_FaDian_2_C>();
 	}
 };
-static_assert(alignof(KuroSceneInteraction_22::ATPrefab_SM_Pro_Mine_1_C) == 0x000008, "Wrong alignment on KuroSceneInteraction_22::ATPrefab_SM_Pro_Mine_1_C");
-static_assert(sizeof(KuroSceneInteraction_22::ATPrefab_SM_Pro_Mine_1_C) == 0x0002B0, "Wrong size on KuroSceneInteraction_22::ATPrefab_SM_Pro_Mine_1_C");
+static_assert(alignof(KuroSceneInteraction_22::ATPrefab_SM_Pro_FaDian_2_C) == 0x000008, "Wrong alignment on KuroSceneInteraction_22::ATPrefab_SM_Pro_FaDian_2_C");
+static_assert(sizeof(KuroSceneInteraction_22::ATPrefab_SM_Pro_FaDian_2_C) == 0x0002B0, "Wrong size on KuroSceneInteraction_22::ATPrefab_SM_Pro_FaDian_2_C");
 
 }
 

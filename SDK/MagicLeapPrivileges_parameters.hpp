@@ -43,21 +43,21 @@ static_assert(offsetof(MagicLeapPrivilegesFunctionLibrary_RequestPrivilege, Priv
 static_assert(offsetof(MagicLeapPrivilegesFunctionLibrary_RequestPrivilege, ReturnValue) == 0x000001, "Member 'MagicLeapPrivilegesFunctionLibrary_RequestPrivilege::ReturnValue' has a wrong offset!");
 
 // Function MagicLeapPrivileges.MagicLeapPrivilegesFunctionLibrary.RequestPrivilegeAsync
-// 0x001C (0x001C - 0x0000)
+// 0x0038 (0x0038 - 0x0000)
 struct MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync final
 {
 public:
 	EMagicLeapPrivilege                           Privilege;                                         // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_262C[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(EMagicLeapPrivilege RequestedPrivilege, bool WasGranted)> ResultDelegate;                                    // 0x0004(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_262D[0x3];                                     // 0x0019(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2604[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(EMagicLeapPrivilege RequestedPrivilege, bool WasGranted)> ResultDelegate;                                    // 0x0008(0x0028)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0030(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_2605[0x7];                                     // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync) == 0x000004, "Wrong alignment on MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync");
-static_assert(sizeof(MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync) == 0x00001C, "Wrong size on MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync");
+static_assert(sizeof(MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync) == 0x000038, "Wrong size on MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync");
 static_assert(offsetof(MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync, Privilege) == 0x000000, "Member 'MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync::Privilege' has a wrong offset!");
-static_assert(offsetof(MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync, ResultDelegate) == 0x000004, "Member 'MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync::ResultDelegate' has a wrong offset!");
-static_assert(offsetof(MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync, ReturnValue) == 0x000018, "Member 'MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync::ReturnValue' has a wrong offset!");
+static_assert(offsetof(MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync, ResultDelegate) == 0x000008, "Member 'MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync::ResultDelegate' has a wrong offset!");
+static_assert(offsetof(MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync, ReturnValue) == 0x000030, "Member 'MagicLeapPrivilegesFunctionLibrary_RequestPrivilegeAsync::ReturnValue' has a wrong offset!");
 
 }
 

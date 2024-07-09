@@ -781,6 +781,46 @@ void AKuroMoveTrigger::OnEnterOverlap(class UPrimitiveComponent* OverlappedCompo
 }
 
 
+// Function KuroMovement.KuroMovementBPLibrary.KuroSki
+// (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// float                                   DeltaTime                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UCharacterMovementComponent*      CharMoveComp                                           (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector                          PrevBlockNormal                                        (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector                          Direction                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector                          SpeedParams                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   IgnoreStepHeight                                       (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UCurveFloat*                      SpeedReduceCurve                                       (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroMovementBPLibrary::KuroSki(float DeltaTime, class UCharacterMovementComponent* CharMoveComp, const struct FVector& PrevBlockNormal, const struct FVector& Direction, const struct FVector& SpeedParams, float IgnoreStepHeight, class UCurveFloat* SpeedReduceCurve)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroMovementBPLibrary", "KuroSki");
+
+	Params::KuroMovementBPLibrary_KuroSki Parms{};
+
+	Parms.DeltaTime = DeltaTime;
+	Parms.CharMoveComp = CharMoveComp;
+	Parms.PrevBlockNormal = std::move(PrevBlockNormal);
+	Parms.Direction = std::move(Direction);
+	Parms.SpeedParams = std::move(SpeedParams);
+	Parms.IgnoreStepHeight = IgnoreStepHeight;
+	Parms.SpeedReduceCurve = SpeedReduceCurve;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function KuroMovement.KuroMovementBPLibrary.KuroSoar
 // (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
 // Parameters:

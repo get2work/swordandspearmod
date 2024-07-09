@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "KuroAnim_structs.hpp"
-#include "AnimGraphRuntime_structs.hpp"
 #include "CoreUObject_structs.hpp"
 
 
@@ -25,12 +25,12 @@ namespace SDK
 class UABP_BaseRole_Seq_V2_C final : public UAnimInstance
 {
 public:
-	uint8                                         Pad_17A8[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2C4F[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0380(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	struct FAnimNode_Root                         AnimGraphNode_Root_4;                              // 0x0388(0x0038)()
 	struct FAnimNode_LinkedInputPose              AnimGraphNode_LinkedInputPose_2;                   // 0x03C0(0x0138)()
 	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_1;             // 0x04F8(0x0020)()
-	uint8                                         Pad_17A9[0x8];                                     // 0x0518(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2C50[0x8];                                     // 0x0518(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FAnimNode_RBF                          AnimGraphNode_RBF;                                 // 0x0520(0x0150)()
 	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_1;             // 0x0670(0x0020)()
 	struct FAnimNode_Root                         AnimGraphNode_Root_3;                              // 0x0690(0x0038)()
@@ -66,14 +66,14 @@ public:
 	struct FRotator                               LookFixHead;                                       // 0x17C8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	struct FRotator                               LookFixNeck;                                       // 0x17D4(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          Enable_AimOffset;                                  // 0x17E0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_17AA[0x3];                                     // 0x17E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2C51[0x3];                                     // 0x17E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FRotator                               LookFixSpine;                                      // 0x17E4(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	class UAimOffsetBlendSpace*                   AimOffset;                                         // 0x17F0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Enable_Stand;                                      // 0x17F8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_17AB[0x7];                                     // 0x17F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2C52[0x7];                                     // 0x17F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UAnimSequenceBase*                      Stand;                                             // 0x1800(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          EnableSwitchPose;                                  // 0x1808(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_17AC[0x7];                                     // 0x1809(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2C53[0x7];                                     // 0x1809(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPoseSnapshot                          CachePose;                                         // 0x1810(0x0040)(Edit, BlueprintVisible, DisableEditOnInstance)
 	float                                         SwitchPoseTime;                                    // 0x1850(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

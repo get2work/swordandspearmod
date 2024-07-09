@@ -47,6 +47,7 @@ public:
 	static void UpdateFootstepAudioEvent(int32 EntityId, int32 _r__EntityId, const struct FSFootstepAudioEventParam& Params_0, class UObject* __WorldContext);
 	static void AnimTurnLog(int32 EntityId, class UObject* __WorldContext);
 	static bool IsNpcTurning(int32 EntityId, class UObject* __WorldContext);
+	static void EnableTickUro(int32 EntityId, class UObject* __WorldContext);
 
 public:
 	static class UClass* StaticClass()

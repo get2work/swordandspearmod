@@ -11,9 +11,9 @@
 #include "Basic.hpp"
 
 #include "SCloudParameters_structs.hpp"
-#include "Engine_classes.hpp"
 #include "SCloudCover_structs.hpp"
 #include "SPOICloudParameters_structs.hpp"
+#include "Engine_classes.hpp"
 #include "SMountainParameters_structs.hpp"
 #include "SAnomaliesParameters_structs.hpp"
 
@@ -31,7 +31,7 @@ public:
 	struct FSCloudCover                           CloudCover;                                        // 0x0108(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSPOICloudParameters                   CloudBigShape;                                     // 0x0110(0x0048)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSMountainParameters                   Mountain;                                          // 0x0158(0x0001)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_29F7[0x7];                                     // 0x0159(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2A47[0x7];                                     // 0x0159(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSAnomaliesParameters                  CloudAnomalies;                                    // 0x0160(0x0038)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

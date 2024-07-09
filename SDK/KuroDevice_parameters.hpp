@@ -32,7 +32,7 @@ struct KuroDeviceBPLibrary_FindAllDeviceVidAndPid final
 public:
 	TArray<class FString>                         DevicePathList;                                    // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1B75[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1BCB[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroDeviceBPLibrary_FindAllDeviceVidAndPid) == 0x000008, "Wrong alignment on KuroDeviceBPLibrary_FindAllDeviceVidAndPid");
 static_assert(sizeof(KuroDeviceBPLibrary_FindAllDeviceVidAndPid) == 0x000018, "Wrong size on KuroDeviceBPLibrary_FindAllDeviceVidAndPid");

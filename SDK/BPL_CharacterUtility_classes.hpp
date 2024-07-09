@@ -43,6 +43,7 @@ public:
 	static void GetTypeQuery(class UObject* __WorldContext, TArray<EObjectTypeQuery>* NewParam);
 	static void UpdateCachePoseEnable(class UAnimInstance* Target, class UObject* __WorldContext, bool* CachePoseEnable);
 	static void CheckSimpleNpc(class UObject* __WorldContext, TArray<class AActor*>* ReturnValues);
+	static void CheckNpcSetupTools(class UObject* __WorldContext, TArray<class AActor*>* ReturnValues);
 
 public:
 	static class UClass* StaticClass()

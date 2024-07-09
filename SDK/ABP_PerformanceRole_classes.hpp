@@ -10,24 +10,24 @@
 
 #include "Basic.hpp"
 
+#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "AnimGraphRuntime_structs.hpp"
-#include "KuroAnim_structs.hpp"
-#include "SPerformanceRoleInfo_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "EPerformanceRoleState_structs.hpp"
+#include "KuroAnim_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "SPerformanceRoleInfo_structs.hpp"
 
 
 namespace SDK
 {
 
 // AnimBlueprintGeneratedClass ABP_PerformanceRole.ABP_PerformanceRole_C
-// 0x5C40 (0x5FC0 - 0x0380)
+// 0x5D00 (0x6080 - 0x0380)
 class UABP_PerformanceRole_C final : public UAnimInstance
 {
 public:
-	uint8                                         Pad_32FE[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_37A7[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0380(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	struct FAnimNode_LinkedInputPose              AnimGraphNode_LinkedInputPose;                     // 0x0388(0x0138)()
 	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace;               // 0x04C0(0x0020)()
@@ -107,255 +107,265 @@ public:
 	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_49;                      // 0x1568(0x0038)()
 	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_30;                   // 0x15A0(0x0090)()
 	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_48;                      // 0x1630(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_11;                     // 0x1668(0x0138)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_47;                      // 0x17A0(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_51;                 // 0x17D8(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_29;                   // 0x1800(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_46;                      // 0x1890(0x0038)()
-	struct FAnimNode_Slot                         AnimGraphNode_Slot_2;                              // 0x18C8(0x0060)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_28;                   // 0x1928(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_45;                      // 0x19B8(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_10;                     // 0x19F0(0x0138)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_44;                      // 0x1B28(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_50;                 // 0x1B60(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_27;                   // 0x1B88(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_43;                      // 0x1C18(0x0038)()
-	struct FAnimNode_Slot                         AnimGraphNode_Slot_1;                              // 0x1C50(0x0060)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_26;                   // 0x1CB0(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_42;                      // 0x1D40(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_9;                      // 0x1D78(0x0138)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_41;                      // 0x1EB0(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_49;                 // 0x1EE8(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_25;                   // 0x1F10(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_40;                      // 0x1FA0(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_48;                 // 0x1FD8(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_47;                 // 0x2000(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_46;                 // 0x2028(0x0028)()
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_11;          // 0x2050(0x0140)()
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_10;          // 0x2190(0x0140)()
-	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult_5;            // 0x22D0(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_45;                 // 0x2308(0x0028)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_39;                      // 0x2330(0x0038)()
-	struct FAnimNode_Slot                         AnimGraphNode_Slot;                                // 0x2368(0x0060)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_24;                   // 0x23C8(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_38;                      // 0x2458(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_23;                   // 0x2490(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_37;                      // 0x2520(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_8;                      // 0x2558(0x0138)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_36;                      // 0x2690(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_22;                   // 0x26C8(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_35;                      // 0x2758(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_44;                 // 0x2790(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_43;                 // 0x27B8(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_42;                 // 0x27E0(0x0028)()
-	uint8                                         Pad_32FF[0x8];                                     // 0x2808(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_9;           // 0x2810(0x0140)()
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_8;           // 0x2950(0x0140)()
-	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult_4;            // 0x2A90(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_41;                 // 0x2AC8(0x0028)()
-	struct FAnimNode_SequenceEvaluator            AnimGraphNode_SequenceEvaluator_4;                 // 0x2AF0(0x0060)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_34;                      // 0x2B50(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_21;                   // 0x2B88(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_33;                      // 0x2C18(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_20;                   // 0x2C50(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_32;                      // 0x2CE0(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_7;                      // 0x2D18(0x0138)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_31;                      // 0x2E50(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_40;                 // 0x2E88(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_39;                 // 0x2EB0(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_38;                 // 0x2ED8(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_37;                 // 0x2F00(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_36;                 // 0x2F28(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_35;                 // 0x2F50(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_34;                 // 0x2F78(0x0028)()
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_7;           // 0x2FA0(0x0140)()
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_6;           // 0x30E0(0x0140)()
-	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult_3;            // 0x3220(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_33;                 // 0x3258(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_32;                 // 0x3280(0x0028)()
-	struct FAnimNode_SequenceEvaluator            AnimGraphNode_SequenceEvaluator_3;                 // 0x32A8(0x0060)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_30;                      // 0x3308(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_19;                   // 0x3340(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_29;                      // 0x33D0(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_18;                   // 0x3408(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_28;                      // 0x3498(0x0038)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_27;                      // 0x34D0(0x0038)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_26;                      // 0x3508(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_6;                      // 0x3540(0x0138)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_25;                      // 0x3678(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_31;                 // 0x36B0(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_17;                   // 0x36D8(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_24;                      // 0x3768(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_30;                 // 0x37A0(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_29;                 // 0x37C8(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_28;                 // 0x37F0(0x0028)()
-	uint8                                         Pad_3300[0x8];                                     // 0x3818(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_5;           // 0x3820(0x0140)()
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_4;           // 0x3960(0x0140)()
-	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult_2;            // 0x3AA0(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_27;                 // 0x3AD8(0x0028)()
-	struct FAnimNode_SequenceEvaluator            AnimGraphNode_SequenceEvaluator_2;                 // 0x3B00(0x0060)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_23;                      // 0x3B60(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_16;                   // 0x3B98(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_22;                      // 0x3C28(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_15;                   // 0x3C60(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_21;                      // 0x3CF0(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_5;                      // 0x3D28(0x0138)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_20;                      // 0x3E60(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_26;                 // 0x3E98(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_14;                   // 0x3EC0(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_19;                      // 0x3F50(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_25;                 // 0x3F88(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_24;                 // 0x3FB0(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_23;                 // 0x3FD8(0x0028)()
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_3;           // 0x4000(0x0140)()
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_2;           // 0x4140(0x0140)()
-	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult_1;            // 0x4280(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_22;                 // 0x42B8(0x0028)()
-	struct FAnimNode_SequenceEvaluator            AnimGraphNode_SequenceEvaluator_1;                 // 0x42E0(0x0060)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_18;                      // 0x4340(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_13;                   // 0x4378(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_17;                      // 0x4408(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_12;                   // 0x4440(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_16;                      // 0x44D0(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_4;                      // 0x4508(0x0138)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_15;                      // 0x4640(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_21;                 // 0x4678(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_11;                   // 0x46A0(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_14;                      // 0x4730(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_20;                 // 0x4768(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_19;                 // 0x4790(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_18;                 // 0x47B8(0x0028)()
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_1;           // 0x47E0(0x0140)()
-	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator;             // 0x4920(0x0140)()
-	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult;              // 0x4A60(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_17;                 // 0x4A98(0x0028)()
-	struct FAnimNode_SequenceEvaluator            AnimGraphNode_SequenceEvaluator;                   // 0x4AC0(0x0060)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_13;                      // 0x4B20(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_10;                   // 0x4B58(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_12;                      // 0x4BE8(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_9;                    // 0x4C20(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_11;                      // 0x4CB0(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_3;                      // 0x4CE8(0x0138)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_10;                      // 0x4E20(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_16;                 // 0x4E58(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_8;                    // 0x4E80(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_9;                       // 0x4F10(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_2;                      // 0x4F48(0x0138)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_15;                 // 0x5080(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_14;                 // 0x50A8(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_13;                 // 0x50D0(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_12;                 // 0x50F8(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_11;                 // 0x5120(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_10;                 // 0x5148(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_9;                  // 0x5170(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_8;                  // 0x5198(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_7;                  // 0x51C0(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_6;                  // 0x51E8(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_5;                  // 0x5210(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_4;                  // 0x5238(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_7;                    // 0x5260(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_8;                       // 0x52F0(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_6;                    // 0x5328(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_7;                       // 0x53B8(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_5;                    // 0x53F0(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_6;                       // 0x5480(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_3;                  // 0x54B8(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_4;                    // 0x54E0(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_5;                       // 0x5570(0x0038)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_2;                  // 0x55A8(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_3;                    // 0x55D0(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_4;                       // 0x5660(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_2;                    // 0x5698(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_3;                       // 0x5728(0x0038)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_1;                    // 0x5760(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_2;                       // 0x57F0(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_1;                      // 0x5828(0x0138)()
-	struct FAnimNode_BlendListByBool              AnimGraphNode_BlendListByBool;                     // 0x5960(0x00B0)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_1;                  // 0x5A10(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult;                    // 0x5A38(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer;                      // 0x5A60(0x0090)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_1;                       // 0x5AF0(0x0038)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult;                         // 0x5B28(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine;                        // 0x5B60(0x0138)()
-	struct FAnimNode_CombineCurves                AnimGraphNode_CombineCurves;                       // 0x5C98(0x0060)()
-	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x5CF8(0x0038)()
-	struct FAnimNode_LinkedAnimLayer              AnimGraphNode_LinkedAnimLayer_1;                   // 0x5D30(0x00C0)()
-	struct FAnimNode_LinkedAnimLayer              AnimGraphNode_LinkedAnimLayer;                     // 0x5DF0(0x00C0)()
-	EPerformanceRoleState                         StateInternal;                                     // 0x5EB0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          ReLoop;                                            // 0x5EB1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          bForceChange;                                      // 0x5EB2(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3301[0x1];                                     // 0x5EB3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         Delta_Time_X;                                      // 0x5EB4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         HeadAlpha;                                         // 0x5EB8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3302[0x4];                                     // 0x5EBC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	FMulticastInlineDelegateProperty_             OnEffectBegin;                                     // 0x5EC0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	FMulticastInlineDelegateProperty_             OnEffectEnd;                                       // 0x5ED0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	float                                         PerformDelay;                                      // 0x5EE0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CurPerformTime;                                    // 0x5EE4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bForceChange_Perform;                              // 0x5EE8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3303[0x3];                                     // 0x5EE9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector2D                              CacheViewportSize;                                 // 0x5EEC(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                LookAtWorld_Position;                              // 0x5EF4(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
-	class USkeletalMeshComponent*                 Mesh;                                              // 0x5F00(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                LookAtDirection;                                   // 0x5F08(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          IsCreateRoleState;                                 // 0x5F14(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3304[0x3];                                     // 0x5F15(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector                                CreateRoleStartLocation;                           // 0x5F18(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CreateRoleEndLocation;                             // 0x5F24(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CreateRoleMoveAllTime;                             // 0x5F30(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3305[0x4];                                     // 0x5F34(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsUiSceneActor_C*                      Actor;                                             // 0x5F38(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CreateRoleMoveCurrentTime;                         // 0x5F40(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               CreateRoleStartRotation;                           // 0x5F44(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	struct FVector                                CreateRoleEndLocationOffset;                       // 0x5F50(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               CreateRoleEndRotation;                             // 0x5F5C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	struct FRotator                               CreateRoleEndRotationOffset;                       // 0x5F68(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	float                                         CreateRoleMovePlayRate;                            // 0x5F74(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          HasInitCreateRoleInfo;                             // 0x5F78(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          IsLooping;                                         // 0x5F79(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          bInitCreateRoleInfo;                               // 0x5F7A(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          InSkillRotate;                                     // 0x5F7B(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          InSkillEndRotate;                                  // 0x5F7C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          TempRotate;                                        // 0x5F7D(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3306[0x2];                                     // 0x5F7E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSPerformanceRoleInfo                  PerformanceRoleInfo;                               // 0x5F80(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         BlinkAlpha;                                        // 0x5F88(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          InBlinking;                                        // 0x5F8C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3307[0x3];                                     // 0x5F8D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         BlinkEndTime;                                      // 0x5F90(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         ______;                                            // 0x5F94(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Dn_______;                                         // 0x5F98(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3308[0x4];                                     // 0x5F9C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<EPerformanceRoleState>                 SameStateArray01;                                  // 0x5FA0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
-	bool                                          False;                                             // 0x5FB0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          DirectEnterLoop;                                   // 0x5FB1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	EPerformanceRoleState                         CurrentState;                                      // 0x5FB2(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          ReLoopFromLoopToStart;                             // 0x5FB3(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_11;                     // 0x1668(0x0148)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_47;                      // 0x17B0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_51;                 // 0x17E8(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_29;                   // 0x1810(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_46;                      // 0x18A0(0x0038)()
+	struct FAnimNode_Slot                         AnimGraphNode_Slot_2;                              // 0x18D8(0x0060)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_28;                   // 0x1938(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_45;                      // 0x19C8(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_10;                     // 0x1A00(0x0148)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_44;                      // 0x1B48(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_50;                 // 0x1B80(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_27;                   // 0x1BA8(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_43;                      // 0x1C38(0x0038)()
+	struct FAnimNode_Slot                         AnimGraphNode_Slot_1;                              // 0x1C70(0x0060)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_26;                   // 0x1CD0(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_42;                      // 0x1D60(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_9;                      // 0x1D98(0x0148)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_41;                      // 0x1EE0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_49;                 // 0x1F18(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_25;                   // 0x1F40(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_40;                      // 0x1FD0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_48;                 // 0x2008(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_47;                 // 0x2030(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_46;                 // 0x2058(0x0028)()
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_11;          // 0x2080(0x0140)()
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_10;          // 0x21C0(0x0140)()
+	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult_5;            // 0x2300(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_45;                 // 0x2338(0x0028)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_39;                      // 0x2360(0x0038)()
+	struct FAnimNode_Slot                         AnimGraphNode_Slot;                                // 0x2398(0x0060)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_24;                   // 0x23F8(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_38;                      // 0x2488(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_23;                   // 0x24C0(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_37;                      // 0x2550(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_8;                      // 0x2588(0x0148)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_36;                      // 0x26D0(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_22;                   // 0x2708(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_35;                      // 0x2798(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_44;                 // 0x27D0(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_43;                 // 0x27F8(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_42;                 // 0x2820(0x0028)()
+	uint8                                         Pad_37A8[0x8];                                     // 0x2848(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_9;           // 0x2850(0x0140)()
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_8;           // 0x2990(0x0140)()
+	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult_4;            // 0x2AD0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_41;                 // 0x2B08(0x0028)()
+	struct FAnimNode_SequenceEvaluator            AnimGraphNode_SequenceEvaluator_4;                 // 0x2B30(0x0060)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_34;                      // 0x2B90(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_21;                   // 0x2BC8(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_33;                      // 0x2C58(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_20;                   // 0x2C90(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_32;                      // 0x2D20(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_7;                      // 0x2D58(0x0148)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_31;                      // 0x2EA0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_40;                 // 0x2ED8(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_39;                 // 0x2F00(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_38;                 // 0x2F28(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_37;                 // 0x2F50(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_36;                 // 0x2F78(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_35;                 // 0x2FA0(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_34;                 // 0x2FC8(0x0028)()
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_7;           // 0x2FF0(0x0140)()
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_6;           // 0x3130(0x0140)()
+	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult_3;            // 0x3270(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_33;                 // 0x32A8(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_32;                 // 0x32D0(0x0028)()
+	struct FAnimNode_SequenceEvaluator            AnimGraphNode_SequenceEvaluator_3;                 // 0x32F8(0x0060)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_30;                      // 0x3358(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_19;                   // 0x3390(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_29;                      // 0x3420(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_18;                   // 0x3458(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_28;                      // 0x34E8(0x0038)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_27;                      // 0x3520(0x0038)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_26;                      // 0x3558(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_6;                      // 0x3590(0x0148)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_25;                      // 0x36D8(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_31;                 // 0x3710(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_17;                   // 0x3738(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_24;                      // 0x37C8(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_30;                 // 0x3800(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_29;                 // 0x3828(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_28;                 // 0x3850(0x0028)()
+	uint8                                         Pad_37A9[0x8];                                     // 0x3878(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_5;           // 0x3880(0x0140)()
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_4;           // 0x39C0(0x0140)()
+	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult_2;            // 0x3B00(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_27;                 // 0x3B38(0x0028)()
+	struct FAnimNode_SequenceEvaluator            AnimGraphNode_SequenceEvaluator_2;                 // 0x3B60(0x0060)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_23;                      // 0x3BC0(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_16;                   // 0x3BF8(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_22;                      // 0x3C88(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_15;                   // 0x3CC0(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_21;                      // 0x3D50(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_5;                      // 0x3D88(0x0148)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_20;                      // 0x3ED0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_26;                 // 0x3F08(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_14;                   // 0x3F30(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_19;                      // 0x3FC0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_25;                 // 0x3FF8(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_24;                 // 0x4020(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_23;                 // 0x4048(0x0028)()
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_3;           // 0x4070(0x0140)()
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_2;           // 0x41B0(0x0140)()
+	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult_1;            // 0x42F0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_22;                 // 0x4328(0x0028)()
+	struct FAnimNode_SequenceEvaluator            AnimGraphNode_SequenceEvaluator_1;                 // 0x4350(0x0060)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_18;                      // 0x43B0(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_13;                   // 0x43E8(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_17;                      // 0x4478(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_12;                   // 0x44B0(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_16;                      // 0x4540(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_4;                      // 0x4578(0x0148)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_15;                      // 0x46C0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_21;                 // 0x46F8(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_11;                   // 0x4720(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_14;                      // 0x47B0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_20;                 // 0x47E8(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_19;                 // 0x4810(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_18;                 // 0x4838(0x0028)()
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator_1;           // 0x4860(0x0140)()
+	struct FAnimNode_TransitionPoseEvaluator      AnimGraphNode_TransitionPoseEvaluator;             // 0x49A0(0x0140)()
+	struct FAnimNode_StateResult                  AnimGraphNode_CustomTransitionResult;              // 0x4AE0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_17;                 // 0x4B18(0x0028)()
+	struct FAnimNode_SequenceEvaluator            AnimGraphNode_SequenceEvaluator;                   // 0x4B40(0x0060)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_13;                      // 0x4BA0(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_10;                   // 0x4BD8(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_12;                      // 0x4C68(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_9;                    // 0x4CA0(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_11;                      // 0x4D30(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_3;                      // 0x4D68(0x0148)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_10;                      // 0x4EB0(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_16;                 // 0x4EE8(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_8;                    // 0x4F10(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_9;                       // 0x4FA0(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_2;                      // 0x4FD8(0x0148)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_15;                 // 0x5120(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_14;                 // 0x5148(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_13;                 // 0x5170(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_12;                 // 0x5198(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_11;                 // 0x51C0(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_10;                 // 0x51E8(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_9;                  // 0x5210(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_8;                  // 0x5238(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_7;                  // 0x5260(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_6;                  // 0x5288(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_5;                  // 0x52B0(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_4;                  // 0x52D8(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_7;                    // 0x5300(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_8;                       // 0x5390(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_6;                    // 0x53C8(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_7;                       // 0x5458(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_5;                    // 0x5490(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_6;                       // 0x5520(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_3;                  // 0x5558(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_4;                    // 0x5580(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_5;                       // 0x5610(0x0038)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_2;                  // 0x5648(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_3;                    // 0x5670(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_4;                       // 0x5700(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_2;                    // 0x5738(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_3;                       // 0x57C8(0x0038)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_1;                    // 0x5800(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_2;                       // 0x5890(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_1;                      // 0x58C8(0x0148)()
+	struct FAnimNode_BlendListByBool              AnimGraphNode_BlendListByBool;                     // 0x5A10(0x00B0)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_1;                  // 0x5AC0(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult;                    // 0x5AE8(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer;                      // 0x5B10(0x0090)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_1;                       // 0x5BA0(0x0038)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult;                         // 0x5BD8(0x0038)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine;                        // 0x5C10(0x0148)()
+	struct FAnimNode_CombineCurves                AnimGraphNode_CombineCurves;                       // 0x5D58(0x0060)()
+	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x5DB8(0x0038)()
+	struct FAnimNode_LinkedAnimLayer              AnimGraphNode_LinkedAnimLayer_1;                   // 0x5DF0(0x00C0)()
+	struct FAnimNode_LinkedAnimLayer              AnimGraphNode_LinkedAnimLayer;                     // 0x5EB0(0x00C0)()
+	EPerformanceRoleState                         StateInternal;                                     // 0x5F70(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          ReLoop;                                            // 0x5F71(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          bForceChange;                                      // 0x5F72(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37AA[0x1];                                     // 0x5F73(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         Delta_Time_X;                                      // 0x5F74(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         HeadAlpha;                                         // 0x5F78(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_37AB[0x4];                                     // 0x5F7C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	FMulticastInlineDelegateProperty_             OnEffectBegin;                                     // 0x5F80(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
+	FMulticastInlineDelegateProperty_             OnEffectEnd;                                       // 0x5F90(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
+	float                                         PerformDelay;                                      // 0x5FA0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CurPerformTime;                                    // 0x5FA4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bForceChange_Perform;                              // 0x5FA8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37AC[0x3];                                     // 0x5FA9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FVector2D                              CacheViewportSize;                                 // 0x5FAC(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                LookAtWorld_Position;                              // 0x5FB4(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
+	class USkeletalMeshComponent*                 Mesh;                                              // 0x5FC0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                LookAtDirection;                                   // 0x5FC8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          IsCreateRoleState;                                 // 0x5FD4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37AD[0x3];                                     // 0x5FD5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FVector                                CreateRoleStartLocation;                           // 0x5FD8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CreateRoleEndLocation;                             // 0x5FE4(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CreateRoleMoveAllTime;                             // 0x5FF0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_37AE[0x4];                                     // 0x5FF4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsUiSceneRoleActor_C*                  Actor;                                             // 0x5FF8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CreateRoleMoveCurrentTime;                         // 0x6000(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               CreateRoleStartRotation;                           // 0x6004(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	struct FVector                                CreateRoleEndLocationOffset;                       // 0x6010(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               CreateRoleEndRotation;                             // 0x601C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	struct FRotator                               CreateRoleEndRotationOffset;                       // 0x6028(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	float                                         CreateRoleMovePlayRate;                            // 0x6034(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          HasInitCreateRoleInfo;                             // 0x6038(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          IsLooping;                                         // 0x6039(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          bInitCreateRoleInfo;                               // 0x603A(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          InSkillRotate;                                     // 0x603B(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          InSkillEndRotate;                                  // 0x603C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          TempRotate;                                        // 0x603D(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37AF[0x2];                                     // 0x603E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSPerformanceRoleInfo                  PerformanceRoleInfo;                               // 0x6040(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         BlinkAlpha;                                        // 0x6048(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          InBlinking;                                        // 0x604C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_37B0[0x3];                                     // 0x604D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         BlinkEndTime;                                      // 0x6050(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         ______;                                            // 0x6054(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Dn_______;                                         // 0x6058(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_37B1[0x4];                                     // 0x605C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<EPerformanceRoleState>                 SameStateArray01;                                  // 0x6060(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
+	bool                                          False;                                             // 0x6070(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          DirectEnterLoop;                                   // 0x6071(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	EPerformanceRoleState                         CurrentState;                                      // 0x6072(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          ReLoopFromLoopToStart;                             // 0x6073(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:
 	void OnEffectBegin__DelegateSignature();
 	void OnEffectEnd__DelegateSignature();
 	void ExecuteUbergraph_ABP_PerformanceRole(int32 EntryPoint);
 	void AnimNotify_LeaveCommonNotify();
+	void AnimNotify_EnterDocument();
+	void AnimNotify_EnterDocumentVoice();
+	void AnimNotify_EnterDocumentAction();
+	void AnimNotify_EnterIdle();
+	void AnimNotify_EnterWeapon();
+	void AnimNotify_EnterChip();
+	void AnimNotify_EnterRoleElement();
+	void AnimNotify_EnterRoleElementStand();
+	void AnimNotify_EnterResonce();
+	void AnimNotify_EnterRoleBreach();
+	void AnimNotify_EnterAttribute();
 	void AnimNotify_EnterSkill();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_1B4EAA5848C16EDBEFB00FB24D38B27F();
 	void AnimNotify_SkillEndBegin();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_BC9EBC4944D2E109BC5CAA94C70EB8BC();
-	void AnimNotify_AppearanceForwardEnd();
 	void AnimNotify_LeaveLoop();
 	void AnimNotify_EnterLoop();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_ED21A98E48FA85555EA0D4A7C2A13D4F();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_83BA3C6F46EB8037E9C60BB9BDA31608();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_D7436D7443A480F5FAF15A882087F30F();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_ED21A98E48FA85555EA0D4A7C2A13D4F();
 	void BlueprintInitializeAnimation();
 	void AnimNotify_EnterPerformIdle();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_D7436D7443A480F5FAF15A882087F30F();
 	void AnimNotify_LeaveOneLoopAction();
 	void AnimNotify_EnterCommonNotify();
 	void BlueprintUpdateAnimation(float DeltaTimeX);
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_F6F9F8DC40D588C967DF2B9A41C97C25();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2964307E48D5040F742A49B35F13F408();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_41DFE03F48C3833355C616B28AAF5009();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_F6F9F8DC40D588C967DF2B9A41C97C25();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_E88CAB8D428F886DE51EB5A9BE372770();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2C2EF99049E4EE2383BBD8B2786A4567();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_BB9DF0D54320499047A5319654D5DC2E();
@@ -367,39 +377,39 @@ public:
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_BC16130F44311D0DCB5B3590AECBE007();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_81008DE54870516BAB6E5E90973EF5C6();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_87A017DC465C0B783BDB8793686B2399();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3BAA36394ACE885F5D49E6B207A23E6C();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_B16644EE4359CE65D1A16BA8DE0E6A01();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_FA89A36640926C129757FAA49AF6A81A();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3BAA36394ACE885F5D49E6B207A23E6C();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_252C9B604DA355A186FC139923D59B56();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_B66CA673436FECF98D604D97A2B6C06A();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_DEAF3D294066272ACE060C9862C527BD();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_7331EF0C4FCC8260EC07C4B64D3B1D31();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3921814044F2A49574F5B4B48102EC67();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_DEAF3D294066272ACE060C9862C527BD();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_7EAEA40441EE79176E27DFA6B4F9FFC5();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_0EDB639B401750A5D4E478B1823AE6FC();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3D8EDC0949A468E4288C94B5166CDF2E();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_FAF7A35C48527E1EA6A4AAB20EA2F436();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_C03E217044F8BF62D9BDACB1542C2794();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_24C99C61467D0205D123EC9AF5E06C23();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2A9BD4814CE11A56D9F8B5AD28BCDB54();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3FE8E3C646A416753DEE2AA221F25FA6();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_481747314088EF8A503B2B82F47812FC();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_56C6ACAC4E6FDEC24A16658E3730D394();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2A9BD4814CE11A56D9F8B5AD28BCDB54();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_942EF62C4B629FF8B62DE58BA4978BE1();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_30B0B6454BB641F81FA89F95CA2E7A79();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_D4C08C6346453FFFCC8A24BBA1C4CA70();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_9DF1923C49FACD33DB7996B4F88AA35F();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_9B9A0DA843AEF6FCA8E554BC94E139A1();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_04D89DC14225578F83587E82FEB8F549();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_5BC208AA421FCBC084C7A7B465D64E0E();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_D841EEBF4C3AAEE4FA4E22A41EEED9B6();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_30B0B6454BB641F81FA89F95CA2E7A79();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_5D88DA9A4E6CB0EE56C4F48CD32B926A();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_EF7B72AA40DDC31C385F22A6D2312B57();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_3DADD4CD489C57336548428E9B1B930E();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_A0B917284B95FD2DCEAED29BE0D5525E();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_DB55A1AE4A9423A5C47525A74E58BEB7();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2FC853114BF83C19B08BFA8A8E704810();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_4AEEB993432FEF9CF04A43AFC809B4FC();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_2FC853114BF83C19B08BFA8A8E704810();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_7A87E8194AFB02D1564F408592A3BAE7();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_73AE160147ADB36045B8D9A31DC6AF15();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PerformanceRole_AnimGraphNode_TransitionResult_CC733D604E95BE7D9DFA349B1A5B704D();
@@ -421,6 +431,7 @@ public:
 	void SkillRotate();
 	void UpdateBlinkInfo();
 	bool Is_Same_State(EPerformanceRoleState NewState, const EPerformanceRoleState& Param_StateInternal);
+	void Set_Current_State(EPerformanceRoleState State);
 	void AnimGraph(struct FPoseLink* Param_AnimGraph);
 	void BasePose(struct FPoseLink* Param_BasePose);
 	void PostProcessPose(const struct FPoseLink& InPose, struct FPoseLink* Param_PostProcessPose);
@@ -436,7 +447,7 @@ public:
 	}
 };
 static_assert(alignof(UABP_PerformanceRole_C) == 0x000010, "Wrong alignment on UABP_PerformanceRole_C");
-static_assert(sizeof(UABP_PerformanceRole_C) == 0x005FC0, "Wrong size on UABP_PerformanceRole_C");
+static_assert(sizeof(UABP_PerformanceRole_C) == 0x006080, "Wrong size on UABP_PerformanceRole_C");
 static_assert(offsetof(UABP_PerformanceRole_C, UberGraphFrame) == 0x000380, "Member 'UABP_PerformanceRole_C::UberGraphFrame' has a wrong offset!");
 static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_LinkedInputPose) == 0x000388, "Member 'UABP_PerformanceRole_C::AnimGraphNode_LinkedInputPose' has a wrong offset!");
 static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_LocalToComponentSpace) == 0x0004C0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_LocalToComponentSpace' has a wrong offset!");
@@ -517,220 +528,220 @@ static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_49) == 
 static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_30) == 0x0015A0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_30' has a wrong offset!");
 static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_48) == 0x001630, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_48' has a wrong offset!");
 static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_11) == 0x001668, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_11' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_47) == 0x0017A0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_47' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_51) == 0x0017D8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_51' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_29) == 0x001800, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_29' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_46) == 0x001890, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_46' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_Slot_2) == 0x0018C8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_Slot_2' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_28) == 0x001928, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_28' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_45) == 0x0019B8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_45' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_10) == 0x0019F0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_10' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_44) == 0x001B28, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_44' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_50) == 0x001B60, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_50' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_27) == 0x001B88, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_27' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_43) == 0x001C18, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_43' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_Slot_1) == 0x001C50, "Member 'UABP_PerformanceRole_C::AnimGraphNode_Slot_1' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_26) == 0x001CB0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_26' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_42) == 0x001D40, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_42' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_9) == 0x001D78, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_9' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_41) == 0x001EB0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_41' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_49) == 0x001EE8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_49' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_25) == 0x001F10, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_25' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_40) == 0x001FA0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_40' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_48) == 0x001FD8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_48' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_47) == 0x002000, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_47' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_46) == 0x002028, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_46' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_11) == 0x002050, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_11' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_10) == 0x002190, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_10' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult_5) == 0x0022D0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult_5' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_45) == 0x002308, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_45' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_39) == 0x002330, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_39' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_Slot) == 0x002368, "Member 'UABP_PerformanceRole_C::AnimGraphNode_Slot' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_24) == 0x0023C8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_24' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_38) == 0x002458, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_38' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_23) == 0x002490, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_23' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_37) == 0x002520, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_37' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_8) == 0x002558, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_8' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_36) == 0x002690, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_36' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_22) == 0x0026C8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_22' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_35) == 0x002758, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_35' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_44) == 0x002790, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_44' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_43) == 0x0027B8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_43' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_42) == 0x0027E0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_42' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_9) == 0x002810, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_9' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_8) == 0x002950, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_8' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult_4) == 0x002A90, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult_4' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_41) == 0x002AC8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_41' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequenceEvaluator_4) == 0x002AF0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequenceEvaluator_4' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_34) == 0x002B50, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_34' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_21) == 0x002B88, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_21' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_33) == 0x002C18, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_33' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_20) == 0x002C50, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_20' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_32) == 0x002CE0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_32' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_7) == 0x002D18, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_7' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_31) == 0x002E50, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_31' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_40) == 0x002E88, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_40' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_39) == 0x002EB0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_39' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_38) == 0x002ED8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_38' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_37) == 0x002F00, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_37' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_36) == 0x002F28, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_36' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_35) == 0x002F50, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_35' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_34) == 0x002F78, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_34' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_7) == 0x002FA0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_7' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_6) == 0x0030E0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_6' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult_3) == 0x003220, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult_3' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_33) == 0x003258, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_33' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_32) == 0x003280, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_32' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequenceEvaluator_3) == 0x0032A8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequenceEvaluator_3' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_30) == 0x003308, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_30' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_19) == 0x003340, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_19' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_29) == 0x0033D0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_29' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_18) == 0x003408, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_18' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_28) == 0x003498, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_28' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_27) == 0x0034D0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_27' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_26) == 0x003508, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_26' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_6) == 0x003540, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_6' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_25) == 0x003678, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_25' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_31) == 0x0036B0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_31' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_17) == 0x0036D8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_17' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_24) == 0x003768, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_24' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_30) == 0x0037A0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_30' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_29) == 0x0037C8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_29' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_28) == 0x0037F0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_28' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_5) == 0x003820, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_5' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_4) == 0x003960, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_4' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult_2) == 0x003AA0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult_2' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_27) == 0x003AD8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_27' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequenceEvaluator_2) == 0x003B00, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequenceEvaluator_2' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_23) == 0x003B60, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_23' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_16) == 0x003B98, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_16' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_22) == 0x003C28, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_22' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_15) == 0x003C60, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_15' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_21) == 0x003CF0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_21' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_5) == 0x003D28, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_5' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_20) == 0x003E60, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_20' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_26) == 0x003E98, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_26' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_14) == 0x003EC0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_14' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_19) == 0x003F50, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_19' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_25) == 0x003F88, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_25' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_24) == 0x003FB0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_24' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_23) == 0x003FD8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_23' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_3) == 0x004000, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_3' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_2) == 0x004140, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_2' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult_1) == 0x004280, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult_1' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_22) == 0x0042B8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_22' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequenceEvaluator_1) == 0x0042E0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequenceEvaluator_1' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_18) == 0x004340, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_18' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_13) == 0x004378, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_13' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_17) == 0x004408, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_17' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_12) == 0x004440, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_12' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_16) == 0x0044D0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_16' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_4) == 0x004508, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_4' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_15) == 0x004640, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_15' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_21) == 0x004678, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_21' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_11) == 0x0046A0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_11' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_14) == 0x004730, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_14' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_20) == 0x004768, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_20' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_19) == 0x004790, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_19' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_18) == 0x0047B8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_18' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_1) == 0x0047E0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_1' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator) == 0x004920, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult) == 0x004A60, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_17) == 0x004A98, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_17' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequenceEvaluator) == 0x004AC0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequenceEvaluator' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_13) == 0x004B20, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_13' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_10) == 0x004B58, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_10' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_12) == 0x004BE8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_12' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_9) == 0x004C20, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_9' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_11) == 0x004CB0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_11' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_3) == 0x004CE8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_3' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_10) == 0x004E20, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_10' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_16) == 0x004E58, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_16' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_8) == 0x004E80, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_8' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_9) == 0x004F10, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_9' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_2) == 0x004F48, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_2' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_15) == 0x005080, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_15' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_14) == 0x0050A8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_14' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_13) == 0x0050D0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_13' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_12) == 0x0050F8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_12' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_11) == 0x005120, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_11' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_10) == 0x005148, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_10' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_9) == 0x005170, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_9' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_8) == 0x005198, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_8' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_7) == 0x0051C0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_7' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_6) == 0x0051E8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_6' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_5) == 0x005210, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_5' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_4) == 0x005238, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_4' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_7) == 0x005260, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_7' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_8) == 0x0052F0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_8' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_6) == 0x005328, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_6' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_7) == 0x0053B8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_7' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_5) == 0x0053F0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_5' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_6) == 0x005480, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_6' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_3) == 0x0054B8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_3' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_4) == 0x0054E0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_4' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_5) == 0x005570, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_5' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_2) == 0x0055A8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_2' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_3) == 0x0055D0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_3' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_4) == 0x005660, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_4' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_2) == 0x005698, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_2' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_3) == 0x005728, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_3' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_1) == 0x005760, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_1' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_2) == 0x0057F0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_2' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_1) == 0x005828, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_1' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_BlendListByBool) == 0x005960, "Member 'UABP_PerformanceRole_C::AnimGraphNode_BlendListByBool' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_1) == 0x005A10, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_1' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult) == 0x005A38, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer) == 0x005A60, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_1) == 0x005AF0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_1' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult) == 0x005B28, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine) == 0x005B60, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CombineCurves) == 0x005C98, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CombineCurves' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_Root) == 0x005CF8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_Root' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_LinkedAnimLayer_1) == 0x005D30, "Member 'UABP_PerformanceRole_C::AnimGraphNode_LinkedAnimLayer_1' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_LinkedAnimLayer) == 0x005DF0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_LinkedAnimLayer' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, StateInternal) == 0x005EB0, "Member 'UABP_PerformanceRole_C::StateInternal' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, ReLoop) == 0x005EB1, "Member 'UABP_PerformanceRole_C::ReLoop' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, bForceChange) == 0x005EB2, "Member 'UABP_PerformanceRole_C::bForceChange' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, Delta_Time_X) == 0x005EB4, "Member 'UABP_PerformanceRole_C::Delta_Time_X' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, HeadAlpha) == 0x005EB8, "Member 'UABP_PerformanceRole_C::HeadAlpha' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, OnEffectBegin) == 0x005EC0, "Member 'UABP_PerformanceRole_C::OnEffectBegin' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, OnEffectEnd) == 0x005ED0, "Member 'UABP_PerformanceRole_C::OnEffectEnd' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, PerformDelay) == 0x005EE0, "Member 'UABP_PerformanceRole_C::PerformDelay' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CurPerformTime) == 0x005EE4, "Member 'UABP_PerformanceRole_C::CurPerformTime' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, bForceChange_Perform) == 0x005EE8, "Member 'UABP_PerformanceRole_C::bForceChange_Perform' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CacheViewportSize) == 0x005EEC, "Member 'UABP_PerformanceRole_C::CacheViewportSize' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, LookAtWorld_Position) == 0x005EF4, "Member 'UABP_PerformanceRole_C::LookAtWorld_Position' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, Mesh) == 0x005F00, "Member 'UABP_PerformanceRole_C::Mesh' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, LookAtDirection) == 0x005F08, "Member 'UABP_PerformanceRole_C::LookAtDirection' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, IsCreateRoleState) == 0x005F14, "Member 'UABP_PerformanceRole_C::IsCreateRoleState' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleStartLocation) == 0x005F18, "Member 'UABP_PerformanceRole_C::CreateRoleStartLocation' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleEndLocation) == 0x005F24, "Member 'UABP_PerformanceRole_C::CreateRoleEndLocation' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleMoveAllTime) == 0x005F30, "Member 'UABP_PerformanceRole_C::CreateRoleMoveAllTime' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, Actor) == 0x005F38, "Member 'UABP_PerformanceRole_C::Actor' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleMoveCurrentTime) == 0x005F40, "Member 'UABP_PerformanceRole_C::CreateRoleMoveCurrentTime' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleStartRotation) == 0x005F44, "Member 'UABP_PerformanceRole_C::CreateRoleStartRotation' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleEndLocationOffset) == 0x005F50, "Member 'UABP_PerformanceRole_C::CreateRoleEndLocationOffset' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleEndRotation) == 0x005F5C, "Member 'UABP_PerformanceRole_C::CreateRoleEndRotation' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleEndRotationOffset) == 0x005F68, "Member 'UABP_PerformanceRole_C::CreateRoleEndRotationOffset' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleMovePlayRate) == 0x005F74, "Member 'UABP_PerformanceRole_C::CreateRoleMovePlayRate' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, HasInitCreateRoleInfo) == 0x005F78, "Member 'UABP_PerformanceRole_C::HasInitCreateRoleInfo' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, IsLooping) == 0x005F79, "Member 'UABP_PerformanceRole_C::IsLooping' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, bInitCreateRoleInfo) == 0x005F7A, "Member 'UABP_PerformanceRole_C::bInitCreateRoleInfo' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, InSkillRotate) == 0x005F7B, "Member 'UABP_PerformanceRole_C::InSkillRotate' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, InSkillEndRotate) == 0x005F7C, "Member 'UABP_PerformanceRole_C::InSkillEndRotate' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, TempRotate) == 0x005F7D, "Member 'UABP_PerformanceRole_C::TempRotate' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, PerformanceRoleInfo) == 0x005F80, "Member 'UABP_PerformanceRole_C::PerformanceRoleInfo' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, BlinkAlpha) == 0x005F88, "Member 'UABP_PerformanceRole_C::BlinkAlpha' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, InBlinking) == 0x005F8C, "Member 'UABP_PerformanceRole_C::InBlinking' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, BlinkEndTime) == 0x005F90, "Member 'UABP_PerformanceRole_C::BlinkEndTime' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, ______) == 0x005F94, "Member 'UABP_PerformanceRole_C::______' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, Dn_______) == 0x005F98, "Member 'UABP_PerformanceRole_C::Dn_______' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, SameStateArray01) == 0x005FA0, "Member 'UABP_PerformanceRole_C::SameStateArray01' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, False) == 0x005FB0, "Member 'UABP_PerformanceRole_C::False' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, DirectEnterLoop) == 0x005FB1, "Member 'UABP_PerformanceRole_C::DirectEnterLoop' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, CurrentState) == 0x005FB2, "Member 'UABP_PerformanceRole_C::CurrentState' has a wrong offset!");
-static_assert(offsetof(UABP_PerformanceRole_C, ReLoopFromLoopToStart) == 0x005FB3, "Member 'UABP_PerformanceRole_C::ReLoopFromLoopToStart' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_47) == 0x0017B0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_47' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_51) == 0x0017E8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_51' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_29) == 0x001810, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_29' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_46) == 0x0018A0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_46' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_Slot_2) == 0x0018D8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_Slot_2' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_28) == 0x001938, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_28' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_45) == 0x0019C8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_45' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_10) == 0x001A00, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_10' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_44) == 0x001B48, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_44' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_50) == 0x001B80, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_50' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_27) == 0x001BA8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_27' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_43) == 0x001C38, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_43' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_Slot_1) == 0x001C70, "Member 'UABP_PerformanceRole_C::AnimGraphNode_Slot_1' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_26) == 0x001CD0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_26' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_42) == 0x001D60, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_42' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_9) == 0x001D98, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_9' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_41) == 0x001EE0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_41' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_49) == 0x001F18, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_49' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_25) == 0x001F40, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_25' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_40) == 0x001FD0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_40' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_48) == 0x002008, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_48' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_47) == 0x002030, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_47' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_46) == 0x002058, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_46' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_11) == 0x002080, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_11' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_10) == 0x0021C0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_10' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult_5) == 0x002300, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult_5' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_45) == 0x002338, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_45' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_39) == 0x002360, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_39' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_Slot) == 0x002398, "Member 'UABP_PerformanceRole_C::AnimGraphNode_Slot' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_24) == 0x0023F8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_24' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_38) == 0x002488, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_38' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_23) == 0x0024C0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_23' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_37) == 0x002550, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_37' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_8) == 0x002588, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_8' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_36) == 0x0026D0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_36' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_22) == 0x002708, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_22' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_35) == 0x002798, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_35' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_44) == 0x0027D0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_44' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_43) == 0x0027F8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_43' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_42) == 0x002820, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_42' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_9) == 0x002850, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_9' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_8) == 0x002990, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_8' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult_4) == 0x002AD0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult_4' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_41) == 0x002B08, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_41' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequenceEvaluator_4) == 0x002B30, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequenceEvaluator_4' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_34) == 0x002B90, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_34' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_21) == 0x002BC8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_21' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_33) == 0x002C58, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_33' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_20) == 0x002C90, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_20' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_32) == 0x002D20, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_32' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_7) == 0x002D58, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_7' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_31) == 0x002EA0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_31' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_40) == 0x002ED8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_40' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_39) == 0x002F00, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_39' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_38) == 0x002F28, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_38' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_37) == 0x002F50, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_37' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_36) == 0x002F78, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_36' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_35) == 0x002FA0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_35' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_34) == 0x002FC8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_34' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_7) == 0x002FF0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_7' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_6) == 0x003130, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_6' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult_3) == 0x003270, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult_3' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_33) == 0x0032A8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_33' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_32) == 0x0032D0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_32' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequenceEvaluator_3) == 0x0032F8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequenceEvaluator_3' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_30) == 0x003358, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_30' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_19) == 0x003390, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_19' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_29) == 0x003420, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_29' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_18) == 0x003458, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_18' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_28) == 0x0034E8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_28' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_27) == 0x003520, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_27' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_26) == 0x003558, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_26' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_6) == 0x003590, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_6' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_25) == 0x0036D8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_25' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_31) == 0x003710, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_31' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_17) == 0x003738, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_17' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_24) == 0x0037C8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_24' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_30) == 0x003800, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_30' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_29) == 0x003828, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_29' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_28) == 0x003850, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_28' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_5) == 0x003880, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_5' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_4) == 0x0039C0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_4' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult_2) == 0x003B00, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult_2' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_27) == 0x003B38, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_27' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequenceEvaluator_2) == 0x003B60, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequenceEvaluator_2' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_23) == 0x003BC0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_23' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_16) == 0x003BF8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_16' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_22) == 0x003C88, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_22' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_15) == 0x003CC0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_15' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_21) == 0x003D50, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_21' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_5) == 0x003D88, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_5' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_20) == 0x003ED0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_20' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_26) == 0x003F08, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_26' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_14) == 0x003F30, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_14' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_19) == 0x003FC0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_19' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_25) == 0x003FF8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_25' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_24) == 0x004020, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_24' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_23) == 0x004048, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_23' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_3) == 0x004070, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_3' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_2) == 0x0041B0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_2' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult_1) == 0x0042F0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult_1' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_22) == 0x004328, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_22' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequenceEvaluator_1) == 0x004350, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequenceEvaluator_1' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_18) == 0x0043B0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_18' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_13) == 0x0043E8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_13' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_17) == 0x004478, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_17' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_12) == 0x0044B0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_12' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_16) == 0x004540, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_16' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_4) == 0x004578, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_4' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_15) == 0x0046C0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_15' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_21) == 0x0046F8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_21' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_11) == 0x004720, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_11' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_14) == 0x0047B0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_14' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_20) == 0x0047E8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_20' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_19) == 0x004810, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_19' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_18) == 0x004838, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_18' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator_1) == 0x004860, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator_1' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionPoseEvaluator) == 0x0049A0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionPoseEvaluator' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CustomTransitionResult) == 0x004AE0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CustomTransitionResult' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_17) == 0x004B18, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_17' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequenceEvaluator) == 0x004B40, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequenceEvaluator' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_13) == 0x004BA0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_13' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_10) == 0x004BD8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_10' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_12) == 0x004C68, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_12' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_9) == 0x004CA0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_9' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_11) == 0x004D30, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_11' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_3) == 0x004D68, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_3' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_10) == 0x004EB0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_10' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_16) == 0x004EE8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_16' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_8) == 0x004F10, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_8' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_9) == 0x004FA0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_9' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_2) == 0x004FD8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_2' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_15) == 0x005120, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_15' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_14) == 0x005148, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_14' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_13) == 0x005170, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_13' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_12) == 0x005198, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_12' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_11) == 0x0051C0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_11' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_10) == 0x0051E8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_10' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_9) == 0x005210, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_9' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_8) == 0x005238, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_8' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_7) == 0x005260, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_7' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_6) == 0x005288, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_6' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_5) == 0x0052B0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_5' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_4) == 0x0052D8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_4' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_7) == 0x005300, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_7' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_8) == 0x005390, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_8' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_6) == 0x0053C8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_6' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_7) == 0x005458, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_7' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_5) == 0x005490, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_5' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_6) == 0x005520, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_6' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_3) == 0x005558, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_3' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_4) == 0x005580, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_4' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_5) == 0x005610, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_5' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_2) == 0x005648, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_2' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_3) == 0x005670, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_3' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_4) == 0x005700, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_4' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_2) == 0x005738, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_2' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_3) == 0x0057C8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_3' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer_1) == 0x005800, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer_1' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_2) == 0x005890, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_2' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine_1) == 0x0058C8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine_1' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_BlendListByBool) == 0x005A10, "Member 'UABP_PerformanceRole_C::AnimGraphNode_BlendListByBool' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult_1) == 0x005AC0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult_1' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_TransitionResult) == 0x005AE8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_TransitionResult' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_SequencePlayer) == 0x005B10, "Member 'UABP_PerformanceRole_C::AnimGraphNode_SequencePlayer' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult_1) == 0x005BA0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult_1' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateResult) == 0x005BD8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateResult' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_StateMachine) == 0x005C10, "Member 'UABP_PerformanceRole_C::AnimGraphNode_StateMachine' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_CombineCurves) == 0x005D58, "Member 'UABP_PerformanceRole_C::AnimGraphNode_CombineCurves' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_Root) == 0x005DB8, "Member 'UABP_PerformanceRole_C::AnimGraphNode_Root' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_LinkedAnimLayer_1) == 0x005DF0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_LinkedAnimLayer_1' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, AnimGraphNode_LinkedAnimLayer) == 0x005EB0, "Member 'UABP_PerformanceRole_C::AnimGraphNode_LinkedAnimLayer' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, StateInternal) == 0x005F70, "Member 'UABP_PerformanceRole_C::StateInternal' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, ReLoop) == 0x005F71, "Member 'UABP_PerformanceRole_C::ReLoop' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, bForceChange) == 0x005F72, "Member 'UABP_PerformanceRole_C::bForceChange' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, Delta_Time_X) == 0x005F74, "Member 'UABP_PerformanceRole_C::Delta_Time_X' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, HeadAlpha) == 0x005F78, "Member 'UABP_PerformanceRole_C::HeadAlpha' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, OnEffectBegin) == 0x005F80, "Member 'UABP_PerformanceRole_C::OnEffectBegin' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, OnEffectEnd) == 0x005F90, "Member 'UABP_PerformanceRole_C::OnEffectEnd' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, PerformDelay) == 0x005FA0, "Member 'UABP_PerformanceRole_C::PerformDelay' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CurPerformTime) == 0x005FA4, "Member 'UABP_PerformanceRole_C::CurPerformTime' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, bForceChange_Perform) == 0x005FA8, "Member 'UABP_PerformanceRole_C::bForceChange_Perform' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CacheViewportSize) == 0x005FAC, "Member 'UABP_PerformanceRole_C::CacheViewportSize' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, LookAtWorld_Position) == 0x005FB4, "Member 'UABP_PerformanceRole_C::LookAtWorld_Position' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, Mesh) == 0x005FC0, "Member 'UABP_PerformanceRole_C::Mesh' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, LookAtDirection) == 0x005FC8, "Member 'UABP_PerformanceRole_C::LookAtDirection' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, IsCreateRoleState) == 0x005FD4, "Member 'UABP_PerformanceRole_C::IsCreateRoleState' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleStartLocation) == 0x005FD8, "Member 'UABP_PerformanceRole_C::CreateRoleStartLocation' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleEndLocation) == 0x005FE4, "Member 'UABP_PerformanceRole_C::CreateRoleEndLocation' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleMoveAllTime) == 0x005FF0, "Member 'UABP_PerformanceRole_C::CreateRoleMoveAllTime' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, Actor) == 0x005FF8, "Member 'UABP_PerformanceRole_C::Actor' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleMoveCurrentTime) == 0x006000, "Member 'UABP_PerformanceRole_C::CreateRoleMoveCurrentTime' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleStartRotation) == 0x006004, "Member 'UABP_PerformanceRole_C::CreateRoleStartRotation' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleEndLocationOffset) == 0x006010, "Member 'UABP_PerformanceRole_C::CreateRoleEndLocationOffset' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleEndRotation) == 0x00601C, "Member 'UABP_PerformanceRole_C::CreateRoleEndRotation' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleEndRotationOffset) == 0x006028, "Member 'UABP_PerformanceRole_C::CreateRoleEndRotationOffset' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CreateRoleMovePlayRate) == 0x006034, "Member 'UABP_PerformanceRole_C::CreateRoleMovePlayRate' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, HasInitCreateRoleInfo) == 0x006038, "Member 'UABP_PerformanceRole_C::HasInitCreateRoleInfo' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, IsLooping) == 0x006039, "Member 'UABP_PerformanceRole_C::IsLooping' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, bInitCreateRoleInfo) == 0x00603A, "Member 'UABP_PerformanceRole_C::bInitCreateRoleInfo' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, InSkillRotate) == 0x00603B, "Member 'UABP_PerformanceRole_C::InSkillRotate' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, InSkillEndRotate) == 0x00603C, "Member 'UABP_PerformanceRole_C::InSkillEndRotate' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, TempRotate) == 0x00603D, "Member 'UABP_PerformanceRole_C::TempRotate' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, PerformanceRoleInfo) == 0x006040, "Member 'UABP_PerformanceRole_C::PerformanceRoleInfo' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, BlinkAlpha) == 0x006048, "Member 'UABP_PerformanceRole_C::BlinkAlpha' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, InBlinking) == 0x00604C, "Member 'UABP_PerformanceRole_C::InBlinking' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, BlinkEndTime) == 0x006050, "Member 'UABP_PerformanceRole_C::BlinkEndTime' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, ______) == 0x006054, "Member 'UABP_PerformanceRole_C::______' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, Dn_______) == 0x006058, "Member 'UABP_PerformanceRole_C::Dn_______' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, SameStateArray01) == 0x006060, "Member 'UABP_PerformanceRole_C::SameStateArray01' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, False) == 0x006070, "Member 'UABP_PerformanceRole_C::False' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, DirectEnterLoop) == 0x006071, "Member 'UABP_PerformanceRole_C::DirectEnterLoop' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, CurrentState) == 0x006072, "Member 'UABP_PerformanceRole_C::CurrentState' has a wrong offset!");
+static_assert(offsetof(UABP_PerformanceRole_C, ReLoopFromLoopToStart) == 0x006073, "Member 'UABP_PerformanceRole_C::ReLoopFromLoopToStart' has a wrong offset!");
 
 }
 

@@ -47,28 +47,28 @@ enum class EKuroDynamicCloudType : uint8
 	Cloud_WuGuangZhiSen                      = 2,
 	Cloud_ZhongQuTaiDi                       = 3,
 	Cloud_Area05                             = 4,
-	Cloud_Area06                             = 5,
-	Cloud_Area07                             = 6,
-	Cloud_Area08                             = 7,
-	Cloud_Area09                             = 8,
-	Cloud_Area10                             = 9,
-	Cloud_Area11                             = 10,
-	Cloud_WuYinQu01                          = 11,
-	Cloud_DengLuJieMian                      = 12,
-	Cloud_WuYinQu02                          = 13,
-	Cloud_WuYinQu03                          = 14,
-	Cloud_WuYinQu04                          = 15,
-	Cloud_WuYinQu05                          = 16,
-	Cloud_WuYinQuInit                        = 17,
-	Cloud_XuanWoYun                          = 18,
-	Cloud_MingChaoTianQi                     = 19,
-	Cloud_YinTianYiXiang                     = 20,
-	Cloud_HuangHunYiXiang                    = 21,
-	Cloud_YeWanYiXiang                       = 22,
-	Cloud_Special01                          = 23,
-	Cloud_Special02                          = 24,
-	Cloud_BeiLuoYe                           = 25,
-	Cloud_SuiGuang                           = 26,
+	Cloud_ChengXiaoShan                      = 5,
+	Cloud_HeiHaiAnUP                         = 6,
+	Cloud_HeiHaiAnUpper                      = 7,
+	Cloud_Area08                             = 8,
+	Cloud_Area09                             = 9,
+	Cloud_Area10                             = 10,
+	Cloud_Area11                             = 11,
+	Cloud_WuYinQu01                          = 12,
+	Cloud_DengLuJieMian                      = 13,
+	Cloud_WuYinQu02                          = 14,
+	Cloud_WuYinQu03                          = 15,
+	Cloud_WuYinQu04                          = 16,
+	Cloud_WuYinQu05                          = 17,
+	Cloud_WuYinQuInit                        = 18,
+	Cloud_XuanWoYun                          = 19,
+	Cloud_MingChaoTianQi                     = 20,
+	Cloud_YinTianYiXiang                     = 21,
+	Cloud_HuangHunYiXiang                    = 22,
+	Cloud_YeWanYiXiang                       = 23,
+	Cloud_ChengXiaoShanYiXiang               = 24,
+	Cloud_Special01                          = 25,
+	Cloud_Special02                          = 26,
 	Cloud_FuBen01                            = 27,
 	Cloud_FuBen02                            = 28,
 	Cloud_Max                                = 29,
@@ -196,6 +196,17 @@ enum class EKuroUiSceneLoadingState : uint8
 	EKuroUiSceneLoadingState_MAX             = 4,
 };
 
+// Enum KuroRenderingRuntimeBPPlugin.EKuroWorldRainCustomRandomDriver
+// NumValues: 0x0005
+enum class EKuroWorldRainCustomRandomDriver : uint8
+{
+	CustomRandomDriver_None                  = 0,
+	CustomRandomDriver_NormalizedAge         = 1,
+	CustomRandomDriver_Velocity              = 2,
+	CustomRandomDriver_VelocityMultiTimeScale = 3,
+	CustomRandomDriver_MAX                   = 4,
+};
+
 // Enum KuroRenderingRuntimeBPPlugin.KuroFeatureLevel
 // NumValues: 0x0003
 enum class EKuroFeatureLevel : uint8
@@ -226,7 +237,7 @@ struct FKuroCharMaterialControllerColorParameter final
 {
 public:
 	class FName                                   ParameterName;                                     // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1873[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_189B[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FKuroCurveLinearColor                  ParameterValue;                                    // 0x0010(0x0220)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(FKuroCharMaterialControllerColorParameter) == 0x000008, "Wrong alignment on FKuroCharMaterialControllerColorParameter");
@@ -240,7 +251,7 @@ struct FKuroCharMaterialControllerFloatParameter final
 {
 public:
 	class FName                                   ParameterName;                                     // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1874[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_189C[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FKuroCurveFloat                        ParameterValue;                                    // 0x0010(0x0090)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(FKuroCharMaterialControllerFloatParameter) == 0x000008, "Wrong alignment on FKuroCharMaterialControllerFloatParameter");
@@ -286,17 +297,17 @@ public:
 	TWeakObjectPtr<class AActor>                  OwnerActor;                                        // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 OwnerActorName;                                    // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FName                                   ActorFolderPath;                                   // 0x0018(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1875[0x4];                                     // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_189D[0x4];                                     // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 ActorLabel;                                        // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          IsVolume;                                          // 0x0038(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1876[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_189E[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 ComponentName;                                     // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Priority;                                          // 0x0050(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         WorldPriority;                                     // 0x0054(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         LocalBlendWeight;                                  // 0x0058(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         BlendWeight;                                       // 0x005C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          IsUnbound;                                         // 0x0060(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1877[0x7];                                     // 0x0061(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_189F[0x7];                                     // 0x0061(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 WeatherDAPath;                                     // 0x0068(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TWeakObjectPtr<class UKuroWeatherDataAsset>   WeatherDAData;                                     // 0x0078(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 TodDAPath;                                         // 0x0080(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -408,7 +419,7 @@ static_assert(offsetof(FKuroTODEntryData, StartEndTime) == 0x000000, "Member 'FK
 static_assert(offsetof(FKuroTODEntryData, DataIndex) == 0x000008, "Member 'FKuroTODEntryData::DataIndex' has a wrong offset!");
 
 // ScriptStruct KuroRenderingRuntimeBPPlugin.MainLightSetting
-// 0x0034 (0x0034 - 0x0000)
+// 0x0038 (0x0038 - 0x0000)
 struct FMainLightSetting final
 {
 public:
@@ -418,22 +429,24 @@ public:
 	uint8                                         bOverride_MainLightSpecularIntensity : 1;          // 0x0000(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_ShadowTintIntensity : 1;                 // 0x0000(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_ShadowTintColor : 1;                     // 0x0000(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1878[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18A0[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         MainLightIntensity;                                // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           MainLightTint;                                     // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         MainLightTemperature;                              // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         MainLightSpecularIntensity;                        // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         ShadowTintIntensity;                               // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           ShadowTintColor;                                   // 0x0024(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bInCave : 1;                                       // 0x0008(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, BlueprintReadOnly, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_18A1[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FLinearColor                           MainLightTint;                                     // 0x000C(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         MainLightTemperature;                              // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         MainLightSpecularIntensity;                        // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         ShadowTintIntensity;                               // 0x0024(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FLinearColor                           ShadowTintColor;                                   // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(FMainLightSetting) == 0x000004, "Wrong alignment on FMainLightSetting");
-static_assert(sizeof(FMainLightSetting) == 0x000034, "Wrong size on FMainLightSetting");
+static_assert(sizeof(FMainLightSetting) == 0x000038, "Wrong size on FMainLightSetting");
 static_assert(offsetof(FMainLightSetting, MainLightIntensity) == 0x000004, "Member 'FMainLightSetting::MainLightIntensity' has a wrong offset!");
-static_assert(offsetof(FMainLightSetting, MainLightTint) == 0x000008, "Member 'FMainLightSetting::MainLightTint' has a wrong offset!");
-static_assert(offsetof(FMainLightSetting, MainLightTemperature) == 0x000018, "Member 'FMainLightSetting::MainLightTemperature' has a wrong offset!");
-static_assert(offsetof(FMainLightSetting, MainLightSpecularIntensity) == 0x00001C, "Member 'FMainLightSetting::MainLightSpecularIntensity' has a wrong offset!");
-static_assert(offsetof(FMainLightSetting, ShadowTintIntensity) == 0x000020, "Member 'FMainLightSetting::ShadowTintIntensity' has a wrong offset!");
-static_assert(offsetof(FMainLightSetting, ShadowTintColor) == 0x000024, "Member 'FMainLightSetting::ShadowTintColor' has a wrong offset!");
+static_assert(offsetof(FMainLightSetting, MainLightTint) == 0x00000C, "Member 'FMainLightSetting::MainLightTint' has a wrong offset!");
+static_assert(offsetof(FMainLightSetting, MainLightTemperature) == 0x00001C, "Member 'FMainLightSetting::MainLightTemperature' has a wrong offset!");
+static_assert(offsetof(FMainLightSetting, MainLightSpecularIntensity) == 0x000020, "Member 'FMainLightSetting::MainLightSpecularIntensity' has a wrong offset!");
+static_assert(offsetof(FMainLightSetting, ShadowTintIntensity) == 0x000024, "Member 'FMainLightSetting::ShadowTintIntensity' has a wrong offset!");
+static_assert(offsetof(FMainLightSetting, ShadowTintColor) == 0x000028, "Member 'FMainLightSetting::ShadowTintColor' has a wrong offset!");
 
 // ScriptStruct KuroRenderingRuntimeBPPlugin.SkyLightSetting
 // 0x0120 (0x0120 - 0x0000)
@@ -442,21 +455,22 @@ struct alignas(0x10) FSkyLightSetting final
 public:
 	uint8                                         bOverride_SkyLightColor : 1;                       // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_SkyLightIntensity : 1;                   // 0x0000(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SkyLightSpecularIntensity : 1;           // 0x0000(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_KuroSkyLightCubemap : 1;                 // 0x0000(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_KuroSkyLightTranslucent : 1;             // 0x0000(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_KuroInteriorSkyLightIntensity : 1;       // 0x0000(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_KuroInteriorSkyLightColor : 1;           // 0x0000(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_AOColor : 1;                             // 0x0000(0x0001)(BitIndex: 0x07, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1879[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         bOverride_MobileSkyLightIntensity : 1;             // 0x0000(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_SkyLightSpecularIntensity : 1;           // 0x0000(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_KuroSkyLightCubemap : 1;                 // 0x0000(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_KuroSkyLightTranslucent : 1;             // 0x0000(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_KuroInteriorSkyLightIntensity : 1;       // 0x0000(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_KuroInteriorSkyLightColor : 1;           // 0x0000(0x0001)(BitIndex: 0x07, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_AOColor : 1;                             // 0x0001(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_18A2[0x2];                                     // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FLinearColor                           SkyLightColor;                                     // 0x0004(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         SkyLightIntensity;                                 // 0x0014(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SkyLightSpecularIntensity;                         // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         KuroSkyLightTranslucent;                           // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         KuroInteriorSkyLightIntensity;                     // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           KuroInteriorSkyLightColor;                         // 0x0024(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           AOColor;                                           // 0x0034(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_187A[0x4];                                     // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         MobileSkyLightIntensity;                           // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SkyLightSpecularIntensity;                         // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         KuroSkyLightTranslucent;                           // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         KuroInteriorSkyLightIntensity;                     // 0x0024(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FLinearColor                           KuroInteriorSkyLightColor;                         // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FLinearColor                           AOColor;                                           // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UTextureCube*                           KuroSkyLightCubemap;                               // 0x0048(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                KuroSkyLightSH1;                                   // 0x0050(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                KuroSkyLightSH2;                                   // 0x005C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -464,23 +478,24 @@ public:
 	struct FVector                                KuroSkyLightSH4;                                   // 0x0074(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                KuroSkyLightSH5;                                   // 0x0080(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                KuroSkyLightSH6;                                   // 0x008C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_187B[0x48];                                    // 0x0098(0x0048)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18A3[0x48];                                    // 0x0098(0x0048)(Fixing Size After Last Property [ Dumper-7 ])
 	bool                                          bUseGradientColorTint;                             // 0x00E0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_187C[0x3];                                     // 0x00E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18A4[0x3];                                     // 0x00E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FLinearColor                           SkyColor;                                          // 0x00E4(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_187D[0x10];                                    // 0x00F4(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18A5[0x10];                                    // 0x00F4(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FLinearColor                           GroudColor;                                        // 0x0104(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_187E[0xC];                                     // 0x0114(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18A6[0xC];                                     // 0x0114(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FSkyLightSetting) == 0x000010, "Wrong alignment on FSkyLightSetting");
 static_assert(sizeof(FSkyLightSetting) == 0x000120, "Wrong size on FSkyLightSetting");
 static_assert(offsetof(FSkyLightSetting, SkyLightColor) == 0x000004, "Member 'FSkyLightSetting::SkyLightColor' has a wrong offset!");
 static_assert(offsetof(FSkyLightSetting, SkyLightIntensity) == 0x000014, "Member 'FSkyLightSetting::SkyLightIntensity' has a wrong offset!");
-static_assert(offsetof(FSkyLightSetting, SkyLightSpecularIntensity) == 0x000018, "Member 'FSkyLightSetting::SkyLightSpecularIntensity' has a wrong offset!");
-static_assert(offsetof(FSkyLightSetting, KuroSkyLightTranslucent) == 0x00001C, "Member 'FSkyLightSetting::KuroSkyLightTranslucent' has a wrong offset!");
-static_assert(offsetof(FSkyLightSetting, KuroInteriorSkyLightIntensity) == 0x000020, "Member 'FSkyLightSetting::KuroInteriorSkyLightIntensity' has a wrong offset!");
-static_assert(offsetof(FSkyLightSetting, KuroInteriorSkyLightColor) == 0x000024, "Member 'FSkyLightSetting::KuroInteriorSkyLightColor' has a wrong offset!");
-static_assert(offsetof(FSkyLightSetting, AOColor) == 0x000034, "Member 'FSkyLightSetting::AOColor' has a wrong offset!");
+static_assert(offsetof(FSkyLightSetting, MobileSkyLightIntensity) == 0x000018, "Member 'FSkyLightSetting::MobileSkyLightIntensity' has a wrong offset!");
+static_assert(offsetof(FSkyLightSetting, SkyLightSpecularIntensity) == 0x00001C, "Member 'FSkyLightSetting::SkyLightSpecularIntensity' has a wrong offset!");
+static_assert(offsetof(FSkyLightSetting, KuroSkyLightTranslucent) == 0x000020, "Member 'FSkyLightSetting::KuroSkyLightTranslucent' has a wrong offset!");
+static_assert(offsetof(FSkyLightSetting, KuroInteriorSkyLightIntensity) == 0x000024, "Member 'FSkyLightSetting::KuroInteriorSkyLightIntensity' has a wrong offset!");
+static_assert(offsetof(FSkyLightSetting, KuroInteriorSkyLightColor) == 0x000028, "Member 'FSkyLightSetting::KuroInteriorSkyLightColor' has a wrong offset!");
+static_assert(offsetof(FSkyLightSetting, AOColor) == 0x000038, "Member 'FSkyLightSetting::AOColor' has a wrong offset!");
 static_assert(offsetof(FSkyLightSetting, KuroSkyLightCubemap) == 0x000048, "Member 'FSkyLightSetting::KuroSkyLightCubemap' has a wrong offset!");
 static_assert(offsetof(FSkyLightSetting, KuroSkyLightSH1) == 0x000050, "Member 'FSkyLightSetting::KuroSkyLightSH1' has a wrong offset!");
 static_assert(offsetof(FSkyLightSetting, KuroSkyLightSH2) == 0x00005C, "Member 'FSkyLightSetting::KuroSkyLightSH2' has a wrong offset!");
@@ -498,10 +513,10 @@ struct FShadowTintSetting final
 {
 public:
 	uint8                                         bOverride_ShadowTintOffset : 1;                    // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_187F[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18A7[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         ShadowTintOffset;                                  // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         bOverride_ShadowTintLutRamp : 1;                   // 0x0008(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1880[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18A8[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UTexture2D*                             ShadowTintLutRamp;                                 // 0x0010(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(FShadowTintSetting) == 0x000008, "Wrong alignment on FShadowTintSetting");
@@ -526,7 +541,7 @@ public:
 	uint8                                         bOverride_GlobalShadowIntensity : 1;               // 0x0001(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_UseNewCharacterRim : 1;                  // 0x0001(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_GlobalBossShadowIntensity : 1;           // 0x0001(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1881[0x2];                                     // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18A9[0x2];                                     // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CustomCharacterLightingIntensity;                  // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         CharacterDirectionMixIntensity;                    // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         LightHorizontalAngle;                              // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -652,7 +667,7 @@ public:
 	uint8                                         bOverride_FarColor : 1;                            // 0x0000(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_NearFarDistance : 1;                     // 0x0000(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_Saturation : 1;                          // 0x0000(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1882[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18AA[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         LineRadius;                                        // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         DistanceRatio;                                     // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         LinePower;                                         // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -685,7 +700,7 @@ public:
 	uint8                                         bOverride_ViewDistance : 1;                        // 0x0000(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bEnableVolumetriFog : 1;                           // 0x0000(0x0001)(BitIndex: 0x07, PropSize: 0x0001 (Edit, BlueprintVisible, BlueprintReadOnly, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bCastVolumetricShadow : 1;                         // 0x0001(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, BlueprintReadOnly, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1883[0x2];                                     // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18AB[0x2];                                     // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         VolumetricDensity;                                 // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         VolumetricScatteringIntensity;                     // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FLinearColor                           VolumetricFogAlbedo;                               // 0x000C(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -712,7 +727,7 @@ public:
 	uint8                                         bOverride_LightShaftBloomScale : 1;                // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_LightShaftBloomThreshold : 1;            // 0x0000(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_LightShaftBloomMaxBrightness : 1;        // 0x0000(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1884[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18AC[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         LightShaftBloomScale;                              // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         LightShaftBloomThreshold;                          // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         LightShaftBloomMaxBrightness;                      // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -748,7 +763,7 @@ public:
 	uint8                                         bOverride_ST_TopColor : 1;                         // 0x0002(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_ST_DomeColorTint : 1;                    // 0x0002(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_ST_TopWidth : 1;                         // 0x0002(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1885[0x1];                                     // 0x0003(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18AD[0x1];                                     // 0x0003(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FLinearColor                           ZenithColor;                                       // 0x0004(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FLinearColor                           NadirColor;                                        // 0x0014(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         NadirFalloff;                                      // 0x0024(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -769,7 +784,7 @@ public:
 	struct FLinearColor                           ST_TopColor;                                       // 0x00A0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FLinearColor                           ST_DomeColorTint;                                  // 0x00B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         ST_TopWidth;                                       // 0x00C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1886[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18AE[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKuroSkyboxSetting) == 0x000008, "Wrong alignment on FKuroSkyboxSetting");
 static_assert(sizeof(FKuroSkyboxSetting) == 0x0000C8, "Wrong size on FKuroSkyboxSetting");
@@ -794,50 +809,31 @@ static_assert(offsetof(FKuroSkyboxSetting, ST_TopColor) == 0x0000A0, "Member 'FK
 static_assert(offsetof(FKuroSkyboxSetting, ST_DomeColorTint) == 0x0000B0, "Member 'FKuroSkyboxSetting::ST_DomeColorTint' has a wrong offset!");
 static_assert(offsetof(FKuroSkyboxSetting, ST_TopWidth) == 0x0000C0, "Member 'FKuroSkyboxSetting::ST_TopWidth' has a wrong offset!");
 
-// ScriptStruct KuroRenderingRuntimeBPPlugin.SunSetting
-// 0x0020 (0x0020 - 0x0000)
-struct FSunSetting final
-{
-public:
-	uint8                                         bOverride_SunColor : 1;                            // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SunDiskIntensity : 1;                    // 0x0000(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SunRadius : 1;                           // 0x0000(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SunHardness : 1;                         // 0x0000(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1887[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FLinearColor                           SunColor;                                          // 0x0004(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SunDiskIntensity;                                  // 0x0014(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SunRadius;                                         // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SunHardness;                                       // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-static_assert(alignof(FSunSetting) == 0x000004, "Wrong alignment on FSunSetting");
-static_assert(sizeof(FSunSetting) == 0x000020, "Wrong size on FSunSetting");
-static_assert(offsetof(FSunSetting, SunColor) == 0x000004, "Member 'FSunSetting::SunColor' has a wrong offset!");
-static_assert(offsetof(FSunSetting, SunDiskIntensity) == 0x000014, "Member 'FSunSetting::SunDiskIntensity' has a wrong offset!");
-static_assert(offsetof(FSunSetting, SunRadius) == 0x000018, "Member 'FSunSetting::SunRadius' has a wrong offset!");
-static_assert(offsetof(FSunSetting, SunHardness) == 0x00001C, "Member 'FSunSetting::SunHardness' has a wrong offset!");
-
 // ScriptStruct KuroRenderingRuntimeBPPlugin.KuroLensFlareSetting
-// 0x0028 (0x0028 - 0x0000)
+// 0x0030 (0x0030 - 0x0000)
 struct FKuroLensFlareSetting final
 {
 public:
 	uint8                                         bOverride_LensFlareConfigData : 1;                 // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_LensFlareTint : 1;                       // 0x0000(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_LensFlareRampIndex : 1;                  // 0x0000(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1888[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         bOverride_LensFlareColorThreshold : 1;             // 0x0000(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_18AF[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USunLensFlareConfig*                    LensFlareConfigData;                               // 0x0008(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FLinearColor                           LensFlareTint;                                     // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         LensFlareRampIndex;                                // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         bOverride_PPLensflareType : 1;                     // 0x0024(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	EKuroPPLensflareType                          PPLensflareType;                                   // 0x0025(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1889[0x2];                                     // 0x0026(0x0002)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	float                                         LensFlareColorThreshold;                           // 0x0024(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bOverride_PPLensflareType : 1;                     // 0x0028(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	EKuroPPLensflareType                          PPLensflareType;                                   // 0x0029(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_18B0[0x6];                                     // 0x002A(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKuroLensFlareSetting) == 0x000008, "Wrong alignment on FKuroLensFlareSetting");
-static_assert(sizeof(FKuroLensFlareSetting) == 0x000028, "Wrong size on FKuroLensFlareSetting");
+static_assert(sizeof(FKuroLensFlareSetting) == 0x000030, "Wrong size on FKuroLensFlareSetting");
 static_assert(offsetof(FKuroLensFlareSetting, LensFlareConfigData) == 0x000008, "Member 'FKuroLensFlareSetting::LensFlareConfigData' has a wrong offset!");
 static_assert(offsetof(FKuroLensFlareSetting, LensFlareTint) == 0x000010, "Member 'FKuroLensFlareSetting::LensFlareTint' has a wrong offset!");
 static_assert(offsetof(FKuroLensFlareSetting, LensFlareRampIndex) == 0x000020, "Member 'FKuroLensFlareSetting::LensFlareRampIndex' has a wrong offset!");
-static_assert(offsetof(FKuroLensFlareSetting, PPLensflareType) == 0x000025, "Member 'FKuroLensFlareSetting::PPLensflareType' has a wrong offset!");
+static_assert(offsetof(FKuroLensFlareSetting, LensFlareColorThreshold) == 0x000024, "Member 'FKuroLensFlareSetting::LensFlareColorThreshold' has a wrong offset!");
+static_assert(offsetof(FKuroLensFlareSetting, PPLensflareType) == 0x000029, "Member 'FKuroLensFlareSetting::PPLensflareType' has a wrong offset!");
 
 // ScriptStruct KuroRenderingRuntimeBPPlugin.WindSetting
 // 0x0028 (0x0028 - 0x0000)
@@ -845,17 +841,17 @@ struct FWindSetting final
 {
 public:
 	uint8                                         bOverride_WindDirection : 1;                       // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_188A[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18B1[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         WindDirection;                                     // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         bOverride_WindSpeed : 1;                           // 0x0008(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_SoundPower : 1;                          // 0x0008(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_188B[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18B2[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         WindSpeed;                                         // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         bOverride_WindPower : 1;                           // 0x0010(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_188C[0x3];                                     // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18B3[0x3];                                     // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         WindPower;                                         // 0x0014(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         bOverride_SkyWind : 1;                             // 0x0018(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_188D[0x3];                                     // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18B4[0x3];                                     // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector2D                              SkyWind;                                           // 0x001C(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         SoundPower;                                        // 0x0024(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
@@ -867,31 +863,6 @@ static_assert(offsetof(FWindSetting, WindPower) == 0x000014, "Member 'FWindSetti
 static_assert(offsetof(FWindSetting, SkyWind) == 0x00001C, "Member 'FWindSetting::SkyWind' has a wrong offset!");
 static_assert(offsetof(FWindSetting, SoundPower) == 0x000024, "Member 'FWindSetting::SoundPower' has a wrong offset!");
 
-// ScriptStruct KuroRenderingRuntimeBPPlugin.MoonSetting
-// 0x0024 (0x0024 - 0x0000)
-struct FMoonSetting final
-{
-public:
-	uint8                                         bOverride_MoonAlpha : 1;                           // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_MoonSize : 1;                            // 0x0000(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_MoonColor : 1;                           // 0x0000(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_MoonBrightness : 1;                      // 0x0000(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_MoonShine : 1;                           // 0x0000(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_188E[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         MoonAlpha;                                         // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         MoonSize;                                          // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           MoonColor;                                         // 0x000C(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         MoonBrightness;                                    // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         MoonShine;                                         // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-static_assert(alignof(FMoonSetting) == 0x000004, "Wrong alignment on FMoonSetting");
-static_assert(sizeof(FMoonSetting) == 0x000024, "Wrong size on FMoonSetting");
-static_assert(offsetof(FMoonSetting, MoonAlpha) == 0x000004, "Member 'FMoonSetting::MoonAlpha' has a wrong offset!");
-static_assert(offsetof(FMoonSetting, MoonSize) == 0x000008, "Member 'FMoonSetting::MoonSize' has a wrong offset!");
-static_assert(offsetof(FMoonSetting, MoonColor) == 0x00000C, "Member 'FMoonSetting::MoonColor' has a wrong offset!");
-static_assert(offsetof(FMoonSetting, MoonBrightness) == 0x00001C, "Member 'FMoonSetting::MoonBrightness' has a wrong offset!");
-static_assert(offsetof(FMoonSetting, MoonShine) == 0x000020, "Member 'FMoonSetting::MoonShine' has a wrong offset!");
-
 // ScriptStruct KuroRenderingRuntimeBPPlugin.StarSetting
 // 0x0020 (0x0020 - 0x0000)
 struct FStarSetting final
@@ -901,7 +872,7 @@ public:
 	uint8                                         bOverride_StarSize : 1;                            // 0x0000(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_StarSpeed : 1;                           // 0x0000(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_StarSwitch : 1;                          // 0x0000(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_188F[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18B5[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FLinearColor                           StarFieldColor;                                    // 0x0004(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         StarSize;                                          // 0x0014(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         StarSpeed;                                         // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -913,107 +884,6 @@ static_assert(offsetof(FStarSetting, StarFieldColor) == 0x000004, "Member 'FStar
 static_assert(offsetof(FStarSetting, StarSize) == 0x000014, "Member 'FStarSetting::StarSize' has a wrong offset!");
 static_assert(offsetof(FStarSetting, StarSpeed) == 0x000018, "Member 'FStarSetting::StarSpeed' has a wrong offset!");
 static_assert(offsetof(FStarSetting, StarSwitch) == 0x00001C, "Member 'FStarSetting::StarSwitch' has a wrong offset!");
-
-// ScriptStruct KuroRenderingRuntimeBPPlugin.KuroCloudBillboardSetting
-// 0x00D8 (0x00D8 - 0x0000)
-struct FKuroCloudBillboardSetting final
-{
-public:
-	uint8                                         bOverride_CloudShapeTexture : 1;                   // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_CloudUneventTexture : 1;                 // 0x0000(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_CloudDetailTexture : 1;                  // 0x0000(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_CloudFill : 1;                           // 0x0000(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_CloudFillValueMax : 1;                   // 0x0000(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_CloudFillValueMin : 1;                   // 0x0000(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_CloudSize : 1;                           // 0x0000(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_CloudSizeRatioX : 1;                     // 0x0000(0x0001)(BitIndex: 0x07, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_CloudSizeRatioY : 1;                     // 0x0001(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_ContrastMax : 1;                         // 0x0001(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_ContrastMin : 1;                         // 0x0001(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_ContrastUnevenPow : 1;                   // 0x0001(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_ContrastUnevenSize : 1;                  // 0x0001(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_DetailSize : 1;                          // 0x0001(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_DetailStr : 1;                           // 0x0001(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_DetailStrFewCloud : 1;                   // 0x0001(0x0001)(BitIndex: 0x07, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_CloudColorOverall : 1;                   // 0x0002(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_CloudColor : 1;                          // 0x0002(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_LightColorSunNear : 1;                   // 0x0002(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_LightEmissive : 1;                       // 0x0002(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_LightRadius : 1;                         // 0x0002(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_LightUVOffset : 1;                       // 0x0002(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_RimColor : 1;                            // 0x0002(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_RimContrast : 1;                         // 0x0002(0x0001)(BitIndex: 0x07, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SunEdgePow : 1;                          // 0x0003(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SkyColorOverAll : 1;                     // 0x0003(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SkyColorPow : 1;                         // 0x0003(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SunGlowColor : 1;                        // 0x0003(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SunGlowEmissive : 1;                     // 0x0003(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SunGlowRadius : 1;                       // 0x0003(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1890[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UTexture2D*                             CloudShapeTexture;                                 // 0x0008(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UTexture2D*                             CloudUneventTexture;                               // 0x0010(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UTexture2D*                             CloudDetailTexture;                                // 0x0018(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         CloudFill;                                         // 0x0020(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         CloudFillValueMax;                                 // 0x0024(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         CloudFillValueMin;                                 // 0x0028(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         CloudSize;                                         // 0x002C(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         CloudSizeRatioX;                                   // 0x0030(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         CloudSizeRatioY;                                   // 0x0034(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         ContrastMax;                                       // 0x0038(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         ContrastMin;                                       // 0x003C(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         ContrastUnevenPow;                                 // 0x0040(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         ContrastUnevenSize;                                // 0x0044(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         DetailSize;                                        // 0x0048(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         DetailStr;                                         // 0x004C(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         DetailStrFewCloud;                                 // 0x0050(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           CloudColorOverall;                                 // 0x0054(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           CloudColor;                                        // 0x0064(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           LightColorSunNear;                                 // 0x0074(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         LightEmissive;                                     // 0x0084(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         LightRadius;                                       // 0x0088(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         LightUVOffset;                                     // 0x008C(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           RimColor;                                          // 0x0090(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         RimContrast;                                       // 0x00A0(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SunEdgePow;                                        // 0x00A4(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           SkyColorOverAll;                                   // 0x00A8(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SkyColorPow;                                       // 0x00B8(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           SunGlowColor;                                      // 0x00BC(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SunGlowEmissive;                                   // 0x00CC(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SunGlowRadius;                                     // 0x00D0(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1891[0x4];                                     // 0x00D4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-static_assert(alignof(FKuroCloudBillboardSetting) == 0x000008, "Wrong alignment on FKuroCloudBillboardSetting");
-static_assert(sizeof(FKuroCloudBillboardSetting) == 0x0000D8, "Wrong size on FKuroCloudBillboardSetting");
-static_assert(offsetof(FKuroCloudBillboardSetting, CloudShapeTexture) == 0x000008, "Member 'FKuroCloudBillboardSetting::CloudShapeTexture' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, CloudUneventTexture) == 0x000010, "Member 'FKuroCloudBillboardSetting::CloudUneventTexture' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, CloudDetailTexture) == 0x000018, "Member 'FKuroCloudBillboardSetting::CloudDetailTexture' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, CloudFill) == 0x000020, "Member 'FKuroCloudBillboardSetting::CloudFill' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, CloudFillValueMax) == 0x000024, "Member 'FKuroCloudBillboardSetting::CloudFillValueMax' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, CloudFillValueMin) == 0x000028, "Member 'FKuroCloudBillboardSetting::CloudFillValueMin' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, CloudSize) == 0x00002C, "Member 'FKuroCloudBillboardSetting::CloudSize' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, CloudSizeRatioX) == 0x000030, "Member 'FKuroCloudBillboardSetting::CloudSizeRatioX' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, CloudSizeRatioY) == 0x000034, "Member 'FKuroCloudBillboardSetting::CloudSizeRatioY' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, ContrastMax) == 0x000038, "Member 'FKuroCloudBillboardSetting::ContrastMax' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, ContrastMin) == 0x00003C, "Member 'FKuroCloudBillboardSetting::ContrastMin' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, ContrastUnevenPow) == 0x000040, "Member 'FKuroCloudBillboardSetting::ContrastUnevenPow' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, ContrastUnevenSize) == 0x000044, "Member 'FKuroCloudBillboardSetting::ContrastUnevenSize' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, DetailSize) == 0x000048, "Member 'FKuroCloudBillboardSetting::DetailSize' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, DetailStr) == 0x00004C, "Member 'FKuroCloudBillboardSetting::DetailStr' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, DetailStrFewCloud) == 0x000050, "Member 'FKuroCloudBillboardSetting::DetailStrFewCloud' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, CloudColorOverall) == 0x000054, "Member 'FKuroCloudBillboardSetting::CloudColorOverall' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, CloudColor) == 0x000064, "Member 'FKuroCloudBillboardSetting::CloudColor' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, LightColorSunNear) == 0x000074, "Member 'FKuroCloudBillboardSetting::LightColorSunNear' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, LightEmissive) == 0x000084, "Member 'FKuroCloudBillboardSetting::LightEmissive' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, LightRadius) == 0x000088, "Member 'FKuroCloudBillboardSetting::LightRadius' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, LightUVOffset) == 0x00008C, "Member 'FKuroCloudBillboardSetting::LightUVOffset' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, RimColor) == 0x000090, "Member 'FKuroCloudBillboardSetting::RimColor' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, RimContrast) == 0x0000A0, "Member 'FKuroCloudBillboardSetting::RimContrast' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, SunEdgePow) == 0x0000A4, "Member 'FKuroCloudBillboardSetting::SunEdgePow' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, SkyColorOverAll) == 0x0000A8, "Member 'FKuroCloudBillboardSetting::SkyColorOverAll' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, SkyColorPow) == 0x0000B8, "Member 'FKuroCloudBillboardSetting::SkyColorPow' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, SunGlowColor) == 0x0000BC, "Member 'FKuroCloudBillboardSetting::SunGlowColor' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, SunGlowEmissive) == 0x0000CC, "Member 'FKuroCloudBillboardSetting::SunGlowEmissive' has a wrong offset!");
-static_assert(offsetof(FKuroCloudBillboardSetting, SunGlowRadius) == 0x0000D0, "Member 'FKuroCloudBillboardSetting::SunGlowRadius' has a wrong offset!");
 
 // ScriptStruct KuroRenderingRuntimeBPPlugin.KuroCloudCardSetting
 // 0x0080 (0x0080 - 0x0000)
@@ -1036,7 +906,7 @@ public:
 	uint8                                         bOverride_Emissive : 1;                            // 0x0001(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_LightColor : 1;                          // 0x0001(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_Offset : 1;                              // 0x0001(0x0001)(BitIndex: 0x07, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1892[0x2];                                     // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18B6[0x2];                                     // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         AtmoLightScale;                                    // 0x0004(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Contrast;                                          // 0x0008(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         DarkBrightness;                                    // 0x000C(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1090,7 +960,7 @@ public:
 	uint8                                         bOverride_DisortionStrength : 1;                   // 0x0001(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_DisortionUV : 1;                         // 0x0001(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_MilkyWayPosition : 1;                    // 0x0001(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1893[0x6];                                     // 0x0002(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18B7[0x6];                                     // 0x0002(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UTexture2D*                             MilkWayTexture;                                    // 0x0008(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UTexture2D*                             MilkWayStarTexture;                                // 0x0010(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UTexture2D*                             DisortionTexture;                                  // 0x0018(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1120,120 +990,110 @@ static_assert(offsetof(FKuroMilkyWaySetting, DisortionUV) == 0x00006C, "Member '
 static_assert(offsetof(FKuroMilkyWaySetting, MilkyWayPosition) == 0x00007C, "Member 'FKuroMilkyWaySetting::MilkyWayPosition' has a wrong offset!");
 
 // ScriptStruct KuroRenderingRuntimeBPPlugin.GIMiscSetting
-// 0x00D0 (0x00D0 - 0x0000)
+// 0x00C0 (0x00C0 - 0x0000)
 struct FGIMiscSetting final
 {
 public:
 	uint8                                         bOverride_ThunderType : 1;                         // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1894[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         bOverride_ThunderGenerateChanceScale : 1;          // 0x0000(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_ThunderAttackChance : 1;                 // 0x0000(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_ThunderColor : 1;                        // 0x0000(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_ThunderLightBrightness : 1;              // 0x0000(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_ThunderCloudBrightness : 1;              // 0x0000(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_18B8[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	EKuroThunderType                              ThunderType;                                       // 0x0004(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1895[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	uint8                                         bOverride_ThunderGenerateChanceScale : 1;          // 0x0008(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1896[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         ThunderGenerateChanceScale;                        // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         bOverride_ThunderAttackChance : 1;                 // 0x0010(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1897[0x3];                                     // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         ThunderAttackChance;                               // 0x0014(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         bOverride_ThunderLightBrightness : 1;              // 0x0018(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1898[0x3];                                     // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         ThunderLightBrightness;                            // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         bOverride_ThunderCloudBrightness : 1;              // 0x0020(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1899[0x3];                                     // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18B9[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         ThunderGenerateChanceScale;                        // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         ThunderAttackChance;                               // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FLinearColor                           ThunderColor;                                      // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         ThunderLightBrightness;                            // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         ThunderCloudBrightness;                            // 0x0024(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         bOverride_RainType : 1;                            // 0x0028(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_189A[0x3];                                     // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         bOverride_RainDensity : 1;                         // 0x0028(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_RainFogDensity : 1;                      // 0x0028(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_RainDensityChangeSpeed : 1;              // 0x0028(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_18BA[0x3];                                     // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	EKuroRainType                                 RainType;                                          // 0x002C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_189B[0x3];                                     // 0x002D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	uint8                                         bOverride_RainDensity : 1;                         // 0x0030(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_RainFogDensity : 1;                      // 0x0030(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SnowDensity : 1;                         // 0x0030(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_RoughnessDensity : 1;                    // 0x0030(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_MixRoughness : 1;                        // 0x0030(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_MixRoughness_Mobile : 1;                 // 0x0030(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_OverrideRainDensity : 1;                 // 0x0030(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_RainDensityValueOverride : 1;            // 0x0030(0x0001)(BitIndex: 0x07, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_OverrideSnowDensity : 1;                 // 0x0031(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SnowDensityValueOverride : 1;            // 0x0031(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_RainSnowColor : 1;                       // 0x0031(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_RainSnowEmissive : 1;                    // 0x0031(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_OverrideRainSnowColor : 1;               // 0x0031(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_EffectGravity : 1;                       // 0x0031(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_OverrideGravity : 1;                     // 0x0031(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_GravityValueOverride : 1;                // 0x0031(0x0001)(BitIndex: 0x07, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_LightFunctionIntensity : 1;              // 0x0032(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_LightFunctionMapUVScaleBias : 1;         // 0x0032(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_LightFunctionSpeed : 1;                  // 0x0032(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_LightFunctionTexture : 1;                // 0x0032(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_KuroDynamicCloudType : 1;                // 0x0032(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SequenceCloudTimeControl : 1;            // 0x0032(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_SequenceGlobalTimeControl : 1;           // 0x0032(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_MaterialDynamicReflectionTexture : 1;    // 0x0032(0x0001)(BitIndex: 0x07, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bOverride_FogVisibilityCulling : 1;                // 0x0033(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	float                                         RainDensity;                                       // 0x0034(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         RainFogDensity;                                    // 0x0038(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SnowDensity;                                       // 0x003C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         RoughnessDensity;                                  // 0x0040(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         MixRoughness;                                      // 0x0044(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         MixRoughness_Mobile;                               // 0x0048(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         OverrideRainDensity;                               // 0x004C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         RainDensityValueOverride;                          // 0x0050(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         OverrideSnowDensity;                               // 0x0054(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SnowDensityValueOverride;                          // 0x0058(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         OverrideRainSnowColor;                             // 0x005C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           RainSnowColor;                                     // 0x0060(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         RainSnowEmissive;                                  // 0x0070(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         EffectGravity;                                     // 0x0074(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         OverrideGravity;                                   // 0x0078(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         GravityValueOverride;                              // 0x007C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         LightFunctionIntensity;                            // 0x0080(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_189C[0xC];                                     // 0x0084(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector4                               LightFunctionMapUVScaleBias;                       // 0x0090(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         LightFunctionSpeed;                                // 0x00A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_189D[0x4];                                     // 0x00A4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UTexture2D*                             LightFunctionTexture;                              // 0x00A8(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EKuroDynamicCloudType                         KuroDynamicCloudType;                              // 0x00B0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_189E[0x3];                                     // 0x00B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         SequenceCloudTimeControl;                          // 0x00B4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SequenceGlobalTimeControl;                         // 0x00B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_189F[0x4];                                     // 0x00BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UTextureCube*                           MaterialDynamicReflectionTexture;                  // 0x00C0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         bEnableGlobalGIQualityLow : 1;                     // 0x00C8(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, BlueprintReadOnly, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_18A0[0x3];                                     // 0x00C9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         FogVisibilityCulling;                              // 0x00CC(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_18BB[0x3];                                     // 0x002D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         RainDensity;                                       // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         RainFogDensity;                                    // 0x0034(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         RainDensityChangeSpeed;                            // 0x0038(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bOverride_RainWindSize : 1;                        // 0x003C(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_RainGravity : 1;                         // 0x003C(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_RainDrag : 1;                            // 0x003C(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_RainTimeDilation : 1;                    // 0x003C(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_18BC[0x3];                                     // 0x003D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         RainWindSizeOverride;                              // 0x0040(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector                                RainGravityOverride;                               // 0x0044(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         RainDragOverride;                                  // 0x0050(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         RainTimeDilationOverride;                          // 0x0054(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bOverride_RoughnessDensity : 1;                    // 0x0058(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_MixRoughness : 1;                        // 0x0058(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_MixRoughness_Mobile : 1;                 // 0x0058(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_EffectGravity : 1;                       // 0x0058(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_LightFunctionIntensity : 1;              // 0x0058(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_LightFunctionMapUVScaleBias : 1;         // 0x0058(0x0001)(BitIndex: 0x05, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_LightFunctionSpeed : 1;                  // 0x0058(0x0001)(BitIndex: 0x06, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_LightFunctionTexture : 1;                // 0x0058(0x0001)(BitIndex: 0x07, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_KuroDynamicCloudType : 1;                // 0x0059(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_SequenceCloudTimeControl : 1;            // 0x0059(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_SequenceGlobalTimeControl : 1;           // 0x0059(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_MaterialDynamicReflectionTexture : 1;    // 0x0059(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bOverride_FogVisibilityCulling : 1;                // 0x0059(0x0001)(BitIndex: 0x04, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_18BD[0x2];                                     // 0x005A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         RoughnessDensity;                                  // 0x005C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         MixRoughness;                                      // 0x0060(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         MixRoughness_Mobile;                               // 0x0064(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         EffectGravity;                                     // 0x0068(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         LightFunctionIntensity;                            // 0x006C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector4                               LightFunctionMapUVScaleBias;                       // 0x0070(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         LightFunctionSpeed;                                // 0x0080(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_18BE[0x4];                                     // 0x0084(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UTexture2D*                             LightFunctionTexture;                              // 0x0088(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EKuroDynamicCloudType                         KuroDynamicCloudType;                              // 0x0090(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_18BF[0x3];                                     // 0x0091(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         SequenceCloudTimeControl;                          // 0x0094(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SequenceGlobalTimeControl;                         // 0x0098(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_18C0[0x4];                                     // 0x009C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UTextureCube*                           MaterialDynamicReflectionTexture;                  // 0x00A0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bEnableGlobalGIQualityLow : 1;                     // 0x00A8(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, BlueprintReadOnly, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_18C1[0x3];                                     // 0x00A9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         FogVisibilityCulling;                              // 0x00AC(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bOverride_PauseEffects : 1;                        // 0x00B0(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_18C2[0x3];                                     // 0x00B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          bPauseEffects;                                     // 0x00B4(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_18C3[0xB];                                     // 0x00B5(0x000B)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FGIMiscSetting) == 0x000010, "Wrong alignment on FGIMiscSetting");
-static_assert(sizeof(FGIMiscSetting) == 0x0000D0, "Wrong size on FGIMiscSetting");
+static_assert(sizeof(FGIMiscSetting) == 0x0000C0, "Wrong size on FGIMiscSetting");
 static_assert(offsetof(FGIMiscSetting, ThunderType) == 0x000004, "Member 'FGIMiscSetting::ThunderType' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, ThunderGenerateChanceScale) == 0x00000C, "Member 'FGIMiscSetting::ThunderGenerateChanceScale' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, ThunderAttackChance) == 0x000014, "Member 'FGIMiscSetting::ThunderAttackChance' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, ThunderLightBrightness) == 0x00001C, "Member 'FGIMiscSetting::ThunderLightBrightness' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, ThunderGenerateChanceScale) == 0x000008, "Member 'FGIMiscSetting::ThunderGenerateChanceScale' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, ThunderAttackChance) == 0x00000C, "Member 'FGIMiscSetting::ThunderAttackChance' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, ThunderColor) == 0x000010, "Member 'FGIMiscSetting::ThunderColor' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, ThunderLightBrightness) == 0x000020, "Member 'FGIMiscSetting::ThunderLightBrightness' has a wrong offset!");
 static_assert(offsetof(FGIMiscSetting, ThunderCloudBrightness) == 0x000024, "Member 'FGIMiscSetting::ThunderCloudBrightness' has a wrong offset!");
 static_assert(offsetof(FGIMiscSetting, RainType) == 0x00002C, "Member 'FGIMiscSetting::RainType' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, RainDensity) == 0x000034, "Member 'FGIMiscSetting::RainDensity' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, RainFogDensity) == 0x000038, "Member 'FGIMiscSetting::RainFogDensity' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, SnowDensity) == 0x00003C, "Member 'FGIMiscSetting::SnowDensity' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, RoughnessDensity) == 0x000040, "Member 'FGIMiscSetting::RoughnessDensity' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, MixRoughness) == 0x000044, "Member 'FGIMiscSetting::MixRoughness' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, MixRoughness_Mobile) == 0x000048, "Member 'FGIMiscSetting::MixRoughness_Mobile' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, OverrideRainDensity) == 0x00004C, "Member 'FGIMiscSetting::OverrideRainDensity' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, RainDensityValueOverride) == 0x000050, "Member 'FGIMiscSetting::RainDensityValueOverride' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, OverrideSnowDensity) == 0x000054, "Member 'FGIMiscSetting::OverrideSnowDensity' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, SnowDensityValueOverride) == 0x000058, "Member 'FGIMiscSetting::SnowDensityValueOverride' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, OverrideRainSnowColor) == 0x00005C, "Member 'FGIMiscSetting::OverrideRainSnowColor' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, RainSnowColor) == 0x000060, "Member 'FGIMiscSetting::RainSnowColor' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, RainSnowEmissive) == 0x000070, "Member 'FGIMiscSetting::RainSnowEmissive' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, EffectGravity) == 0x000074, "Member 'FGIMiscSetting::EffectGravity' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, OverrideGravity) == 0x000078, "Member 'FGIMiscSetting::OverrideGravity' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, GravityValueOverride) == 0x00007C, "Member 'FGIMiscSetting::GravityValueOverride' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, LightFunctionIntensity) == 0x000080, "Member 'FGIMiscSetting::LightFunctionIntensity' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, LightFunctionMapUVScaleBias) == 0x000090, "Member 'FGIMiscSetting::LightFunctionMapUVScaleBias' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, LightFunctionSpeed) == 0x0000A0, "Member 'FGIMiscSetting::LightFunctionSpeed' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, LightFunctionTexture) == 0x0000A8, "Member 'FGIMiscSetting::LightFunctionTexture' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, KuroDynamicCloudType) == 0x0000B0, "Member 'FGIMiscSetting::KuroDynamicCloudType' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, SequenceCloudTimeControl) == 0x0000B4, "Member 'FGIMiscSetting::SequenceCloudTimeControl' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, SequenceGlobalTimeControl) == 0x0000B8, "Member 'FGIMiscSetting::SequenceGlobalTimeControl' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, MaterialDynamicReflectionTexture) == 0x0000C0, "Member 'FGIMiscSetting::MaterialDynamicReflectionTexture' has a wrong offset!");
-static_assert(offsetof(FGIMiscSetting, FogVisibilityCulling) == 0x0000CC, "Member 'FGIMiscSetting::FogVisibilityCulling' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, RainDensity) == 0x000030, "Member 'FGIMiscSetting::RainDensity' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, RainFogDensity) == 0x000034, "Member 'FGIMiscSetting::RainFogDensity' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, RainDensityChangeSpeed) == 0x000038, "Member 'FGIMiscSetting::RainDensityChangeSpeed' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, RainWindSizeOverride) == 0x000040, "Member 'FGIMiscSetting::RainWindSizeOverride' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, RainGravityOverride) == 0x000044, "Member 'FGIMiscSetting::RainGravityOverride' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, RainDragOverride) == 0x000050, "Member 'FGIMiscSetting::RainDragOverride' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, RainTimeDilationOverride) == 0x000054, "Member 'FGIMiscSetting::RainTimeDilationOverride' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, RoughnessDensity) == 0x00005C, "Member 'FGIMiscSetting::RoughnessDensity' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, MixRoughness) == 0x000060, "Member 'FGIMiscSetting::MixRoughness' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, MixRoughness_Mobile) == 0x000064, "Member 'FGIMiscSetting::MixRoughness_Mobile' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, EffectGravity) == 0x000068, "Member 'FGIMiscSetting::EffectGravity' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, LightFunctionIntensity) == 0x00006C, "Member 'FGIMiscSetting::LightFunctionIntensity' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, LightFunctionMapUVScaleBias) == 0x000070, "Member 'FGIMiscSetting::LightFunctionMapUVScaleBias' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, LightFunctionSpeed) == 0x000080, "Member 'FGIMiscSetting::LightFunctionSpeed' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, LightFunctionTexture) == 0x000088, "Member 'FGIMiscSetting::LightFunctionTexture' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, KuroDynamicCloudType) == 0x000090, "Member 'FGIMiscSetting::KuroDynamicCloudType' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, SequenceCloudTimeControl) == 0x000094, "Member 'FGIMiscSetting::SequenceCloudTimeControl' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, SequenceGlobalTimeControl) == 0x000098, "Member 'FGIMiscSetting::SequenceGlobalTimeControl' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, MaterialDynamicReflectionTexture) == 0x0000A0, "Member 'FGIMiscSetting::MaterialDynamicReflectionTexture' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, FogVisibilityCulling) == 0x0000AC, "Member 'FGIMiscSetting::FogVisibilityCulling' has a wrong offset!");
+static_assert(offsetof(FGIMiscSetting, bPauseEffects) == 0x0000B4, "Member 'FGIMiscSetting::bPauseEffects' has a wrong offset!");
 
 // ScriptStruct KuroRenderingRuntimeBPPlugin.GIClusteredStuffSetting
 // 0x0018 (0x0018 - 0x0000)
@@ -1241,9 +1101,9 @@ struct FGIClusteredStuffSetting final
 {
 public:
 	uint8                                         bOverride_ClusteredStuffAssets : 1;                // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_18A1[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18C4[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	EKuroClusteredStuffBlendMode                  BlendMode;                                         // 0x0004(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18A2[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18C5[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UClusteredStuffDataAsset*>       ClusteredStuffAssets;                              // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(FGIClusteredStuffSetting) == 0x000008, "Wrong alignment on FGIClusteredStuffSetting");
@@ -1257,10 +1117,10 @@ struct FKuroGIMPCSetting final
 {
 public:
 	uint8                                         bOverride_FloatParameters : 1;                     // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_18A3[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18C6[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TMap<class FName, float>                      FloatParameters;                                   // 0x0008(0x0050)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
 	uint8                                         bOverride_ColorParameters : 1;                     // 0x0058(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_18A4[0x7];                                     // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18C7[0x7];                                     // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TMap<class FName, struct FLinearColor>        ColorParameters;                                   // 0x0060(0x0050)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(FKuroGIMPCSetting) == 0x000008, "Wrong alignment on FKuroGIMPCSetting");
@@ -1285,7 +1145,7 @@ public:
 	uint8                                         bOverride_ColorGradingLUT : 1;                     // 0x0001(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_AutoExposureDayBias : 1;                 // 0x0001(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bOverride_AutoExposureNightBias : 1;               // 0x0001(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_18A5[0x2];                                     // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18C8[0x2];                                     // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         KuroBloomIntensity;                                // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         KuroBloomThreshold;                                // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         KuroBloomStreakIntensity;                          // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1314,41 +1174,53 @@ static_assert(offsetof(FKuroPostProcessSetting, ColorGradingLUT) == 0x000028, "M
 static_assert(offsetof(FKuroPostProcessSetting, AutoExposureDayBias) == 0x000030, "Member 'FKuroPostProcessSetting::AutoExposureDayBias' has a wrong offset!");
 static_assert(offsetof(FKuroPostProcessSetting, AutoExposureNightBias) == 0x000034, "Member 'FKuroPostProcessSetting::AutoExposureNightBias' has a wrong offset!");
 
+// ScriptStruct KuroRenderingRuntimeBPPlugin.GlobalLightSetting
+// 0x000C (0x000C - 0x0000)
+struct FGlobalLightSetting final
+{
+public:
+	uint8                                         bOverride_GlobalLightIntensity : 1;                // 0x0000(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         BitPad_4B : 7;                                     // 0x0000(0x0001)(Fixing Bit-Field Size For New Byte [ Dumper-7 ])
+	uint8                                         Pad_18C9[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         bEnableGlobalLightControl : 1;                     // 0x0004(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, BlueprintReadOnly, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_18CA[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         GlobalLightIntensity;                              // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FGlobalLightSetting) == 0x000004, "Wrong alignment on FGlobalLightSetting");
+static_assert(sizeof(FGlobalLightSetting) == 0x00000C, "Wrong size on FGlobalLightSetting");
+static_assert(offsetof(FGlobalLightSetting, GlobalLightIntensity) == 0x000008, "Member 'FGlobalLightSetting::GlobalLightIntensity' has a wrong offset!");
+
 // ScriptStruct KuroRenderingRuntimeBPPlugin.KuroGISetting
-// 0x0B40 (0x0B40 - 0x0000)
+// 0x0950 (0x0950 - 0x0000)
 struct FKuroGISetting final
 {
 public:
-	struct FMainLightSetting                      MainLightSetting;                                  // 0x0000(0x0034)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18A6[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FMainLightSetting                      MainLightSetting;                                  // 0x0000(0x0038)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_18CB[0x8];                                     // 0x0038(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSkyLightSetting                       SkyLightSetting;                                   // 0x0040(0x0120)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
 	struct FShadowTintSetting                     ShadowTintSetting;                                 // 0x0160(0x0018)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
 	struct FCharacterSetting                      CharacterSetting;                                  // 0x0178(0x0054)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18A7[0x4];                                     // 0x01CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18CC[0x4];                                     // 0x01CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FKuroHeightFogSetting                  KuroFogSetting;                                    // 0x01D0(0x00A0)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
 	struct FKuroTreeSetting                       KuroTreeSetting;                                   // 0x0270(0x0038)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
 	struct FVolumetricFogSetting                  VolumetricFogSetting;                              // 0x02A8(0x002C)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
 	struct FSkyAtmosphereSetting                  SkyAtmoSphereSetting;                              // 0x02D4(0x0010)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18A8[0x4];                                     // 0x02E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18CD[0x4];                                     // 0x02E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FKuroSkyboxSetting                     KuroSkybox;                                        // 0x02E8(0x00C8)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	struct FSunSetting                            SunSetting;                                        // 0x03B0(0x0020)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	struct FKuroLensFlareSetting                  LensFlareSetting;                                  // 0x03D0(0x0028)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	struct FWindSetting                           WindSetting;                                       // 0x03F8(0x0028)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	struct FMoonSetting                           MoonSetting;                                       // 0x0420(0x0024)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	struct FStarSetting                           StarSetting;                                       // 0x0444(0x0020)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18A9[0x4];                                     // 0x0464(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FKuroCloudBillboardSetting             CloudBillboardSetting1;                            // 0x0468(0x00D8)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	struct FKuroCloudBillboardSetting             CloudBillboardSetting2;                            // 0x0540(0x00D8)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	struct FKuroCloudCardSetting                  CloudCardSetting;                                  // 0x0618(0x0080)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	struct FKuroMilkyWaySetting                   MilkyWaySetting;                                   // 0x0698(0x0088)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	struct FGIMiscSetting                         MiscSetting;                                       // 0x0720(0x00D0)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	struct FGIClusteredStuffSetting               ClusteredStuffSetting;                             // 0x07F0(0x0018)(Edit, BlueprintVisible, Interp, NativeAccessSpecifierPublic)
-	struct FKuroGIMPCSetting                      GIMPCSetting;                                      // 0x0808(0x00B0)(Edit, BlueprintVisible, Interp, NativeAccessSpecifierPublic)
-	struct FKuroPostProcessSetting                KuroPostProcess;                                   // 0x08B8(0x0038)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18AA[0x250];                                   // 0x08F0(0x0250)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FKuroLensFlareSetting                  LensFlareSetting;                                  // 0x03B0(0x0030)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
+	struct FWindSetting                           WindSetting;                                       // 0x03E0(0x0028)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
+	struct FStarSetting                           StarSetting;                                       // 0x0408(0x0020)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
+	struct FKuroCloudCardSetting                  CloudCardSetting;                                  // 0x0428(0x0080)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
+	struct FKuroMilkyWaySetting                   MilkyWaySetting;                                   // 0x04A8(0x0088)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
+	struct FGIMiscSetting                         MiscSetting;                                       // 0x0530(0x00C0)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
+	struct FGIClusteredStuffSetting               ClusteredStuffSetting;                             // 0x05F0(0x0018)(Edit, BlueprintVisible, Interp, NativeAccessSpecifierPublic)
+	struct FKuroGIMPCSetting                      GIMPCSetting;                                      // 0x0608(0x00B0)(Edit, BlueprintVisible, Interp, NativeAccessSpecifierPublic)
+	struct FKuroPostProcessSetting                KuroPostProcess;                                   // 0x06B8(0x0038)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
+	struct FGlobalLightSetting                    GlobalLightSetting;                                // 0x06F0(0x000C)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_18CE[0x254];                                   // 0x06FC(0x0254)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKuroGISetting) == 0x000010, "Wrong alignment on FKuroGISetting");
-static_assert(sizeof(FKuroGISetting) == 0x000B40, "Wrong size on FKuroGISetting");
+static_assert(sizeof(FKuroGISetting) == 0x000950, "Wrong size on FKuroGISetting");
 static_assert(offsetof(FKuroGISetting, MainLightSetting) == 0x000000, "Member 'FKuroGISetting::MainLightSetting' has a wrong offset!");
 static_assert(offsetof(FKuroGISetting, SkyLightSetting) == 0x000040, "Member 'FKuroGISetting::SkyLightSetting' has a wrong offset!");
 static_assert(offsetof(FKuroGISetting, ShadowTintSetting) == 0x000160, "Member 'FKuroGISetting::ShadowTintSetting' has a wrong offset!");
@@ -1358,19 +1230,16 @@ static_assert(offsetof(FKuroGISetting, KuroTreeSetting) == 0x000270, "Member 'FK
 static_assert(offsetof(FKuroGISetting, VolumetricFogSetting) == 0x0002A8, "Member 'FKuroGISetting::VolumetricFogSetting' has a wrong offset!");
 static_assert(offsetof(FKuroGISetting, SkyAtmoSphereSetting) == 0x0002D4, "Member 'FKuroGISetting::SkyAtmoSphereSetting' has a wrong offset!");
 static_assert(offsetof(FKuroGISetting, KuroSkybox) == 0x0002E8, "Member 'FKuroGISetting::KuroSkybox' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, SunSetting) == 0x0003B0, "Member 'FKuroGISetting::SunSetting' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, LensFlareSetting) == 0x0003D0, "Member 'FKuroGISetting::LensFlareSetting' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, WindSetting) == 0x0003F8, "Member 'FKuroGISetting::WindSetting' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, MoonSetting) == 0x000420, "Member 'FKuroGISetting::MoonSetting' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, StarSetting) == 0x000444, "Member 'FKuroGISetting::StarSetting' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, CloudBillboardSetting1) == 0x000468, "Member 'FKuroGISetting::CloudBillboardSetting1' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, CloudBillboardSetting2) == 0x000540, "Member 'FKuroGISetting::CloudBillboardSetting2' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, CloudCardSetting) == 0x000618, "Member 'FKuroGISetting::CloudCardSetting' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, MilkyWaySetting) == 0x000698, "Member 'FKuroGISetting::MilkyWaySetting' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, MiscSetting) == 0x000720, "Member 'FKuroGISetting::MiscSetting' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, ClusteredStuffSetting) == 0x0007F0, "Member 'FKuroGISetting::ClusteredStuffSetting' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, GIMPCSetting) == 0x000808, "Member 'FKuroGISetting::GIMPCSetting' has a wrong offset!");
-static_assert(offsetof(FKuroGISetting, KuroPostProcess) == 0x0008B8, "Member 'FKuroGISetting::KuroPostProcess' has a wrong offset!");
+static_assert(offsetof(FKuroGISetting, LensFlareSetting) == 0x0003B0, "Member 'FKuroGISetting::LensFlareSetting' has a wrong offset!");
+static_assert(offsetof(FKuroGISetting, WindSetting) == 0x0003E0, "Member 'FKuroGISetting::WindSetting' has a wrong offset!");
+static_assert(offsetof(FKuroGISetting, StarSetting) == 0x000408, "Member 'FKuroGISetting::StarSetting' has a wrong offset!");
+static_assert(offsetof(FKuroGISetting, CloudCardSetting) == 0x000428, "Member 'FKuroGISetting::CloudCardSetting' has a wrong offset!");
+static_assert(offsetof(FKuroGISetting, MilkyWaySetting) == 0x0004A8, "Member 'FKuroGISetting::MilkyWaySetting' has a wrong offset!");
+static_assert(offsetof(FKuroGISetting, MiscSetting) == 0x000530, "Member 'FKuroGISetting::MiscSetting' has a wrong offset!");
+static_assert(offsetof(FKuroGISetting, ClusteredStuffSetting) == 0x0005F0, "Member 'FKuroGISetting::ClusteredStuffSetting' has a wrong offset!");
+static_assert(offsetof(FKuroGISetting, GIMPCSetting) == 0x000608, "Member 'FKuroGISetting::GIMPCSetting' has a wrong offset!");
+static_assert(offsetof(FKuroGISetting, KuroPostProcess) == 0x0006B8, "Member 'FKuroGISetting::KuroPostProcess' has a wrong offset!");
+static_assert(offsetof(FKuroGISetting, GlobalLightSetting) == 0x0006F0, "Member 'FKuroGISetting::GlobalLightSetting' has a wrong offset!");
 
 // ScriptStruct KuroRenderingRuntimeBPPlugin.KuroCloudLayerSetting
 // 0x00D0 (0x00D0 - 0x0000)
@@ -1414,7 +1283,7 @@ public:
 	float                                         CloudsBloom;                                       // 0x000C(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         UVScale;                                           // 0x0010(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         WindForceScale;                                    // 0x0014(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18AB[0x8];                                     // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18CF[0x8];                                     // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector4                               BaseLayerSize;                                     // 0x0020(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector4                               SecondLayerSize;                                   // 0x0030(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UTexture2D*                             CloudLayer1;                                       // 0x0040(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1478,6 +1347,19 @@ static_assert(offsetof(FKuroCloudLayerSetting, SecondLayerScale) == 0x0000C4, "M
 static_assert(offsetof(FKuroCloudLayerSetting, SecondLayerHardness) == 0x0000C8, "Member 'FKuroCloudLayerSetting::SecondLayerHardness' has a wrong offset!");
 static_assert(offsetof(FKuroCloudLayerSetting, SecondLayerWind) == 0x0000CC, "Member 'FKuroCloudLayerSetting::SecondLayerWind' has a wrong offset!");
 
+// ScriptStruct KuroRenderingRuntimeBPPlugin.WPCoord
+// 0x0008 (0x0008 - 0x0000)
+struct FWPCoord final
+{
+public:
+	int32                                         X;                                                 // 0x0000(0x0004)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         Y;                                                 // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FWPCoord) == 0x000004, "Wrong alignment on FWPCoord");
+static_assert(sizeof(FWPCoord) == 0x000008, "Wrong size on FWPCoord");
+static_assert(offsetof(FWPCoord, X) == 0x000000, "Member 'FWPCoord::X' has a wrong offset!");
+static_assert(offsetof(FWPCoord, Y) == 0x000004, "Member 'FWPCoord::Y' has a wrong offset!");
+
 // ScriptStruct KuroRenderingRuntimeBPPlugin.KuroGPUParticleMeshInfo
 // 0x0028 (0x0028 - 0x0000)
 struct FKuroGPUParticleMeshInfo final
@@ -1531,7 +1413,7 @@ public:
 	class USkeletalMeshComponent*                 SkelComp;                                          // 0x0218(0x0008)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, EditConst, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UStaticMeshComponent*                   StaticComp;                                        // 0x0220(0x0008)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, EditConst, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         MaterialSlotIndex;                                 // 0x0228(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18AC[0x24];                                    // 0x022C(0x0024)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18D0[0x24];                                    // 0x022C(0x0024)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKuroMaterialVariationRuntimeInfo) == 0x000008, "Wrong alignment on FKuroMaterialVariationRuntimeInfo");
 static_assert(sizeof(FKuroMaterialVariationRuntimeInfo) == 0x000250, "Wrong size on FKuroMaterialVariationRuntimeInfo");
@@ -1555,9 +1437,9 @@ static_assert(offsetof(FKuroMaterialVariationRuntimeInfo, MaterialSlotIndex) == 
 struct FMaterialStackElement final
 {
 public:
-	uint8                                         Pad_18AD[0x8];                                     // 0x0000(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18D1[0x8];                                     // 0x0000(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInterface*                     Material;                                          // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18AE[0x8];                                     // 0x0010(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18D2[0x8];                                     // 0x0010(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FMaterialStackElement) == 0x000008, "Wrong alignment on FMaterialStackElement");
 static_assert(sizeof(FMaterialStackElement) == 0x000018, "Wrong size on FMaterialStackElement");
@@ -1572,7 +1454,7 @@ public:
 	class UPostProcessComponent*                  PostprocessComponentDisableRadialBlur;             // 0x0010(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UPostProcessComponent*                  PostprocessComponent;                              // 0x0018(0x0008)(BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UKuroGISystem*                          ParentGISystem;                                    // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_18AF[0x8];                                     // 0x0028(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18D3[0x8];                                     // 0x0028(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKuroPostprocessMaterialManager) == 0x000008, "Wrong alignment on FKuroPostprocessMaterialManager");
 static_assert(sizeof(FKuroPostprocessMaterialManager) == 0x000030, "Wrong size on FKuroPostprocessMaterialManager");
@@ -1587,7 +1469,7 @@ struct FKuroRainMaterialColorParameter final
 {
 public:
 	class FName                                   ParameterName;                                     // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18B0[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18D4[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FKuroCurveLinearColor                  Value;                                             // 0x0010(0x0220)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(FKuroRainMaterialColorParameter) == 0x000008, "Wrong alignment on FKuroRainMaterialColorParameter");
@@ -1601,13 +1483,67 @@ struct FKuroRainMaterialFloatParameter final
 {
 public:
 	class FName                                   ParameterName;                                     // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18B1[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18D5[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FKuroCurveFloat                        Value;                                             // 0x0010(0x0090)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(FKuroRainMaterialFloatParameter) == 0x000008, "Wrong alignment on FKuroRainMaterialFloatParameter");
 static_assert(sizeof(FKuroRainMaterialFloatParameter) == 0x0000A0, "Wrong size on FKuroRainMaterialFloatParameter");
 static_assert(offsetof(FKuroRainMaterialFloatParameter, ParameterName) == 0x000000, "Member 'FKuroRainMaterialFloatParameter::ParameterName' has a wrong offset!");
 static_assert(offsetof(FKuroRainMaterialFloatParameter, Value) == 0x000010, "Member 'FKuroRainMaterialFloatParameter::Value' has a wrong offset!");
+
+// ScriptStruct KuroRenderingRuntimeBPPlugin.NiagaraDiKuroRenderingFloatParam
+// 0x0010 (0x0010 - 0x0000)
+struct FNiagaraDiKuroRenderingFloatParam final
+{
+public:
+	class FName                                   Name;                                              // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         Val;                                               // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FNiagaraDiKuroRenderingFloatParam) == 0x000004, "Wrong alignment on FNiagaraDiKuroRenderingFloatParam");
+static_assert(sizeof(FNiagaraDiKuroRenderingFloatParam) == 0x000010, "Wrong size on FNiagaraDiKuroRenderingFloatParam");
+static_assert(offsetof(FNiagaraDiKuroRenderingFloatParam, Name) == 0x000000, "Member 'FNiagaraDiKuroRenderingFloatParam::Name' has a wrong offset!");
+static_assert(offsetof(FNiagaraDiKuroRenderingFloatParam, Val) == 0x00000C, "Member 'FNiagaraDiKuroRenderingFloatParam::Val' has a wrong offset!");
+
+// ScriptStruct KuroRenderingRuntimeBPPlugin.NiagaraDiKuroRenderingVectorParam
+// 0x0018 (0x0018 - 0x0000)
+struct FNiagaraDiKuroRenderingVectorParam final
+{
+public:
+	class FName                                   Name;                                              // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector                                Val;                                               // 0x000C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FNiagaraDiKuroRenderingVectorParam) == 0x000004, "Wrong alignment on FNiagaraDiKuroRenderingVectorParam");
+static_assert(sizeof(FNiagaraDiKuroRenderingVectorParam) == 0x000018, "Wrong size on FNiagaraDiKuroRenderingVectorParam");
+static_assert(offsetof(FNiagaraDiKuroRenderingVectorParam, Name) == 0x000000, "Member 'FNiagaraDiKuroRenderingVectorParam::Name' has a wrong offset!");
+static_assert(offsetof(FNiagaraDiKuroRenderingVectorParam, Val) == 0x00000C, "Member 'FNiagaraDiKuroRenderingVectorParam::Val' has a wrong offset!");
+
+// ScriptStruct KuroRenderingRuntimeBPPlugin.NiagaraDiKuroRenderingLinearColorParam
+// 0x001C (0x001C - 0x0000)
+struct FNiagaraDiKuroRenderingLinearColorParam final
+{
+public:
+	class FName                                   Name;                                              // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FLinearColor                           Val;                                               // 0x000C(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FNiagaraDiKuroRenderingLinearColorParam) == 0x000004, "Wrong alignment on FNiagaraDiKuroRenderingLinearColorParam");
+static_assert(sizeof(FNiagaraDiKuroRenderingLinearColorParam) == 0x00001C, "Wrong size on FNiagaraDiKuroRenderingLinearColorParam");
+static_assert(offsetof(FNiagaraDiKuroRenderingLinearColorParam, Name) == 0x000000, "Member 'FNiagaraDiKuroRenderingLinearColorParam::Name' has a wrong offset!");
+static_assert(offsetof(FNiagaraDiKuroRenderingLinearColorParam, Val) == 0x00000C, "Member 'FNiagaraDiKuroRenderingLinearColorParam::Val' has a wrong offset!");
+
+// ScriptStruct KuroRenderingRuntimeBPPlugin.NiagaraDiKuroRenderingParameters
+// 0x0030 (0x0030 - 0x0000)
+struct FNiagaraDiKuroRenderingParameters final
+{
+public:
+	TArray<struct FNiagaraDiKuroRenderingFloatParam> FloatParameters;                                   // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<struct FNiagaraDiKuroRenderingVectorParam> VectorParameters;                                  // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<struct FNiagaraDiKuroRenderingLinearColorParam> ColorParameters;                                   // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FNiagaraDiKuroRenderingParameters) == 0x000008, "Wrong alignment on FNiagaraDiKuroRenderingParameters");
+static_assert(sizeof(FNiagaraDiKuroRenderingParameters) == 0x000030, "Wrong size on FNiagaraDiKuroRenderingParameters");
+static_assert(offsetof(FNiagaraDiKuroRenderingParameters, FloatParameters) == 0x000000, "Member 'FNiagaraDiKuroRenderingParameters::FloatParameters' has a wrong offset!");
+static_assert(offsetof(FNiagaraDiKuroRenderingParameters, VectorParameters) == 0x000010, "Member 'FNiagaraDiKuroRenderingParameters::VectorParameters' has a wrong offset!");
+static_assert(offsetof(FNiagaraDiKuroRenderingParameters, ColorParameters) == 0x000020, "Member 'FNiagaraDiKuroRenderingParameters::ColorParameters' has a wrong offset!");
 
 // ScriptStruct KuroRenderingRuntimeBPPlugin.KuroSceneEffectActorManager
 // 0x0028 (0x0028 - 0x0000)
@@ -1616,7 +1552,7 @@ struct FKuroSceneEffectActorManager final
 public:
 	TArray<class AKuroSceneEffectActor*>          SceneEffectActorsHiding;                           // 0x0000(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	TArray<class AKuroSceneEffectActor*>          SceneEffectActorsShowing;                          // 0x0010(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18B2[0x8];                                     // 0x0020(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18D6[0x8];                                     // 0x0020(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKuroSceneEffectActorManager) == 0x000008, "Wrong alignment on FKuroSceneEffectActorManager");
 static_assert(sizeof(FKuroSceneEffectActorManager) == 0x000028, "Wrong size on FKuroSceneEffectActorManager");
@@ -1661,30 +1597,15 @@ static_assert(offsetof(FKuroRainActorSpawnProperties, BaseMass) == 0x000044, "Me
 struct FKuroSplitTextureStreamer final
 {
 public:
-	uint8                                         Pad_18B3[0x8];                                     // 0x0000(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18D7[0x8];                                     // 0x0000(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	class UKuroSplitTextureStreamerSettings*      Settings;                                          // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	TArray<class UObject*>                        StreamedTextures;                                  // 0x0010(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_18B4[0x18];                                    // 0x0020(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18D8[0x18];                                    // 0x0020(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKuroSplitTextureStreamer) == 0x000008, "Wrong alignment on FKuroSplitTextureStreamer");
 static_assert(sizeof(FKuroSplitTextureStreamer) == 0x000038, "Wrong size on FKuroSplitTextureStreamer");
 static_assert(offsetof(FKuroSplitTextureStreamer, Settings) == 0x000008, "Member 'FKuroSplitTextureStreamer::Settings' has a wrong offset!");
 static_assert(offsetof(FKuroSplitTextureStreamer, StreamedTextures) == 0x000010, "Member 'FKuroSplitTextureStreamer::StreamedTextures' has a wrong offset!");
-
-// ScriptStruct KuroRenderingRuntimeBPPlugin.KuroSunLensflareManager
-// 0x0088 (0x0088 - 0x0000)
-struct FKuroSunLensflareManager final
-{
-public:
-	uint8                                         Pad_18B5[0x70];                                    // 0x0000(0x0070)(Fixing Size After Last Property [ Dumper-7 ])
-	class UWorld*                                 CachedWorld;                                       // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	class UKuroGISystem*                          CachedGISystem;                                    // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_18B6[0x8];                                     // 0x0080(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-static_assert(alignof(FKuroSunLensflareManager) == 0x000008, "Wrong alignment on FKuroSunLensflareManager");
-static_assert(sizeof(FKuroSunLensflareManager) == 0x000088, "Wrong size on FKuroSunLensflareManager");
-static_assert(offsetof(FKuroSunLensflareManager, CachedWorld) == 0x000070, "Member 'FKuroSunLensflareManager::CachedWorld' has a wrong offset!");
-static_assert(offsetof(FKuroSunLensflareManager, CachedGISystem) == 0x000078, "Member 'FKuroSunLensflareManager::CachedGISystem' has a wrong offset!");
 
 // ScriptStruct KuroRenderingRuntimeBPPlugin.KuroSunLensflareInfo
 // 0x0058 (0x0058 - 0x0000)
@@ -1692,7 +1613,7 @@ struct FKuroSunLensflareInfo final
 {
 public:
 	class USunLensFlareConfig*                    LensFlareConfig;                                   // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18B7[0x18];                                    // 0x0008(0x0018)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18D9[0x18];                                    // 0x0008(0x0018)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 LensFlareActor;                                    // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UStaticMeshComponent*                   HaloComponent;                                     // 0x0028(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UStaticMeshComponent*                   GhostComponent;                                    // 0x0030(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1712,13 +1633,30 @@ static_assert(offsetof(FKuroSunLensflareInfo, HaloMaterialDynamic) == 0x000040, 
 static_assert(offsetof(FKuroSunLensflareInfo, GhostMaterialDynamic) == 0x000048, "Member 'FKuroSunLensflareInfo::GhostMaterialDynamic' has a wrong offset!");
 static_assert(offsetof(FKuroSunLensflareInfo, GlareMaterialDynamic) == 0x000050, "Member 'FKuroSunLensflareInfo::GlareMaterialDynamic' has a wrong offset!");
 
+// ScriptStruct KuroRenderingRuntimeBPPlugin.KuroSunLensflareManager
+// 0x0090 (0x0090 - 0x0000)
+struct FKuroSunLensflareManager final
+{
+public:
+	struct FKuroSunLensflareInfo                  CurrentInfo;                                       // 0x0000(0x0058)(NoDestructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_18DA[0x18];                                    // 0x0058(0x0018)(Fixing Size After Last Property [ Dumper-7 ])
+	class UWorld*                                 CachedWorld;                                       // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	class UKuroGISystem*                          CachedGISystem;                                    // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_18DB[0x10];                                    // 0x0080(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(FKuroSunLensflareManager) == 0x000008, "Wrong alignment on FKuroSunLensflareManager");
+static_assert(sizeof(FKuroSunLensflareManager) == 0x000090, "Wrong size on FKuroSunLensflareManager");
+static_assert(offsetof(FKuroSunLensflareManager, CurrentInfo) == 0x000000, "Member 'FKuroSunLensflareManager::CurrentInfo' has a wrong offset!");
+static_assert(offsetof(FKuroSunLensflareManager, CachedWorld) == 0x000070, "Member 'FKuroSunLensflareManager::CachedWorld' has a wrong offset!");
+static_assert(offsetof(FKuroSunLensflareManager, CachedGISystem) == 0x000078, "Member 'FKuroSunLensflareManager::CachedGISystem' has a wrong offset!");
+
 // ScriptStruct KuroRenderingRuntimeBPPlugin.KuroSuperFarFogLayer
 // 0x0020 (0x0020 - 0x0000)
 struct FKuroSuperFarFogLayer final
 {
 public:
 	float                                         Distance;                                          // 0x0000(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18B8[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18DC[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UStaticMesh*                            StaticMesh;                                        // 0x0008(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TArray<class UMaterialInterface*>             Materials;                                         // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
@@ -1736,16 +1674,16 @@ public:
 	class FName                                   PackageName;                                       // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FName                                   LayerName;                                         // 0x000C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableDistance;                                   // 0x0018(0x0001)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18B9[0x3];                                     // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18DD[0x3];                                     // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         ShowDistance;                                      // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bTileBaseOnLandscape;                              // 0x0020(0x0001)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIsTile;                                           // 0x0021(0x0001)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18BA[0x2];                                     // 0x0022(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18DE[0x2];                                     // 0x0022(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FIntPoint                              TileXY;                                            // 0x0024(0x0008)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bUseHLOD;                                          // 0x002C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bBakeShadow;                                       // 0x002D(0x0001)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bDynamicShadow;                                    // 0x002E(0x0001)(Edit, BlueprintVisible, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_18BB[0x1];                                     // 0x002F(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_18DF[0x1];                                     // 0x002F(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKuroStreamingLevelInfo) == 0x000004, "Wrong alignment on FKuroStreamingLevelInfo");
 static_assert(sizeof(FKuroStreamingLevelInfo) == 0x000030, "Wrong size on FKuroStreamingLevelInfo");
@@ -1792,6 +1730,59 @@ static_assert(offsetof(FKuroLandscapeInfo, PerComponentResolution) == 0x000024, 
 static_assert(offsetof(FKuroLandscapeInfo, PerTileResolution) == 0x00002C, "Member 'FKuroLandscapeInfo::PerTileResolution' has a wrong offset!");
 static_assert(offsetof(FKuroLandscapeInfo, TotalResolution) == 0x000034, "Member 'FKuroLandscapeInfo::TotalResolution' has a wrong offset!");
 static_assert(offsetof(FKuroLandscapeInfo, Bounds) == 0x00003C, "Member 'FKuroLandscapeInfo::Bounds' has a wrong offset!");
+
+// ScriptStruct KuroRenderingRuntimeBPPlugin.KuroWorldRainCustomData
+// 0x00A8 (0x00A8 - 0x0000)
+struct FKuroWorldRainCustomData final
+{
+public:
+	class FName                                   CurveName;                                         // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         CustomRandomIndex;                                 // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EKuroWorldRainCustomRandomDriver              Driver;                                            // 0x0010(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_18E0[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FKuroCurveFloat                        Curve;                                             // 0x0018(0x0090)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FKuroWorldRainCustomData) == 0x000008, "Wrong alignment on FKuroWorldRainCustomData");
+static_assert(sizeof(FKuroWorldRainCustomData) == 0x0000A8, "Wrong size on FKuroWorldRainCustomData");
+static_assert(offsetof(FKuroWorldRainCustomData, CurveName) == 0x000000, "Member 'FKuroWorldRainCustomData::CurveName' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainCustomData, CustomRandomIndex) == 0x00000C, "Member 'FKuroWorldRainCustomData::CustomRandomIndex' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainCustomData, Driver) == 0x000010, "Member 'FKuroWorldRainCustomData::Driver' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainCustomData, Curve) == 0x000018, "Member 'FKuroWorldRainCustomData::Curve' has a wrong offset!");
+
+// ScriptStruct KuroRenderingRuntimeBPPlugin.KuroWorldRainSpawnInfo
+// 0x0048 (0x0048 - 0x0000)
+struct FKuroWorldRainSpawnInfo final
+{
+public:
+	class UStaticMesh*                            RainMesh;                                          // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UMaterialInterface*                     RainMaterial;                                      // 0x0008(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         ArraySizeXY;                                       // 0x0010(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         ArraySizeZ;                                        // 0x0014(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SpawnRangeXY;                                      // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SpawnRangeZ;                                       // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SpawnRateSingle;                                   // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SpawnTimeWiggleNormalized;                         // 0x0024(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SpawnPositionWiggleNormalized;                     // 0x0028(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector2D                              LifeTimeRange;                                     // 0x002C(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector2D                              ScaleRange;                                        // 0x0034(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector2D                              MassRange;                                         // 0x003C(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         MobileSpawnScale;                                  // 0x0044(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FKuroWorldRainSpawnInfo) == 0x000008, "Wrong alignment on FKuroWorldRainSpawnInfo");
+static_assert(sizeof(FKuroWorldRainSpawnInfo) == 0x000048, "Wrong size on FKuroWorldRainSpawnInfo");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, RainMesh) == 0x000000, "Member 'FKuroWorldRainSpawnInfo::RainMesh' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, RainMaterial) == 0x000008, "Member 'FKuroWorldRainSpawnInfo::RainMaterial' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, ArraySizeXY) == 0x000010, "Member 'FKuroWorldRainSpawnInfo::ArraySizeXY' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, ArraySizeZ) == 0x000014, "Member 'FKuroWorldRainSpawnInfo::ArraySizeZ' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, SpawnRangeXY) == 0x000018, "Member 'FKuroWorldRainSpawnInfo::SpawnRangeXY' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, SpawnRangeZ) == 0x00001C, "Member 'FKuroWorldRainSpawnInfo::SpawnRangeZ' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, SpawnRateSingle) == 0x000020, "Member 'FKuroWorldRainSpawnInfo::SpawnRateSingle' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, SpawnTimeWiggleNormalized) == 0x000024, "Member 'FKuroWorldRainSpawnInfo::SpawnTimeWiggleNormalized' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, SpawnPositionWiggleNormalized) == 0x000028, "Member 'FKuroWorldRainSpawnInfo::SpawnPositionWiggleNormalized' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, LifeTimeRange) == 0x00002C, "Member 'FKuroWorldRainSpawnInfo::LifeTimeRange' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, ScaleRange) == 0x000034, "Member 'FKuroWorldRainSpawnInfo::ScaleRange' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, MassRange) == 0x00003C, "Member 'FKuroWorldRainSpawnInfo::MassRange' has a wrong offset!");
+static_assert(offsetof(FKuroWorldRainSpawnInfo, MobileSpawnScale) == 0x000044, "Member 'FKuroWorldRainSpawnInfo::MobileSpawnScale' has a wrong offset!");
 
 }
 

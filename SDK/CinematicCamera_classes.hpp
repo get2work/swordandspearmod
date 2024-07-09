@@ -27,7 +27,7 @@ public:
 	float                                         CraneArmLength;                                    // 0x02B0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bLockMountPitch;                                   // 0x02B4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bLockMountYaw;                                     // 0x02B5(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_277F[0x2];                                     // 0x02B6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_276A[0x2];                                     // 0x02B6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	class USceneComponent*                        TransformComponent;                                // 0x02B8(0x0008)(Edit, ExportObject, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	class USceneComponent*                        CraneYawControl;                                   // 0x02C0(0x0008)(Edit, ExportObject, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	class USceneComponent*                        CranePitchControl;                                 // 0x02C8(0x0008)(Edit, ExportObject, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
@@ -62,7 +62,7 @@ class ACameraRig_Rail final : public AActor
 public:
 	float                                         CurrentPositionOnRail;                             // 0x02A8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bLockOrientationToRail;                            // 0x02AC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2780[0x3];                                     // 0x02AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_276B[0x3];                                     // 0x02AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class USceneComponent*                        TransformComponent;                                // 0x02B0(0x0008)(Edit, ExportObject, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	class USplineComponent*                       RailSplineComponent;                               // 0x02B8(0x0008)(Edit, ExportObject, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	class USceneComponent*                        RailCameraMount;                                   // 0x02C0(0x0008)(Edit, ExportObject, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
@@ -89,12 +89,12 @@ static_assert(offsetof(ACameraRig_Rail, RailSplineComponent) == 0x0002B8, "Membe
 static_assert(offsetof(ACameraRig_Rail, RailCameraMount) == 0x0002C0, "Member 'ACameraRig_Rail::RailCameraMount' has a wrong offset!");
 
 // Class CinematicCamera.CineCameraActor
-// 0x0070 (0x0950 - 0x08E0)
+// 0x0070 (0x0980 - 0x0910)
 class ACineCameraActor : public ACameraActor
 {
 public:
-	struct FCameraLookatTrackingSettings          LookatTrackingSettings;                            // 0x08E0(0x0058)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2781[0x18];                                    // 0x0938(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FCameraLookatTrackingSettings          LookatTrackingSettings;                            // 0x0910(0x0058)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+	uint8                                         Pad_276C[0x18];                                    // 0x0968(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UCineCameraComponent* GetCineCameraComponent() const;
@@ -110,30 +110,30 @@ public:
 	}
 };
 static_assert(alignof(ACineCameraActor) == 0x000010, "Wrong alignment on ACineCameraActor");
-static_assert(sizeof(ACineCameraActor) == 0x000950, "Wrong size on ACineCameraActor");
-static_assert(offsetof(ACineCameraActor, LookatTrackingSettings) == 0x0008E0, "Member 'ACineCameraActor::LookatTrackingSettings' has a wrong offset!");
+static_assert(sizeof(ACineCameraActor) == 0x000980, "Wrong size on ACineCameraActor");
+static_assert(offsetof(ACineCameraActor, LookatTrackingSettings) == 0x000910, "Member 'ACineCameraActor::LookatTrackingSettings' has a wrong offset!");
 
 // Class CinematicCamera.CineCameraComponent
-// 0x0100 (0x0990 - 0x0890)
+// 0x0100 (0x09C0 - 0x08C0)
 class UCineCameraComponent final : public UCameraComponent
 {
 public:
-	struct FCameraFilmbackSettings                FilmbackSettings;                                  // 0x0890(0x000C)(Deprecated, NoDestructor, NativeAccessSpecifierPublic)
-	struct FCameraFilmbackSettings                Filmback;                                          // 0x089C(0x000C)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
-	struct FCameraLensSettings                    LensSettings;                                      // 0x08A8(0x0018)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-	struct FCameraFocusSettings                   FocusSettings;                                     // 0x08C0(0x0060)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
-	float                                         CurrentFocalLength;                                // 0x0920(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         CurrentAperture;                                   // 0x0924(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         CurrentFocalRegion;                                // 0x0928(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         CurrentFocusDistance;                              // 0x092C(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2782[0x8];                                     // 0x0930(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FNamedFilmbackPreset>           FilmbackPresets;                                   // 0x0938(0x0010)(ZeroConstructor, Config, Protected, NativeAccessSpecifierProtected)
-	TArray<struct FNamedLensPreset>               LensPresets;                                       // 0x0948(0x0010)(ZeroConstructor, Config, Protected, NativeAccessSpecifierProtected)
-	class FString                                 DefaultFilmbackPresetName;                         // 0x0958(0x0010)(ZeroConstructor, Config, Deprecated, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	class FString                                 DefaultFilmbackPreset;                             // 0x0968(0x0010)(ZeroConstructor, Config, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	class FString                                 DefaultLensPresetName;                             // 0x0978(0x0010)(ZeroConstructor, Config, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	float                                         DefaultLensFocalLength;                            // 0x0988(0x0004)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	float                                         DefaultLensFStop;                                  // 0x098C(0x0004)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	struct FCameraFilmbackSettings                FilmbackSettings;                                  // 0x08C0(0x000C)(Deprecated, NoDestructor, NativeAccessSpecifierPublic)
+	struct FCameraFilmbackSettings                Filmback;                                          // 0x08CC(0x000C)(Edit, BlueprintVisible, Interp, NoDestructor, NativeAccessSpecifierPublic)
+	struct FCameraLensSettings                    LensSettings;                                      // 0x08D8(0x0018)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
+	struct FCameraFocusSettings                   FocusSettings;                                     // 0x08F0(0x0060)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+	float                                         CurrentFocalLength;                                // 0x0950(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         CurrentAperture;                                   // 0x0954(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         CurrentFocalRegion;                                // 0x0958(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         CurrentFocusDistance;                              // 0x095C(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_276D[0x8];                                     // 0x0960(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FNamedFilmbackPreset>           FilmbackPresets;                                   // 0x0968(0x0010)(ZeroConstructor, Config, Protected, NativeAccessSpecifierProtected)
+	TArray<struct FNamedLensPreset>               LensPresets;                                       // 0x0978(0x0010)(ZeroConstructor, Config, Protected, NativeAccessSpecifierProtected)
+	class FString                                 DefaultFilmbackPresetName;                         // 0x0988(0x0010)(ZeroConstructor, Config, Deprecated, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	class FString                                 DefaultFilmbackPreset;                             // 0x0998(0x0010)(ZeroConstructor, Config, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	class FString                                 DefaultLensPresetName;                             // 0x09A8(0x0010)(ZeroConstructor, Config, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         DefaultLensFocalLength;                            // 0x09B8(0x0004)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         DefaultLensFStop;                                  // 0x09BC(0x0004)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 
 public:
 	static TArray<struct FNamedFilmbackPreset> GetFilmbackPresetsCopy();
@@ -160,22 +160,22 @@ public:
 	}
 };
 static_assert(alignof(UCineCameraComponent) == 0x000010, "Wrong alignment on UCineCameraComponent");
-static_assert(sizeof(UCineCameraComponent) == 0x000990, "Wrong size on UCineCameraComponent");
-static_assert(offsetof(UCineCameraComponent, FilmbackSettings) == 0x000890, "Member 'UCineCameraComponent::FilmbackSettings' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, Filmback) == 0x00089C, "Member 'UCineCameraComponent::Filmback' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, LensSettings) == 0x0008A8, "Member 'UCineCameraComponent::LensSettings' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, FocusSettings) == 0x0008C0, "Member 'UCineCameraComponent::FocusSettings' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, CurrentFocalLength) == 0x000920, "Member 'UCineCameraComponent::CurrentFocalLength' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, CurrentAperture) == 0x000924, "Member 'UCineCameraComponent::CurrentAperture' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, CurrentFocalRegion) == 0x000928, "Member 'UCineCameraComponent::CurrentFocalRegion' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, CurrentFocusDistance) == 0x00092C, "Member 'UCineCameraComponent::CurrentFocusDistance' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, FilmbackPresets) == 0x000938, "Member 'UCineCameraComponent::FilmbackPresets' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, LensPresets) == 0x000948, "Member 'UCineCameraComponent::LensPresets' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, DefaultFilmbackPresetName) == 0x000958, "Member 'UCineCameraComponent::DefaultFilmbackPresetName' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, DefaultFilmbackPreset) == 0x000968, "Member 'UCineCameraComponent::DefaultFilmbackPreset' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, DefaultLensPresetName) == 0x000978, "Member 'UCineCameraComponent::DefaultLensPresetName' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, DefaultLensFocalLength) == 0x000988, "Member 'UCineCameraComponent::DefaultLensFocalLength' has a wrong offset!");
-static_assert(offsetof(UCineCameraComponent, DefaultLensFStop) == 0x00098C, "Member 'UCineCameraComponent::DefaultLensFStop' has a wrong offset!");
+static_assert(sizeof(UCineCameraComponent) == 0x0009C0, "Wrong size on UCineCameraComponent");
+static_assert(offsetof(UCineCameraComponent, FilmbackSettings) == 0x0008C0, "Member 'UCineCameraComponent::FilmbackSettings' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, Filmback) == 0x0008CC, "Member 'UCineCameraComponent::Filmback' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, LensSettings) == 0x0008D8, "Member 'UCineCameraComponent::LensSettings' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, FocusSettings) == 0x0008F0, "Member 'UCineCameraComponent::FocusSettings' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, CurrentFocalLength) == 0x000950, "Member 'UCineCameraComponent::CurrentFocalLength' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, CurrentAperture) == 0x000954, "Member 'UCineCameraComponent::CurrentAperture' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, CurrentFocalRegion) == 0x000958, "Member 'UCineCameraComponent::CurrentFocalRegion' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, CurrentFocusDistance) == 0x00095C, "Member 'UCineCameraComponent::CurrentFocusDistance' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, FilmbackPresets) == 0x000968, "Member 'UCineCameraComponent::FilmbackPresets' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, LensPresets) == 0x000978, "Member 'UCineCameraComponent::LensPresets' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, DefaultFilmbackPresetName) == 0x000988, "Member 'UCineCameraComponent::DefaultFilmbackPresetName' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, DefaultFilmbackPreset) == 0x000998, "Member 'UCineCameraComponent::DefaultFilmbackPreset' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, DefaultLensPresetName) == 0x0009A8, "Member 'UCineCameraComponent::DefaultLensPresetName' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, DefaultLensFocalLength) == 0x0009B8, "Member 'UCineCameraComponent::DefaultLensFocalLength' has a wrong offset!");
+static_assert(offsetof(UCineCameraComponent, DefaultLensFStop) == 0x0009BC, "Member 'UCineCameraComponent::DefaultLensFStop' has a wrong offset!");
 
 }
 

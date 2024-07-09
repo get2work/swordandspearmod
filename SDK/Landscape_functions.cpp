@@ -214,6 +214,25 @@ void ALandscapeProxy::EditorSetLandscapeMaterial(class UMaterialInterface* NewLa
 }
 
 
+// Function Landscape.LandscapeProxy.GenerateLandscapeLayerParams
+// (Final, Native, Public, BlueprintCallable)
+
+void ALandscapeProxy::GenerateLandscapeLayerParams()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LandscapeProxy", "GenerateLandscapeLayerParams");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function Landscape.LandscapeProxy.LandscapeExportHeightmapToRenderTarget
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:

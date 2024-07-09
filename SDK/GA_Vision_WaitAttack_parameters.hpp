@@ -17,92 +17,93 @@ namespace SDK::Params
 {
 
 // Function GA_Vision_WaitAttack.GA_Vision_WaitAttack_C.ExecuteUbergraph_GA_Vision_WaitAttack
-// 0x0188 (0x0188 - 0x0000)
+// 0x0208 (0x0208 - 0x0000)
 struct GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FGameplayTag                           K2Node_CustomEvent_Tag_4;                          // 0x0004(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate;              // 0x0010(0x0014)(ZeroConstructor, NoDestructor)
-	struct FGameplayTag                           ___struct_Variable;                                // 0x0024(0x000C)(NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_1;            // 0x0030(0x0014)(ZeroConstructor, NoDestructor)
-	struct FGameplayTag                           K2Node_CustomEvent_Tag_3;                          // 0x0044(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
-	struct FGameplayTag                           ___struct_Variable_1;                              // 0x0050(0x000C)(NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_2;            // 0x005C(0x0014)(ZeroConstructor, NoDestructor)
-	struct FGameplayTag                           K2Node_CustomEvent_Tag_2;                          // 0x0070(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
-	struct FGameplayTag                           ___struct_Variable_2;                              // 0x007C(0x000C)(NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_3;            // 0x0088(0x0014)(ZeroConstructor, NoDestructor)
-	struct FGameplayTag                           K2Node_CustomEvent_Tag_1;                          // 0x009C(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
-	struct FGameplayTag                           ___struct_Variable_3;                              // 0x00A8(0x000C)(NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_4;            // 0x00B4(0x0014)(ZeroConstructor, NoDestructor)
-	struct FGameplayTag                           K2Node_CustomEvent_Tag;                            // 0x00C8(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
-	struct FGameplayTag                           ___struct_Variable_4;                              // 0x00D4(0x000C)(NoDestructor, HasGetValueTypeHash)
-	struct FGameplayTag                           ___struct_Variable_5;                              // 0x00E0(0x000C)(NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3CD5[0x4];                                     // 0x00EC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc__________;                                // 0x00F0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_____ID___ID;                              // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_GetSummonerEntityId_ReturnValue;          // 0x00FC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc_____ID_______;                            // 0x0100(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_____ID___________;                        // 0x0108(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3CD6[0x3];                                     // 0x0109(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayTag                           K2Node_CustomEvent_Tag_5;                          // 0x010C(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
-	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue;           // 0x0118(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0120(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3CD7[0x7];                                     // 0x0121(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue_1;         // 0x0128(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0130(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3CD8[0x7];                                     // 0x0131(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue_2;         // 0x0138(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3CD9[0x7];                                     // 0x0141(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue_3;         // 0x0148(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_3;                    // 0x0150(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3CDA[0x7];                                     // 0x0151(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue_4;         // 0x0158(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_4;                    // 0x0160(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3CDB[0x3];                                     // 0x0161(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_5;            // 0x0164(0x0014)(ZeroConstructor, NoDestructor)
-	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue_5;         // 0x0178(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_5;                    // 0x0180(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate;              // 0x0010(0x0028)(ZeroConstructor)
+	struct FGameplayTag                           ___struct_Variable;                                // 0x0038(0x000C)(NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3416[0x4];                                     // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_1;            // 0x0048(0x0028)(ZeroConstructor)
+	struct FGameplayTag                           K2Node_CustomEvent_Tag_3;                          // 0x0070(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
+	struct FGameplayTag                           ___struct_Variable_1;                              // 0x007C(0x000C)(NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_2;            // 0x0088(0x0028)(ZeroConstructor)
+	struct FGameplayTag                           K2Node_CustomEvent_Tag_2;                          // 0x00B0(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
+	struct FGameplayTag                           ___struct_Variable_2;                              // 0x00BC(0x000C)(NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_3;            // 0x00C8(0x0028)(ZeroConstructor)
+	struct FGameplayTag                           K2Node_CustomEvent_Tag_1;                          // 0x00F0(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
+	struct FGameplayTag                           ___struct_Variable_3;                              // 0x00FC(0x000C)(NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_4;            // 0x0108(0x0028)(ZeroConstructor)
+	struct FGameplayTag                           K2Node_CustomEvent_Tag;                            // 0x0130(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
+	struct FGameplayTag                           ___struct_Variable_4;                              // 0x013C(0x000C)(NoDestructor, HasGetValueTypeHash)
+	struct FGameplayTag                           ___struct_Variable_5;                              // 0x0148(0x000C)(NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3417[0x4];                                     // 0x0154(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     CallFunc__________;                                // 0x0158(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_____ID___ID;                              // 0x0160(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_GetSummonerEntityId_ReturnValue;          // 0x0164(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc_____ID_______;                            // 0x0168(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_____ID___________;                        // 0x0170(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3418[0x3];                                     // 0x0171(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FGameplayTag                           K2Node_CustomEvent_Tag_5;                          // 0x0174(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
+	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue;           // 0x0180(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0188(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3419[0x7];                                     // 0x0189(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue_1;         // 0x0190(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0198(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_341A[0x7];                                     // 0x0199(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue_2;         // 0x01A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x01A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_341B[0x7];                                     // 0x01A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue_3;         // 0x01B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_3;                    // 0x01B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_341C[0x7];                                     // 0x01B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue_4;         // 0x01C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_4;                    // 0x01C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_341D[0x7];                                     // 0x01C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_5;            // 0x01D0(0x0028)(ZeroConstructor)
+	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue_5;         // 0x01F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_5;                    // 0x0200(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack) == 0x000008, "Wrong alignment on GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack");
-static_assert(sizeof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack) == 0x000188, "Wrong size on GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack");
+static_assert(sizeof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack) == 0x000208, "Wrong size on GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack");
 static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, EntryPoint) == 0x000000, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::EntryPoint' has a wrong offset!");
 static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CustomEvent_Tag_4) == 0x000004, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CustomEvent_Tag_4' has a wrong offset!");
 static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CreateDelegate_OutputDelegate) == 0x000010, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CreateDelegate_OutputDelegate' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable) == 0x000024, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CreateDelegate_OutputDelegate_1) == 0x000030, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CreateDelegate_OutputDelegate_1' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CustomEvent_Tag_3) == 0x000044, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CustomEvent_Tag_3' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable_1) == 0x000050, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable_1' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CreateDelegate_OutputDelegate_2) == 0x00005C, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CreateDelegate_OutputDelegate_2' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CustomEvent_Tag_2) == 0x000070, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CustomEvent_Tag_2' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable_2) == 0x00007C, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable_2' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CreateDelegate_OutputDelegate_3) == 0x000088, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CreateDelegate_OutputDelegate_3' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CustomEvent_Tag_1) == 0x00009C, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CustomEvent_Tag_1' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable_3) == 0x0000A8, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable_3' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CreateDelegate_OutputDelegate_4) == 0x0000B4, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CreateDelegate_OutputDelegate_4' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CustomEvent_Tag) == 0x0000C8, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CustomEvent_Tag' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable_4) == 0x0000D4, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable_4' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable_5) == 0x0000E0, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable_5' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc__________) == 0x0000F0, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc__________' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_____ID___ID) == 0x0000F8, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_____ID___ID' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_GetSummonerEntityId_ReturnValue) == 0x0000FC, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_GetSummonerEntityId_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_____ID_______) == 0x000100, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_____ID_______' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_____ID___________) == 0x000108, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_____ID___________' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CustomEvent_Tag_5) == 0x00010C, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CustomEvent_Tag_5' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue) == 0x000118, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue) == 0x000120, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue_1) == 0x000128, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue_1) == 0x000130, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue_2) == 0x000138, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue_2) == 0x000140, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue_3) == 0x000148, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue_3) == 0x000150, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue_4) == 0x000158, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue_4' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue_4) == 0x000160, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue_4' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CreateDelegate_OutputDelegate_5) == 0x000164, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CreateDelegate_OutputDelegate_5' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue_5) == 0x000178, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue_5' has a wrong offset!");
-static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue_5) == 0x000180, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue_5' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable) == 0x000038, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CreateDelegate_OutputDelegate_1) == 0x000048, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CreateDelegate_OutputDelegate_1' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CustomEvent_Tag_3) == 0x000070, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CustomEvent_Tag_3' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable_1) == 0x00007C, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable_1' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CreateDelegate_OutputDelegate_2) == 0x000088, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CreateDelegate_OutputDelegate_2' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CustomEvent_Tag_2) == 0x0000B0, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CustomEvent_Tag_2' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable_2) == 0x0000BC, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable_2' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CreateDelegate_OutputDelegate_3) == 0x0000C8, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CreateDelegate_OutputDelegate_3' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CustomEvent_Tag_1) == 0x0000F0, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CustomEvent_Tag_1' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable_3) == 0x0000FC, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable_3' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CreateDelegate_OutputDelegate_4) == 0x000108, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CreateDelegate_OutputDelegate_4' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CustomEvent_Tag) == 0x000130, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CustomEvent_Tag' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable_4) == 0x00013C, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable_4' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, ___struct_Variable_5) == 0x000148, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::___struct_Variable_5' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc__________) == 0x000158, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc__________' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_____ID___ID) == 0x000160, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_____ID___ID' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_GetSummonerEntityId_ReturnValue) == 0x000164, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_GetSummonerEntityId_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_____ID_______) == 0x000168, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_____ID_______' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_____ID___________) == 0x000170, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_____ID___________' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CustomEvent_Tag_5) == 0x000174, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CustomEvent_Tag_5' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue) == 0x000180, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue) == 0x000188, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue_1) == 0x000190, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue_1) == 0x000198, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue_2) == 0x0001A0, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue_2) == 0x0001A8, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue_3) == 0x0001B0, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue_3) == 0x0001B8, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue_4) == 0x0001C0, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue_4' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue_4) == 0x0001C8, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue_4' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, K2Node_CreateDelegate_OutputDelegate_5) == 0x0001D0, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::K2Node_CreateDelegate_OutputDelegate_5' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_WaitGameplayTagAdd_ReturnValue_5) == 0x0001F8, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_WaitGameplayTagAdd_ReturnValue_5' has a wrong offset!");
+static_assert(offsetof(GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack, CallFunc_IsValid_ReturnValue_5) == 0x000200, "Member 'GA_Vision_WaitAttack_C_ExecuteUbergraph_GA_Vision_WaitAttack::CallFunc_IsValid_ReturnValue_5' has a wrong offset!");
 
 // Function GA_Vision_WaitAttack.GA_Vision_WaitAttack_C.Added_21071CB943CD992BF8EFD6A3CB2AA2EF
 // 0x000C (0x000C - 0x0000)
@@ -180,7 +181,7 @@ public:
 	class ATsBaseCharacter_C*                     K2Node_DynamicCast_AsTs_Base_Character;            // 0x0010(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0019(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3CDC[0x2];                                     // 0x001A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_341E[0x2];                                     // 0x001A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_____ID___ID;                              // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(GA_Vision_WaitAttack_C_K_____) == 0x000008, "Wrong alignment on GA_Vision_WaitAttack_C_K_____");

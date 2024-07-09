@@ -16,22 +16,22 @@
 namespace SDK
 {
 
-// BlueprintGeneratedClass KuroSceneInteraction_52.TPrefab_SM_Pro_HuanXiangBox_03_CBT3_C
+// BlueprintGeneratedClass KuroSceneInteraction_52.TPrefab_SM_Pro_FaDian_3_C
 // 0x0000 (0x02B0 - 0x02B0)
-class KuroSceneInteraction_52::ATPrefab_SM_Pro_HuanXiangBox_03_CBT3_C final : public ALevelScriptActor
+class KuroSceneInteraction_52::ATPrefab_SM_Pro_FaDian_3_C final : public ALevelScriptActor
 {
 public:
 	static class UClass* StaticClass()
 	{
-		return StaticBPGeneratedClassImpl<"BlueprintGeneratedClass KuroSceneInteraction_52.TPrefab_SM_Pro_HuanXiangBox_03_CBT3_C", true, "TPrefab_SM_Pro_HuanXiangBox_03_CBT3_C">();
+		return StaticBPGeneratedClassImpl<"BlueprintGeneratedClass KuroSceneInteraction_52.TPrefab_SM_Pro_FaDian_3_C", true, "TPrefab_SM_Pro_FaDian_3_C">();
 	}
-	static class KuroSceneInteraction_52::ATPrefab_SM_Pro_HuanXiangBox_03_CBT3_C* GetDefaultObj()
+	static class KuroSceneInteraction_52::ATPrefab_SM_Pro_FaDian_3_C* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<KuroSceneInteraction_52::ATPrefab_SM_Pro_HuanXiangBox_03_CBT3_C>();
+		return GetDefaultObjImpl<KuroSceneInteraction_52::ATPrefab_SM_Pro_FaDian_3_C>();
 	}
 };
-static_assert(alignof(KuroSceneInteraction_52::ATPrefab_SM_Pro_HuanXiangBox_03_CBT3_C) == 0x000008, "Wrong alignment on KuroSceneInteraction_52::ATPrefab_SM_Pro_HuanXiangBox_03_CBT3_C");
-static_assert(sizeof(KuroSceneInteraction_52::ATPrefab_SM_Pro_HuanXiangBox_03_CBT3_C) == 0x0002B0, "Wrong size on KuroSceneInteraction_52::ATPrefab_SM_Pro_HuanXiangBox_03_CBT3_C");
+static_assert(alignof(KuroSceneInteraction_52::ATPrefab_SM_Pro_FaDian_3_C) == 0x000008, "Wrong alignment on KuroSceneInteraction_52::ATPrefab_SM_Pro_FaDian_3_C");
+static_assert(sizeof(KuroSceneInteraction_52::ATPrefab_SM_Pro_FaDian_3_C) == 0x0002B0, "Wrong size on KuroSceneInteraction_52::ATPrefab_SM_Pro_FaDian_3_C");
 
 }
 

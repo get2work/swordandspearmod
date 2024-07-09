@@ -10,31 +10,31 @@
 
 #include "Basic.hpp"
 
-#include "SSceneDecorationConfig_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "SWeaponSocket_structs.hpp"
-#include "ECamp_structs.hpp"
+#include "SSceneUITagConfig_structs.hpp"
 #include "SWeaponSocketItem_structs.hpp"
 #include "SManipulateConfig_structs.hpp"
 #include "SAiWeaponSocket_structs.hpp"
-#include "SParkourConfig_structs.hpp"
-#include "SSceneUITagConfig_structs.hpp"
+#include "SWeaponSocket_structs.hpp"
+#include "SSceneDecorationConfig_structs.hpp"
 #include "SCharacterFightInfo_structs.hpp"
+#include "SConditionGroup_structs.hpp"
+#include "SInteractionConfig_structs.hpp"
 #include "SSkillMontage_structs.hpp"
+#include "SParkourConfig_structs.hpp"
+#include "SSequencesNetwork_structs.hpp"
 #include "SCamp_structs.hpp"
+#include "ECamp_structs.hpp"
 #include "SHitMapping_structs.hpp"
+#include "SUiCameraAnimationSettings_structs.hpp"
 #include "SAIConfig_structs.hpp"
 #include "SUiCameraAnimationBlendSettings_structs.hpp"
-#include "SUiCameraAnimationSettings_structs.hpp"
-#include "SInteractionConfig_structs.hpp"
 #include "SCipherGameplay_structs.hpp"
-#include "SConditionGroup_structs.hpp"
 #include "SGMOrderInfo_structs.hpp"
-#include "SSequencesNetwork_structs.hpp"
 #include "SVisionData_structs.hpp"
 #include "SServerInfo_structs.hpp"
-#include "SModelConfig_structs.hpp"
 #include "SRoleQualityInfo_structs.hpp"
+#include "SModelConfig_structs.hpp"
 
 
 namespace SDK::Params
@@ -48,10 +48,10 @@ public:
 	class FString                                 Row;                                               // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bSucc;                                             // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33D6[0x7];                                     // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33B6[0x7];                                     // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSRoleQualityInfo                      Result;                                            // 0x0020(0x0080)(Parm, OutParm, HasGetValueTypeHash)
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x00A0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33D7[0x4];                                     // 0x00AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33B7[0x4];                                     // 0x00AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSRoleQualityInfo                      CallFunc_GetDataTableRowFromName_OutRow;           // 0x00B0(0x0080)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0130(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
@@ -73,10 +73,10 @@ public:
 	class FString                                 Row;                                               // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bSucc;                                             // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33D8[0x7];                                     // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33B8[0x7];                                     // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSModelConfig                          Result;                                            // 0x0020(0x03B0)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x03D0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33D9[0x4];                                     // 0x03DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33B9[0x4];                                     // 0x03DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSModelConfig                          CallFunc_GetDataTableRowFromName_OutRow;           // 0x03E0(0x03B0)(ContainsInstancedReference, HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0790(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
@@ -101,15 +101,15 @@ public:
 	int32                                         ___int_Array_Index_Variable;                       // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Loop_Counter_Variable;                      // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33DA[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33BA[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0038(0x0010)(ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x004C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33DB[0x7];                                     // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33BB[0x7];                                     // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSServerInfo                           CallFunc_GetDataTableRowFromName_OutRow;           // 0x0060(0x0048)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x00A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33DC[0x3];                                     // 0x00A9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33BC[0x3];                                     // 0x00A9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x00AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(DataTableUtil_C_LoadServerInfo) == 0x000008, "Wrong alignment on DataTableUtil_C_LoadServerInfo");
@@ -129,28 +129,28 @@ static_assert(offsetof(DataTableUtil_C_LoadServerInfo, CallFunc_GetDataTableRowF
 static_assert(offsetof(DataTableUtil_C_LoadServerInfo, CallFunc_Array_Add_ReturnValue) == 0x0000AC, "Member 'DataTableUtil_C_LoadServerInfo::CallFunc_Array_Add_ReturnValue' has a wrong offset!");
 
 // Function DataTableUtil.DataTableUtil_C.LoadVisionInfo
-// 0x0160 (0x0160 - 0x0000)
+// 0x0210 (0x0210 - 0x0000)
 struct DataTableUtil_C_LoadVisionInfo final
 {
 public:
 	class FString                                 PhantomId;                                         // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSVisionData                           VisionConfig;                                      // 0x0018(0x0098)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
-	bool                                          Found;                                             // 0x00B0(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33DD[0x3];                                     // 0x00B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x00B4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSVisionData                           CallFunc_GetDataTableRowFromName_OutRow;           // 0x00C0(0x0098)(ContainsInstancedReference, HasGetValueTypeHash)
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0158(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FSVisionData                           VisionConfig;                                      // 0x0018(0x00F0)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+	bool                                          Found;                                             // 0x0108(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_33BD[0x3];                                     // 0x0109(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x010C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSVisionData                           CallFunc_GetDataTableRowFromName_OutRow;           // 0x0118(0x00F0)(ContainsInstancedReference, HasGetValueTypeHash)
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0208(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(DataTableUtil_C_LoadVisionInfo) == 0x000008, "Wrong alignment on DataTableUtil_C_LoadVisionInfo");
-static_assert(sizeof(DataTableUtil_C_LoadVisionInfo) == 0x000160, "Wrong size on DataTableUtil_C_LoadVisionInfo");
+static_assert(sizeof(DataTableUtil_C_LoadVisionInfo) == 0x000210, "Wrong size on DataTableUtil_C_LoadVisionInfo");
 static_assert(offsetof(DataTableUtil_C_LoadVisionInfo, PhantomId) == 0x000000, "Member 'DataTableUtil_C_LoadVisionInfo::PhantomId' has a wrong offset!");
 static_assert(offsetof(DataTableUtil_C_LoadVisionInfo, __WorldContext) == 0x000010, "Member 'DataTableUtil_C_LoadVisionInfo::__WorldContext' has a wrong offset!");
 static_assert(offsetof(DataTableUtil_C_LoadVisionInfo, VisionConfig) == 0x000018, "Member 'DataTableUtil_C_LoadVisionInfo::VisionConfig' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadVisionInfo, Found) == 0x0000B0, "Member 'DataTableUtil_C_LoadVisionInfo::Found' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadVisionInfo, CallFunc_Conv_StringToName_ReturnValue) == 0x0000B4, "Member 'DataTableUtil_C_LoadVisionInfo::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadVisionInfo, CallFunc_GetDataTableRowFromName_OutRow) == 0x0000C0, "Member 'DataTableUtil_C_LoadVisionInfo::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadVisionInfo, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000158, "Member 'DataTableUtil_C_LoadVisionInfo::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadVisionInfo, Found) == 0x000108, "Member 'DataTableUtil_C_LoadVisionInfo::Found' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadVisionInfo, CallFunc_Conv_StringToName_ReturnValue) == 0x00010C, "Member 'DataTableUtil_C_LoadVisionInfo::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadVisionInfo, CallFunc_GetDataTableRowFromName_OutRow) == 0x000118, "Member 'DataTableUtil_C_LoadVisionInfo::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadVisionInfo, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000208, "Member 'DataTableUtil_C_LoadVisionInfo::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
 
 // Function DataTableUtil.DataTableUtil_C.LoadSeqNetworksInfo
 // 0x0138 (0x0138 - 0x0000)
@@ -162,7 +162,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSSequencesNetwork                     OutInfo;                                           // 0x0020(0x0080)(Parm, OutParm, HasGetValueTypeHash)
 	bool                                          OutIsFound;                                        // 0x00A0(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33DE[0x3];                                     // 0x00A1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33BE[0x3];                                     // 0x00A1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x00A4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSSequencesNetwork                     CallFunc_GetDataTableRowFromName_OutRow;           // 0x00B0(0x0080)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0130(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -202,7 +202,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSConditionGroup                       OutConfig;                                         // 0x0018(0x0050)(Parm, OutParm, HasGetValueTypeHash)
 	bool                                          OutFound;                                          // 0x0068(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33DF[0x3];                                     // 0x0069(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33BF[0x3];                                     // 0x0069(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x006C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSConditionGroup                       CallFunc_GetDataTableRowFromName_OutRow;           // 0x0078(0x0050)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x00C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -226,7 +226,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSCipherGameplay                       OutConfig;                                         // 0x0018(0x0058)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
 	bool                                          OutFound;                                          // 0x0070(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33E0[0x3];                                     // 0x0071(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33C0[0x3];                                     // 0x0071(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0074(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSCipherGameplay                       CallFunc_GetDataTableRowFromName_OutRow;           // 0x0080(0x0058)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x00D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -250,7 +250,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSInteractionConfig                    OuConfig;                                          // 0x0018(0x00D0)(Parm, OutParm, HasGetValueTypeHash)
 	bool                                          OutFound;                                          // 0x00E8(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33E1[0x3];                                     // 0x00E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33C1[0x3];                                     // 0x00E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x00EC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSInteractionConfig                    CallFunc_GetDataTableRowFromName_OutRow;           // 0x00F8(0x00D0)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x01C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -274,7 +274,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSUiCameraAnimationSettings            ReturnValue;                                       // 0x0018(0x0198)(Parm, OutParm, ReturnParm, HasGetValueTypeHash)
 	bool                                          bFound;                                            // 0x01B0(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33E2[0x3];                                     // 0x01B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33C2[0x3];                                     // 0x01B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x01B4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSUiCameraAnimationSettings            CallFunc_GetDataTableRowFromName_OutRow;           // 0x01C0(0x0198)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0358(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -298,7 +298,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSUiCameraAnimationBlendSettings       ReturnValue;                                       // 0x0018(0x00C0)(Parm, OutParm, ReturnParm, HasGetValueTypeHash)
 	bool                                          bFound;                                            // 0x00D8(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33E3[0x3];                                     // 0x00D9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33C3[0x3];                                     // 0x00D9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x00DC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSUiCameraAnimationBlendSettings       CallFunc_GetDataTableRowFromName_OutRow;           // 0x00E8(0x00C0)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x01A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -322,7 +322,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSAIConfig                             Out_Row;                                           // 0x0018(0x0050)(Parm, OutParm, HasGetValueTypeHash)
 	bool                                          OutFound;                                          // 0x0068(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33E4[0x3];                                     // 0x0069(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33C4[0x3];                                     // 0x0069(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x006C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSAIConfig                             CallFunc_GetDataTableRowFromName_OutRow;           // 0x0078(0x0050)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x00C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -343,20 +343,20 @@ struct DataTableUtil_C_LoadCampConfig final
 {
 public:
 	int32                                         CampNum;                                           // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33E5[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33C5[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSCamp                                 CampInfo;                                          // 0x0010(0x0010)(Parm, OutParm, HasGetValueTypeHash)
 	bool                                          Found;                                             // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33E6[0x3];                                     // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33C6[0x3];                                     // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   NewLocalVar_2;                                     // 0x0024(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 NewLocalVar_1;                                     // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor, UObjectWrapper, HasGetValueTypeHash)
 	ECamp                                         NewLocalVar_0;                                     // 0x0040(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         CallFunc_Conv_IntToByte_ReturnValue;               // 0x0041(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         CallFunc_GetValidValue_ReturnValue;                // 0x0042(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33E7[0x5];                                     // 0x0043(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33C7[0x5];                                     // 0x0043(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_GetEnumeratorUserFriendlyName_ReturnValue; // 0x0048(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0058(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33E8[0x4];                                     // 0x0064(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33C8[0x4];                                     // 0x0064(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSCamp                                 CallFunc_GetDataTableRowFromName_OutRow;           // 0x0068(0x0010)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0078(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
@@ -382,14 +382,14 @@ struct DataTableUtil_C_LoadHitMapConfig final
 {
 public:
 	int32                                         MapId;                                             // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33E9[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33C9[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSHitMapping                           Result;                                            // 0x0010(0x0028)(Parm, OutParm, HasGetValueTypeHash)
 	bool                                          Found;                                             // 0x0038(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33EA[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33CA[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x0040(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0050(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33EB[0x4];                                     // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33CB[0x4];                                     // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSHitMapping                           CallFunc_GetDataTableRowFromName_OutRow;           // 0x0060(0x0028)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0088(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
@@ -410,7 +410,7 @@ struct DataTableUtil_C_GetCampNum final
 {
 public:
 	int32                                         Camp;                                              // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33EC[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33CC[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	ECamp                                         Num;                                               // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         CallFunc_Conv_IntToByte_ReturnValue;               // 0x0011(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -435,15 +435,15 @@ public:
 	int32                                         ___int_Array_Index_Variable;                       // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Loop_Counter_Variable;                      // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33ED[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33CD[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0038(0x0010)(ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x004C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33EE[0x7];                                     // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33CE[0x7];                                     // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSCamp                                 CallFunc_GetDataTableRowFromName_OutRow;           // 0x0060(0x0010)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33EF[0x3];                                     // 0x0071(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33CF[0x3];                                     // 0x0071(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0074(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(DataTableUtil_C_LoadAllCampConfigs) == 0x000008, "Wrong alignment on DataTableUtil_C_LoadAllCampConfigs");
@@ -468,11 +468,11 @@ struct DataTableUtil_C_LoadParkourConfig final
 {
 public:
 	class FName                                   RowName;                                           // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33F0[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33D0[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSParkourConfig                        __L;                                               // 0x0018(0x00F0)(Parm, OutParm, HasGetValueTypeHash)
 	bool                                          Found;                                             // 0x0108(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33F1[0x7];                                     // 0x0109(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33D1[0x7];                                     // 0x0109(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSParkourConfig                        CallFunc_GetDataTableRowFromName_OutRow;           // 0x0110(0x00F0)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0200(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
@@ -496,15 +496,15 @@ public:
 	int32                                         ___int_Array_Index_Variable;                       // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Loop_Counter_Variable;                      // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33F2[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33D2[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0038(0x0010)(ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x004C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33F3[0x7];                                     // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33D3[0x7];                                     // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSSkillMontage                         CallFunc_GetDataTableRowFromName_OutRow;           // 0x0060(0x0080)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x00E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33F4[0x3];                                     // 0x00E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33D4[0x3];                                     // 0x00E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x00E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(DataTableUtil_C_LoadAllSkillMontages) == 0x000008, "Wrong alignment on DataTableUtil_C_LoadAllSkillMontages");
@@ -524,30 +524,30 @@ static_assert(offsetof(DataTableUtil_C_LoadAllSkillMontages, CallFunc_GetDataTab
 static_assert(offsetof(DataTableUtil_C_LoadAllSkillMontages, CallFunc_Array_Add_ReturnValue) == 0x0000E4, "Member 'DataTableUtil_C_LoadAllSkillMontages::CallFunc_Array_Add_ReturnValue' has a wrong offset!");
 
 // Function DataTableUtil.DataTableUtil_C.LoadCharacterFightInfo
-// 0x0158 (0x0158 - 0x0000)
+// 0x0398 (0x0398 - 0x0000)
 struct DataTableUtil_C_LoadCharacterFightInfo final
 {
 public:
 	class UDataTable*                             CharacterFightInfo;                                // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CharacterResourcePath;                             // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSCharacterFightInfo                   OutInfo;                                           // 0x0020(0x0090)(Parm, OutParm, HasGetValueTypeHash)
-	bool                                          OutIsFound;                                        // 0x00B0(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33F5[0x3];                                     // 0x00B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x00B4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSCharacterFightInfo                   CallFunc_GetDataTableRowFromName_OutRow;           // 0x00C0(0x0090)(HasGetValueTypeHash)
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0150(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FSCharacterFightInfo                   OutInfo;                                           // 0x0020(0x01B0)(Parm, OutParm, HasGetValueTypeHash)
+	bool                                          OutIsFound;                                        // 0x01D0(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_33D5[0x3];                                     // 0x01D1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x01D4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSCharacterFightInfo                   CallFunc_GetDataTableRowFromName_OutRow;           // 0x01E0(0x01B0)(HasGetValueTypeHash)
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0390(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(DataTableUtil_C_LoadCharacterFightInfo) == 0x000008, "Wrong alignment on DataTableUtil_C_LoadCharacterFightInfo");
-static_assert(sizeof(DataTableUtil_C_LoadCharacterFightInfo) == 0x000158, "Wrong size on DataTableUtil_C_LoadCharacterFightInfo");
+static_assert(sizeof(DataTableUtil_C_LoadCharacterFightInfo) == 0x000398, "Wrong size on DataTableUtil_C_LoadCharacterFightInfo");
 static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, CharacterFightInfo) == 0x000000, "Member 'DataTableUtil_C_LoadCharacterFightInfo::CharacterFightInfo' has a wrong offset!");
 static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, CharacterResourcePath) == 0x000008, "Member 'DataTableUtil_C_LoadCharacterFightInfo::CharacterResourcePath' has a wrong offset!");
 static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, __WorldContext) == 0x000018, "Member 'DataTableUtil_C_LoadCharacterFightInfo::__WorldContext' has a wrong offset!");
 static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, OutInfo) == 0x000020, "Member 'DataTableUtil_C_LoadCharacterFightInfo::OutInfo' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, OutIsFound) == 0x0000B0, "Member 'DataTableUtil_C_LoadCharacterFightInfo::OutIsFound' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, CallFunc_Conv_StringToName_ReturnValue) == 0x0000B4, "Member 'DataTableUtil_C_LoadCharacterFightInfo::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, CallFunc_GetDataTableRowFromName_OutRow) == 0x0000C0, "Member 'DataTableUtil_C_LoadCharacterFightInfo::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000150, "Member 'DataTableUtil_C_LoadCharacterFightInfo::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, OutIsFound) == 0x0001D0, "Member 'DataTableUtil_C_LoadCharacterFightInfo::OutIsFound' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, CallFunc_Conv_StringToName_ReturnValue) == 0x0001D4, "Member 'DataTableUtil_C_LoadCharacterFightInfo::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, CallFunc_GetDataTableRowFromName_OutRow) == 0x0001E0, "Member 'DataTableUtil_C_LoadCharacterFightInfo::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadCharacterFightInfo, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000390, "Member 'DataTableUtil_C_LoadCharacterFightInfo::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
 
 // Function DataTableUtil.DataTableUtil_C.LoadManipulatePrecastConfig
 // 0x0080 (0x0080 - 0x0000)
@@ -558,7 +558,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSManipulateConfig                     OutConfig;                                         // 0x0018(0x0028)(Parm, OutParm, HasGetValueTypeHash)
 	bool                                          OutFound;                                          // 0x0040(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33F6[0x3];                                     // 0x0041(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33D6[0x3];                                     // 0x0041(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0044(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSManipulateConfig                     CallFunc_GetDataTableRowFromName_OutRow;           // 0x0050(0x0028)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0078(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -582,7 +582,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSManipulateConfig                     OutConfig;                                         // 0x0018(0x0028)(Parm, OutParm, HasGetValueTypeHash)
 	bool                                          OutFound;                                          // 0x0040(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33F7[0x3];                                     // 0x0041(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33D7[0x3];                                     // 0x0041(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0044(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSManipulateConfig                     CallFunc_GetDataTableRowFromName_OutRow;           // 0x0050(0x0028)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0078(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -606,7 +606,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSSceneDecorationConfig                ReturnValue;                                       // 0x0018(0x0030)(Parm, OutParm, ReturnParm, HasGetValueTypeHash)
 	bool                                          bFound;                                            // 0x0048(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33F8[0x3];                                     // 0x0049(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33D8[0x3];                                     // 0x0049(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x004C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSSceneDecorationConfig                CallFunc_GetDataTableRowFromName_OutRow;           // 0x0058(0x0030)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0088(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -630,7 +630,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSSceneUITagConfig                     ReturnValue;                                       // 0x0018(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash)
 	bool                                          bFound;                                            // 0x0028(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33F9[0x3];                                     // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33D9[0x3];                                     // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x002C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSSceneUITagConfig                     CallFunc_GetDataTableRowFromName_OutRow;           // 0x0038(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -656,14 +656,14 @@ public:
 	int32                                         ___int_Array_Index_Variable;                       // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Loop_Counter_Variable;                      // 0x00AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33FA[0x4];                                     // 0x00B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33DA[0x4];                                     // 0x00B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x00B8(0x0010)(ReferenceParm)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x00C8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSAiWeaponSocket                       CallFunc_GetDataTableRowFromName_OutRow;           // 0x00D8(0x0058)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0130(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0131(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33FB[0x6];                                     // 0x0132(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33DB[0x6];                                     // 0x0132(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0138(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Conv_StringToInt_ReturnValue;             // 0x0148(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -690,7 +690,7 @@ struct DataTableUtil_C_LoadAiWeaponSocket final
 {
 public:
 	class FName                                   RowName;                                           // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33FC[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33DC[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSAiWeaponSocket                       Out_Row;                                           // 0x0018(0x0058)(Parm, OutParm, HasGetValueTypeHash)
 	struct FSAiWeaponSocket                       CallFunc_GetDataTableRowFromName_OutRow;           // 0x0070(0x0058)(HasGetValueTypeHash)
@@ -705,30 +705,30 @@ static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocket, CallFunc_GetDataTable
 static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocket, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x0000C8, "Member 'DataTableUtil_C_LoadAiWeaponSocket::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
 
 // Function DataTableUtil.DataTableUtil_C.LoadAiWeaponSocketConfigs
-// 0x0140 (0x0140 - 0x0000)
+// 0x0130 (0x0130 - 0x0000)
 struct DataTableUtil_C_LoadAiWeaponSocketConfigs final
 {
 public:
 	class FName                                   RowName;                                           // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Key;                                               // 0x000C(0x0004)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSWeaponSocketItem                     Weapon;                                            // 0x0018(0x0060)(Parm, OutParm, HasGetValueTypeHash)
-	struct FSAiWeaponSocket                       CallFunc_GetDataTableRowFromName_OutRow;           // 0x0078(0x0058)(HasGetValueTypeHash)
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x00D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33FD[0x7];                                     // 0x00D1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSWeaponSocket                         CallFunc_Map_Find_Value;                           // 0x00D8(0x0060)(HasGetValueTypeHash)
-	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0138(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FSWeaponSocketItem                     Weapon;                                            // 0x0018(0x0058)(Parm, OutParm, HasGetValueTypeHash)
+	struct FSAiWeaponSocket                       CallFunc_GetDataTableRowFromName_OutRow;           // 0x0070(0x0058)(HasGetValueTypeHash)
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x00C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_33DD[0x7];                                     // 0x00C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSWeaponSocket                         CallFunc_Map_Find_Value;                           // 0x00D0(0x0058)(HasGetValueTypeHash)
+	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0128(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(DataTableUtil_C_LoadAiWeaponSocketConfigs) == 0x000008, "Wrong alignment on DataTableUtil_C_LoadAiWeaponSocketConfigs");
-static_assert(sizeof(DataTableUtil_C_LoadAiWeaponSocketConfigs) == 0x000140, "Wrong size on DataTableUtil_C_LoadAiWeaponSocketConfigs");
+static_assert(sizeof(DataTableUtil_C_LoadAiWeaponSocketConfigs) == 0x000130, "Wrong size on DataTableUtil_C_LoadAiWeaponSocketConfigs");
 static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, RowName) == 0x000000, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::RowName' has a wrong offset!");
 static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, Key) == 0x00000C, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::Key' has a wrong offset!");
 static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, __WorldContext) == 0x000010, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::__WorldContext' has a wrong offset!");
 static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, Weapon) == 0x000018, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::Weapon' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, CallFunc_GetDataTableRowFromName_OutRow) == 0x000078, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x0000D0, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, CallFunc_Map_Find_Value) == 0x0000D8, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::CallFunc_Map_Find_Value' has a wrong offset!");
-static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, CallFunc_Map_Find_ReturnValue) == 0x000138, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::CallFunc_Map_Find_ReturnValue' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, CallFunc_GetDataTableRowFromName_OutRow) == 0x000070, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x0000C8, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, CallFunc_Map_Find_Value) == 0x0000D0, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::CallFunc_Map_Find_Value' has a wrong offset!");
+static_assert(offsetof(DataTableUtil_C_LoadAiWeaponSocketConfigs, CallFunc_Map_Find_ReturnValue) == 0x000128, "Member 'DataTableUtil_C_LoadAiWeaponSocketConfigs::CallFunc_Map_Find_ReturnValue' has a wrong offset!");
 
 // Function DataTableUtil.DataTableUtil_C.GetDataTableOnEditor
 // 0x0098 (0x0098 - 0x0000)
@@ -740,15 +740,15 @@ public:
 	class UDataTable*                             Return;                                            // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TScriptInterface<class IAssetRegistry>        CallFunc_GetAssetRegistry_ReturnValue;             // 0x0020(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
 	int32                                         CallFunc_FindSubstring_ReturnValue;                // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33FE[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33DE[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Left_ReturnValue;                         // 0x0038(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0048(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0058(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_33FF[0x4];                                     // 0x0064(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33DF[0x4];                                     // 0x0064(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FAssetData>                     CallFunc_GetAssetsByPackageName_OutAssetData;      // 0x0068(0x0010)(ReferenceParm)
 	bool                                          CallFunc_GetAssetsByPackageName_ReturnValue;       // 0x0078(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Array_IsValidIndex_ReturnValue;           // 0x0079(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3400[0x6];                                     // 0x007A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_33E0[0x6];                                     // 0x007A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                CallFunc_GetAsset_ReturnValue;                     // 0x0080(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UDataTable*                             K2Node_DynamicCast_As____;                         // 0x0088(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

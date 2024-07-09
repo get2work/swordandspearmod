@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "LogicDataBase_classes.hpp"
 #include "CoreUObject_structs.hpp"
+#include "LogicDataBase_classes.hpp"
 
 
 namespace SDK
@@ -22,7 +22,7 @@ namespace SDK
 class ULogicDataShowMesh_C final : public ULogicDataBase_C
 {
 public:
-	uint8                                         Pad_2E00[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2AC1[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSoftObjectPath                        MaterialEffect;                                    // 0x0040(0x0020)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, UObjectWrapper, HasGetValueTypeHash)
 
 public:

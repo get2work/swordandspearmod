@@ -17,6 +17,65 @@
 namespace SDK::Params
 {
 
+// Function KuroAudio.KuroAudioEnvironmentSubsystem.CalculateDynamicReverbParam
+// 0x001C (0x001C - 0x0000)
+struct KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam final
+{
+public:
+	struct FVector                                Location;                                          // 0x0000(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         HorizontalTraceDistance;                           // 0x000C(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         VerticalTraceDistance;                             // 0x0010(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FKuroDynamicReverbParam                ReturnValue;                                       // 0x0014(0x0008)(Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam) == 0x000004, "Wrong alignment on KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam");
+static_assert(sizeof(KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam) == 0x00001C, "Wrong size on KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam");
+static_assert(offsetof(KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam, Location) == 0x000000, "Member 'KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam::Location' has a wrong offset!");
+static_assert(offsetof(KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam, HorizontalTraceDistance) == 0x00000C, "Member 'KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam::HorizontalTraceDistance' has a wrong offset!");
+static_assert(offsetof(KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam, VerticalTraceDistance) == 0x000010, "Member 'KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam::VerticalTraceDistance' has a wrong offset!");
+static_assert(offsetof(KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam, ReturnValue) == 0x000014, "Member 'KuroAudioEnvironmentSubsystem_CalculateDynamicReverbParam::ReturnValue' has a wrong offset!");
+
+// Function KuroAudio.KuroAudioEnvironmentSubsystem.GetEnvironmentInfo
+// 0x0028 (0x0028 - 0x0000)
+struct KuroAudioEnvironmentSubsystem_GetEnvironmentInfo final
+{
+public:
+	struct FVector                                Location;                                          // 0x0000(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17B2[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FKuroAudioEnvironmentInfo              ReturnValue;                                       // 0x0010(0x0018)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroAudioEnvironmentSubsystem_GetEnvironmentInfo) == 0x000008, "Wrong alignment on KuroAudioEnvironmentSubsystem_GetEnvironmentInfo");
+static_assert(sizeof(KuroAudioEnvironmentSubsystem_GetEnvironmentInfo) == 0x000028, "Wrong size on KuroAudioEnvironmentSubsystem_GetEnvironmentInfo");
+static_assert(offsetof(KuroAudioEnvironmentSubsystem_GetEnvironmentInfo, Location) == 0x000000, "Member 'KuroAudioEnvironmentSubsystem_GetEnvironmentInfo::Location' has a wrong offset!");
+static_assert(offsetof(KuroAudioEnvironmentSubsystem_GetEnvironmentInfo, ReturnValue) == 0x000010, "Member 'KuroAudioEnvironmentSubsystem_GetEnvironmentInfo::ReturnValue' has a wrong offset!");
+
+// Function KuroAudio.KuroAudioEnvironmentSubsystem.GetEnvironmentInfo_MusicCompatible
+// 0x0028 (0x0028 - 0x0000)
+struct KuroAudioEnvironmentSubsystem_GetEnvironmentInfo_MusicCompatible final
+{
+public:
+	struct FVector                                Location;                                          // 0x0000(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17B3[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FKuroAudioEnvironmentInfo              ReturnValue;                                       // 0x0010(0x0018)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroAudioEnvironmentSubsystem_GetEnvironmentInfo_MusicCompatible) == 0x000008, "Wrong alignment on KuroAudioEnvironmentSubsystem_GetEnvironmentInfo_MusicCompatible");
+static_assert(sizeof(KuroAudioEnvironmentSubsystem_GetEnvironmentInfo_MusicCompatible) == 0x000028, "Wrong size on KuroAudioEnvironmentSubsystem_GetEnvironmentInfo_MusicCompatible");
+static_assert(offsetof(KuroAudioEnvironmentSubsystem_GetEnvironmentInfo_MusicCompatible, Location) == 0x000000, "Member 'KuroAudioEnvironmentSubsystem_GetEnvironmentInfo_MusicCompatible::Location' has a wrong offset!");
+static_assert(offsetof(KuroAudioEnvironmentSubsystem_GetEnvironmentInfo_MusicCompatible, ReturnValue) == 0x000010, "Member 'KuroAudioEnvironmentSubsystem_GetEnvironmentInfo_MusicCompatible::ReturnValue' has a wrong offset!");
+
+// Function KuroAudio.KuroAudioEnvironmentSubsystem.GetEnvironmentStates
+// 0x0060 (0x0060 - 0x0000)
+struct KuroAudioEnvironmentSubsystem_GetEnvironmentStates final
+{
+public:
+	struct FVector                                Location;                                          // 0x0000(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17B4[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TMap<class FString, class FString>            ReturnValue;                                       // 0x0010(0x0050)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroAudioEnvironmentSubsystem_GetEnvironmentStates) == 0x000008, "Wrong alignment on KuroAudioEnvironmentSubsystem_GetEnvironmentStates");
+static_assert(sizeof(KuroAudioEnvironmentSubsystem_GetEnvironmentStates) == 0x000060, "Wrong size on KuroAudioEnvironmentSubsystem_GetEnvironmentStates");
+static_assert(offsetof(KuroAudioEnvironmentSubsystem_GetEnvironmentStates, Location) == 0x000000, "Member 'KuroAudioEnvironmentSubsystem_GetEnvironmentStates::Location' has a wrong offset!");
+static_assert(offsetof(KuroAudioEnvironmentSubsystem_GetEnvironmentStates, ReturnValue) == 0x000010, "Member 'KuroAudioEnvironmentSubsystem_GetEnvironmentStates::ReturnValue' has a wrong offset!");
+
 // Function KuroAudio.KuroAmbientSoundComponent.IsPlaying
 // 0x0001 (0x0001 - 0x0000)
 struct KuroAmbientSoundComponent_IsPlaying final
@@ -40,25 +99,25 @@ static_assert(sizeof(KuroAmbientSoundComponent_StopSound) == 0x000004, "Wrong si
 static_assert(offsetof(KuroAmbientSoundComponent_StopSound, FadeDuration) == 0x000000, "Member 'KuroAmbientSoundComponent_StopSound::FadeDuration' has a wrong offset!");
 
 // Function KuroAudio.KuroAudioDelegates.SetAudioPauseDelegate
-// 0x0014 (0x0014 - 0x0000)
+// 0x0028 (0x0028 - 0x0000)
 struct KuroAudioDelegates_SetAudioPauseDelegate final
 {
 public:
-	TDelegate<void()>                             InDelegate;                                        // 0x0000(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+	TDelegate<void()>                             InDelegate;                                        // 0x0000(0x0028)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(KuroAudioDelegates_SetAudioPauseDelegate) == 0x000004, "Wrong alignment on KuroAudioDelegates_SetAudioPauseDelegate");
-static_assert(sizeof(KuroAudioDelegates_SetAudioPauseDelegate) == 0x000014, "Wrong size on KuroAudioDelegates_SetAudioPauseDelegate");
+static_assert(sizeof(KuroAudioDelegates_SetAudioPauseDelegate) == 0x000028, "Wrong size on KuroAudioDelegates_SetAudioPauseDelegate");
 static_assert(offsetof(KuroAudioDelegates_SetAudioPauseDelegate, InDelegate) == 0x000000, "Member 'KuroAudioDelegates_SetAudioPauseDelegate::InDelegate' has a wrong offset!");
 
 // Function KuroAudio.KuroAudioDelegates.SetAudioResumeDelegate
-// 0x0014 (0x0014 - 0x0000)
+// 0x0028 (0x0028 - 0x0000)
 struct KuroAudioDelegates_SetAudioResumeDelegate final
 {
 public:
-	TDelegate<void()>                             InDelegate;                                        // 0x0000(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+	TDelegate<void()>                             InDelegate;                                        // 0x0000(0x0028)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(KuroAudioDelegates_SetAudioResumeDelegate) == 0x000004, "Wrong alignment on KuroAudioDelegates_SetAudioResumeDelegate");
-static_assert(sizeof(KuroAudioDelegates_SetAudioResumeDelegate) == 0x000014, "Wrong size on KuroAudioDelegates_SetAudioResumeDelegate");
+static_assert(sizeof(KuroAudioDelegates_SetAudioResumeDelegate) == 0x000028, "Wrong size on KuroAudioDelegates_SetAudioResumeDelegate");
 static_assert(offsetof(KuroAudioDelegates_SetAudioResumeDelegate, InDelegate) == 0x000000, "Member 'KuroAudioDelegates_SetAudioResumeDelegate::InDelegate' has a wrong offset!");
 
 // Function KuroAudio.KuroAudioStatics.ExecuteActionOnEvent
@@ -68,11 +127,11 @@ struct KuroAudioStatics_ExecuteActionOnEvent final
 public:
 	const class UAkAudioEvent*                    AudioEvent;                                        // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EAudioActionType                              ActionType;                                        // 0x0008(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_177E[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17B9[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	const class AActor*                           Actor;                                             // 0x0010(0x0008)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         TransitionDuration;                                // 0x0018(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EAudioFadeCurve                               TransitionFadeCurve;                               // 0x001C(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_177F[0x3];                                     // 0x001D(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17BA[0x3];                                     // 0x001D(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroAudioStatics_ExecuteActionOnEvent) == 0x000008, "Wrong alignment on KuroAudioStatics_ExecuteActionOnEvent");
 static_assert(sizeof(KuroAudioStatics_ExecuteActionOnEvent) == 0x000020, "Wrong size on KuroAudioStatics_ExecuteActionOnEvent");
@@ -89,11 +148,11 @@ struct KuroAudioStatics_ExecuteActionOnEventName final
 public:
 	class FString                                 EventName;                                         // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EAudioActionType                              ActionType;                                        // 0x0010(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1780[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17BB[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	const class AActor*                           Actor;                                             // 0x0018(0x0008)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         TransitionDuration;                                // 0x0020(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EAudioFadeCurve                               TransitionFadeCurve;                               // 0x0024(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1781[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17BC[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroAudioStatics_ExecuteActionOnEventName) == 0x000008, "Wrong alignment on KuroAudioStatics_ExecuteActionOnEventName");
 static_assert(sizeof(KuroAudioStatics_ExecuteActionOnEventName) == 0x000028, "Wrong size on KuroAudioStatics_ExecuteActionOnEventName");
@@ -110,10 +169,10 @@ struct KuroAudioStatics_ExecuteActionOnPlayingId final
 public:
 	int32                                         PlayingId;                                         // 0x0000(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EAudioActionType                              ActionType;                                        // 0x0004(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1782[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17BD[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         TransitionDuration;                                // 0x0008(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EAudioFadeCurve                               TransitionFadeCurve;                               // 0x000C(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1783[0x3];                                     // 0x000D(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17BE[0x3];                                     // 0x000D(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroAudioStatics_ExecuteActionOnPlayingId) == 0x000004, "Wrong alignment on KuroAudioStatics_ExecuteActionOnPlayingId");
 static_assert(sizeof(KuroAudioStatics_ExecuteActionOnPlayingId) == 0x000010, "Wrong size on KuroAudioStatics_ExecuteActionOnPlayingId");
@@ -130,7 +189,7 @@ public:
 	class USceneComponent*                        Parent;                                            // 0x0000(0x0008)(Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FName                                   SocketName;                                        // 0x0008(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bCreated;                                          // 0x0014(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1784[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17BF[0x3];                                     // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UAkComponent*                           ReturnValue;                                       // 0x0018(0x0008)(ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(KuroAudioStatics_GetAkComponent) == 0x000008, "Wrong alignment on KuroAudioStatics_GetAkComponent");
@@ -139,6 +198,32 @@ static_assert(offsetof(KuroAudioStatics_GetAkComponent, Parent) == 0x000000, "Me
 static_assert(offsetof(KuroAudioStatics_GetAkComponent, SocketName) == 0x000008, "Member 'KuroAudioStatics_GetAkComponent::SocketName' has a wrong offset!");
 static_assert(offsetof(KuroAudioStatics_GetAkComponent, bCreated) == 0x000014, "Member 'KuroAudioStatics_GetAkComponent::bCreated' has a wrong offset!");
 static_assert(offsetof(KuroAudioStatics_GetAkComponent, ReturnValue) == 0x000018, "Member 'KuroAudioStatics_GetAkComponent::ReturnValue' has a wrong offset!");
+
+// Function KuroAudio.KuroAudioStatics.GetAudioEnvironmentSubsystem
+// 0x0010 (0x0010 - 0x0000)
+struct KuroAudioStatics_GetAudioEnvironmentSubsystem final
+{
+public:
+	const class UWorld*                           World;                                             // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UKuroAudioEnvironmentSubsystem*         ReturnValue;                                       // 0x0008(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroAudioStatics_GetAudioEnvironmentSubsystem) == 0x000008, "Wrong alignment on KuroAudioStatics_GetAudioEnvironmentSubsystem");
+static_assert(sizeof(KuroAudioStatics_GetAudioEnvironmentSubsystem) == 0x000010, "Wrong size on KuroAudioStatics_GetAudioEnvironmentSubsystem");
+static_assert(offsetof(KuroAudioStatics_GetAudioEnvironmentSubsystem, World) == 0x000000, "Member 'KuroAudioStatics_GetAudioEnvironmentSubsystem::World' has a wrong offset!");
+static_assert(offsetof(KuroAudioStatics_GetAudioEnvironmentSubsystem, ReturnValue) == 0x000008, "Member 'KuroAudioStatics_GetAudioEnvironmentSubsystem::ReturnValue' has a wrong offset!");
+
+// Function KuroAudio.KuroAudioStatics.GetSourcePlayPosition
+// 0x0008 (0x0008 - 0x0000)
+struct KuroAudioStatics_GetSourcePlayPosition final
+{
+public:
+	int32                                         PlayingId;                                         // 0x0000(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         ReturnValue;                                       // 0x0004(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroAudioStatics_GetSourcePlayPosition) == 0x000004, "Wrong alignment on KuroAudioStatics_GetSourcePlayPosition");
+static_assert(sizeof(KuroAudioStatics_GetSourcePlayPosition) == 0x000008, "Wrong size on KuroAudioStatics_GetSourcePlayPosition");
+static_assert(offsetof(KuroAudioStatics_GetSourcePlayPosition, PlayingId) == 0x000000, "Member 'KuroAudioStatics_GetSourcePlayPosition::PlayingId' has a wrong offset!");
+static_assert(offsetof(KuroAudioStatics_GetSourcePlayPosition, ReturnValue) == 0x000004, "Member 'KuroAudioStatics_GetSourcePlayPosition::ReturnValue' has a wrong offset!");
 
 // Function KuroAudio.KuroAudioStatics.IsAndroidApiUsingOpenSL
 // 0x0001 (0x0001 - 0x0000)
@@ -175,6 +260,27 @@ static_assert(sizeof(KuroAudioStatics_PostNotifyEvent) == 0x000010, "Wrong size 
 static_assert(offsetof(KuroAudioStatics_PostNotifyEvent, NotifyEvent) == 0x000000, "Member 'KuroAudioStatics_PostNotifyEvent::NotifyEvent' has a wrong offset!");
 static_assert(offsetof(KuroAudioStatics_PostNotifyEvent, Actor) == 0x000008, "Member 'KuroAudioStatics_PostNotifyEvent::Actor' has a wrong offset!");
 
+// Function KuroAudio.KuroAudioStatics.SeekOnEventName
+// 0x0028 (0x0028 - 0x0000)
+struct KuroAudioStatics_SeekOnEventName final
+{
+public:
+	class FString                                 EventName;                                         // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         Position;                                          // 0x0010(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17C0[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	const class AActor*                           Actor;                                             // 0x0018(0x0008)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         PlayingId;                                         // 0x0020(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bSnapToMarker;                                     // 0x0024(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17C1[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(KuroAudioStatics_SeekOnEventName) == 0x000008, "Wrong alignment on KuroAudioStatics_SeekOnEventName");
+static_assert(sizeof(KuroAudioStatics_SeekOnEventName) == 0x000028, "Wrong size on KuroAudioStatics_SeekOnEventName");
+static_assert(offsetof(KuroAudioStatics_SeekOnEventName, EventName) == 0x000000, "Member 'KuroAudioStatics_SeekOnEventName::EventName' has a wrong offset!");
+static_assert(offsetof(KuroAudioStatics_SeekOnEventName, Position) == 0x000010, "Member 'KuroAudioStatics_SeekOnEventName::Position' has a wrong offset!");
+static_assert(offsetof(KuroAudioStatics_SeekOnEventName, Actor) == 0x000018, "Member 'KuroAudioStatics_SeekOnEventName::Actor' has a wrong offset!");
+static_assert(offsetof(KuroAudioStatics_SeekOnEventName, PlayingId) == 0x000020, "Member 'KuroAudioStatics_SeekOnEventName::PlayingId' has a wrong offset!");
+static_assert(offsetof(KuroAudioStatics_SeekOnEventName, bSnapToMarker) == 0x000024, "Member 'KuroAudioStatics_SeekOnEventName::bSnapToMarker' has a wrong offset!");
+
 // Function KuroAudio.KuroAudioStatics.SetIosAuditPackage
 // 0x0001 (0x0001 - 0x0000)
 struct KuroAudioStatics_SetIosAuditPackage final
@@ -193,11 +299,11 @@ struct KuroAudioStatics_SetRtpcValue final
 public:
 	class FString                                 RtpcName;                                          // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Value;                                             // 0x0010(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1785[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17C2[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	const class AActor*                           Actor;                                             // 0x0018(0x0008)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         TransitionDuration;                                // 0x0020(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EAudioFadeCurve                               TransitionFadeCurve;                               // 0x0024(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1786[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17C3[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroAudioStatics_SetRtpcValue) == 0x000008, "Wrong alignment on KuroAudioStatics_SetRtpcValue");
 static_assert(sizeof(KuroAudioStatics_SetRtpcValue) == 0x000028, "Wrong size on KuroAudioStatics_SetRtpcValue");
@@ -245,20 +351,6 @@ public:
 static_assert(alignof(KuroAudioStatics_StopAll) == 0x000008, "Wrong alignment on KuroAudioStatics_StopAll");
 static_assert(sizeof(KuroAudioStatics_StopAll) == 0x000008, "Wrong size on KuroAudioStatics_StopAll");
 static_assert(offsetof(KuroAudioStatics_StopAll, Actor) == 0x000000, "Member 'KuroAudioStatics_StopAll::Actor' has a wrong offset!");
-
-// Function KuroAudio.KuroAudioStatics.UpdateAudioEnvironment
-// 0x0018 (0x0018 - 0x0000)
-struct KuroAudioStatics_UpdateAudioEnvironment final
-{
-public:
-	const class UWorld*                           World;                                             // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector                                Location;                                          // 0x0008(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1787[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-static_assert(alignof(KuroAudioStatics_UpdateAudioEnvironment) == 0x000008, "Wrong alignment on KuroAudioStatics_UpdateAudioEnvironment");
-static_assert(sizeof(KuroAudioStatics_UpdateAudioEnvironment) == 0x000018, "Wrong size on KuroAudioStatics_UpdateAudioEnvironment");
-static_assert(offsetof(KuroAudioStatics_UpdateAudioEnvironment, World) == 0x000000, "Member 'KuroAudioStatics_UpdateAudioEnvironment::World' has a wrong offset!");
-static_assert(offsetof(KuroAudioStatics_UpdateAudioEnvironment, Location) == 0x000008, "Member 'KuroAudioStatics_UpdateAudioEnvironment::Location' has a wrong offset!");
 
 }
 

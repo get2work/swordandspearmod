@@ -18,15 +18,15 @@ namespace SDK
 {
 
 // TypeScriptGeneratedClass TsAnimNotifyStateCounterAttack.TsAnimNotifyStateCounterAttack_C
-// 0x03A0 (0x03E8 - 0x0048)
+// 0x03B0 (0x03F8 - 0x0048)
 class UTsAnimNotifyStateCounterAttack_C final : public UKuroAnimNotifyState
 {
 public:
-	struct FSCounterAttack                        Nine__n;                                           // 0x0048(0x0380)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	class FName                                   __P9ID;                                            // 0x03C8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_251D[0x4];                                     // 0x03D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UCounterAttackEffectData_C*             Nine_yH__;                                         // 0x03D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UCounterAttackCameraData_C*             Nine_D____;                                        // 0x03E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSCounterAttack                        Nine__n;                                           // 0x0048(0x0390)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	class FName                                   __P9ID;                                            // 0x03D8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3B71[0x4];                                     // 0x03E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UCounterAttackEffectData_C*             Nine_yH__;                                         // 0x03E8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UCounterAttackCameraData_C*             Nine_D____;                                        // 0x03F0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	bool K2_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation);
@@ -45,11 +45,11 @@ public:
 	}
 };
 static_assert(alignof(UTsAnimNotifyStateCounterAttack_C) == 0x000008, "Wrong alignment on UTsAnimNotifyStateCounterAttack_C");
-static_assert(sizeof(UTsAnimNotifyStateCounterAttack_C) == 0x0003E8, "Wrong size on UTsAnimNotifyStateCounterAttack_C");
+static_assert(sizeof(UTsAnimNotifyStateCounterAttack_C) == 0x0003F8, "Wrong size on UTsAnimNotifyStateCounterAttack_C");
 static_assert(offsetof(UTsAnimNotifyStateCounterAttack_C, Nine__n) == 0x000048, "Member 'UTsAnimNotifyStateCounterAttack_C::Nine__n' has a wrong offset!");
-static_assert(offsetof(UTsAnimNotifyStateCounterAttack_C, __P9ID) == 0x0003C8, "Member 'UTsAnimNotifyStateCounterAttack_C::__P9ID' has a wrong offset!");
-static_assert(offsetof(UTsAnimNotifyStateCounterAttack_C, Nine_yH__) == 0x0003D8, "Member 'UTsAnimNotifyStateCounterAttack_C::Nine_yH__' has a wrong offset!");
-static_assert(offsetof(UTsAnimNotifyStateCounterAttack_C, Nine_D____) == 0x0003E0, "Member 'UTsAnimNotifyStateCounterAttack_C::Nine_D____' has a wrong offset!");
+static_assert(offsetof(UTsAnimNotifyStateCounterAttack_C, __P9ID) == 0x0003D8, "Member 'UTsAnimNotifyStateCounterAttack_C::__P9ID' has a wrong offset!");
+static_assert(offsetof(UTsAnimNotifyStateCounterAttack_C, Nine_yH__) == 0x0003E8, "Member 'UTsAnimNotifyStateCounterAttack_C::Nine_yH__' has a wrong offset!");
+static_assert(offsetof(UTsAnimNotifyStateCounterAttack_C, Nine_D____) == 0x0003F0, "Member 'UTsAnimNotifyStateCounterAttack_C::Nine_D____' has a wrong offset!");
 
 }
 

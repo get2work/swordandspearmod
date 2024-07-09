@@ -11,12 +11,12 @@
 #include "Basic.hpp"
 
 #include "CoreUObject_structs.hpp"
-#include "SEffectFloatParameter_structs.hpp"
 #include "Engine_structs.hpp"
+#include "SEffectFloatParameter_structs.hpp"
 #include "SEffectColorParameter_structs.hpp"
-#include "EEffectPlay_structs.hpp"
 #include "SEffectVectorParameter_structs.hpp"
 #include "EEffectType_structs.hpp"
+#include "EEffectPlay_structs.hpp"
 
 
 namespace SDK::Params
@@ -28,7 +28,7 @@ struct TsEffectFunctionLibrary_C_InitializeWithPreview final
 {
 public:
 	bool                                          Refresh;                                           // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2C6C[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3423[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(TsEffectFunctionLibrary_C_InitializeWithPreview) == 0x000008, "Wrong alignment on TsEffectFunctionLibrary_C_InitializeWithPreview");
@@ -57,7 +57,7 @@ struct TsEffectFunctionLibrary_C_PlayEffect final
 {
 public:
 	int32                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_2C6D[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3424[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                CallObject;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 Reason;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -77,7 +77,7 @@ struct TsEffectFunctionLibrary_C_GetEffectActor final
 {
 public:
 	int32                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_2C6E[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3425[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -98,7 +98,7 @@ public:
 	struct FTransform                             Transform;                                         // 0x0020(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 	class FString                                 Reason;                                            // 0x0050(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	EEffectPlay                                   PlayType;                                          // 0x0060(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C6F[0x7];                                     // 0x0061(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3426[0x7];                                     // 0x0061(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0068(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ReturnValue;                                       // 0x0070(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -125,7 +125,7 @@ public:
 	class FString                                 Reason;                                            // 0x0028(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	EEffectPlay                                   PlayType;                                          // 0x0038(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EEffectType                                   EffectType;                                        // 0x0039(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C70[0x6];                                     // 0x003A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3427[0x6];                                     // 0x003A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0040(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ReturnValue;                                       // 0x0048(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -147,12 +147,12 @@ struct TsEffectFunctionLibrary_C_StopEffect final
 {
 public:
 	int32                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_2C71[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3428[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                CallObject;                                        // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 Reason;                                            // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	bool                                          Immediately;                                       // 0x0020(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          DestroyActor;                                      // 0x0021(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2C72[0x6];                                     // 0x0022(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3429[0x6];                                     // 0x0022(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0028(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ReturnValue;                                       // 0x0030(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 };
@@ -172,7 +172,7 @@ struct TsEffectFunctionLibrary_C_EffectHandleIsValid final
 {
 public:
 	int32                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_2C73[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_342A[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ReturnValue;                                       // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 };
@@ -188,7 +188,7 @@ struct TsEffectFunctionLibrary_C_AttachEffectActorToComponent final
 {
 public:
 	int32                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_2C74[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_342B[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class USceneComponent*                        Parent;                                            // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   SocketName;                                        // 0x0010(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EAttachmentRule                               LocationRule;                                      // 0x001C(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -217,7 +217,7 @@ public:
 	struct FVector                                NewRelativeLocation;                               // 0x0004(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bSweep;                                            // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          bTeleport;                                         // 0x0011(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2C75[0x6];                                     // 0x0012(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_342C[0x6];                                     // 0x0012(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(TsEffectFunctionLibrary_C_SetEffectActorRelativeLocation) == 0x000008, "Wrong alignment on TsEffectFunctionLibrary_C_SetEffectActorRelativeLocation");
@@ -234,7 +234,7 @@ struct TsEffectFunctionLibrary_C_SetEffectParameterNiagara final
 {
 public:
 	int32                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C76[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_342D[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FSEffectFloatParameter>         UserParameterFloat;                                // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 	TArray<struct FSEffectColorParameter>         UserParameterColor;                                // 0x0018(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 	TArray<struct FSEffectVectorParameter>        UserParameterVector;                               // 0x0028(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
@@ -258,7 +258,7 @@ struct TsEffectFunctionLibrary_C_AttachEffectActorToActor final
 {
 public:
 	int32                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C77[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_342E[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 Parent;                                            // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   SocketName;                                        // 0x0010(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EAttachmentRule                               LocationRule;                                      // 0x001C(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -285,7 +285,7 @@ struct TsEffectFunctionLibrary_C_SetEffectHiddenInGame final
 public:
 	int32                                         Handle1;                                           // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Value1;                                            // 0x0004(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2C78[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_342F[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(TsEffectFunctionLibrary_C_SetEffectHiddenInGame) == 0x000008, "Wrong alignment on TsEffectFunctionLibrary_C_SetEffectHiddenInGame");
@@ -324,7 +324,7 @@ struct TsEffectFunctionLibrary_C_SetEffectIgnoreVisibilityOptimize final
 public:
 	int32                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Ignore;                                            // 0x0004(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2C79[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3430[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(TsEffectFunctionLibrary_C_SetEffectIgnoreVisibilityOptimize) == 0x000008, "Wrong alignment on TsEffectFunctionLibrary_C_SetEffectIgnoreVisibilityOptimize");
@@ -332,6 +332,70 @@ static_assert(sizeof(TsEffectFunctionLibrary_C_SetEffectIgnoreVisibilityOptimize
 static_assert(offsetof(TsEffectFunctionLibrary_C_SetEffectIgnoreVisibilityOptimize, Handle) == 0x000000, "Member 'TsEffectFunctionLibrary_C_SetEffectIgnoreVisibilityOptimize::Handle' has a wrong offset!");
 static_assert(offsetof(TsEffectFunctionLibrary_C_SetEffectIgnoreVisibilityOptimize, Ignore) == 0x000004, "Member 'TsEffectFunctionLibrary_C_SetEffectIgnoreVisibilityOptimize::Ignore' has a wrong offset!");
 static_assert(offsetof(TsEffectFunctionLibrary_C_SetEffectIgnoreVisibilityOptimize, __WorldContext) == 0x000008, "Member 'TsEffectFunctionLibrary_C_SetEffectIgnoreVisibilityOptimize::__WorldContext' has a wrong offset!");
+
+// Function TsEffectFunctionLibrary.TsEffectFunctionLibrary_C.SetGlobalStoppingTime
+// 0x0010 (0x0010 - 0x0000)
+struct TsEffectFunctionLibrary_C_SetGlobalStoppingTime final
+{
+public:
+	bool                                          StoppingTime;                                      // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3431[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         PlayTime;                                          // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(TsEffectFunctionLibrary_C_SetGlobalStoppingTime) == 0x000008, "Wrong alignment on TsEffectFunctionLibrary_C_SetGlobalStoppingTime");
+static_assert(sizeof(TsEffectFunctionLibrary_C_SetGlobalStoppingTime) == 0x000010, "Wrong size on TsEffectFunctionLibrary_C_SetGlobalStoppingTime");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetGlobalStoppingTime, StoppingTime) == 0x000000, "Member 'TsEffectFunctionLibrary_C_SetGlobalStoppingTime::StoppingTime' has a wrong offset!");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetGlobalStoppingTime, PlayTime) == 0x000004, "Member 'TsEffectFunctionLibrary_C_SetGlobalStoppingTime::PlayTime' has a wrong offset!");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetGlobalStoppingTime, __WorldContext) == 0x000008, "Member 'TsEffectFunctionLibrary_C_SetGlobalStoppingTime::__WorldContext' has a wrong offset!");
+
+// Function TsEffectFunctionLibrary.TsEffectFunctionLibrary_C.SetEffectStoppingTime
+// 0x0010 (0x0010 - 0x0000)
+struct TsEffectFunctionLibrary_C_SetEffectStoppingTime final
+{
+public:
+	int32                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          StoppingTime;                                      // 0x0004(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3432[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(TsEffectFunctionLibrary_C_SetEffectStoppingTime) == 0x000008, "Wrong alignment on TsEffectFunctionLibrary_C_SetEffectStoppingTime");
+static_assert(sizeof(TsEffectFunctionLibrary_C_SetEffectStoppingTime) == 0x000010, "Wrong size on TsEffectFunctionLibrary_C_SetEffectStoppingTime");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetEffectStoppingTime, Handle) == 0x000000, "Member 'TsEffectFunctionLibrary_C_SetEffectStoppingTime::Handle' has a wrong offset!");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetEffectStoppingTime, StoppingTime) == 0x000004, "Member 'TsEffectFunctionLibrary_C_SetEffectStoppingTime::StoppingTime' has a wrong offset!");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetEffectStoppingTime, __WorldContext) == 0x000008, "Member 'TsEffectFunctionLibrary_C_SetEffectStoppingTime::__WorldContext' has a wrong offset!");
+
+// Function TsEffectFunctionLibrary.TsEffectFunctionLibrary_C.SetPublicToSequence
+// 0x0018 (0x0018 - 0x0000)
+struct TsEffectFunctionLibrary_C_SetPublicToSequence final
+{
+public:
+	int32                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3433[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ABP_EffectActor_C*                      Actor;                                             // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(TsEffectFunctionLibrary_C_SetPublicToSequence) == 0x000008, "Wrong alignment on TsEffectFunctionLibrary_C_SetPublicToSequence");
+static_assert(sizeof(TsEffectFunctionLibrary_C_SetPublicToSequence) == 0x000018, "Wrong size on TsEffectFunctionLibrary_C_SetPublicToSequence");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetPublicToSequence, Handle) == 0x000000, "Member 'TsEffectFunctionLibrary_C_SetPublicToSequence::Handle' has a wrong offset!");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetPublicToSequence, Actor) == 0x000008, "Member 'TsEffectFunctionLibrary_C_SetPublicToSequence::Actor' has a wrong offset!");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetPublicToSequence, __WorldContext) == 0x000010, "Member 'TsEffectFunctionLibrary_C_SetPublicToSequence::__WorldContext' has a wrong offset!");
+
+// Function TsEffectFunctionLibrary.TsEffectFunctionLibrary_C.SetSimulateFromSequence
+// 0x0018 (0x0018 - 0x0000)
+struct TsEffectFunctionLibrary_C_SetSimulateFromSequence final
+{
+public:
+	int32                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3434[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ABP_EffectActor_C*                      Actor;                                             // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(TsEffectFunctionLibrary_C_SetSimulateFromSequence) == 0x000008, "Wrong alignment on TsEffectFunctionLibrary_C_SetSimulateFromSequence");
+static_assert(sizeof(TsEffectFunctionLibrary_C_SetSimulateFromSequence) == 0x000018, "Wrong size on TsEffectFunctionLibrary_C_SetSimulateFromSequence");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetSimulateFromSequence, Handle) == 0x000000, "Member 'TsEffectFunctionLibrary_C_SetSimulateFromSequence::Handle' has a wrong offset!");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetSimulateFromSequence, Actor) == 0x000008, "Member 'TsEffectFunctionLibrary_C_SetSimulateFromSequence::Actor' has a wrong offset!");
+static_assert(offsetof(TsEffectFunctionLibrary_C_SetSimulateFromSequence, __WorldContext) == 0x000010, "Member 'TsEffectFunctionLibrary_C_SetSimulateFromSequence::__WorldContext' has a wrong offset!");
 
 }
 

@@ -29,7 +29,7 @@ public:
 	TArray<class UEffectScreenPlayData_C*>        OrderDatas;                                        // 0x0310(0x0010)(Edit, BlueprintVisible)
 	TArray<class UEffectScreenPlayData_C*>        IndependentDatas;                                  // 0x0320(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance)
 	bool                                          bEvaluateOrderEffects;                             // 0x0330(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_339D[0x7];                                     // 0x0331(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_32DB[0x7];                                     // 0x0331(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AUIContainerActor*                      EditorScreenRoot;                                  // 0x0338(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AUIContainerActor*                      ScreenEffectFightRoot;                             // 0x0340(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AUIContainerActor*                      ScreenEffectPlotRoot;                              // 0x0348(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

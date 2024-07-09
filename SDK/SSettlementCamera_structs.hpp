@@ -17,7 +17,7 @@ namespace SDK
 {
 
 // UserDefinedStruct SSettlementCamera.SSettlementCamera
-// 0x0130 (0x0130 - 0x0000)
+// 0x0138 (0x0138 - 0x0000)
 struct FSSettlementCamera final
 {
 public:
@@ -30,11 +30,11 @@ public:
 	float                                         RightMinYawRange_22_A796DE3A4B5057EEB4DFE5AB11CF8824; // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         RightMaxYawRange_24_192450894F44F3746EC00FBF96F8C682; // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         MinValidYawRange_26_6CD241194E170E4953D55EB046C2B921; // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C56[0x4];                                     // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSCameraModifier                       CameraModifier_30_5BAEE0E5443E5FC96BE9359A1F0BEA53; // 0x0028(0x0108)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	uint8                                         Pad_3649[0x4];                                     // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSCameraModifier                       CameraModifier_30_5BAEE0E5443E5FC96BE9359A1F0BEA53; // 0x0028(0x0110)(Edit, BlueprintVisible, HasGetValueTypeHash)
 };
 static_assert(alignof(FSSettlementCamera) == 0x000008, "Wrong alignment on FSSettlementCamera");
-static_assert(sizeof(FSSettlementCamera) == 0x000130, "Wrong size on FSSettlementCamera");
+static_assert(sizeof(FSSettlementCamera) == 0x000138, "Wrong size on FSSettlementCamera");
 static_assert(offsetof(FSSettlementCamera, MinRandomPitch_8_29BF509945CABA0D6B035DAE737B9413) == 0x000000, "Member 'FSSettlementCamera::MinRandomPitch_8_29BF509945CABA0D6B035DAE737B9413' has a wrong offset!");
 static_assert(offsetof(FSSettlementCamera, MaxRandomPitch_10_182FF33C456B92E4A5B2CE9E4B4F9925) == 0x000004, "Member 'FSSettlementCamera::MaxRandomPitch_10_182FF33C456B92E4A5B2CE9E4B4F9925' has a wrong offset!");
 static_assert(offsetof(FSSettlementCamera, TopAdditionZ_13_E2DBF33F4EA646A0F7C6BAA11E4DF6A8) == 0x000008, "Member 'FSSettlementCamera::TopAdditionZ_13_E2DBF33F4EA646A0F7C6BAA11E4DF6A8' has a wrong offset!");

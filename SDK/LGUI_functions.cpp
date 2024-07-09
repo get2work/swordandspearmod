@@ -513,177 +513,6 @@ class USceneComponent* ULGUIBehaviour::GetRootSceneComponent() const
 }
 
 
-// Function LGUI.UISelectableTransitionComponent.CollectTweener
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// class ULTweener*                        InItem                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISelectableTransitionComponent::CollectTweener(class ULTweener* InItem)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableTransitionComponent", "CollectTweener");
-
-	Params::UISelectableTransitionComponent_CollectTweener Parms{};
-
-	Parms.InItem = InItem;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISelectableTransitionComponent.CollectTweeners
-// (Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TSet<class ULTweener*>                  InItems                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-
-void UUISelectableTransitionComponent::CollectTweeners(const TSet<class ULTweener*>& InItems)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableTransitionComponent", "CollectTweeners");
-
-	Params::UISelectableTransitionComponent_CollectTweeners Parms{};
-
-	Parms.InItems = std::move(InItems);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISelectableTransitionComponent.OnDisabledBP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    InImmediateSet                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISelectableTransitionComponent::OnDisabledBP(bool InImmediateSet)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableTransitionComponent", "OnDisabledBP");
-
-	Params::UISelectableTransitionComponent_OnDisabledBP Parms{};
-
-	Parms.InImmediateSet = InImmediateSet;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UISelectableTransitionComponent.OnHighlightedBP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    InImmediateSet                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISelectableTransitionComponent::OnHighlightedBP(bool InImmediateSet)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableTransitionComponent", "OnHighlightedBP");
-
-	Params::UISelectableTransitionComponent_OnHighlightedBP Parms{};
-
-	Parms.InImmediateSet = InImmediateSet;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UISelectableTransitionComponent.OnNormalBP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    InImmediateSet                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISelectableTransitionComponent::OnNormalBP(bool InImmediateSet)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableTransitionComponent", "OnNormalBP");
-
-	Params::UISelectableTransitionComponent_OnNormalBP Parms{};
-
-	Parms.InImmediateSet = InImmediateSet;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UISelectableTransitionComponent.OnPressedBP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// bool                                    InImmediateSet                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISelectableTransitionComponent::OnPressedBP(bool InImmediateSet)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableTransitionComponent", "OnPressedBP");
-
-	Params::UISelectableTransitionComponent_OnPressedBP Parms{};
-
-	Parms.InImmediateSet = InImmediateSet;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UISelectableTransitionComponent.OnStartCustomTransitionBP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class FName                             InTransitionName                                       (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    InImmediateSet                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISelectableTransitionComponent::OnStartCustomTransitionBP(class FName InTransitionName, bool InImmediateSet)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableTransitionComponent", "OnStartCustomTransitionBP");
-
-	Params::UISelectableTransitionComponent_OnStartCustomTransitionBP Parms{};
-
-	Parms.InTransitionName = InTransitionName;
-	Parms.InImmediateSet = InImmediateSet;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UISelectableTransitionComponent.StopTransition
-// (Native, Public, BlueprintCallable)
-
-void UUISelectableTransitionComponent::StopTransition()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableTransitionComponent", "StopTransition");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
 // Function LGUI.LGUIBaseRayEmitter.GetClickThreshold
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
@@ -970,7 +799,7 @@ class ALevelSequenceActor* AUIBaseActor::GetSequencePlayerByKey(const class FStr
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // class FString                           Key                                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(class ULevelSequence* Sequence)>OnLoaded                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULevelSequence* Sequence)>OnLoaded                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void AUIBaseActor::LoadSequenceAssetAsyncByKey(const class FString& Key, const TDelegate<void(class ULevelSequence* Sequence)>& OnLoaded)
 {
@@ -1319,6 +1148,202 @@ class AActor* ULGUIPrefabV2::LoadPrefabWithTransform(class UObject* WorldContext
 }
 
 
+// Function LGUI.UISelectableTransitionComponent.CollectTweener
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// class ULTweener*                        InItem                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISelectableTransitionComponent::CollectTweener(class ULTweener* InItem)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableTransitionComponent", "CollectTweener");
+
+	Params::UISelectableTransitionComponent_CollectTweener Parms{};
+
+	Parms.InItem = InItem;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISelectableTransitionComponent.CollectTweeners
+// (Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TSet<class ULTweener*>                  InItems                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+
+void UUISelectableTransitionComponent::CollectTweeners(const TSet<class ULTweener*>& InItems)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableTransitionComponent", "CollectTweeners");
+
+	Params::UISelectableTransitionComponent_CollectTweeners Parms{};
+
+	Parms.InItems = std::move(InItems);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISelectableTransitionComponent.OnDisabledBP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    InImmediateSet                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISelectableTransitionComponent::OnDisabledBP(bool InImmediateSet)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableTransitionComponent", "OnDisabledBP");
+
+	Params::UISelectableTransitionComponent_OnDisabledBP Parms{};
+
+	Parms.InImmediateSet = InImmediateSet;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UISelectableTransitionComponent.OnHighlightedBP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    InImmediateSet                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISelectableTransitionComponent::OnHighlightedBP(bool InImmediateSet)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableTransitionComponent", "OnHighlightedBP");
+
+	Params::UISelectableTransitionComponent_OnHighlightedBP Parms{};
+
+	Parms.InImmediateSet = InImmediateSet;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UISelectableTransitionComponent.OnNormalBP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    InImmediateSet                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISelectableTransitionComponent::OnNormalBP(bool InImmediateSet)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableTransitionComponent", "OnNormalBP");
+
+	Params::UISelectableTransitionComponent_OnNormalBP Parms{};
+
+	Parms.InImmediateSet = InImmediateSet;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UISelectableTransitionComponent.OnPressedBP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// bool                                    InImmediateSet                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISelectableTransitionComponent::OnPressedBP(bool InImmediateSet)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableTransitionComponent", "OnPressedBP");
+
+	Params::UISelectableTransitionComponent_OnPressedBP Parms{};
+
+	Parms.InImmediateSet = InImmediateSet;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UISelectableTransitionComponent.OnStartCustomTransitionBP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class FName                             InTransitionName                                       (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    InImmediateSet                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISelectableTransitionComponent::OnStartCustomTransitionBP(class FName InTransitionName, bool InImmediateSet)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableTransitionComponent", "OnStartCustomTransitionBP");
+
+	Params::UISelectableTransitionComponent_OnStartCustomTransitionBP Parms{};
+
+	Parms.InTransitionName = InTransitionName;
+	Parms.InImmediateSet = InImmediateSet;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UISelectableTransitionComponent.StopTransition
+// (Native, Public, BlueprintCallable)
+
+void UUISelectableTransitionComponent::StopTransition()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableTransitionComponent", "StopTransition");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISelectableStateHolder.SetAllTransitionsEnable
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    bEnable                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISelectableStateHolder::SetAllTransitionsEnable(bool bEnable)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableStateHolder", "SetAllTransitionsEnable");
+
+	Params::UISelectableStateHolder_SetAllTransitionsEnable Parms{};
+
+	Parms.bEnable = bEnable;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function LGUI.LGUIBaseInputModule.ClearEvent
 // (Native, Public, BlueprintCallable)
 
@@ -1476,7 +1501,7 @@ bool ULGUI_PointerInputModule::IsPointerEventDataLineTrace(class ULGUIPointerEve
 // Function LGUI.LGUI_PointerInputModule.RegisterInputChangeEvent
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(ELGUIPointerInputType Type)>PointerInputChange                                     (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(ELGUIPointerInputType Type)>PointerInputChange                                     (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUI_PointerInputModule::RegisterInputChangeEvent(const TDelegate<void(ELGUIPointerInputType Type)>& PointerInputChange)
@@ -1770,6 +1795,31 @@ void ULGUI_SceneComponentRayEmitter::SetTargetSceneComponent(class USceneCompone
 }
 
 
+// Function LGUI.LGUI_StandaloneInputModule.GetCurrentInputKeyType
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EInputKeyType                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+EInputKeyType ULGUI_StandaloneInputModule::GetCurrentInputKeyType()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUI_StandaloneInputModule", "GetCurrentInputKeyType");
+
+	Params::LGUI_StandaloneInputModule_GetCurrentInputKeyType Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function LGUI.LGUI_StandaloneInputModule.InputOverrideMousePosition
 // (Final, Native, Public, HasOutParams, HasDefaults, BlueprintCallable)
 // Parameters:
@@ -1866,6 +1916,31 @@ void ULGUI_StandaloneInputModule::ResetNowIsTriggerPressed()
 }
 
 
+// Function LGUI.LGUI_StandaloneInputModule.SetCurrentInputKeyType
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EInputKeyType                           InputKeyType                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUI_StandaloneInputModule::SetCurrentInputKeyType(EInputKeyType InputKeyType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUI_StandaloneInputModule", "SetCurrentInputKeyType");
+
+	Params::LGUI_StandaloneInputModule_SetCurrentInputKeyType Parms{};
+
+	Parms.InputKeyType = InputKeyType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function LGUI.LGUI_StandaloneInputModule.SetIsForceChange
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
@@ -1919,11 +1994,12 @@ void ULGUI_StandaloneInputModule::SetIsUseMouse(const bool Value)
 // Function LGUI.LGUI_StandaloneInputModule.SimulationLineTrace
 // (Final, Native, Public, HasOutParams, HasDefaults, BlueprintCallable)
 // Parameters:
+// int32                                   PointerID                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // class UUIItem*                          UIItem                                                 (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // struct FVector2D                        ClickPivot                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool ULGUI_StandaloneInputModule::SimulationLineTrace(class UUIItem* UIItem, const struct FVector2D& ClickPivot)
+bool ULGUI_StandaloneInputModule::SimulationLineTrace(int32 PointerID, class UUIItem* UIItem, const struct FVector2D& ClickPivot)
 {
 	static class UFunction* Func = nullptr;
 
@@ -1932,6 +2008,7 @@ bool ULGUI_StandaloneInputModule::SimulationLineTrace(class UUIItem* UIItem, con
 
 	Params::LGUI_StandaloneInputModule_SimulationLineTrace Parms{};
 
+	Parms.PointerID = PointerID;
 	Parms.UIItem = UIItem;
 	Parms.ClickPivot = std::move(ClickPivot);
 
@@ -1949,12 +2026,13 @@ bool ULGUI_StandaloneInputModule::SimulationLineTrace(class UUIItem* UIItem, con
 // Function LGUI.LGUI_StandaloneInputModule.SimulationPointerDownUp
 // (Final, Native, Public, HasOutParams, HasDefaults, BlueprintCallable)
 // Parameters:
+// int32                                   PointerID                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // class UUIItem*                          UIItem                                                 (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // bool                                    IsPressed                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // struct FVector2D                        ClickPivot                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool ULGUI_StandaloneInputModule::SimulationPointerDownUp(class UUIItem* UIItem, bool IsPressed, const struct FVector2D& ClickPivot)
+bool ULGUI_StandaloneInputModule::SimulationPointerDownUp(int32 PointerID, class UUIItem* UIItem, bool IsPressed, const struct FVector2D& ClickPivot)
 {
 	static class UFunction* Func = nullptr;
 
@@ -1963,6 +2041,7 @@ bool ULGUI_StandaloneInputModule::SimulationPointerDownUp(class UUIItem* UIItem,
 
 	Params::LGUI_StandaloneInputModule_SimulationPointerDownUp Parms{};
 
+	Parms.PointerID = PointerID;
 	Parms.UIItem = UIItem;
 	Parms.IsPressed = IsPressed;
 	Parms.ClickPivot = std::move(ClickPivot);
@@ -3440,7 +3519,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Actor_Execute(const struct FLGUIDrawableE
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Actor         InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(class AActor* Value)>    InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class AActor* Value)>    InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Actor_Register(const struct FLGUIDrawableEvent_Actor& InEvent, TDelegate<void(class AActor* Value)> InDelegate)
@@ -3524,7 +3603,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Bool_Execute(const struct FLGUIDrawableEv
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Bool          InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(bool Value)>             InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(bool Value)>             InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Bool_Register(const struct FLGUIDrawableEvent_Bool& InEvent, TDelegate<void(bool Value)> InDelegate)
@@ -3608,7 +3687,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Class_Execute(const struct FLGUIDrawableE
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Class         InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(class UClass* Value)>    InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class UClass* Value)>    InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Class_Register(const struct FLGUIDrawableEvent_Class& InEvent, TDelegate<void(class UClass* Value)> InDelegate)
@@ -3692,7 +3771,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Color_Execute(const struct FLGUIDrawableE
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Color         InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(const struct FColor& Value)>InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const struct FColor& Value)>InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Color_Register(const struct FLGUIDrawableEvent_Color& InEvent, TDelegate<void(const struct FColor& Value)> InDelegate)
@@ -3774,7 +3853,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Empty_Execute(const struct FLGUIDrawableE
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Empty         InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void()>                       InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Empty_Register(const struct FLGUIDrawableEvent_Empty& InEvent, TDelegate<void()> InDelegate)
@@ -3858,7 +3937,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Float_Execute(const struct FLGUIDrawableE
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Float         InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(float Value)>            InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(float Value)>            InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Float_Register(const struct FLGUIDrawableEvent_Float& InEvent, TDelegate<void(float Value)> InDelegate)
@@ -3942,7 +4021,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Int32_Execute(const struct FLGUIDrawableE
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Int32         InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(int32 Value)>            InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int32 Value)>            InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Int32_Register(const struct FLGUIDrawableEvent_Int32& InEvent, TDelegate<void(int32 Value)> InDelegate)
@@ -4026,7 +4105,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Int64_Execute(const struct FLGUIDrawableE
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Int64         InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(int64 Value)>            InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int64 Value)>            InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Int64_Register(const struct FLGUIDrawableEvent_Int64& InEvent, TDelegate<void(int64 Value)> InDelegate)
@@ -4110,7 +4189,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_LinearColor_Execute(const struct FLGUIDra
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_LinearColor   InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(const struct FLinearColor& Value)>InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const struct FLinearColor& Value)>InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_LinearColor_Register(const struct FLGUIDrawableEvent_LinearColor& InEvent, TDelegate<void(const struct FLinearColor& Value)> InDelegate)
@@ -4194,7 +4273,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Object_Execute(const struct FLGUIDrawable
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Object        InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(class UObject* Value)>   InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class UObject* Value)>   InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Object_Register(const struct FLGUIDrawableEvent_Object& InEvent, TDelegate<void(class UObject* Value)> InDelegate)
@@ -4278,7 +4357,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_PointerEvent_Execute(const struct FLGUIDr
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_PointerEvent  InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(class ULGUIPointerEventData* Value)>InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* Value)>InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_PointerEvent_Register(const struct FLGUIDrawableEvent_PointerEvent& InEvent, TDelegate<void(class ULGUIPointerEventData* Value)> InDelegate)
@@ -4362,7 +4441,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Quaternion_Execute(const struct FLGUIDraw
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Quaternion    InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(const struct FQuat& Value)>InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const struct FQuat& Value)>InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Quaternion_Register(const struct FLGUIDrawableEvent_Quaternion& InEvent, TDelegate<void(const struct FQuat& Value)> InDelegate)
@@ -4446,7 +4525,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Rotator_Execute(const struct FLGUIDrawabl
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Rotator       InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(const struct FRotator& Value)>InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const struct FRotator& Value)>InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Rotator_Register(const struct FLGUIDrawableEvent_Rotator& InEvent, TDelegate<void(const struct FRotator& Value)> InDelegate)
@@ -4530,7 +4609,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_String_Execute(const struct FLGUIDrawable
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_String        InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(const class FString& Value)>InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const class FString& Value)>InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_String_Register(const struct FLGUIDrawableEvent_String& InEvent, TDelegate<void(const class FString& Value)> InDelegate)
@@ -4614,7 +4693,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_UInt8_Execute(const struct FLGUIDrawableE
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_UInt8         InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(uint8 Value)>            InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(uint8 Value)>            InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_UInt8_Register(const struct FLGUIDrawableEvent_UInt8& InEvent, TDelegate<void(uint8 Value)> InDelegate)
@@ -4698,7 +4777,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Vector2_Execute(const struct FLGUIDrawabl
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Vector2       InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(const struct FVector2D& Value)>InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const struct FVector2D& Value)>InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Vector2_Register(const struct FLGUIDrawableEvent_Vector2& InEvent, TDelegate<void(const struct FVector2D& Value)> InDelegate)
@@ -4782,7 +4861,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Vector3_Execute(const struct FLGUIDrawabl
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Vector3       InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(const struct FVector& Value)>InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const struct FVector& Value)>InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Vector3_Register(const struct FLGUIDrawableEvent_Vector3& InEvent, TDelegate<void(const struct FVector& Value)> InDelegate)
@@ -4866,7 +4945,7 @@ void ULGUIBPLibrary::LGUIDrawableEvent_Vector4_Execute(const struct FLGUIDrawabl
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDrawableEvent_Vector4       InEvent                                                (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(const struct FVector4& Value)>InDelegate                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const struct FVector4& Value)>InDelegate                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper ULGUIBPLibrary::LGUIDrawableEvent_Vector4_Register(const struct FLGUIDrawableEvent_Vector4& InEvent, TDelegate<void(const struct FVector4& Value)> InDelegate)
@@ -5795,6 +5874,72 @@ void ULGUIBPLibrary::SetUIHierarchyIndex(class AActor* Target, int32 Param_Index
 }
 
 
+// Function LGUI.LGUIBPLibrary.SimulationLineTrace
+// (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector2D                        Pos                                                    (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UObject*                          WorldContext                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<class UUIItem*>                  TraceOnlyItems                                         (Parm, OutParm, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
+// class ULGUIPointerEventData*            ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULGUIPointerEventData* ULGUIBPLibrary::SimulationLineTrace(const struct FVector2D& Pos, class UObject* WorldContext, TArray<class UUIItem*>* TraceOnlyItems)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("LGUIBPLibrary", "SimulationLineTrace");
+
+	Params::LGUIBPLibrary_SimulationLineTrace Parms{};
+
+	Parms.Pos = std::move(Pos);
+	Parms.WorldContext = WorldContext;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (TraceOnlyItems != nullptr)
+		*TraceOnlyItems = std::move(Parms.TraceOnlyItems);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIBPLibrary.SimulationLineTraceOnCenterScreen
+// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// class UObject*                          WorldContext                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<class UUIItem*>                  TraceOnlyItems                                         (Parm, OutParm, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
+// class ULGUIPointerEventData*            ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULGUIPointerEventData* ULGUIBPLibrary::SimulationLineTraceOnCenterScreen(class UObject* WorldContext, TArray<class UUIItem*>* TraceOnlyItems)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("LGUIBPLibrary", "SimulationLineTraceOnCenterScreen");
+
+	Params::LGUIBPLibrary_SimulationLineTraceOnCenterScreen Parms{};
+
+	Parms.WorldContext = WorldContext;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (TraceOnlyItems != nullptr)
+		*TraceOnlyItems = std::move(Parms.TraceOnlyItems);
+
+	return Parms.ReturnValue;
+}
+
+
 // Function LGUI.LGUIBPLibrary.StretchBottomTo
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
@@ -6424,6 +6569,31 @@ class ULGUICanvas* ULGUICanvas::GetRootCanvas()
 		Func = Class->GetFunction("LGUICanvas", "GetRootCanvas");
 
 	Params::LGUICanvas_GetRootCanvas Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUICanvas.GetViewportSize
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FIntPoint                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FIntPoint ULGUICanvas::GetViewportSize()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUICanvas", "GetViewportSize");
+
+	Params::LGUICanvas_GetViewportSize Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -7655,6 +7825,881 @@ bool ULGUICanvasScaler::Project3DToScreen(const struct FVector& Position3D, stru
 
 	if (OutPosition2D != nullptr)
 		*OutPosition2D = std::move(Parms.OutPosition2D);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIEventSystem.GetLGUIEventSystemInstance
+// (Final, Native, Static, Public, BlueprintCallable, BlueprintPure)
+// Parameters:
+// class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULGUIEventSystem*                 ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULGUIEventSystem* ULGUIEventSystem::GetLGUIEventSystemInstance(class UObject* WorldContextObject)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("LGUIEventSystem", "GetLGUIEventSystemInstance");
+
+	Params::LGUIEventSystem_GetLGUIEventSystemInstance Parms{};
+
+	Parms.WorldContextObject = WorldContextObject;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIEventSystem.ClearEvent
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIEventSystem::ClearEvent()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "ClearEvent");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.GetCurrentInputModule
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class ULGUIBaseInputModule*             ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULGUIBaseInputModule* ULGUIEventSystem::GetCurrentInputModule()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "GetCurrentInputModule");
+
+	Params::LGUIEventSystem_GetCurrentInputModule Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIEventSystem.GetCurrentSelectedComponent
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class USceneComponent*                  ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class USceneComponent* ULGUIEventSystem::GetCurrentSelectedComponent()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "GetCurrentSelectedComponent");
+
+	Params::LGUIEventSystem_GetCurrentSelectedComponent Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIEventSystem.InputNavigationBegin
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIEventSystem::InputNavigationBegin()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationBegin");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.InputNavigationDown
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIEventSystem::InputNavigationDown()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationDown");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.InputNavigationEnd
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIEventSystem::InputNavigationEnd()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationEnd");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.InputNavigationLeft
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIEventSystem::InputNavigationLeft()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationLeft");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.InputNavigationNext
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIEventSystem::InputNavigationNext()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationNext");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.InputNavigationPrev
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIEventSystem::InputNavigationPrev()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationPrev");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.InputNavigationRight
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIEventSystem::InputNavigationRight()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationRight");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.InputNavigationUp
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIEventSystem::InputNavigationUp()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationUp");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.InputScroll
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// float                                   InAxisValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIEventSystem::InputScroll(const float& InAxisValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "InputScroll");
+
+	Params::LGUIEventSystem_InputScroll Parms{};
+
+	Parms.InAxisValue = InAxisValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.InputTrigger
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    InTriggerPress                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// EMouseButtonType                        InMouseButtonType                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIEventSystem::InputTrigger(bool InTriggerPress, EMouseButtonType InMouseButtonType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "InputTrigger");
+
+	Params::LGUIEventSystem_InputTrigger Parms{};
+
+	Parms.InTriggerPress = InTriggerPress;
+	Parms.InMouseButtonType = InMouseButtonType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.IsRaycastEnable
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ULGUIEventSystem::IsRaycastEnable()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "IsRaycastEnable");
+
+	Params::LGUIEventSystem_IsRaycastEnable Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIEventSystem.Navigate
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// ELGUINavigationDirection                Direction                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UUISelectableComponent*           Selectable                                             (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class USceneComponent*                  ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class USceneComponent* ULGUIEventSystem::Navigate(ELGUINavigationDirection Direction, class UUISelectableComponent* Selectable)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "Navigate");
+
+	Params::LGUIEventSystem_Navigate Parms{};
+
+	Parms.Direction = Direction;
+	Parms.Selectable = Selectable;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIEventSystem.RegisterGlobalListener
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(class ULGUIBaseEventData* EventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FLGUIDelegateHandleWrapper ULGUIEventSystem::RegisterGlobalListener(const TDelegate<void(class ULGUIBaseEventData* EventData)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "RegisterGlobalListener");
+
+	Params::LGUIEventSystem_RegisterGlobalListener Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIEventSystem.RegisterHitEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(bool IsHit, struct FHitResult& HitResult, class USceneComponent* HitComponent)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FLGUIDelegateHandleWrapper ULGUIEventSystem::RegisterHitEvent(const TDelegate<void(bool IsHit, struct FHitResult& HitResult, class USceneComponent* HitComponent)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "RegisterHitEvent");
+
+	Params::LGUIEventSystem_RegisterHitEvent Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIEventSystem.RegisterPointerEnterExitEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(bool bEnter)>            PointerEnterExitDelegate                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+
+void ULGUIEventSystem::RegisterPointerEnterExitEvent(const TDelegate<void(bool bEnter)>& PointerEnterExitDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "RegisterPointerEnterExitEvent");
+
+	Params::LGUIEventSystem_RegisterPointerEnterExitEvent Parms{};
+
+	Parms.PointerEnterExitDelegate = PointerEnterExitDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.SetRaycastEnable
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Enable                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ClearEvent                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIEventSystem::SetRaycastEnable(bool Enable, bool ClearEvent)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "SetRaycastEnable");
+
+	Params::LGUIEventSystem_SetRaycastEnable Parms{};
+
+	Parms.Enable = Enable;
+	Parms.ClearEvent = ClearEvent;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.SetSelectComponent
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class USceneComponent*                  InSelectComp                                           (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULGUIBaseEventData*               EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// ELGUIEventFireType                      EventFireType                                          (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIEventSystem::SetSelectComponent(class USceneComponent* InSelectComp, class ULGUIBaseEventData* EventData, ELGUIEventFireType EventFireType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "SetSelectComponent");
+
+	Params::LGUIEventSystem_SetSelectComponent Parms{};
+
+	Parms.InSelectComp = InSelectComp;
+	Parms.EventData = EventData;
+	Parms.EventFireType = EventFireType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.SetSelectComponentWithDefault
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class USceneComponent*                  InSelectComp                                           (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIEventSystem::SetSelectComponentWithDefault(class USceneComponent* InSelectComp)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "SetSelectComponentWithDefault");
+
+	Params::LGUIEventSystem_SetSelectComponentWithDefault Parms{};
+
+	Parms.InSelectComp = InSelectComp;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.UnregisterGlobalListener
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// struct FLGUIDelegateHandleWrapper       InHandle                                               (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void ULGUIEventSystem::UnregisterGlobalListener(const struct FLGUIDelegateHandleWrapper& InHandle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "UnregisterGlobalListener");
+
+	Params::LGUIEventSystem_UnregisterGlobalListener Parms{};
+
+	Parms.InHandle = std::move(InHandle);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.UnregisterHitEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// struct FLGUIDelegateHandleWrapper       InHandle                                               (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void ULGUIEventSystem::UnregisterHitEvent(const struct FLGUIDelegateHandleWrapper& InHandle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "UnregisterHitEvent");
+
+	Params::LGUIEventSystem_UnregisterHitEvent Parms{};
+
+	Parms.InHandle = std::move(InHandle);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.UnRegisterPointerEnterExitEvent
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIEventSystem::UnRegisterPointerEnterExitEvent()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "UnRegisterPointerEnterExitEvent");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIEventSystem.IsNavigationActive
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ULGUIEventSystem::IsNavigationActive() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystem", "IsNavigationActive");
+
+	Params::LGUIEventSystem_IsNavigationActive Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIEventSystemActor.PreDestroy
+// (Final, Native, Public, BlueprintCallable)
+
+void ALGUIEventSystemActor::PreDestroy()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIEventSystemActor", "PreDestroy");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIFontData.GetDefaultFont
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class ULGUIFontData*                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULGUIFontData* ULGUIFontData::GetDefaultFont()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("LGUIFontData", "GetDefaultFont");
+
+	Params::LGUIFontData_GetDefaultFont Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIFontData.GetFonts
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// TArray<class ULGUIFontData*>            ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
+
+TArray<class ULGUIFontData*> ULGUIFontData::GetFonts()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("LGUIFontData", "GetFonts");
+
+	Params::LGUIFontData_GetFonts Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIFontData.RebuildAllFontText
+// (Final, Native, Static, Public, BlueprintCallable)
+
+void ULGUIFontData::RebuildAllFontText()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("LGUIFontData", "RebuildAllFontText");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIFontData.SetAllFontCurrentCulture
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// ECulture                                NewCulture                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIFontData::SetAllFontCurrentCulture(ECulture NewCulture)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("LGUIFontData", "SetAllFontCurrentCulture");
+
+	Params::LGUIFontData_SetAllFontCurrentCulture Parms{};
+
+	Parms.NewCulture = NewCulture;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIFontData.GetCharMapSize
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 ULGUIFontData::GetCharMapSize()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIFontData", "GetCharMapSize");
+
+	Params::LGUIFontData_GetCharMapSize Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIFontData.GetFontPath
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class FString                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class FString ULGUIFontData::GetFontPath()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIFontData", "GetFontPath");
+
+	Params::LGUIFontData_GetFontPath Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIFontData.GetFontTexture
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// class UTexture2D*                       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UTexture2D* ULGUIFontData::GetFontTexture()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIFontData", "GetFontTexture");
+
+	Params::LGUIFontData_GetFontTexture Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIFontData.GetFreeRectNum
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 ULGUIFontData::GetFreeRectNum()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIFontData", "GetFreeRectNum");
+
+	Params::LGUIFontData_GetFreeRectNum Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIFontData.GetTobeClearNum
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 ULGUIFontData::GetTobeClearNum()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIFontData", "GetTobeClearNum");
+
+	Params::LGUIFontData_GetTobeClearNum Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIFontData.GetUsedRectNum
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 ULGUIFontData::GetUsedRectNum()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIFontData", "GetUsedRectNum");
+
+	Params::LGUIFontData_GetUsedRectNum Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
 
 	return Parms.ReturnValue;
 }
@@ -10495,66 +11540,219 @@ class UTexture* UUITextureBase::GetTexture() const
 }
 
 
-// Function LGUI.LGUIEventSystem.GetLGUIEventSystemInstance
-// (Final, Native, Static, Public, BlueprintCallable, BlueprintPure)
-// Parameters:
-// class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULGUIEventSystem*                 ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULGUIEventSystem* ULGUIEventSystem::GetLGUIEventSystemInstance(class UObject* WorldContextObject)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("LGUIEventSystem", "GetLGUIEventSystemInstance");
-
-	Params::LGUIEventSystem_GetLGUIEventSystemInstance Parms{};
-
-	Parms.WorldContextObject = WorldContextObject;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIEventSystem.ClearEvent
+// Function LGUI.UITexture.SetCurFrame
 // (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewCurFrame                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void ULGUIEventSystem::ClearEvent()
+void UUITexture::SetCurFrame(float NewCurFrame)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "ClearEvent");
+		Func = Class->GetFunction("UITexture", "SetCurFrame");
+
+	Params::UITexture_SetCurFrame Parms{};
+
+	Parms.NewCurFrame = NewCurFrame;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+	UObject::ProcessEvent(Func, &Parms);
 
 	Func->FunctionFlags = Flgs;
 }
 
 
-// Function LGUI.LGUIEventSystem.GetCurrentInputModule
+// Function LGUI.UITexture.SetFillAmount
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// class ULGUIBaseInputModule*             ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-class ULGUIBaseInputModule* ULGUIEventSystem::GetCurrentInputModule()
+void UUITexture::SetFillAmount(float NewValue)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "GetCurrentInputModule");
+		Func = Class->GetFunction("UITexture", "SetFillAmount");
 
-	Params::LGUIEventSystem_GetCurrentInputModule Parms{};
+	Params::UITexture_SetFillAmount Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITexture.SetFillDirectionFlip
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUITexture::SetFillDirectionFlip(bool NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITexture", "SetFillDirectionFlip");
+
+	Params::UITexture_SetFillDirectionFlip Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITexture.SetFillMethod
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUISpriteFillMethod                     NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUITexture::SetFillMethod(EUISpriteFillMethod NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITexture", "SetFillMethod");
+
+	Params::UITexture_SetFillMethod Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITexture.SetFillOrigin
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// uint8                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUITexture::SetFillOrigin(uint8 NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITexture", "SetFillOrigin");
+
+	Params::UITexture_SetFillOrigin Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITexture.SetSpriteData
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// struct FLGUISpriteInfo                  NewSpriteData                                          (Parm, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUITexture::SetSpriteData(const struct FLGUISpriteInfo& NewSpriteData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITexture", "SetSpriteData");
+
+	Params::UITexture_SetSpriteData Parms{};
+
+	Parms.NewSpriteData = std::move(NewSpriteData);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITexture.SetTextureType
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUITextureType                          NewType                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUITexture::SetTextureType(EUITextureType NewType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITexture", "SetTextureType");
+
+	Params::UITexture_SetTextureType Parms{};
+
+	Parms.NewType = NewType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITexture.SetUVRect
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector4                         NewUVRect                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUITexture::SetUVRect(const struct FVector4& NewUVRect)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITexture", "SetUVRect");
+
+	Params::UITexture_SetUVRect Parms{};
+
+	Parms.NewUVRect = std::move(NewUVRect);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITexture.GetFillAmount
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUITexture::GetFillAmount() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITexture", "GetFillAmount");
+
+	Params::UITexture_GetFillAmount Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -10567,534 +11765,19 @@ class ULGUIBaseInputModule* ULGUIEventSystem::GetCurrentInputModule()
 }
 
 
-// Function LGUI.LGUIEventSystem.GetCurrentSelectedComponent
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class USceneComponent*                  ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class USceneComponent* ULGUIEventSystem::GetCurrentSelectedComponent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "GetCurrentSelectedComponent");
-
-	Params::LGUIEventSystem_GetCurrentSelectedComponent Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIEventSystem.InputNavigationBegin
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIEventSystem::InputNavigationBegin()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationBegin");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.InputNavigationDown
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIEventSystem::InputNavigationDown()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationDown");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.InputNavigationEnd
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIEventSystem::InputNavigationEnd()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationEnd");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.InputNavigationLeft
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIEventSystem::InputNavigationLeft()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationLeft");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.InputNavigationNext
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIEventSystem::InputNavigationNext()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationNext");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.InputNavigationPrev
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIEventSystem::InputNavigationPrev()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationPrev");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.InputNavigationRight
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIEventSystem::InputNavigationRight()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationRight");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.InputNavigationUp
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIEventSystem::InputNavigationUp()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "InputNavigationUp");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.InputScroll
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// float                                   InAxisValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIEventSystem::InputScroll(const float& InAxisValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "InputScroll");
-
-	Params::LGUIEventSystem_InputScroll Parms{};
-
-	Parms.InAxisValue = InAxisValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.InputTrigger
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    InTriggerPress                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// EMouseButtonType                        InMouseButtonType                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIEventSystem::InputTrigger(bool InTriggerPress, EMouseButtonType InMouseButtonType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "InputTrigger");
-
-	Params::LGUIEventSystem_InputTrigger Parms{};
-
-	Parms.InTriggerPress = InTriggerPress;
-	Parms.InMouseButtonType = InMouseButtonType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.IsRaycastEnable
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ULGUIEventSystem::IsRaycastEnable()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "IsRaycastEnable");
-
-	Params::LGUIEventSystem_IsRaycastEnable Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIEventSystem.Navigate
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// ELGUINavigationDirection                Direction                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class UUISelectableComponent*           Selectable                                             (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class USceneComponent*                  ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class USceneComponent* ULGUIEventSystem::Navigate(ELGUINavigationDirection Direction, class UUISelectableComponent* Selectable)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "Navigate");
-
-	Params::LGUIEventSystem_Navigate Parms{};
-
-	Parms.Direction = Direction;
-	Parms.Selectable = Selectable;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIEventSystem.RegisterGlobalListener
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(class ULGUIBaseEventData* EventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FLGUIDelegateHandleWrapper ULGUIEventSystem::RegisterGlobalListener(const TDelegate<void(class ULGUIBaseEventData* EventData)>& InDelegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "RegisterGlobalListener");
-
-	Params::LGUIEventSystem_RegisterGlobalListener Parms{};
-
-	Parms.InDelegate = InDelegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIEventSystem.RegisterHitEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(bool IsHit, struct FHitResult& HitResult, class USceneComponent* HitComponent)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FLGUIDelegateHandleWrapper ULGUIEventSystem::RegisterHitEvent(const TDelegate<void(bool IsHit, struct FHitResult& HitResult, class USceneComponent* HitComponent)>& InDelegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "RegisterHitEvent");
-
-	Params::LGUIEventSystem_RegisterHitEvent Parms{};
-
-	Parms.InDelegate = InDelegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIEventSystem.RegisterPointerEnterExitEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(bool bEnter)>            PointerEnterExitDelegate                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void ULGUIEventSystem::RegisterPointerEnterExitEvent(const TDelegate<void(bool bEnter)>& PointerEnterExitDelegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "RegisterPointerEnterExitEvent");
-
-	Params::LGUIEventSystem_RegisterPointerEnterExitEvent Parms{};
-
-	Parms.PointerEnterExitDelegate = PointerEnterExitDelegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.SetRaycastEnable
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Enable                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ClearEvent                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIEventSystem::SetRaycastEnable(bool Enable, bool ClearEvent)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "SetRaycastEnable");
-
-	Params::LGUIEventSystem_SetRaycastEnable Parms{};
-
-	Parms.Enable = Enable;
-	Parms.ClearEvent = ClearEvent;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.SetSelectComponent
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class USceneComponent*                  InSelectComp                                           (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULGUIBaseEventData*               EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// ELGUIEventFireType                      EventFireType                                          (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIEventSystem::SetSelectComponent(class USceneComponent* InSelectComp, class ULGUIBaseEventData* EventData, ELGUIEventFireType EventFireType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "SetSelectComponent");
-
-	Params::LGUIEventSystem_SetSelectComponent Parms{};
-
-	Parms.InSelectComp = InSelectComp;
-	Parms.EventData = EventData;
-	Parms.EventFireType = EventFireType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.SetSelectComponentWithDefault
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class USceneComponent*                  InSelectComp                                           (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIEventSystem::SetSelectComponentWithDefault(class USceneComponent* InSelectComp)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "SetSelectComponentWithDefault");
-
-	Params::LGUIEventSystem_SetSelectComponentWithDefault Parms{};
-
-	Parms.InSelectComp = InSelectComp;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.UnregisterGlobalListener
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// struct FLGUIDelegateHandleWrapper       InHandle                                               (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void ULGUIEventSystem::UnregisterGlobalListener(const struct FLGUIDelegateHandleWrapper& InHandle)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "UnregisterGlobalListener");
-
-	Params::LGUIEventSystem_UnregisterGlobalListener Parms{};
-
-	Parms.InHandle = std::move(InHandle);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.UnregisterHitEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// struct FLGUIDelegateHandleWrapper       InHandle                                               (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void ULGUIEventSystem::UnregisterHitEvent(const struct FLGUIDelegateHandleWrapper& InHandle)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "UnregisterHitEvent");
-
-	Params::LGUIEventSystem_UnregisterHitEvent Parms{};
-
-	Parms.InHandle = std::move(InHandle);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.UnRegisterPointerEnterExitEvent
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIEventSystem::UnRegisterPointerEnterExitEvent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "UnRegisterPointerEnterExitEvent");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIEventSystem.IsNavigationActive
+// Function LGUI.UITexture.GetFillDirectionFlip
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool ULGUIEventSystem::IsNavigationActive() const
+bool UUITexture::GetFillDirectionFlip() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystem", "IsNavigationActive");
+		Func = Class->GetFunction("UITexture", "GetFillDirectionFlip");
 
-	Params::LGUIEventSystem_IsNavigationActive Parms{};
+	Params::UITexture_GetFillDirectionFlip Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -11107,132 +11790,19 @@ bool ULGUIEventSystem::IsNavigationActive() const
 }
 
 
-// Function LGUI.LGUIEventSystemActor.PreDestroy
-// (Final, Native, Public, BlueprintCallable)
-
-void ALGUIEventSystemActor::PreDestroy()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIEventSystemActor", "PreDestroy");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIFontData.GetDefaultFont
-// (Final, Native, Static, Public, BlueprintCallable)
+// Function LGUI.UITexture.GetFillMethod
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// class ULGUIFontData*                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// EUISpriteFillMethod                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-class ULGUIFontData* ULGUIFontData::GetDefaultFont()
+EUISpriteFillMethod UUITexture::GetFillMethod() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("LGUIFontData", "GetDefaultFont");
+		Func = Class->GetFunction("UITexture", "GetFillMethod");
 
-	Params::LGUIFontData_GetDefaultFont Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIFontData.GetFonts
-// (Final, Native, Static, Public, BlueprintCallable)
-// Parameters:
-// TArray<class ULGUIFontData*>            ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
-
-TArray<class ULGUIFontData*> ULGUIFontData::GetFonts()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("LGUIFontData", "GetFonts");
-
-	Params::LGUIFontData_GetFonts Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIFontData.RebuildAllFontText
-// (Final, Native, Static, Public, BlueprintCallable)
-
-void ULGUIFontData::RebuildAllFontText()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("LGUIFontData", "RebuildAllFontText");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIFontData.SetAllFontCurrentCulture
-// (Final, Native, Static, Public, BlueprintCallable)
-// Parameters:
-// ECulture                                NewCulture                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIFontData::SetAllFontCurrentCulture(ECulture NewCulture)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("LGUIFontData", "SetAllFontCurrentCulture");
-
-	Params::LGUIFontData_SetAllFontCurrentCulture Parms{};
-
-	Parms.NewCulture = NewCulture;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIFontData.GetCharMapSize
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 ULGUIFontData::GetCharMapSize()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIFontData", "GetCharMapSize");
-
-	Params::LGUIFontData_GetCharMapSize Parms{};
+	Params::UITexture_GetFillMethod Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -11245,19 +11815,19 @@ int32 ULGUIFontData::GetCharMapSize()
 }
 
 
-// Function LGUI.LGUIFontData.GetFontPath
-// (Final, Native, Public, BlueprintCallable)
+// Function LGUI.UITexture.GetFillOrigin
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// class FString                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// uint8                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-class FString ULGUIFontData::GetFontPath()
+uint8 UUITexture::GetFillOrigin() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIFontData", "GetFontPath");
+		Func = Class->GetFunction("UITexture", "GetFillOrigin");
 
-	Params::LGUIFontData_GetFontPath Parms{};
+	Params::UITexture_GetFillOrigin Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -11270,19 +11840,19 @@ class FString ULGUIFontData::GetFontPath()
 }
 
 
-// Function LGUI.LGUIFontData.GetFontTexture
-// (Native, Public, BlueprintCallable)
+// Function LGUI.UITexture.GetSpriteData
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// class UTexture2D*                       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FLGUISpriteInfo                  ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
-class UTexture2D* ULGUIFontData::GetFontTexture()
+struct FLGUISpriteInfo UUITexture::GetSpriteData() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIFontData", "GetFontTexture");
+		Func = Class->GetFunction("UITexture", "GetSpriteData");
 
-	Params::LGUIFontData_GetFontTexture Parms{};
+	Params::UITexture_GetSpriteData Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -11295,19 +11865,19 @@ class UTexture2D* ULGUIFontData::GetFontTexture()
 }
 
 
-// Function LGUI.LGUIFontData.GetFreeRectNum
-// (Final, Native, Public, BlueprintCallable)
+// Function LGUI.UITexture.GetTextureType
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// EUITextureType                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-int32 ULGUIFontData::GetFreeRectNum()
+EUITextureType UUITexture::GetTextureType() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIFontData", "GetFreeRectNum");
+		Func = Class->GetFunction("UITexture", "GetTextureType");
 
-	Params::LGUIFontData_GetFreeRectNum Parms{};
+	Params::UITexture_GetTextureType Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -11320,44 +11890,19 @@ int32 ULGUIFontData::GetFreeRectNum()
 }
 
 
-// Function LGUI.LGUIFontData.GetTobeClearNum
-// (Final, Native, Public, BlueprintCallable)
+// Function LGUI.UITexture.GetUVRect
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector4                         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-int32 ULGUIFontData::GetTobeClearNum()
+struct FVector4 UUITexture::GetUVRect() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIFontData", "GetTobeClearNum");
+		Func = Class->GetFunction("UITexture", "GetUVRect");
 
-	Params::LGUIFontData_GetTobeClearNum Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIFontData.GetUsedRectNum
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 ULGUIFontData::GetUsedRectNum()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIFontData", "GetUsedRectNum");
-
-	Params::LGUIFontData_GetUsedRectNum Parms{};
+	Params::UITexture_GetUVRect Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -11627,6 +12172,6072 @@ bool ULGUIImageSequencePlayer::GetLoop() const
 }
 
 
+// Function LGUI.LGUIManagerActor.GetGlobalUiBlurIndex
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 ALGUIManagerActor::GetGlobalUiBlurIndex(class UObject* WorldContextObject)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("LGUIManagerActor", "GetGlobalUiBlurIndex");
+
+	Params::LGUIManagerActor_GetGlobalUiBlurIndex Parms{};
+
+	Parms.WorldContextObject = WorldContextObject;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIManagerActor.SetDebugRootLayer
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class UObject*                          WorldContextObj                                        (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UUIItem*                          LayerItem                                              (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ALGUIManagerActor::SetDebugRootLayer(class UObject* WorldContextObj, class UUIItem* LayerItem)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("LGUIManagerActor", "SetDebugRootLayer");
+
+	Params::LGUIManagerActor_SetDebugRootLayer Parms{};
+
+	Parms.WorldContextObj = WorldContextObj;
+	Parms.LayerItem = LayerItem;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIExtendToggleSpriteTransition.SetAllStateSprite
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class ULGUISpriteData_BaseObject*       NewSprite                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIExtendToggleSpriteTransition::SetAllStateSprite(class ULGUISpriteData_BaseObject* NewSprite)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIExtendToggleSpriteTransition", "SetAllStateSprite");
+
+	Params::UIExtendToggleSpriteTransition_SetAllStateSprite Parms{};
+
+	Parms.NewSprite = NewSprite;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIExtendToggleSpriteTransition.SetStateSprite
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EToggleTransitionState                  State                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULGUISpriteData_BaseObject*       NewSprite                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ForceNoTriggerOnChange                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIExtendToggleSpriteTransition::SetStateSprite(EToggleTransitionState State, class ULGUISpriteData_BaseObject* NewSprite, bool ForceNoTriggerOnChange)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIExtendToggleSpriteTransition", "SetStateSprite");
+
+	Params::UIExtendToggleSpriteTransition_SetStateSprite Parms{};
+
+	Parms.State = State;
+	Parms.NewSprite = NewSprite;
+	Parms.ForceNoTriggerOnChange = ForceNoTriggerOnChange;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIPlayTween.RegisterOnComplete
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void()>                       InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FLGUIDelegateHandleWrapper ULGUIPlayTween::RegisterOnComplete(const TDelegate<void()>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPlayTween", "RegisterOnComplete");
+
+	Params::LGUIPlayTween_RegisterOnComplete Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPlayTween.Start
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIPlayTween::Start()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPlayTween", "Start");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIPlayTween.Stop
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIPlayTween::Stop()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPlayTween", "Stop");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIPlayTween.UnregisterOnComplete
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void ULGUIPlayTween::UnregisterOnComplete(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPlayTween", "UnregisterOnComplete");
+
+	Params::LGUIPlayTween_UnregisterOnComplete Parms{};
+
+	Parms.InDelegateHandle = std::move(InDelegateHandle);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIPlayTween.GetTweener
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULTweener* ULGUIPlayTween::GetTweener() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPlayTween", "GetTweener");
+
+	Params::LGUIPlayTween_GetTweener Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UILayoutBase.SetGridAnimationInterval
+// (Native, Protected, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUILayoutBase::SetGridAnimationInterval(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UILayoutBase", "SetGridAnimationInterval");
+
+	Params::UILayoutBase_SetGridAnimationInterval Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UILayoutBase.SetGridAnimationStartTime
+// (Native, Protected, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUILayoutBase::SetGridAnimationStartTime(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UILayoutBase", "SetGridAnimationStartTime");
+
+	Params::UILayoutBase_SetGridAnimationStartTime Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UILayoutBase.SetInAnimation
+// (Native, Protected, BlueprintCallable)
+// Parameters:
+// bool                                    State                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUILayoutBase::SetInAnimation(bool State)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UILayoutBase", "SetInAnimation");
+
+	Params::UILayoutBase_SetInAnimation Parms{};
+
+	Parms.State = State;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UILayoutBase.GetGridAnimationInterval
+// (Native, Protected, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUILayoutBase::GetGridAnimationInterval() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UILayoutBase", "GetGridAnimationInterval");
+
+	Params::UILayoutBase_GetGridAnimationInterval Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UILayoutBase.GetGridAnimationStartTime
+// (Native, Protected, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUILayoutBase::GetGridAnimationStartTime() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UILayoutBase", "GetGridAnimationStartTime");
+
+	Params::UILayoutBase_GetGridAnimationStartTime Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UILayoutBase.GetInAnimation
+// (Native, Protected, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUILayoutBase::GetInAnimation() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UILayoutBase", "GetInAnimation");
+
+	Params::UILayoutBase_GetInAnimation Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UILayoutWithAnimation.CancelAnimation
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    CallComplete                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUILayoutWithAnimation::CancelAnimation(bool CallComplete)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UILayoutWithAnimation", "CancelAnimation");
+
+	Params::UILayoutWithAnimation_CancelAnimation Parms{};
+
+	Parms.CallComplete = CallComplete;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UILayoutWithAnimation.SetAnimationDuration
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUILayoutWithAnimation::SetAnimationDuration(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UILayoutWithAnimation", "SetAnimationDuration");
+
+	Params::UILayoutWithAnimation_SetAnimationDuration Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UILayoutWithAnimation.SetAnimationType
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUILayoutChangePositionAnimationType    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUILayoutWithAnimation::SetAnimationType(EUILayoutChangePositionAnimationType Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UILayoutWithAnimation", "SetAnimationType");
+
+	Params::UILayoutWithAnimation_SetAnimationType Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UILayoutWithAnimation.GetAnimationDuration
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUILayoutWithAnimation::GetAnimationDuration() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UILayoutWithAnimation", "GetAnimationDuration");
+
+	Params::UILayoutWithAnimation_GetAnimationDuration Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UILayoutWithAnimation.GetAnimationType
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// EUILayoutChangePositionAnimationType    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+EUILayoutChangePositionAnimationType UUILayoutWithAnimation::GetAnimationType() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UILayoutWithAnimation", "GetAnimationType");
+
+	Params::UILayoutWithAnimation_GetAnimationType Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIHorizontalLayout.SetAlign
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// ELGUILayoutAlignmentType                Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIHorizontalLayout::SetAlign(ELGUILayoutAlignmentType Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "SetAlign");
+
+	Params::UIHorizontalLayout_SetAlign Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIHorizontalLayout.SetExpendChildrenHeight
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIHorizontalLayout::SetExpendChildrenHeight(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "SetExpendChildrenHeight");
+
+	Params::UIHorizontalLayout_SetExpendChildrenHeight Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIHorizontalLayout.SetExpendChildrenWidth
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIHorizontalLayout::SetExpendChildrenWidth(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "SetExpendChildrenWidth");
+
+	Params::UIHorizontalLayout_SetExpendChildrenWidth Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIHorizontalLayout.SetHeightFitToChildren
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIHorizontalLayout::SetHeightFitToChildren(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "SetHeightFitToChildren");
+
+	Params::UIHorizontalLayout_SetHeightFitToChildren Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIHorizontalLayout.SetPadding
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// struct FMargin                          Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUIHorizontalLayout::SetPadding(const struct FMargin& Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "SetPadding");
+
+	Params::UIHorizontalLayout_SetPadding Parms{};
+
+	Parms.Value = std::move(Value);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIHorizontalLayout.SetSpacing
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIHorizontalLayout::SetSpacing(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "SetSpacing");
+
+	Params::UIHorizontalLayout_SetSpacing Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIHorizontalLayout.SetWidthFitToChildren
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIHorizontalLayout::SetWidthFitToChildren(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "SetWidthFitToChildren");
+
+	Params::UIHorizontalLayout_SetWidthFitToChildren Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIHorizontalLayout.GetActuralRange
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIHorizontalLayout::GetActuralRange() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "GetActuralRange");
+
+	Params::UIHorizontalLayout_GetActuralRange Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIHorizontalLayout.GetAlign
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// ELGUILayoutAlignmentType                ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+ELGUILayoutAlignmentType UUIHorizontalLayout::GetAlign() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "GetAlign");
+
+	Params::UIHorizontalLayout_GetAlign Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIHorizontalLayout.GetExpendChildrenHeight
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIHorizontalLayout::GetExpendChildrenHeight() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "GetExpendChildrenHeight");
+
+	Params::UIHorizontalLayout_GetExpendChildrenHeight Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIHorizontalLayout.GetExpendChildrenWidth
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIHorizontalLayout::GetExpendChildrenWidth() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "GetExpendChildrenWidth");
+
+	Params::UIHorizontalLayout_GetExpendChildrenWidth Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIHorizontalLayout.GetHeightFitToChildren
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIHorizontalLayout::GetHeightFitToChildren() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "GetHeightFitToChildren");
+
+	Params::UIHorizontalLayout_GetHeightFitToChildren Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIHorizontalLayout.GetPadding
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FMargin                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FMargin UUIHorizontalLayout::GetPadding() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "GetPadding");
+
+	Params::UIHorizontalLayout_GetPadding Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIHorizontalLayout.GetSpacing
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIHorizontalLayout::GetSpacing() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "GetSpacing");
+
+	Params::UIHorizontalLayout_GetSpacing Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIHorizontalLayout.GetWidthFitToChildren
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIHorizontalLayout::GetWidthFitToChildren() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIHorizontalLayout", "GetWidthFitToChildren");
+
+	Params::UIHorizontalLayout_GetWidthFitToChildren Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UINavigationGroupComponent.ResetNavigateGroupDelegate
+// (Final, Native, Static, Public, BlueprintCallable)
+
+void UUINavigationGroupComponent::ResetNavigateGroupDelegate()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("UINavigationGroupComponent", "ResetNavigateGroupDelegate");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINavigationGroupComponent.SetNavigateGroupDelegate
+// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(class UUINavigationGroupComponent* NavigationGroupComponent, EUINavigationGroupMode Mode)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+
+void UUINavigationGroupComponent::SetNavigateGroupDelegate(const TDelegate<void(class UUINavigationGroupComponent* NavigationGroupComponent, EUINavigationGroupMode Mode)>& Delegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("UINavigationGroupComponent", "SetNavigateGroupDelegate");
+
+	Params::UINavigationGroupComponent_SetNavigateGroupDelegate Parms{};
+
+	Parms.Delegate = Delegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINavigationGroupComponent.SetNavigateTolerance
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// float                                   Tolerance                                              (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINavigationGroupComponent::SetNavigateTolerance(const float Tolerance)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("UINavigationGroupComponent", "SetNavigateTolerance");
+
+	Params::UINavigationGroupComponent_SetNavigateTolerance Parms{};
+
+	Parms.Tolerance = Tolerance;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINavigationGroupComponent.GetRootNavigationGrade
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TArray<class UUISelectableComponent*>   Result                                                 (Parm, OutParm, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
+
+void UUINavigationGroupComponent::GetRootNavigationGrade(TArray<class UUISelectableComponent*>* Result)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINavigationGroupComponent", "GetRootNavigationGrade");
+
+	Params::UINavigationGroupComponent_GetRootNavigationGrade Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (Result != nullptr)
+		*Result = std::move(Parms.Result);
+}
+
+
+// Function LGUI.UINavigationGroupComponent.Navigate
+// (Final, Native, Public, BlueprintCallable)
+
+void UUINavigationGroupComponent::Navigate()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINavigationGroupComponent", "Navigate");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINavigationGroupComponent.NavigateToNextGroup
+// (Final, Native, Public, BlueprintCallable)
+
+void UUINavigationGroupComponent::NavigateToNextGroup()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINavigationGroupComponent", "NavigateToNextGroup");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINavigationGroupComponent.NavigateToPrevGroup
+// (Final, Native, Public, BlueprintCallable)
+
+void UUINavigationGroupComponent::NavigateToPrevGroup()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINavigationGroupComponent", "NavigateToPrevGroup");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIMultiTemplateLayout.SetDirectionType
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// ELGUILayoutDirectionType                NewDirectionType                                       (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIMultiTemplateLayout::SetDirectionType(ELGUILayoutDirectionType NewDirectionType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIMultiTemplateLayout", "SetDirectionType");
+
+	Params::UIMultiTemplateLayout_SetDirectionType Parms{};
+
+	Parms.NewDirectionType = NewDirectionType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIMultiTemplateLayout.SetPadding
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// struct FMargin                          Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUIMultiTemplateLayout::SetPadding(const struct FMargin& Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIMultiTemplateLayout", "SetPadding");
+
+	Params::UIMultiTemplateLayout_SetPadding Parms{};
+
+	Parms.Value = std::move(Value);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIMultiTemplateLayout.SetSizeFitToChildren
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIMultiTemplateLayout::SetSizeFitToChildren(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIMultiTemplateLayout", "SetSizeFitToChildren");
+
+	Params::UIMultiTemplateLayout_SetSizeFitToChildren Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIMultiTemplateLayout.SetSpacing
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector2D                        Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIMultiTemplateLayout::SetSpacing(const struct FVector2D& Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIMultiTemplateLayout", "SetSpacing");
+
+	Params::UIMultiTemplateLayout_SetSpacing Parms{};
+
+	Parms.Value = std::move(Value);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIMultiTemplateLayout.GetDirectionType
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// ELGUILayoutDirectionType                ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+ELGUILayoutDirectionType UUIMultiTemplateLayout::GetDirectionType() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIMultiTemplateLayout", "GetDirectionType");
+
+	Params::UIMultiTemplateLayout_GetDirectionType Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIMultiTemplateLayout.GetPadding
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FMargin                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FMargin UUIMultiTemplateLayout::GetPadding() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIMultiTemplateLayout", "GetPadding");
+
+	Params::UIMultiTemplateLayout_GetPadding Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIMultiTemplateLayout.GetSizeFitToChildren
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIMultiTemplateLayout::GetSizeFitToChildren() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIMultiTemplateLayout", "GetSizeFitToChildren");
+
+	Params::UIMultiTemplateLayout_GetSizeFitToChildren Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIMultiTemplateLayout.GetSpacing
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector2D UUIMultiTemplateLayout::GetSpacing() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIMultiTemplateLayout", "GetSpacing");
+
+	Params::UIMultiTemplateLayout_GetSpacing Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPlayTweenComponent.Play
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIPlayTweenComponent::Play()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPlayTweenComponent", "Play");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIPlayTweenComponent.Stop
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIPlayTweenComponent::Stop()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPlayTweenComponent", "Stop");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIPlayTweenComponent.GetPlayTween
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class ULGUIPlayTween*                   ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULGUIPlayTween* ULGUIPlayTweenComponent::GetPlayTween() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPlayTweenComponent", "GetPlayTween");
+
+	Params::LGUIPlayTweenComponent_GetPlayTween Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPlayTweenSequenceComponent.Play
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIPlayTweenSequenceComponent::Play()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPlayTweenSequenceComponent", "Play");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIPlayTweenSequenceComponent.Stop
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIPlayTweenSequenceComponent::Stop()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPlayTweenSequenceComponent", "Stop");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIPointerClickInterface.OnPointerClick
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerClickInterface::OnPointerClick(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerClickInterface", "OnPointerClick");
+
+	Params::LGUIPointerClickInterface_OnPointerClick Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerDownUpInterface.OnPointerDown
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerDownUpInterface::OnPointerDown(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerDownUpInterface", "OnPointerDown");
+
+	Params::LGUIPointerDownUpInterface_OnPointerDown Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerDownUpInterface.OnPointerUp
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerDownUpInterface::OnPointerUp(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerDownUpInterface", "OnPointerUp");
+
+	Params::LGUIPointerDownUpInterface_OnPointerUp Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UINiagara.ActivateSystem
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Reset                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINiagara::ActivateSystem(bool Reset)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "ActivateSystem");
+
+	Params::UINiagara_ActivateSystem Parms{};
+
+	Parms.Reset = Reset;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.DeactivateSystem
+// (Final, Native, Public, BlueprintCallable)
+
+void UUINiagara::DeactivateSystem()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "DeactivateSystem");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.GetIsActive
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUINiagara::GetIsActive()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "GetIsActive");
+
+	Params::UINiagara_GetIsActive Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UINiagara.IsCircleClipEnable
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUINiagara::IsCircleClipEnable()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "IsCircleClipEnable");
+
+	Params::UINiagara_IsCircleClipEnable Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UINiagara.ReinitializeSystem
+// (Final, Native, Public, BlueprintCallable)
+
+void UUINiagara::ReinitializeSystem()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "ReinitializeSystem");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.SetCircleClipEnable
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Enable                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINiagara::SetCircleClipEnable(bool Enable)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "SetCircleClipEnable");
+
+	Params::UINiagara_SetCircleClipEnable Parms{};
+
+	Parms.Enable = Enable;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.SetCircleClipParameters
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// struct FCircleClipParameters            NewCircleClipParameters                                (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUINiagara::SetCircleClipParameters(const struct FCircleClipParameters& NewCircleClipParameters)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "SetCircleClipParameters");
+
+	Params::UINiagara_SetCircleClipParameters Parms{};
+
+	Parms.NewCircleClipParameters = std::move(NewCircleClipParameters);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.SetNiagaraEmitterCustomTexture
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class FString                           InEmitterName                                          (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           InVariableName                                         (Parm, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UTexture*                         InTexture                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINiagara::SetNiagaraEmitterCustomTexture(const class FString& InEmitterName, const class FString& InVariableName, class UTexture* InTexture)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "SetNiagaraEmitterCustomTexture");
+
+	Params::UINiagara_SetNiagaraEmitterCustomTexture Parms{};
+
+	Parms.InEmitterName = std::move(InEmitterName);
+	Parms.InVariableName = std::move(InVariableName);
+	Parms.InTexture = InTexture;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.SetNiagaraEmitterFloatParam
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class FString                           InEmitterName                                          (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           InVariableName                                         (Parm, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   InValue                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINiagara::SetNiagaraEmitterFloatParam(const class FString& InEmitterName, const class FString& InVariableName, float InValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "SetNiagaraEmitterFloatParam");
+
+	Params::UINiagara_SetNiagaraEmitterFloatParam Parms{};
+
+	Parms.InEmitterName = std::move(InEmitterName);
+	Parms.InVariableName = std::move(InVariableName);
+	Parms.InValue = InValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.SetNiagaraEmitterVectorParam
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// class FString                           InEmitterName                                          (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           InVariableName                                         (Parm, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector4                         InVector                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINiagara::SetNiagaraEmitterVectorParam(const class FString& InEmitterName, const class FString& InVariableName, const struct FVector4& InVector)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "SetNiagaraEmitterVectorParam");
+
+	Params::UINiagara_SetNiagaraEmitterVectorParam Parms{};
+
+	Parms.InEmitterName = std::move(InEmitterName);
+	Parms.InVariableName = std::move(InVariableName);
+	Parms.InVector = std::move(InVector);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.SetNiagaraSystem
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UNiagaraSystem*                   InSystem                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINiagara::SetNiagaraSystem(class UNiagaraSystem* InSystem)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "SetNiagaraSystem");
+
+	Params::UINiagara_SetNiagaraSystem Parms{};
+
+	Parms.InSystem = InSystem;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.SetNiagaraUIActive
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Active                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    bInResetNiagara                                        (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINiagara::SetNiagaraUIActive(bool Active, bool bInResetNiagara)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "SetNiagaraUIActive");
+
+	Params::UINiagara_SetNiagaraUIActive Parms{};
+
+	Parms.Active = Active;
+	Parms.bInResetNiagara = bInResetNiagara;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.SetNiagaraVarFloat
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class FString                           VarName                                                (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINiagara::SetNiagaraVarFloat(const class FString& VarName, float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "SetNiagaraVarFloat");
+
+	Params::UINiagara_SetNiagaraVarFloat Parms{};
+
+	Parms.VarName = std::move(VarName);
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.SetNiagaraVarLinearColor
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// class FString                           VarName                                                (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FLinearColor                     Value                                                  (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINiagara::SetNiagaraVarLinearColor(const class FString& VarName, const struct FLinearColor& Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "SetNiagaraVarLinearColor");
+
+	Params::UINiagara_SetNiagaraVarLinearColor Parms{};
+
+	Parms.VarName = std::move(VarName);
+	Parms.Value = std::move(Value);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.SwitchToStop
+// (Final, Native, Public, BlueprintCallable)
+
+void UUINiagara::SwitchToStop()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "SwitchToStop");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagara.GetCircleClipParameters
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FCircleClipParameters            ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FCircleClipParameters UUINiagara::GetCircleClipParameters() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagara", "GetCircleClipParameters");
+
+	Params::UINiagara_GetCircleClipParameters Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerDragDropInterface.OnPointerDragDrop
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerDragDropInterface::OnPointerDragDrop(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerDragDropInterface", "OnPointerDragDrop");
+
+	Params::LGUIPointerDragDropInterface_OnPointerDragDrop Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerDragEnterExitInterface.OnPointerDragEnter
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerDragEnterExitInterface::OnPointerDragEnter(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerDragEnterExitInterface", "OnPointerDragEnter");
+
+	Params::LGUIPointerDragEnterExitInterface_OnPointerDragEnter Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerDragEnterExitInterface.OnPointerDragExit
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerDragEnterExitInterface::OnPointerDragExit(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerDragEnterExitInterface", "OnPointerDragExit");
+
+	Params::LGUIPointerDragEnterExitInterface_OnPointerDragExit Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerDragInterface.OnPointerBeginDrag
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerDragInterface::OnPointerBeginDrag(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerDragInterface", "OnPointerBeginDrag");
+
+	Params::LGUIPointerDragInterface_OnPointerBeginDrag Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerDragInterface.OnPointerDrag
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerDragInterface::OnPointerDrag(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerDragInterface", "OnPointerDrag");
+
+	Params::LGUIPointerDragInterface_OnPointerDrag Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerDragInterface.OnPointerEndDrag
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerDragInterface::OnPointerEndDrag(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerDragInterface", "OnPointerEndDrag");
+
+	Params::LGUIPointerDragInterface_OnPointerEndDrag Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerEnterExitInterface.OnPointerEnter
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerEnterExitInterface::OnPointerEnter(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerEnterExitInterface", "OnPointerEnter");
+
+	Params::LGUIPointerEnterExitInterface_OnPointerEnter Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerEnterExitInterface.OnPointerExit
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerEnterExitInterface::OnPointerExit(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerEnterExitInterface", "OnPointerExit");
+
+	Params::LGUIPointerEnterExitInterface_OnPointerExit Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerEventData.GetCumulativeMoveDelta
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector ULGUIPointerEventData::GetCumulativeMoveDelta() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerEventData", "GetCumulativeMoveDelta");
+
+	Params::LGUIPointerEventData_GetCumulativeMoveDelta Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerEventData.GetDragRayDirection
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector ULGUIPointerEventData::GetDragRayDirection() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerEventData", "GetDragRayDirection");
+
+	Params::LGUIPointerEventData_GetDragRayDirection Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerEventData.GetDragRayOrigin
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector ULGUIPointerEventData::GetDragRayOrigin() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerEventData", "GetDragRayOrigin");
+
+	Params::LGUIPointerEventData_GetDragRayOrigin Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerEventData.GetLocalPointInPlane
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector ULGUIPointerEventData::GetLocalPointInPlane() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerEventData", "GetLocalPointInPlane");
+
+	Params::LGUIPointerEventData_GetLocalPointInPlane Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerEventData.GetWorldPointInPlane
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector ULGUIPointerEventData::GetWorldPointInPlane() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerEventData", "GetWorldPointInPlane");
+
+	Params::LGUIPointerEventData_GetWorldPointInPlane Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerEventData.GetWorldPointSpherical
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector ULGUIPointerEventData::GetWorldPointSpherical() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerEventData", "GetWorldPointSpherical");
+
+	Params::LGUIPointerEventData_GetWorldPointSpherical Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerInterruptInterface.NeedInterrupt
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIBaseEventData*               EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerInterruptInterface::NeedInterrupt(class ULGUIBaseEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerInterruptInterface", "NeedInterrupt");
+
+	Params::LGUIPointerInterruptInterface_NeedInterrupt Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISelectableGroupComponent.OnComponentHighlighted
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UUISelectableComponent*           Component                                              (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISelectableGroupComponent::OnComponentHighlighted(class UUISelectableComponent* Component)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableGroupComponent", "OnComponentHighlighted");
+
+	Params::UISelectableGroupComponent_OnComponentHighlighted Parms{};
+
+	Parms.Component = Component;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISelectableGroupComponent.OnComponentSelected
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UUISelectableComponent*           Component                                              (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISelectableGroupComponent::OnComponentSelected(class UUISelectableComponent* Component)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableGroupComponent", "OnComponentSelected");
+
+	Params::UISelectableGroupComponent_OnComponentSelected Parms{};
+
+	Parms.Component = Component;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISelectableGroupComponent.OnComponentUnhighlighted
+// (Final, Native, Public, BlueprintCallable)
+
+void UUISelectableGroupComponent::OnComponentUnhighlighted()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableGroupComponent", "OnComponentUnhighlighted");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISelectableGroupComponent.OnComponentUnselected
+// (Final, Native, Public, BlueprintCallable)
+
+void UUISelectableGroupComponent::OnComponentUnselected()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableGroupComponent", "OnComponentUnselected");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIPointerScrollInterface.OnPointerScroll
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerScrollInterface::OnPointerScroll(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerScrollInterface", "OnPointerScroll");
+
+	Params::LGUIPointerScrollInterface_OnPointerScroll Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerSelectDeselectInterface.OnPointerDeselect
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIBaseEventData*               EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerSelectDeselectInterface::OnPointerDeselect(class ULGUIBaseEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerSelectDeselectInterface", "OnPointerDeselect");
+
+	Params::LGUIPointerSelectDeselectInterface_OnPointerDeselect Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIPointerSelectDeselectInterface.OnPointerSelect
+// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ULGUIBaseEventData*               EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ILGUIPointerSelectDeselectInterface::OnPointerSelect(class ULGUIBaseEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIPointerSelectDeselectInterface", "OnPointerSelect");
+
+	Params::LGUIPointerSelectDeselectInterface_OnPointerSelect Parms{};
+
+	Parms.EventData = EventData;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteraction.SetClickThreshold
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIScreenSpaceInteraction::SetClickThreshold(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "SetClickThreshold");
+
+	Params::LGUIScreenSpaceInteraction_SetClickThreshold Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteraction.SetHoldToDrag
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIScreenSpaceInteraction::SetHoldToDrag(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "SetHoldToDrag");
+
+	Params::LGUIScreenSpaceInteraction_SetHoldToDrag Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteraction.SetHoldToDragTime
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIScreenSpaceInteraction::SetHoldToDragTime(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "SetHoldToDragTime");
+
+	Params::LGUIScreenSpaceInteraction_SetHoldToDragTime Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteraction.GetClickThreshold
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float ULGUIScreenSpaceInteraction::GetClickThreshold() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "GetClickThreshold");
+
+	Params::LGUIScreenSpaceInteraction_GetClickThreshold Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteraction.GetHoldToDrag
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ULGUIScreenSpaceInteraction::GetHoldToDrag() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "GetHoldToDrag");
+
+	Params::LGUIScreenSpaceInteraction_GetHoldToDrag Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteraction.GetHoldToDragTime
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float ULGUIScreenSpaceInteraction::GetHoldToDragTime() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "GetHoldToDragTime");
+
+	Params::LGUIScreenSpaceInteraction_GetHoldToDragTime Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISafeZone.SetWidthAndHeightRadio
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Left                                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Right                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Top                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Bottom                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISafeZone::SetWidthAndHeightRadio(float Left, float Right, float Top, float Bottom)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISafeZone", "SetWidthAndHeightRadio");
+
+	Params::UISafeZone_SetWidthAndHeightRadio Parms{};
+
+	Parms.Left = Left;
+	Parms.Right = Right;
+	Parms.Top = Top;
+	Parms.Bottom = Bottom;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.SetClickThreshold
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIScreenSpaceInteractionForNoneUI::SetClickThreshold(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "SetClickThreshold");
+
+	Params::LGUIScreenSpaceInteractionForNoneUI_SetClickThreshold Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.SetHoldToDrag
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIScreenSpaceInteractionForNoneUI::SetHoldToDrag(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "SetHoldToDrag");
+
+	Params::LGUIScreenSpaceInteractionForNoneUI_SetHoldToDrag Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.SetHoldToDragTime
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIScreenSpaceInteractionForNoneUI::SetHoldToDragTime(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "SetHoldToDragTime");
+
+	Params::LGUIScreenSpaceInteractionForNoneUI_SetHoldToDragTime Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.GetClickThreshold
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float ULGUIScreenSpaceInteractionForNoneUI::GetClickThreshold() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "GetClickThreshold");
+
+	Params::LGUIScreenSpaceInteractionForNoneUI_GetClickThreshold Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.GetHoldToDrag
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ULGUIScreenSpaceInteractionForNoneUI::GetHoldToDrag() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "GetHoldToDrag");
+
+	Params::LGUIScreenSpaceInteractionForNoneUI_GetHoldToDrag Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.GetHoldToDragTime
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float ULGUIScreenSpaceInteractionForNoneUI::GetHoldToDragTime() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "GetHoldToDragTime");
+
+	Params::LGUIScreenSpaceInteractionForNoneUI_GetHoldToDragTime Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISizeControlByOther.SetAdditionalHeight
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISizeControlByOther::SetAdditionalHeight(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByOther", "SetAdditionalHeight");
+
+	Params::UISizeControlByOther_SetAdditionalHeight Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISizeControlByOther.SetAdditionalWidth
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISizeControlByOther::SetAdditionalWidth(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByOther", "SetAdditionalWidth");
+
+	Params::UISizeControlByOther_SetAdditionalWidth Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISizeControlByOther.SetControlHeight
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISizeControlByOther::SetControlHeight(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByOther", "SetControlHeight");
+
+	Params::UISizeControlByOther_SetControlHeight Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISizeControlByOther.SetControlWidth
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISizeControlByOther::SetControlWidth(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByOther", "SetControlWidth");
+
+	Params::UISizeControlByOther_SetControlWidth Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISizeControlByOther.SetTargetActor
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class AUIBaseActor*                     NewTargetActor                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISizeControlByOther::SetTargetActor(class AUIBaseActor* NewTargetActor)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByOther", "SetTargetActor");
+
+	Params::UISizeControlByOther_SetTargetActor Parms{};
+
+	Parms.NewTargetActor = NewTargetActor;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISizeControlByOther.GetAdditionalHeight
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUISizeControlByOther::GetAdditionalHeight() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByOther", "GetAdditionalHeight");
+
+	Params::UISizeControlByOther_GetAdditionalHeight Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISizeControlByOther.GetAdditionalWidth
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUISizeControlByOther::GetAdditionalWidth() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByOther", "GetAdditionalWidth");
+
+	Params::UISizeControlByOther_GetAdditionalWidth Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISizeControlByOther.GetControlHeight
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUISizeControlByOther::GetControlHeight() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByOther", "GetControlHeight");
+
+	Params::UISizeControlByOther_GetControlHeight Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISizeControlByOther.GetControlWidth
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUISizeControlByOther::GetControlWidth() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByOther", "GetControlWidth");
+
+	Params::UISizeControlByOther_GetControlWidth Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISizeControlByOther.GetTargetActor
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class AUIBaseActor*                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class AUIBaseActor* UUISizeControlByOther::GetTargetActor() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByOther", "GetTargetActor");
+
+	Params::UISizeControlByOther_GetTargetActor Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISpriteTransition.SetAllTransitionSprite
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class ULGUISpriteData_BaseObject*       NewSprite                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISpriteTransition::SetAllTransitionSprite(class ULGUISpriteData_BaseObject* NewSprite)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteTransition", "SetAllTransitionSprite");
+
+	Params::UISpriteTransition_SetAllTransitionSprite Parms{};
+
+	Parms.NewSprite = NewSprite;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISpriteTransition.SetStateSprite
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUISelectableSelectionState             State                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULGUISpriteData_BaseObject*       NewSprite                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISpriteTransition::SetStateSprite(EUISelectableSelectionState State, class ULGUISpriteData_BaseObject* NewSprite)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteTransition", "SetStateSprite");
+
+	Params::UISpriteTransition_SetStateSprite Parms{};
+
+	Parms.State = State;
+	Parms.NewSprite = NewSprite;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUISpriteData_BaseObject.GetAtlasTexture
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// class UTexture2D*                       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UTexture2D* ULGUISpriteData_BaseObject::GetAtlasTexture()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUISpriteData_BaseObject", "GetAtlasTexture");
+
+	Params::LGUISpriteData_BaseObject_GetAtlasTexture Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUISpriteData_BaseObject.GetSpriteInfo
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// struct FLGUISpriteInfo                  ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FLGUISpriteInfo ULGUISpriteData_BaseObject::GetSpriteInfo()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUISpriteData_BaseObject", "GetSpriteInfo");
+
+	Params::LGUISpriteData_BaseObject_GetSpriteInfo Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUISpriteData_BaseObject.IsIndividual
+// (Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ULGUISpriteData_BaseObject::IsIndividual() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUISpriteData_BaseObject", "IsIndividual");
+
+	Params::LGUISpriteData_BaseObject_IsIndividual Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUISpriteData.CreateLGUISpriteData
+// (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// class UObject*                          Param_Outer                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UTexture2D*                       InSpriteTexture                                        (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector2D                        InHorizontalBorder                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector2D                        InVerticalBorder                                       (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FName                             InPackingTag                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULGUISpriteData*                  ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULGUISpriteData* ULGUISpriteData::CreateLGUISpriteData(class UObject* Param_Outer, class UTexture2D* InSpriteTexture, const struct FVector2D& InHorizontalBorder, const struct FVector2D& InVerticalBorder, class FName InPackingTag)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("LGUISpriteData", "CreateLGUISpriteData");
+
+	Params::LGUISpriteData_CreateLGUISpriteData Parms{};
+
+	Parms.Param_Outer = Param_Outer;
+	Parms.InSpriteTexture = InSpriteTexture;
+	Parms.InHorizontalBorder = std::move(InHorizontalBorder);
+	Parms.InVerticalBorder = std::move(InVerticalBorder);
+	Parms.InPackingTag = InPackingTag;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUISpriteData.GetPackingTag
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// const class FName                       ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+const class FName ULGUISpriteData::GetPackingTag() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUISpriteData", "GetPackingTag");
+
+	Params::LGUISpriteData_GetPackingTag Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUISpriteData.GetSpriteTexture
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class UTexture2D*                       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UTexture2D* ULGUISpriteData::GetSpriteTexture() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUISpriteData", "GetSpriteTexture");
+
+	Params::LGUISpriteData_GetSpriteTexture Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUISpriteData.HavePackingTag
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ULGUISpriteData::HavePackingTag() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUISpriteData", "HavePackingTag");
+
+	Params::LGUISpriteData_HavePackingTag Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISpriteBase.SetSizeFromSpriteData
+// (Final, Native, Public, BlueprintCallable)
+
+void UUISpriteBase::SetSizeFromSpriteData()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteBase", "SetSizeFromSpriteData");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISpriteBase.SetSprite
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class ULGUISpriteData_BaseObject*       NewSprite                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    SetSize                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISpriteBase::SetSprite(class ULGUISpriteData_BaseObject* NewSprite, bool SetSize)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteBase", "SetSprite");
+
+	Params::UISpriteBase_SetSprite Parms{};
+
+	Parms.NewSprite = NewSprite;
+	Parms.SetSize = SetSize;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISpriteBase.GetSprite
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class ULGUISpriteData_BaseObject*       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULGUISpriteData_BaseObject* UUISpriteBase::GetSprite() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteBase", "GetSprite");
+
+	Params::UISpriteBase_GetSprite Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISprite.SetFillAmount
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISprite::SetFillAmount(float NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "SetFillAmount");
+
+	Params::UISprite_SetFillAmount Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISprite.SetFillDirectionFlip
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISprite::SetFillDirectionFlip(bool NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "SetFillDirectionFlip");
+
+	Params::UISprite_SetFillDirectionFlip Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISprite.SetFillMethod
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUISpriteFillMethod                     NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISprite::SetFillMethod(EUISpriteFillMethod NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "SetFillMethod");
+
+	Params::UISprite_SetFillMethod Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISprite.SetFillOrigin
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// uint8                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISprite::SetFillOrigin(uint8 NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "SetFillOrigin");
+
+	Params::UISprite_SetFillOrigin Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISprite.SetOffsetX
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISprite::SetOffsetX(float NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "SetOffsetX");
+
+	Params::UISprite_SetOffsetX Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISprite.SetOffsetY
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISprite::SetOffsetY(float NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "SetOffsetY");
+
+	Params::UISprite_SetOffsetY Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISprite.SetSpriteType
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUISpriteType                           NewType                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISprite::SetSpriteType(EUISpriteType NewType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "SetSpriteType");
+
+	Params::UISprite_SetSpriteType Parms{};
+
+	Parms.NewType = NewType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISprite.SetTileOffset
+// (Final, Native, Public, HasOutParams, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FLinearColor                     In                                                     (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISprite::SetTileOffset(const struct FLinearColor& In)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "SetTileOffset");
+
+	Params::UISprite_SetTileOffset Parms{};
+
+	Parms.In = std::move(In);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISprite.SetTileX
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISprite::SetTileX(float NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "SetTileX");
+
+	Params::UISprite_SetTileX Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISprite.SetTileY
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISprite::SetTileY(float NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "SetTileY");
+
+	Params::UISprite_SetTileY Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISprite.GetFillAmount
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUISprite::GetFillAmount() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "GetFillAmount");
+
+	Params::UISprite_GetFillAmount Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISprite.GetFillDirectionFlip
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUISprite::GetFillDirectionFlip() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "GetFillDirectionFlip");
+
+	Params::UISprite_GetFillDirectionFlip Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISprite.GetFillMethod
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// EUISpriteFillMethod                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+EUISpriteFillMethod UUISprite::GetFillMethod() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "GetFillMethod");
+
+	Params::UISprite_GetFillMethod Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISprite.GetFillOrigin
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// uint8                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+uint8 UUISprite::GetFillOrigin() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "GetFillOrigin");
+
+	Params::UISprite_GetFillOrigin Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISprite.GetSpriteType
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// EUISpriteType                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+EUISpriteType UUISprite::GetSpriteType() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISprite", "GetSpriteType");
+
+	Params::UISprite_GetSpriteType Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteraction.SetClickThreshold
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIWorldSpaceInteraction::SetClickThreshold(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "SetClickThreshold");
+
+	Params::LGUIWorldSpaceInteraction_SetClickThreshold Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteraction.SetHoldToDrag
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIWorldSpaceInteraction::SetHoldToDrag(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "SetHoldToDrag");
+
+	Params::LGUIWorldSpaceInteraction_SetHoldToDrag Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteraction.SetHoldToDragTime
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIWorldSpaceInteraction::SetHoldToDragTime(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "SetHoldToDragTime");
+
+	Params::LGUIWorldSpaceInteraction_SetHoldToDragTime Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteraction.SetInteractionSource
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// ELGUIWorldSpaceInteractionSource        Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIWorldSpaceInteraction::SetInteractionSource(ELGUIWorldSpaceInteractionSource Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "SetInteractionSource");
+
+	Params::LGUIWorldSpaceInteraction_SetInteractionSource Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteraction.GetClickThreshold
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float ULGUIWorldSpaceInteraction::GetClickThreshold() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "GetClickThreshold");
+
+	Params::LGUIWorldSpaceInteraction_GetClickThreshold Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteraction.GetHoldToDrag
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ULGUIWorldSpaceInteraction::GetHoldToDrag() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "GetHoldToDrag");
+
+	Params::LGUIWorldSpaceInteraction_GetHoldToDrag Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteraction.GetHoldToDragTime
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float ULGUIWorldSpaceInteraction::GetHoldToDragTime() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "GetHoldToDragTime");
+
+	Params::LGUIWorldSpaceInteraction_GetHoldToDragTime Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteraction.GetInteractionSource
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// ELGUIWorldSpaceInteractionSource        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+ELGUIWorldSpaceInteractionSource ULGUIWorldSpaceInteraction::GetInteractionSource() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "GetInteractionSource");
+
+	Params::LGUIWorldSpaceInteraction_GetInteractionSource Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.SetClickThreshold
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIWorldSpaceInteractionForNoneUI::SetClickThreshold(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "SetClickThreshold");
+
+	Params::LGUIWorldSpaceInteractionForNoneUI_SetClickThreshold Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.SetHoldToDrag
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIWorldSpaceInteractionForNoneUI::SetHoldToDrag(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "SetHoldToDrag");
+
+	Params::LGUIWorldSpaceInteractionForNoneUI_SetHoldToDrag Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.SetHoldToDragTime
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIWorldSpaceInteractionForNoneUI::SetHoldToDragTime(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "SetHoldToDragTime");
+
+	Params::LGUIWorldSpaceInteractionForNoneUI_SetHoldToDragTime Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.SetInteractionSource
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// ELGUIWorldSpaceInteractionSource        Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUIWorldSpaceInteractionForNoneUI::SetInteractionSource(ELGUIWorldSpaceInteractionSource Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "SetInteractionSource");
+
+	Params::LGUIWorldSpaceInteractionForNoneUI_SetInteractionSource Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.GetClickThreshold
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float ULGUIWorldSpaceInteractionForNoneUI::GetClickThreshold() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "GetClickThreshold");
+
+	Params::LGUIWorldSpaceInteractionForNoneUI_GetClickThreshold Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.GetHoldToDrag
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool ULGUIWorldSpaceInteractionForNoneUI::GetHoldToDrag() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "GetHoldToDrag");
+
+	Params::LGUIWorldSpaceInteractionForNoneUI_GetHoldToDrag Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.GetHoldToDragTime
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float ULGUIWorldSpaceInteractionForNoneUI::GetHoldToDragTime() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "GetHoldToDragTime");
+
+	Params::LGUIWorldSpaceInteractionForNoneUI_GetHoldToDragTime Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.GetInteractionSource
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// ELGUIWorldSpaceInteractionSource        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+ELGUIWorldSpaceInteractionSource ULGUIWorldSpaceInteractionForNoneUI::GetInteractionSource() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "GetInteractionSource");
+
+	Params::LGUIWorldSpaceInteractionForNoneUI_GetInteractionSource Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISizeControlByAspectRatio.SetAspectRatio
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISizeControlByAspectRatio::SetAspectRatio(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByAspectRatio", "SetAspectRatio");
+
+	Params::UISizeControlByAspectRatio_SetAspectRatio Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISizeControlByAspectRatio.SetControlMode
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUISizeControlByAspectRatioMode         Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISizeControlByAspectRatio::SetControlMode(EUISizeControlByAspectRatioMode Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByAspectRatio", "SetControlMode");
+
+	Params::UISizeControlByAspectRatio_SetControlMode Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISizeControlByAspectRatio.GetAspectRatio
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUISizeControlByAspectRatio::GetAspectRatio() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByAspectRatio", "GetAspectRatio");
+
+	Params::UISizeControlByAspectRatio_GetAspectRatio Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISizeControlByAspectRatio.GetControlMode
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// EUISizeControlByAspectRatioMode         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+EUISizeControlByAspectRatioMode UUISizeControlByAspectRatio::GetControlMode() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISizeControlByAspectRatio", "GetControlMode");
+
+	Params::UISizeControlByAspectRatio_GetControlMode Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.SequencePlayContext.ExecutePlay
+// (Final, Native, Public, BlueprintCallable)
+
+void USequencePlayContext::ExecutePlay()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("SequencePlayContext", "ExecutePlay");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.SequencePlayContext.SetBatchRoots
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TArray<class AUIBaseActor*>             BatchRoots                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+
+void USequencePlayContext::SetBatchRoots(const TArray<class AUIBaseActor*>& BatchRoots)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("SequencePlayContext", "SetBatchRoots");
+
+	Params::SequencePlayContext_SetBatchRoots Parms{};
+
+	Parms.BatchRoots = std::move(BatchRoots);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.SequencePlayContext.TryStop
+// (Final, Native, Public, BlueprintCallable)
+
+void USequencePlayContext::TryStop()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("SequencePlayContext", "TryStop");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.SequencerManager.BatchPlaySequenceOnActors
+// (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
+// Parameters:
+// class UObject*                          Context                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FSoftObjectPath                  SequencePath                                           (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<class AUIBaseActor*>             BatchRoots                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FMovieSceneSequencePlaybackSettingsPlaySetting                                            (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// class ALevelSequenceActor*              ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ALevelSequenceActor* USequencerManager::BatchPlaySequenceOnActors(class UObject* Context, const struct FSoftObjectPath& SequencePath, const TArray<class AUIBaseActor*>& BatchRoots, const struct FMovieSceneSequencePlaybackSettings& PlaySetting)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("SequencerManager", "BatchPlaySequenceOnActors");
+
+	Params::SequencerManager_BatchPlaySequenceOnActors Parms{};
+
+	Parms.Context = Context;
+	Parms.SequencePath = std::move(SequencePath);
+	Parms.BatchRoots = std::move(BatchRoots);
+	Parms.PlaySetting = std::move(PlaySetting);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.SequencerManager.GetBatchPlayContext
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class UObject*                          Context                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class USequencePlayContext*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class USequencePlayContext* USequencerManager::GetBatchPlayContext(class UObject* Context)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("SequencerManager", "GetBatchPlayContext");
+
+	Params::SequencerManager_GetBatchPlayContext Parms{};
+
+	Parms.Context = Context;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.SequencerManager.GetSequenceLoadState
+// (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
+// Parameters:
+// class UObject*                          Context                                                (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FSoftObjectPath                  Path                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// ESequenceLoadState                      ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+ESequenceLoadState USequencerManager::GetSequenceLoadState(const class UObject* Context, const struct FSoftObjectPath& Path)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("SequencerManager", "GetSequenceLoadState");
+
+	Params::SequencerManager_GetSequenceLoadState Parms{};
+
+	Parms.Context = Context;
+	Parms.Path = std::move(Path);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.SequencerManager.LoadSequenceAssetAsync
+// (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
+// Parameters:
+// class UObject*                          Context                                                (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FSoftObjectPath                  Path                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULevelSequence* Sequence)>OnLoad                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+
+void USequencerManager::LoadSequenceAssetAsync(const class UObject* Context, const struct FSoftObjectPath& Path, const TDelegate<void(class ULevelSequence* Sequence)>& OnLoad)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("SequencerManager", "LoadSequenceAssetAsync");
+
+	Params::SequencerManager_LoadSequenceAssetAsync Parms{};
+
+	Parms.Context = Context;
+	Parms.Path = std::move(Path);
+	Parms.OnLoad = OnLoad;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.SequencerManager.ClearInvalidBind
+// (Final, Native, Public)
+// Parameters:
+// class ALevelSequenceActor*              SeqActor                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void USequencerManager::ClearInvalidBind(class ALevelSequenceActor* SeqActor)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("SequencerManager", "ClearInvalidBind");
+
+	Params::SequencerManager_ClearInvalidBind Parms{};
+
+	Parms.SeqActor = SeqActor;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISpriteSheetTexturePlayer.SetHeightCount
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISpriteSheetTexturePlayer::SetHeightCount(int32 Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteSheetTexturePlayer", "SetHeightCount");
+
+	Params::UISpriteSheetTexturePlayer_SetHeightCount Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISpriteSheetTexturePlayer.SetWidthCount
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISpriteSheetTexturePlayer::SetWidthCount(int32 Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteSheetTexturePlayer", "SetWidthCount");
+
+	Params::UISpriteSheetTexturePlayer_SetWidthCount Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISpriteSheetTexturePlayer.GetHeightCount
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUISpriteSheetTexturePlayer::GetHeightCount() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteSheetTexturePlayer", "GetHeightCount");
+
+	Params::UISpriteSheetTexturePlayer_GetHeightCount Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISpriteSheetTexturePlayer.GetWidthCount
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUISpriteSheetTexturePlayer::GetWidthCount() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteSheetTexturePlayer", "GetWidthCount");
+
+	Params::UISpriteSheetTexturePlayer_GetWidthCount Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIStaticMesh.SetMesh
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UStaticMesh*                      Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIStaticMesh::SetMesh(class UStaticMesh* Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIStaticMesh", "SetMesh");
+
+	Params::UIStaticMesh_SetMesh Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIStaticMesh.SetVertexColorType
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUIStaticMeshVertexColorType            Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIStaticMesh::SetVertexColorType(EUIStaticMeshVertexColorType Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIStaticMesh", "SetVertexColorType");
+
+	Params::UIStaticMesh_SetVertexColorType Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIStaticMesh.GetMesh
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class UStaticMesh*                      ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UStaticMesh* UUIStaticMesh::GetMesh() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIStaticMesh", "GetMesh");
+
+	Params::UIStaticMesh_GetMesh Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIStaticMesh.GetVertexColorType
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// EUIStaticMeshVertexColorType            ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+EUIStaticMeshVertexColorType UUIStaticMesh::GetVertexColorType() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIStaticMesh", "GetVertexColorType");
+
+	Params::UIStaticMesh_GetVertexColorType Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UI2DLineRendererBase.LineWidthTo
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULTweener* UUI2DLineRendererBase::LineWidthTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UI2DLineRendererBase", "LineWidthTo");
+
+	Params::UI2DLineRendererBase_LineWidthTo Parms{};
+
+	Parms.EndValue = EndValue;
+	Parms.Duration = Duration;
+	Parms.Delay = Delay;
+	Parms.EaseType = EaseType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UI2DLineRendererBase.SetEndType
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUI2DLineRenderer_EndType               NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUI2DLineRendererBase::SetEndType(EUI2DLineRenderer_EndType NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UI2DLineRendererBase", "SetEndType");
+
+	Params::UI2DLineRendererBase_SetEndType Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UI2DLineRendererBase.SetLineWidth
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUI2DLineRendererBase::SetLineWidth(float NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UI2DLineRendererBase", "SetLineWidth");
+
+	Params::UI2DLineRendererBase_SetLineWidth Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UI2DLineRendererBase.SetLineWidthOffset
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUI2DLineRendererBase::SetLineWidthOffset(float NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UI2DLineRendererBase", "SetLineWidthOffset");
+
+	Params::UI2DLineRendererBase_SetLineWidthOffset Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UI2DLineRendererBase.GetEndType
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// EUI2DLineRenderer_EndType               ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+EUI2DLineRenderer_EndType UUI2DLineRendererBase::GetEndType() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UI2DLineRendererBase", "GetEndType");
+
+	Params::UI2DLineRendererBase_GetEndType Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UI2DLineRendererBase.GetLineWidth
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUI2DLineRendererBase::GetLineWidth() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UI2DLineRendererBase", "GetLineWidth");
+
+	Params::UI2DLineRendererBase_GetLineWidth Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UI2DLineRendererBase.GetLineWidthOffset
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUI2DLineRendererBase::GetLineWidthOffset() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UI2DLineRendererBase", "GetLineWidthOffset");
+
+	Params::UI2DLineRendererBase_GetLineWidthOffset Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISpriteBase_BP.MarkRebuildGeometry_BP
+// (Final, Native, Public, BlueprintCallable)
+
+void UUISpriteBase_BP::MarkRebuildGeometry_BP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteBase_BP", "MarkRebuildGeometry_BP");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISpriteBase_BP.MarkVertexChanged_BP
+// (Final, Native, Public, BlueprintCallable)
+
+void UUISpriteBase_BP::MarkVertexChanged_BP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteBase_BP", "MarkVertexChanged_BP");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISpriteBase_BP.OnBeforeCreateOrUpdateGeometry_BP
+// (Event, Protected, BlueprintEvent)
+
+void UUISpriteBase_BP::OnBeforeCreateOrUpdateGeometry_BP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteBase_BP", "OnBeforeCreateOrUpdateGeometry_BP");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function LGUI.UISpriteBase_BP.OnCreateGeometry_BP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class ULGUICreateGeometryHelper*        InCreateGeometryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULGUISpriteData_BaseObject*       InSpriteData                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISpriteBase_BP::OnCreateGeometry_BP(class ULGUICreateGeometryHelper* InCreateGeometryHelper, class ULGUISpriteData_BaseObject* InSpriteData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteBase_BP", "OnCreateGeometry_BP");
+
+	Params::UISpriteBase_BP_OnCreateGeometry_BP Parms{};
+
+	Parms.InCreateGeometryHelper = InCreateGeometryHelper;
+	Parms.InSpriteData = InSpriteData;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UISpriteBase_BP.OnUpdateGeometry_BP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class ULGUIUpdateGeometryHelper*        InUpdateGoemetryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULGUISpriteData_BaseObject*       InSpriteData                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    InVertexPositionChanged                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    InVertexUVChanged                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    InVertexColorChanged                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISpriteBase_BP::OnUpdateGeometry_BP(class ULGUIUpdateGeometryHelper* InUpdateGoemetryHelper, class ULGUISpriteData_BaseObject* InSpriteData, bool InVertexPositionChanged, bool InVertexUVChanged, bool InVertexColorChanged)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteBase_BP", "OnUpdateGeometry_BP");
+
+	Params::UISpriteBase_BP_OnUpdateGeometry_BP Parms{};
+
+	Parms.InUpdateGoemetryHelper = InUpdateGoemetryHelper;
+	Parms.InSpriteData = InSpriteData;
+	Parms.InVertexPositionChanged = InVertexPositionChanged;
+	Parms.InVertexUVChanged = InVertexUVChanged;
+	Parms.InVertexColorChanged = InVertexColorChanged;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UI2DLineRaw.AdjustSize
+// (Final, Native, Public, BlueprintCallable)
+
+void UUI2DLineRaw::AdjustSize()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UI2DLineRaw", "AdjustSize");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UI2DLineRaw.SetPoints
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TArray<struct FVector2D>                InPoints                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// bool                                    bAdjustSize                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUI2DLineRaw::SetPoints(const TArray<struct FVector2D>& InPoints, bool bAdjustSize)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UI2DLineRaw", "SetPoints");
+
+	Params::UI2DLineRaw_SetPoints Parms{};
+
+	Parms.InPoints = std::move(InPoints);
+	Parms.bAdjustSize = bAdjustSize;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.TextureTransitionUtil.SetTextureByTransitionInfo
+// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// class UUITexture*                       Texture                                                (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FTextureTransitionOfState        Info                                                   (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void UTextureTransitionUtil::SetTextureByTransitionInfo(class UUITexture* Texture, const struct FTextureTransitionOfState& Info)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("TextureTransitionUtil", "SetTextureByTransitionInfo");
+
+	Params::TextureTransitionUtil_SetTextureByTransitionInfo Parms{};
+
+	Parms.Texture = Texture;
+	Parms.Info = std::move(Info);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.TextureTransitionUtil.SetTextureSize
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class UUITexture*                       Texture                                                (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    bIsSnapSize                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Width                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Height                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UTextureTransitionUtil::SetTextureSize(class UUITexture* Texture, bool bIsSnapSize, float Width, float Height)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("TextureTransitionUtil", "SetTextureSize");
+
+	Params::TextureTransitionUtil_SetTextureSize Parms{};
+
+	Parms.Texture = Texture;
+	Parms.bIsSnapSize = bIsSnapSize;
+	Parms.Width = Width;
+	Parms.Height = Height;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIAndroidBackComponent.ClearAndroidBackComponent
+// (Final, Native, Static, Public, BlueprintCallable)
+
+void UUIAndroidBackComponent::ClearAndroidBackComponent()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("UIAndroidBackComponent", "ClearAndroidBackComponent");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIAndroidBackComponent.GetActiveAndroidBackComponentSize
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIAndroidBackComponent::GetActiveAndroidBackComponentSize()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("UIAndroidBackComponent", "GetActiveAndroidBackComponentSize");
+
+	Params::UIAndroidBackComponent_GetActiveAndroidBackComponentSize Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIAndroidBackComponent.GetTopActiveAndroidBack
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class UUIAndroidBackComponent*          ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UUIAndroidBackComponent* UUIAndroidBackComponent::GetTopActiveAndroidBack()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("UIAndroidBackComponent", "GetTopActiveAndroidBack");
+
+	Params::UIAndroidBackComponent_GetTopActiveAndroidBack Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIPostProcessRenderable.SetMaskTexture
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UTexture2D*                       NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIPostProcessRenderable::SetMaskTexture(class UTexture2D* NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPostProcessRenderable", "SetMaskTexture");
+
+	Params::UIPostProcessRenderable_SetMaskTexture Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIPostProcessRenderable.GetMaskTexture
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class UTexture2D*                       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UTexture2D* UUIPostProcessRenderable::GetMaskTexture() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPostProcessRenderable", "GetMaskTexture");
+
+	Params::UIPostProcessRenderable_GetMaskTexture Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIBackgroundBlur.SetApplyAlphaToBlur
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIBackgroundBlur::SetApplyAlphaToBlur(bool NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundBlur", "SetApplyAlphaToBlur");
+
+	Params::UIBackgroundBlur_SetApplyAlphaToBlur Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIBackgroundBlur.SetBlurStrength
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIBackgroundBlur::SetBlurStrength(float NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundBlur", "SetBlurStrength");
+
+	Params::UIBackgroundBlur_SetBlurStrength Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIBackgroundBlur.SetMaxDownSampleLevel
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIBackgroundBlur::SetMaxDownSampleLevel(int32 NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundBlur", "SetMaxDownSampleLevel");
+
+	Params::UIBackgroundBlur_SetMaxDownSampleLevel Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIBackgroundBlur.SetStrengthTexture
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UTexture2D*                       NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIBackgroundBlur::SetStrengthTexture(class UTexture2D* NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundBlur", "SetStrengthTexture");
+
+	Params::UIBackgroundBlur_SetStrengthTexture Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIBackgroundBlur.GetApplyAlphaToBlur
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIBackgroundBlur::GetApplyAlphaToBlur() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundBlur", "GetApplyAlphaToBlur");
+
+	Params::UIBackgroundBlur_GetApplyAlphaToBlur Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIBackgroundBlur.GetBlurStrength
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIBackgroundBlur::GetBlurStrength() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundBlur", "GetBlurStrength");
+
+	Params::UIBackgroundBlur_GetBlurStrength Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIBackgroundBlur.GetMaxDownSampleLevel
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIBackgroundBlur::GetMaxDownSampleLevel() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundBlur", "GetMaxDownSampleLevel");
+
+	Params::UIBackgroundBlur_GetMaxDownSampleLevel Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIBackgroundBlur.GetStrengthTexture
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class UTexture2D*                       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UTexture2D* UUIBackgroundBlur::GetStrengthTexture() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundBlur", "GetStrengthTexture");
+
+	Params::UIBackgroundBlur_GetStrengthTexture Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIBackgroundPixelate.SetApplyAlphaToStrength
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIBackgroundPixelate::SetApplyAlphaToStrength(bool NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundPixelate", "SetApplyAlphaToStrength");
+
+	Params::UIBackgroundPixelate_SetApplyAlphaToStrength Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIBackgroundPixelate.SetPixelateStrength
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIBackgroundPixelate::SetPixelateStrength(float NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundPixelate", "SetPixelateStrength");
+
+	Params::UIBackgroundPixelate_SetPixelateStrength Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIBackgroundPixelate.GetApplyAlphaToStrength
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIBackgroundPixelate::GetApplyAlphaToStrength() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundPixelate", "GetApplyAlphaToStrength");
+
+	Params::UIBackgroundPixelate_GetApplyAlphaToStrength Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIBackgroundPixelate.GetPixelateStrength
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIBackgroundPixelate::GetPixelateStrength() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBackgroundPixelate", "GetPixelateStrength");
+
+	Params::UIBackgroundPixelate_GetPixelateStrength Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.ViewportUITextureActor.GetUITexture
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UViewportUITexture*               ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UViewportUITexture* AViewportUITextureActor::GetUITexture()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ViewportUITextureActor", "GetUITexture");
+
+	Params::ViewportUITextureActor_GetUITexture Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUICreateGeometryHelper.AddTriangle
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   Index0                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Index1                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Index2                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUICreateGeometryHelper::AddTriangle(int32 Index0, int32 Index1, int32 Index2)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUICreateGeometryHelper", "AddTriangle");
+
+	Params::LGUICreateGeometryHelper_AddTriangle Parms{};
+
+	Parms.Index0 = Index0;
+	Parms.Index1 = Index1;
+	Parms.Index2 = Index2;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUICreateGeometryHelper.AddVertexFull
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector                          Position                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FColor                           Color                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector2D                        Uv0                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector2D                        Uv1                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector2D                        Uv2                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector2D                        Uv3                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector                          Normal                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector                          Tangent                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUICreateGeometryHelper::AddVertexFull(const struct FVector& Position, const struct FColor& Color, const struct FVector2D& Uv0, const struct FVector2D& Uv1, const struct FVector2D& Uv2, const struct FVector2D& Uv3, const struct FVector& Normal, const struct FVector& Tangent)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUICreateGeometryHelper", "AddVertexFull");
+
+	Params::LGUICreateGeometryHelper_AddVertexFull Parms{};
+
+	Parms.Position = std::move(Position);
+	Parms.Color = std::move(Color);
+	Parms.Uv0 = std::move(Uv0);
+	Parms.Uv1 = std::move(Uv1);
+	Parms.Uv2 = std::move(Uv2);
+	Parms.Uv3 = std::move(Uv3);
+	Parms.Normal = std::move(Normal);
+	Parms.Tangent = std::move(Tangent);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUICreateGeometryHelper.AddVertexSimple
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector                          Position                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FColor                           Color                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector2D                        Uv0                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ULGUICreateGeometryHelper::AddVertexSimple(const struct FVector& Position, const struct FColor& Color, const struct FVector2D& Uv0)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUICreateGeometryHelper", "AddVertexSimple");
+
+	Params::LGUICreateGeometryHelper_AddVertexSimple Parms{};
+
+	Parms.Position = std::move(Position);
+	Parms.Color = std::move(Color);
+	Parms.Uv0 = std::move(Uv0);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUICreateGeometryHelper.AddVertexStruct
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// struct FLGUIGeometryVertex              Vertex                                                 (Parm, NoDestructor, NativeAccessSpecifierPublic)
+
+void ULGUICreateGeometryHelper::AddVertexStruct(const struct FLGUIGeometryVertex& Vertex)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUICreateGeometryHelper", "AddVertexStruct");
+
+	Params::LGUICreateGeometryHelper_AddVertexStruct Parms{};
+
+	Parms.Vertex = std::move(Vertex);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.ClearSelection
+// (Final, Native, Public, BlueprintCallable)
+
+void UUIToggleGroupComponent::ClearSelection()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "ClearSelection");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.OnComponentHighlighted
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UUIToggleComponent*               Component                                              (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIToggleGroupComponent::OnComponentHighlighted(class UUIToggleComponent* Component)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "OnComponentHighlighted");
+
+	Params::UIToggleGroupComponent_OnComponentHighlighted Parms{};
+
+	Parms.Component = Component;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.OnComponentSelected
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UUIToggleComponent*               Component                                              (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIToggleGroupComponent::OnComponentSelected(class UUIToggleComponent* Component)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "OnComponentSelected");
+
+	Params::UIToggleGroupComponent_OnComponentSelected Parms{};
+
+	Parms.Component = Component;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.OnComponentUnhighlighted
+// (Final, Native, Public, BlueprintCallable)
+
+void UUIToggleGroupComponent::OnComponentUnhighlighted()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "OnComponentUnhighlighted");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.OnComponentUnselected
+// (Final, Native, Public, BlueprintCallable)
+
+void UUIToggleGroupComponent::OnComponentUnselected()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "OnComponentUnselected");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.RegisterToggleEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(int32 Index)>            InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FLGUIDelegateHandleWrapper UUIToggleGroupComponent::RegisterToggleEvent(const TDelegate<void(int32 Index)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "RegisterToggleEvent");
+
+	Params::UIToggleGroupComponent_RegisterToggleEvent Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.SetAllowNoneSelected
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    InBool                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIToggleGroupComponent::SetAllowNoneSelected(bool InBool)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "SetAllowNoneSelected");
+
+	Params::UIToggleGroupComponent_SetAllowNoneSelected Parms{};
+
+	Parms.InBool = InBool;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.SetSelection
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UUIToggleComponent*               Target                                                 (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIToggleGroupComponent::SetSelection(class UUIToggleComponent* Target)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "SetSelection");
+
+	Params::UIToggleGroupComponent_SetSelection Parms{};
+
+	Parms.Target = Target;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.UnregisterToggleEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUIToggleGroupComponent::UnregisterToggleEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "UnregisterToggleEvent");
+
+	Params::UIToggleGroupComponent_UnregisterToggleEvent Parms{};
+
+	Parms.InDelegateHandle = std::move(InDelegateHandle);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.GetAllowNoneSelected
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIToggleGroupComponent::GetAllowNoneSelected() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "GetAllowNoneSelected");
+
+	Params::UIToggleGroupComponent_GetAllowNoneSelected Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.GetSelectedItem
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class UUIToggleComponent*               ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UUIToggleComponent* UUIToggleGroupComponent::GetSelectedItem() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "GetSelectedItem");
+
+	Params::UIToggleGroupComponent_GetSelectedItem Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.GetToggleByIndex
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   InIndex                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UUIToggleComponent*               ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UUIToggleComponent* UUIToggleGroupComponent::GetToggleByIndex(int32 InIndex) const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "GetToggleByIndex");
+
+	Params::UIToggleGroupComponent_GetToggleByIndex Parms{};
+
+	Parms.InIndex = InIndex;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIToggleGroupComponent.GetToggleIndex
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class UUIToggleComponent*               InComp                                                 (ConstParm, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIToggleGroupComponent::GetToggleIndex(const class UUIToggleComponent* InComp) const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleGroupComponent", "GetToggleIndex");
+
+	Params::UIToggleGroupComponent_GetToggleIndex Parms{};
+
+	Parms.InComp = InComp;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.LGUIUpdateGeometryHelper.BeginUpdateVertices
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIUpdateGeometryHelper::BeginUpdateVertices()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIUpdateGeometryHelper", "BeginUpdateVertices");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.LGUIUpdateGeometryHelper.EndUpdateVertices
+// (Final, Native, Public, BlueprintCallable)
+
+void ULGUIUpdateGeometryHelper::EndUpdateVertices()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LGUIUpdateGeometryHelper", "EndUpdateVertices");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIBatchGeometryRenderable_BP.MarkRebuildGeometry_BP
+// (Final, Native, Public, BlueprintCallable)
+
+void UUIBatchGeometryRenderable_BP::MarkRebuildGeometry_BP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBatchGeometryRenderable_BP", "MarkRebuildGeometry_BP");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIBatchGeometryRenderable_BP.MarkVertexChanged_BP
+// (Final, Native, Public, BlueprintCallable)
+
+void UUIBatchGeometryRenderable_BP::MarkVertexChanged_BP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBatchGeometryRenderable_BP", "MarkVertexChanged_BP");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIBatchGeometryRenderable_BP.OnBeforeCreateOrUpdateGeometry_BP
+// (Event, Protected, BlueprintEvent)
+
+void UUIBatchGeometryRenderable_BP::OnBeforeCreateOrUpdateGeometry_BP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBatchGeometryRenderable_BP", "OnBeforeCreateOrUpdateGeometry_BP");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function LGUI.UIBatchGeometryRenderable_BP.OnCreateGeometry_BP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class ULGUICreateGeometryHelper*        InCreateGeometryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIBatchGeometryRenderable_BP::OnCreateGeometry_BP(class ULGUICreateGeometryHelper* InCreateGeometryHelper)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBatchGeometryRenderable_BP", "OnCreateGeometry_BP");
+
+	Params::UIBatchGeometryRenderable_BP_OnCreateGeometry_BP Parms{};
+
+	Parms.InCreateGeometryHelper = InCreateGeometryHelper;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UIBatchGeometryRenderable_BP.OnUpdateGeometry_BP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class ULGUIUpdateGeometryHelper*        InUpdateGoemetryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    InVertexPositionChanged                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    InVertexUVChanged                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    InVertexColorChanged                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIBatchGeometryRenderable_BP::OnUpdateGeometry_BP(class ULGUIUpdateGeometryHelper* InUpdateGoemetryHelper, bool InVertexPositionChanged, bool InVertexUVChanged, bool InVertexColorChanged)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIBatchGeometryRenderable_BP", "OnUpdateGeometry_BP");
+
+	Params::UIBatchGeometryRenderable_BP_OnUpdateGeometry_BP Parms{};
+
+	Parms.InUpdateGoemetryHelper = InUpdateGoemetryHelper;
+	Parms.InVertexPositionChanged = InVertexPositionChanged;
+	Parms.InVertexUVChanged = InVertexUVChanged;
+	Parms.InVertexColorChanged = InVertexColorChanged;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UITextureBase_BP.MarkRebuildGeometry_BP
+// (Final, Native, Public, BlueprintCallable)
+
+void UUITextureBase_BP::MarkRebuildGeometry_BP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextureBase_BP", "MarkRebuildGeometry_BP");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextureBase_BP.MarkVertexChanged_BP
+// (Final, Native, Public, BlueprintCallable)
+
+void UUITextureBase_BP::MarkVertexChanged_BP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextureBase_BP", "MarkVertexChanged_BP");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextureBase_BP.OnBeforeCreateOrUpdateGeometry_BP
+// (Event, Protected, BlueprintEvent)
+
+void UUITextureBase_BP::OnBeforeCreateOrUpdateGeometry_BP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextureBase_BP", "OnBeforeCreateOrUpdateGeometry_BP");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function LGUI.UITextureBase_BP.OnCreateGeometry_BP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class ULGUICreateGeometryHelper*        InCreateGeometryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUITextureBase_BP::OnCreateGeometry_BP(class ULGUICreateGeometryHelper* InCreateGeometryHelper)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextureBase_BP", "OnCreateGeometry_BP");
+
+	Params::UITextureBase_BP_OnCreateGeometry_BP Parms{};
+
+	Parms.InCreateGeometryHelper = InCreateGeometryHelper;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UITextureBase_BP.OnUpdateGeometry_BP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class ULGUIUpdateGeometryHelper*        InUpdateGoemetryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    InVertexPositionChanged                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    InVertexUVChanged                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    InVertexColorChanged                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUITextureBase_BP::OnUpdateGeometry_BP(class ULGUIUpdateGeometryHelper* InUpdateGoemetryHelper, bool InVertexPositionChanged, bool InVertexUVChanged, bool InVertexColorChanged)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextureBase_BP", "OnUpdateGeometry_BP");
+
+	Params::UITextureBase_BP_OnUpdateGeometry_BP Parms{};
+
+	Parms.InUpdateGoemetryHelper = InUpdateGoemetryHelper;
+	Parms.InVertexPositionChanged = InVertexPositionChanged;
+	Parms.InVertexUVChanged = InVertexUVChanged;
+	Parms.InVertexColorChanged = InVertexColorChanged;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function LGUI.UISelectableComponent.ResetSelectableDelegate
 // (Final, Native, Static, Public, BlueprintCallable)
 
@@ -11649,7 +18260,7 @@ void UUISelectableComponent::ResetSelectableDelegate()
 // Function LGUI.UISelectableComponent.SetSelectableDelegate
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class UUISelectableComponent* SelectableComponent, bool bCreate)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class UUISelectableComponent* SelectableComponent, bool bCreate)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UUISelectableComponent::SetSelectableDelegate(const TDelegate<void(class UUISelectableComponent* SelectableComponent, bool bCreate)>& Delegate)
 {
@@ -13090,2557 +19701,6 @@ bool UUISelectableComponent::IsInteractable() const
 }
 
 
-// Function LGUI.UITextInputComponent.ActivateInputText
-// (Final, Native, Public, BlueprintCallable)
-
-void UUITextInputComponent::ActivateInputText()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "ActivateInputText");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITextInputComponent.ClearCustomInputTypeEvent
-// (Final, Native, Public, BlueprintCallable)
-
-void UUITextInputComponent::ClearCustomInputTypeEvent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "ClearCustomInputTypeEvent");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITextInputComponent.RegisterInputActivateEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(bool InActivate)>        InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FLGUIDelegateHandleWrapper UUITextInputComponent::RegisterInputActivateEvent(const TDelegate<void(bool InActivate)>& InDelegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "RegisterInputActivateEvent");
-
-	Params::UITextInputComponent_RegisterInputActivateEvent Parms{};
-
-	Parms.InDelegate = InDelegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITextInputComponent.RegisterSubmitEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(const class FString& InString)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FLGUIDelegateHandleWrapper UUITextInputComponent::RegisterSubmitEvent(const TDelegate<void(const class FString& InString)>& InDelegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "RegisterSubmitEvent");
-
-	Params::UITextInputComponent_RegisterSubmitEvent Parms{};
-
-	Parms.InDelegate = InDelegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITextInputComponent.RegisterValueChangeEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(const class FString& InString)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FLGUIDelegateHandleWrapper UUITextInputComponent::RegisterValueChangeEvent(const TDelegate<void(const class FString& InString)>& InDelegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "RegisterValueChangeEvent");
-
-	Params::UITextInputComponent_RegisterValueChangeEvent Parms{};
-
-	Parms.InDelegate = InDelegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITextInputComponent.SetCustomInputTypeFunction
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(const class FString& InString)>InFunction                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUITextInputComponent::SetCustomInputTypeFunction(const TDelegate<void(const class FString& InString)>& InFunction)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "SetCustomInputTypeFunction");
-
-	Params::UITextInputComponent_SetCustomInputTypeFunction Parms{};
-
-	Parms.InFunction = InFunction;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITextInputComponent.SetInputType
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// ELGUITextInputType                      NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITextInputComponent::SetInputType(ELGUITextInputType NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "SetInputType");
-
-	Params::UITextInputComponent_SetInputType Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITextInputComponent.SetText
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class FString                           InText                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    InFireEvent                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITextInputComponent::SetText(const class FString& InText, bool InFireEvent)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "SetText");
-
-	Params::UITextInputComponent_SetText Parms{};
-
-	Parms.InText = std::move(InText);
-	Parms.InFireEvent = InFireEvent;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITextInputComponent.UnregisterInputActivateEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUITextInputComponent::UnregisterInputActivateEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "UnregisterInputActivateEvent");
-
-	Params::UITextInputComponent_UnregisterInputActivateEvent Parms{};
-
-	Parms.InDelegateHandle = std::move(InDelegateHandle);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITextInputComponent.UnregisterSubmitEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUITextInputComponent::UnregisterSubmitEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "UnregisterSubmitEvent");
-
-	Params::UITextInputComponent_UnregisterSubmitEvent Parms{};
-
-	Parms.InDelegateHandle = std::move(InDelegateHandle);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITextInputComponent.UnregisterValueChangeEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUITextInputComponent::UnregisterValueChangeEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "UnregisterValueChangeEvent");
-
-	Params::UITextInputComponent_UnregisterValueChangeEvent Parms{};
-
-	Parms.InDelegateHandle = std::move(InDelegateHandle);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITextInputComponent.GetInputType
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// ELGUITextInputType                      ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-ELGUITextInputType UUITextInputComponent::GetInputType() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "GetInputType");
-
-	Params::UITextInputComponent_GetInputType Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITextInputComponent.GetText
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class FString                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class FString UUITextInputComponent::GetText() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "GetText");
-
-	Params::UITextInputComponent_GetText Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITextInputComponent.GetTextComponent
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class UUIText*                          ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UUIText* UUITextInputComponent::GetTextComponent() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextInputComponent", "GetTextComponent");
-
-	Params::UITextInputComponent_GetTextComponent Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIManagerActor.GetGlobalUiBlurIndex
-// (Final, Native, Static, Public, BlueprintCallable)
-// Parameters:
-// class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 ALGUIManagerActor::GetGlobalUiBlurIndex(class UObject* WorldContextObject)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("LGUIManagerActor", "GetGlobalUiBlurIndex");
-
-	Params::LGUIManagerActor_GetGlobalUiBlurIndex Parms{};
-
-	Parms.WorldContextObject = WorldContextObject;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIManagerActor.SetDebugRootLayer
-// (Final, Native, Static, Public, BlueprintCallable)
-// Parameters:
-// class UObject*                          WorldContextObj                                        (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class UUIItem*                          LayerItem                                              (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ALGUIManagerActor::SetDebugRootLayer(class UObject* WorldContextObj, class UUIItem* LayerItem)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("LGUIManagerActor", "SetDebugRootLayer");
-
-	Params::LGUIManagerActor_SetDebugRootLayer Parms{};
-
-	Parms.WorldContextObj = WorldContextObj;
-	Parms.LayerItem = LayerItem;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIPlayTween.RegisterOnComplete
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void()>                       InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FLGUIDelegateHandleWrapper ULGUIPlayTween::RegisterOnComplete(const TDelegate<void()>& InDelegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPlayTween", "RegisterOnComplete");
-
-	Params::LGUIPlayTween_RegisterOnComplete Parms{};
-
-	Parms.InDelegate = InDelegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPlayTween.Start
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIPlayTween::Start()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPlayTween", "Start");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIPlayTween.Stop
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIPlayTween::Stop()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPlayTween", "Stop");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIPlayTween.UnregisterOnComplete
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void ULGUIPlayTween::UnregisterOnComplete(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPlayTween", "UnregisterOnComplete");
-
-	Params::LGUIPlayTween_UnregisterOnComplete Parms{};
-
-	Parms.InDelegateHandle = std::move(InDelegateHandle);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIPlayTween.GetTweener
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULTweener* ULGUIPlayTween::GetTweener() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPlayTween", "GetTweener");
-
-	Params::LGUIPlayTween_GetTweener Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIInteractionGroup.SetIgnoreParentGroup
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIInteractionGroup::SetIgnoreParentGroup(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIInteractionGroup", "SetIgnoreParentGroup");
-
-	Params::UIInteractionGroup_SetIgnoreParentGroup Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIInteractionGroup.SetInteractable
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIInteractionGroup::SetInteractable(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIInteractionGroup", "SetInteractable");
-
-	Params::UIInteractionGroup_SetInteractable Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIInteractionGroup.GetIgnoreParentGroup
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIInteractionGroup::GetIgnoreParentGroup() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIInteractionGroup", "GetIgnoreParentGroup");
-
-	Params::UIInteractionGroup_GetIgnoreParentGroup Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIInteractionGroup.GetInteractable
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIInteractionGroup::GetInteractable() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIInteractionGroup", "GetInteractable");
-
-	Params::UIInteractionGroup_GetInteractable Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UINiagaraActor.ActivateSystem
-// (Final, Native, Public, BlueprintCallable)
-
-void AUINiagaraActor::ActivateSystem()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagaraActor", "ActivateSystem");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagaraActor.DeactivateSystem
-// (Final, Native, Public, BlueprintCallable)
-
-void AUINiagaraActor::DeactivateSystem()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagaraActor", "DeactivateSystem");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagaraActor.SwitchToStop
-// (Final, Native, Public, BlueprintCallable)
-
-void AUINiagaraActor::SwitchToStop()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagaraActor", "SwitchToStop");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagaraActor.GetUINiagara
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class UUINiagara*                       ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UUINiagara* AUINiagaraActor::GetUINiagara() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagaraActor", "GetUINiagara");
-
-	Params::UINiagaraActor_GetUINiagara Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UILayoutBase.SetGridAnimationInterval
-// (Native, Protected, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUILayoutBase::SetGridAnimationInterval(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UILayoutBase", "SetGridAnimationInterval");
-
-	Params::UILayoutBase_SetGridAnimationInterval Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UILayoutBase.SetGridAnimationStartTime
-// (Native, Protected, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUILayoutBase::SetGridAnimationStartTime(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UILayoutBase", "SetGridAnimationStartTime");
-
-	Params::UILayoutBase_SetGridAnimationStartTime Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UILayoutBase.SetInAnimation
-// (Native, Protected, BlueprintCallable)
-// Parameters:
-// bool                                    State                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUILayoutBase::SetInAnimation(bool State)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UILayoutBase", "SetInAnimation");
-
-	Params::UILayoutBase_SetInAnimation Parms{};
-
-	Parms.State = State;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UILayoutBase.GetGridAnimationInterval
-// (Native, Protected, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUILayoutBase::GetGridAnimationInterval() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UILayoutBase", "GetGridAnimationInterval");
-
-	Params::UILayoutBase_GetGridAnimationInterval Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UILayoutBase.GetGridAnimationStartTime
-// (Native, Protected, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUILayoutBase::GetGridAnimationStartTime() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UILayoutBase", "GetGridAnimationStartTime");
-
-	Params::UILayoutBase_GetGridAnimationStartTime Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UILayoutBase.GetInAnimation
-// (Native, Protected, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUILayoutBase::GetInAnimation() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UILayoutBase", "GetInAnimation");
-
-	Params::UILayoutBase_GetInAnimation Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UILayoutWithAnimation.CancelAnimation
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    CallComplete                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUILayoutWithAnimation::CancelAnimation(bool CallComplete)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UILayoutWithAnimation", "CancelAnimation");
-
-	Params::UILayoutWithAnimation_CancelAnimation Parms{};
-
-	Parms.CallComplete = CallComplete;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UILayoutWithAnimation.SetAnimationDuration
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUILayoutWithAnimation::SetAnimationDuration(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UILayoutWithAnimation", "SetAnimationDuration");
-
-	Params::UILayoutWithAnimation_SetAnimationDuration Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UILayoutWithAnimation.SetAnimationType
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUILayoutChangePositionAnimationType    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUILayoutWithAnimation::SetAnimationType(EUILayoutChangePositionAnimationType Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UILayoutWithAnimation", "SetAnimationType");
-
-	Params::UILayoutWithAnimation_SetAnimationType Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UILayoutWithAnimation.GetAnimationDuration
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUILayoutWithAnimation::GetAnimationDuration() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UILayoutWithAnimation", "GetAnimationDuration");
-
-	Params::UILayoutWithAnimation_GetAnimationDuration Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UILayoutWithAnimation.GetAnimationType
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EUILayoutChangePositionAnimationType    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EUILayoutChangePositionAnimationType UUILayoutWithAnimation::GetAnimationType() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UILayoutWithAnimation", "GetAnimationType");
-
-	Params::UILayoutWithAnimation_GetAnimationType Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.SetAlign
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// ELGUILayoutAlignmentType                Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetAlign(ELGUILayoutAlignmentType Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetAlign");
-
-	Params::UIGridLayout_SetAlign Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.SetCellSize
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// struct FVector2D                        Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetCellSize(const struct FVector2D& Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetCellSize");
-
-	Params::UIGridLayout_SetCellSize Parms{};
-
-	Parms.Value = std::move(Value);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.SetDependOnSizeOrCount
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetDependOnSizeOrCount(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetDependOnSizeOrCount");
-
-	Params::UIGridLayout_SetDependOnSizeOrCount Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.SetExpendChildSize
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetExpendChildSize(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetExpendChildSize");
-
-	Params::UIGridLayout_SetExpendChildSize Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.SetHeightFitToChildren
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetHeightFitToChildren(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetHeightFitToChildren");
-
-	Params::UIGridLayout_SetHeightFitToChildren Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.SetHorizontalOrVertical
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetHorizontalOrVertical(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetHorizontalOrVertical");
-
-	Params::UIGridLayout_SetHorizontalOrVertical Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.SetLastLineCanAlign
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetLastLineCanAlign(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetLastLineCanAlign");
-
-	Params::UIGridLayout_SetLastLineCanAlign Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.SetLineCount
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetLineCount(int32 Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetLineCount");
-
-	Params::UIGridLayout_SetLineCount Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.SetMaxItemCountInOneLine
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetMaxItemCountInOneLine(int32 Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetMaxItemCountInOneLine");
-
-	Params::UIGridLayout_SetMaxItemCountInOneLine Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.SetPadding
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// struct FMargin                          Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetPadding(const struct FMargin& Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetPadding");
-
-	Params::UIGridLayout_SetPadding Parms{};
-
-	Parms.Value = std::move(Value);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.SetSpacing
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// struct FVector2D                        Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetSpacing(const struct FVector2D& Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetSpacing");
-
-	Params::UIGridLayout_SetSpacing Parms{};
-
-	Parms.Value = std::move(Value);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.SetWidthFitToChildren
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIGridLayout::SetWidthFitToChildren(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "SetWidthFitToChildren");
-
-	Params::UIGridLayout_SetWidthFitToChildren Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIGridLayout.GetActuralRange
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector2D UUIGridLayout::GetActuralRange() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetActuralRange");
-
-	Params::UIGridLayout_GetActuralRange Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetAlign
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// ELGUILayoutAlignmentType                ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-ELGUILayoutAlignmentType UUIGridLayout::GetAlign() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetAlign");
-
-	Params::UIGridLayout_GetAlign Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetCellSize
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector2D UUIGridLayout::GetCellSize() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetCellSize");
-
-	Params::UIGridLayout_GetCellSize Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetDependOnSizeOrCount
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIGridLayout::GetDependOnSizeOrCount() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetDependOnSizeOrCount");
-
-	Params::UIGridLayout_GetDependOnSizeOrCount Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetExpendChildSize
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIGridLayout::GetExpendChildSize() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetExpendChildSize");
-
-	Params::UIGridLayout_GetExpendChildSize Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetHeightFitToChildren
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIGridLayout::GetHeightFitToChildren() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetHeightFitToChildren");
-
-	Params::UIGridLayout_GetHeightFitToChildren Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetHorizontalOrVertical
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIGridLayout::GetHorizontalOrVertical() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetHorizontalOrVertical");
-
-	Params::UIGridLayout_GetHorizontalOrVertical Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetLastLineCanAlign
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIGridLayout::GetLastLineCanAlign() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetLastLineCanAlign");
-
-	Params::UIGridLayout_GetLastLineCanAlign Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetLineCount
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIGridLayout::GetLineCount() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetLineCount");
-
-	Params::UIGridLayout_GetLineCount Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetMaxItemCountInOneLine
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIGridLayout::GetMaxItemCountInOneLine() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetMaxItemCountInOneLine");
-
-	Params::UIGridLayout_GetMaxItemCountInOneLine Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetPadding
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FMargin                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FMargin UUIGridLayout::GetPadding() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetPadding");
-
-	Params::UIGridLayout_GetPadding Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetSpacing
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector2D UUIGridLayout::GetSpacing() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetSpacing");
-
-	Params::UIGridLayout_GetSpacing Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIGridLayout.GetWidthFitToChildren
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIGridLayout::GetWidthFitToChildren() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIGridLayout", "GetWidthFitToChildren");
-
-	Params::UIGridLayout_GetWidthFitToChildren Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UINavigationTextChangeListener.OnNotifyTextChangeBP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class FString                           NotifyText                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINavigationTextChangeListener::OnNotifyTextChangeBP(const class FString& NotifyText)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINavigationTextChangeListener", "OnNotifyTextChangeBP");
-
-	Params::UINavigationTextChangeListener_OnNotifyTextChangeBP Parms{};
-
-	Parms.NotifyText = std::move(NotifyText);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.LGUIPlayTweenComponent.Play
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIPlayTweenComponent::Play()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPlayTweenComponent", "Play");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIPlayTweenComponent.Stop
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIPlayTweenComponent::Stop()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPlayTweenComponent", "Stop");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIPlayTweenComponent.GetPlayTween
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class ULGUIPlayTween*                   ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULGUIPlayTween* ULGUIPlayTweenComponent::GetPlayTween() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPlayTweenComponent", "GetPlayTween");
-
-	Params::LGUIPlayTweenComponent_GetPlayTween Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPlayTweenSequenceComponent.Play
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIPlayTweenSequenceComponent::Play()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPlayTweenSequenceComponent", "Play");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIPlayTweenSequenceComponent.Stop
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIPlayTweenSequenceComponent::Stop()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPlayTweenSequenceComponent", "Stop");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIPointerClickInterface.OnPointerClick
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerClickInterface::OnPointerClick(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerClickInterface", "OnPointerClick");
-
-	Params::LGUIPointerClickInterface_OnPointerClick Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerDownUpInterface.OnPointerDown
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerDownUpInterface::OnPointerDown(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerDownUpInterface", "OnPointerDown");
-
-	Params::LGUIPointerDownUpInterface_OnPointerDown Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerDownUpInterface.OnPointerUp
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerDownUpInterface::OnPointerUp(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerDownUpInterface", "OnPointerUp");
-
-	Params::LGUIPointerDownUpInterface_OnPointerUp Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerDragDropInterface.OnPointerDragDrop
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerDragDropInterface::OnPointerDragDrop(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerDragDropInterface", "OnPointerDragDrop");
-
-	Params::LGUIPointerDragDropInterface_OnPointerDragDrop Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerDragEnterExitInterface.OnPointerDragEnter
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerDragEnterExitInterface::OnPointerDragEnter(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerDragEnterExitInterface", "OnPointerDragEnter");
-
-	Params::LGUIPointerDragEnterExitInterface_OnPointerDragEnter Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerDragEnterExitInterface.OnPointerDragExit
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerDragEnterExitInterface::OnPointerDragExit(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerDragEnterExitInterface", "OnPointerDragExit");
-
-	Params::LGUIPointerDragEnterExitInterface_OnPointerDragExit Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UINavigationBehaviour.OnCheckCanSetNavigationBP
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUINavigationBehaviour::OnCheckCanSetNavigationBP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINavigationBehaviour", "OnCheckCanSetNavigationBP");
-
-	Params::UINavigationBehaviour_OnCheckCanSetNavigationBP Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UINavigationBehaviour.OnCheckLoopScrollChangeNavigationBP
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUINavigationBehaviour::OnCheckLoopScrollChangeNavigationBP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINavigationBehaviour", "OnCheckLoopScrollChangeNavigationBP");
-
-	Params::UINavigationBehaviour_OnCheckLoopScrollChangeNavigationBP Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UINavigationBehaviour.OnNotifyInteractiveBP
-// (Event, Protected, BlueprintEvent)
-
-void UUINavigationBehaviour::OnNotifyInteractiveBP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINavigationBehaviour", "OnNotifyInteractiveBP");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function LGUI.UINavigationBehaviour.OnNotifyNavigationEnterBP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINavigationBehaviour::OnNotifyNavigationEnterBP(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINavigationBehaviour", "OnNotifyNavigationEnterBP");
-
-	Params::UINavigationBehaviour_OnNotifyNavigationEnterBP Parms{};
-
-	Parms.EventData = EventData;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UINavigationBehaviour.OnNotifyNavigationSelectBP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINavigationBehaviour::OnNotifyNavigationSelectBP(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINavigationBehaviour", "OnNotifyNavigationSelectBP");
-
-	Params::UINavigationBehaviour_OnNotifyNavigationSelectBP Parms{};
-
-	Parms.EventData = EventData;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UINavigationBehaviour.OnNotifyNotInteractiveBP
-// (Event, Protected, BlueprintEvent)
-
-void UUINavigationBehaviour::OnNotifyNotInteractiveBP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINavigationBehaviour", "OnNotifyNotInteractiveBP");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function LGUI.LGUIPointerDragInterface.OnPointerBeginDrag
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerDragInterface::OnPointerBeginDrag(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerDragInterface", "OnPointerBeginDrag");
-
-	Params::LGUIPointerDragInterface_OnPointerBeginDrag Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerDragInterface.OnPointerDrag
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerDragInterface::OnPointerDrag(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerDragInterface", "OnPointerDrag");
-
-	Params::LGUIPointerDragInterface_OnPointerDrag Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerDragInterface.OnPointerEndDrag
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerDragInterface::OnPointerEndDrag(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerDragInterface", "OnPointerEndDrag");
-
-	Params::LGUIPointerDragInterface_OnPointerEndDrag Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerEnterExitInterface.OnPointerEnter
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerEnterExitInterface::OnPointerEnter(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerEnterExitInterface", "OnPointerEnter");
-
-	Params::LGUIPointerEnterExitInterface_OnPointerEnter Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerEnterExitInterface.OnPointerExit
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerEnterExitInterface::OnPointerExit(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerEnterExitInterface", "OnPointerExit");
-
-	Params::LGUIPointerEnterExitInterface_OnPointerExit Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerEventData.GetCumulativeMoveDelta
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector ULGUIPointerEventData::GetCumulativeMoveDelta() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerEventData", "GetCumulativeMoveDelta");
-
-	Params::LGUIPointerEventData_GetCumulativeMoveDelta Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerEventData.GetDragRayDirection
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector ULGUIPointerEventData::GetDragRayDirection() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerEventData", "GetDragRayDirection");
-
-	Params::LGUIPointerEventData_GetDragRayDirection Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerEventData.GetDragRayOrigin
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector ULGUIPointerEventData::GetDragRayOrigin() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerEventData", "GetDragRayOrigin");
-
-	Params::LGUIPointerEventData_GetDragRayOrigin Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerEventData.GetLocalPointInPlane
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector ULGUIPointerEventData::GetLocalPointInPlane() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerEventData", "GetLocalPointInPlane");
-
-	Params::LGUIPointerEventData_GetLocalPointInPlane Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerEventData.GetWorldPointInPlane
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector ULGUIPointerEventData::GetWorldPointInPlane() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerEventData", "GetWorldPointInPlane");
-
-	Params::LGUIPointerEventData_GetWorldPointInPlane Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerEventData.GetWorldPointSpherical
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector ULGUIPointerEventData::GetWorldPointSpherical() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerEventData", "GetWorldPointSpherical");
-
-	Params::LGUIPointerEventData_GetWorldPointSpherical Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerInterruptInterface.NeedInterrupt
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIBaseEventData*               EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerInterruptInterface::NeedInterrupt(class ULGUIBaseEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerInterruptInterface", "NeedInterrupt");
-
-	Params::LGUIPointerInterruptInterface_NeedInterrupt Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerScrollInterface.OnPointerScroll
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerScrollInterface::OnPointerScroll(class ULGUIPointerEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerScrollInterface", "OnPointerScroll");
-
-	Params::LGUIPointerScrollInterface_OnPointerScroll Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerSelectDeselectInterface.OnPointerDeselect
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIBaseEventData*               EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerSelectDeselectInterface::OnPointerDeselect(class ULGUIBaseEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerSelectDeselectInterface", "OnPointerDeselect");
-
-	Params::LGUIPointerSelectDeselectInterface_OnPointerDeselect Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIPointerSelectDeselectInterface.OnPointerSelect
-// (Native, Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ULGUIBaseEventData*               EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ILGUIPointerSelectDeselectInterface::OnPointerSelect(class ULGUIBaseEventData* EventData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIPointerSelectDeselectInterface", "OnPointerSelect");
-
-	Params::LGUIPointerSelectDeselectInterface_OnPointerSelect Parms{};
-
-	Parms.EventData = EventData;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteraction.SetClickThreshold
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIScreenSpaceInteraction::SetClickThreshold(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "SetClickThreshold");
-
-	Params::LGUIScreenSpaceInteraction_SetClickThreshold Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteraction.SetHoldToDrag
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIScreenSpaceInteraction::SetHoldToDrag(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "SetHoldToDrag");
-
-	Params::LGUIScreenSpaceInteraction_SetHoldToDrag Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteraction.SetHoldToDragTime
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIScreenSpaceInteraction::SetHoldToDragTime(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "SetHoldToDragTime");
-
-	Params::LGUIScreenSpaceInteraction_SetHoldToDragTime Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteraction.GetClickThreshold
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float ULGUIScreenSpaceInteraction::GetClickThreshold() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "GetClickThreshold");
-
-	Params::LGUIScreenSpaceInteraction_GetClickThreshold Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteraction.GetHoldToDrag
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ULGUIScreenSpaceInteraction::GetHoldToDrag() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "GetHoldToDrag");
-
-	Params::LGUIScreenSpaceInteraction_GetHoldToDrag Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteraction.GetHoldToDragTime
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float ULGUIScreenSpaceInteraction::GetHoldToDragTime() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteraction", "GetHoldToDragTime");
-
-	Params::LGUIScreenSpaceInteraction_GetHoldToDragTime Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
 // Function LGUI.UIButtonComponent.OnPointerDown_Implementation
 // (Native, Protected)
 // Parameters:
@@ -15672,7 +19732,7 @@ bool UUIButtonComponent::OnPointerDown_Implementation(class ULGUIPointerEventDat
 // Function LGUI.UIButtonComponent.RegisterClickEvent
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void()>                       InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIButtonComponent::RegisterClickEvent(const TDelegate<void()>& InDelegate)
@@ -15722,4455 +19782,11 @@ void UUIButtonComponent::UnregisterClickEvent(const struct FLGUIDelegateHandleWr
 }
 
 
-// Function LGUI.UISelectableButtonComponent.SetForceSelect
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    ForceSelect                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISelectableButtonComponent::SetForceSelect(bool ForceSelect)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableButtonComponent", "SetForceSelect");
-
-	Params::UISelectableButtonComponent_SetForceSelect Parms{};
-
-	Parms.ForceSelect = ForceSelect;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.SetClickThreshold
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIScreenSpaceInteractionForNoneUI::SetClickThreshold(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "SetClickThreshold");
-
-	Params::LGUIScreenSpaceInteractionForNoneUI_SetClickThreshold Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.SetHoldToDrag
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIScreenSpaceInteractionForNoneUI::SetHoldToDrag(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "SetHoldToDrag");
-
-	Params::LGUIScreenSpaceInteractionForNoneUI_SetHoldToDrag Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.SetHoldToDragTime
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIScreenSpaceInteractionForNoneUI::SetHoldToDragTime(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "SetHoldToDragTime");
-
-	Params::LGUIScreenSpaceInteractionForNoneUI_SetHoldToDragTime Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.GetClickThreshold
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float ULGUIScreenSpaceInteractionForNoneUI::GetClickThreshold() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "GetClickThreshold");
-
-	Params::LGUIScreenSpaceInteractionForNoneUI_GetClickThreshold Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.GetHoldToDrag
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ULGUIScreenSpaceInteractionForNoneUI::GetHoldToDrag() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "GetHoldToDrag");
-
-	Params::LGUIScreenSpaceInteractionForNoneUI_GetHoldToDrag Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIScreenSpaceInteractionForNoneUI.GetHoldToDragTime
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float ULGUIScreenSpaceInteractionForNoneUI::GetHoldToDragTime() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIScreenSpaceInteractionForNoneUI", "GetHoldToDragTime");
-
-	Params::LGUIScreenSpaceInteractionForNoneUI_GetHoldToDragTime Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISpineRenderable.AdjustSize
-// (Final, Native, Public, BlueprintCallable)
-
-void UUISpineRenderable::AdjustSize()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpineRenderable", "AdjustSize");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISpineRenderable.AfterSkeletonUpdate
-// (Final, Native, Protected)
-// Parameters:
-// class USpineSkeletonComponent*          SkeletonComponent                                      (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISpineRenderable::AfterSkeletonUpdate(class USpineSkeletonComponent* SkeletonComponent)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpineRenderable", "AfterSkeletonUpdate");
-
-	Params::UISpineRenderable_AfterSkeletonUpdate Parms{};
-
-	Parms.SkeletonComponent = SkeletonComponent;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISpineRenderable.GetMeshesNum
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUISpineRenderable::GetMeshesNum() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpineRenderable", "GetMeshesNum");
-
-	Params::UISpineRenderable_GetMeshesNum Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISpineRenderable.GetTotalVerticeNum
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUISpineRenderable::GetTotalVerticeNum() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpineRenderable", "GetTotalVerticeNum");
-
-	Params::UISpineRenderable_GetTotalVerticeNum Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUISpriteData_BaseObject.GetAtlasTexture
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// class UTexture2D*                       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UTexture2D* ULGUISpriteData_BaseObject::GetAtlasTexture()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUISpriteData_BaseObject", "GetAtlasTexture");
-
-	Params::LGUISpriteData_BaseObject_GetAtlasTexture Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUISpriteData_BaseObject.GetSpriteInfo
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// struct FLGUISpriteInfo                  ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FLGUISpriteInfo ULGUISpriteData_BaseObject::GetSpriteInfo()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUISpriteData_BaseObject", "GetSpriteInfo");
-
-	Params::LGUISpriteData_BaseObject_GetSpriteInfo Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUISpriteData_BaseObject.IsIndividual
-// (Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ULGUISpriteData_BaseObject::IsIndividual() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUISpriteData_BaseObject", "IsIndividual");
-
-	Params::LGUISpriteData_BaseObject_IsIndividual Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUISpriteData.CreateLGUISpriteData
-// (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// class UObject*                          Param_Outer                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class UTexture2D*                       InSpriteTexture                                        (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector2D                        InHorizontalBorder                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector2D                        InVerticalBorder                                       (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class FName                             InPackingTag                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULGUISpriteData*                  ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULGUISpriteData* ULGUISpriteData::CreateLGUISpriteData(class UObject* Param_Outer, class UTexture2D* InSpriteTexture, const struct FVector2D& InHorizontalBorder, const struct FVector2D& InVerticalBorder, class FName InPackingTag)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("LGUISpriteData", "CreateLGUISpriteData");
-
-	Params::LGUISpriteData_CreateLGUISpriteData Parms{};
-
-	Parms.Param_Outer = Param_Outer;
-	Parms.InSpriteTexture = InSpriteTexture;
-	Parms.InHorizontalBorder = std::move(InHorizontalBorder);
-	Parms.InVerticalBorder = std::move(InVerticalBorder);
-	Parms.InPackingTag = InPackingTag;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUISpriteData.GetPackingTag
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// const class FName                       ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-const class FName ULGUISpriteData::GetPackingTag() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUISpriteData", "GetPackingTag");
-
-	Params::LGUISpriteData_GetPackingTag Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUISpriteData.GetSpriteTexture
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class UTexture2D*                       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UTexture2D* ULGUISpriteData::GetSpriteTexture() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUISpriteData", "GetSpriteTexture");
-
-	Params::LGUISpriteData_GetSpriteTexture Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUISpriteData.HavePackingTag
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ULGUISpriteData::HavePackingTag() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUISpriteData", "HavePackingTag");
-
-	Params::LGUISpriteData_HavePackingTag Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISpriteSequencePlayer.SetSpriteSequence
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// TArray<class ULGUISpriteData_BaseObject*>Value                                                  (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
-
-void UUISpriteSequencePlayer::SetSpriteSequence(const TArray<class ULGUISpriteData_BaseObject*>& Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteSequencePlayer", "SetSpriteSequence");
-
-	Params::UISpriteSequencePlayer_SetSpriteSequence Parms{};
-
-	Parms.Value = std::move(Value);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISpriteSequencePlayer.GetSpriteSequence
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// const TArray<class ULGUISpriteData_BaseObject*>ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
-
-const TArray<class ULGUISpriteData_BaseObject*> UUISpriteSequencePlayer::GetSpriteSequence() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteSequencePlayer", "GetSpriteSequence");
-
-	Params::UISpriteSequencePlayer_GetSpriteSequence Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteraction.SetClickThreshold
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIWorldSpaceInteraction::SetClickThreshold(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "SetClickThreshold");
-
-	Params::LGUIWorldSpaceInteraction_SetClickThreshold Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteraction.SetHoldToDrag
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIWorldSpaceInteraction::SetHoldToDrag(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "SetHoldToDrag");
-
-	Params::LGUIWorldSpaceInteraction_SetHoldToDrag Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteraction.SetHoldToDragTime
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIWorldSpaceInteraction::SetHoldToDragTime(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "SetHoldToDragTime");
-
-	Params::LGUIWorldSpaceInteraction_SetHoldToDragTime Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteraction.SetInteractionSource
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// ELGUIWorldSpaceInteractionSource        Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIWorldSpaceInteraction::SetInteractionSource(ELGUIWorldSpaceInteractionSource Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "SetInteractionSource");
-
-	Params::LGUIWorldSpaceInteraction_SetInteractionSource Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteraction.GetClickThreshold
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float ULGUIWorldSpaceInteraction::GetClickThreshold() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "GetClickThreshold");
-
-	Params::LGUIWorldSpaceInteraction_GetClickThreshold Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteraction.GetHoldToDrag
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ULGUIWorldSpaceInteraction::GetHoldToDrag() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "GetHoldToDrag");
-
-	Params::LGUIWorldSpaceInteraction_GetHoldToDrag Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteraction.GetHoldToDragTime
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float ULGUIWorldSpaceInteraction::GetHoldToDragTime() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "GetHoldToDragTime");
-
-	Params::LGUIWorldSpaceInteraction_GetHoldToDragTime Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteraction.GetInteractionSource
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// ELGUIWorldSpaceInteractionSource        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-ELGUIWorldSpaceInteractionSource ULGUIWorldSpaceInteraction::GetInteractionSource() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteraction", "GetInteractionSource");
-
-	Params::LGUIWorldSpaceInteraction_GetInteractionSource Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.SetClickThreshold
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIWorldSpaceInteractionForNoneUI::SetClickThreshold(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "SetClickThreshold");
-
-	Params::LGUIWorldSpaceInteractionForNoneUI_SetClickThreshold Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.SetHoldToDrag
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIWorldSpaceInteractionForNoneUI::SetHoldToDrag(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "SetHoldToDrag");
-
-	Params::LGUIWorldSpaceInteractionForNoneUI_SetHoldToDrag Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.SetHoldToDragTime
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIWorldSpaceInteractionForNoneUI::SetHoldToDragTime(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "SetHoldToDragTime");
-
-	Params::LGUIWorldSpaceInteractionForNoneUI_SetHoldToDragTime Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.SetInteractionSource
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// ELGUIWorldSpaceInteractionSource        Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUIWorldSpaceInteractionForNoneUI::SetInteractionSource(ELGUIWorldSpaceInteractionSource Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "SetInteractionSource");
-
-	Params::LGUIWorldSpaceInteractionForNoneUI_SetInteractionSource Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.GetClickThreshold
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float ULGUIWorldSpaceInteractionForNoneUI::GetClickThreshold() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "GetClickThreshold");
-
-	Params::LGUIWorldSpaceInteractionForNoneUI_GetClickThreshold Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.GetHoldToDrag
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool ULGUIWorldSpaceInteractionForNoneUI::GetHoldToDrag() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "GetHoldToDrag");
-
-	Params::LGUIWorldSpaceInteractionForNoneUI_GetHoldToDrag Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.GetHoldToDragTime
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float ULGUIWorldSpaceInteractionForNoneUI::GetHoldToDragTime() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "GetHoldToDragTime");
-
-	Params::LGUIWorldSpaceInteractionForNoneUI_GetHoldToDragTime Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIWorldSpaceInteractionForNoneUI.GetInteractionSource
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// ELGUIWorldSpaceInteractionSource        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-ELGUIWorldSpaceInteractionSource ULGUIWorldSpaceInteractionForNoneUI::GetInteractionSource() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIWorldSpaceInteractionForNoneUI", "GetInteractionSource");
-
-	Params::LGUIWorldSpaceInteractionForNoneUI_GetInteractionSource Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISliderComponent.RegisterSlideEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(float InFloat)>          InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FLGUIDelegateHandleWrapper UUISliderComponent::RegisterSlideEvent(const TDelegate<void(float InFloat)>& InDelegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISliderComponent", "RegisterSlideEvent");
-
-	Params::UISliderComponent_RegisterSlideEvent Parms{};
-
-	Parms.InDelegate = InDelegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISliderComponent.SetMaxValue
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   InMaxValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    KeepRelativeValue                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISliderComponent::SetMaxValue(float InMaxValue, bool KeepRelativeValue, bool FireEvent)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISliderComponent", "SetMaxValue");
-
-	Params::UISliderComponent_SetMaxValue Parms{};
-
-	Parms.InMaxValue = InMaxValue;
-	Parms.KeepRelativeValue = KeepRelativeValue;
-	Parms.FireEvent = FireEvent;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISliderComponent.SetMinValue
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   InMinValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    KeepRelativeValue                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISliderComponent::SetMinValue(float InMinValue, bool KeepRelativeValue, bool FireEvent)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISliderComponent", "SetMinValue");
-
-	Params::UISliderComponent_SetMinValue Parms{};
-
-	Parms.InMinValue = InMinValue;
-	Parms.KeepRelativeValue = KeepRelativeValue;
-	Parms.FireEvent = FireEvent;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISliderComponent.SetProgressIncrement
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   IncrementValue                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    NeedRound                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISliderComponent::SetProgressIncrement(float IncrementValue, bool NeedRound)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISliderComponent", "SetProgressIncrement");
-
-	Params::UISliderComponent_SetProgressIncrement Parms{};
-
-	Parms.IncrementValue = IncrementValue;
-	Parms.NeedRound = NeedRound;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISliderComponent.SetValue
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   InValue                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISliderComponent::SetValue(float InValue, bool FireEvent)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISliderComponent", "SetValue");
-
-	Params::UISliderComponent_SetValue Parms{};
-
-	Parms.InValue = InValue;
-	Parms.FireEvent = FireEvent;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISliderComponent.UnregisterSlideEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUISliderComponent::UnregisterSlideEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISliderComponent", "UnregisterSlideEvent");
-
-	Params::UISliderComponent_UnregisterSlideEvent Parms{};
-
-	Parms.InDelegateHandle = std::move(InDelegateHandle);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISliderComponent.GetMaxValue
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUISliderComponent::GetMaxValue() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISliderComponent", "GetMaxValue");
-
-	Params::UISliderComponent_GetMaxValue Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISliderComponent.GetMinValue
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUISliderComponent::GetMinValue() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISliderComponent", "GetMinValue");
-
-	Params::UISliderComponent_GetMinValue Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISliderComponent.GetValue
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUISliderComponent::GetValue() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISliderComponent", "GetValue");
-
-	Params::UISliderComponent_GetValue Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.SequencePlayContext.ExecutePlay
-// (Final, Native, Public, BlueprintCallable)
-
-void USequencePlayContext::ExecutePlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("SequencePlayContext", "ExecutePlay");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.SequencePlayContext.SetBatchRoots
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TArray<class AUIBaseActor*>             BatchRoots                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
-
-void USequencePlayContext::SetBatchRoots(const TArray<class AUIBaseActor*>& BatchRoots)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("SequencePlayContext", "SetBatchRoots");
-
-	Params::SequencePlayContext_SetBatchRoots Parms{};
-
-	Parms.BatchRoots = std::move(BatchRoots);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.SequencePlayContext.TryStop
-// (Final, Native, Public, BlueprintCallable)
-
-void USequencePlayContext::TryStop()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("SequencePlayContext", "TryStop");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.SequencerManager.BatchPlaySequenceOnActors
-// (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
-// Parameters:
-// class UObject*                          Context                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FSoftObjectPath                  SequencePath                                           (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TArray<class AUIBaseActor*>             BatchRoots                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
-// struct FMovieSceneSequencePlaybackSettingsPlaySetting                                            (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// class ALevelSequenceActor*              ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ALevelSequenceActor* USequencerManager::BatchPlaySequenceOnActors(class UObject* Context, const struct FSoftObjectPath& SequencePath, const TArray<class AUIBaseActor*>& BatchRoots, const struct FMovieSceneSequencePlaybackSettings& PlaySetting)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("SequencerManager", "BatchPlaySequenceOnActors");
-
-	Params::SequencerManager_BatchPlaySequenceOnActors Parms{};
-
-	Parms.Context = Context;
-	Parms.SequencePath = std::move(SequencePath);
-	Parms.BatchRoots = std::move(BatchRoots);
-	Parms.PlaySetting = std::move(PlaySetting);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.SequencerManager.GetBatchPlayContext
-// (Final, Native, Static, Public, BlueprintCallable)
-// Parameters:
-// class UObject*                          Context                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class USequencePlayContext*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class USequencePlayContext* USequencerManager::GetBatchPlayContext(class UObject* Context)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("SequencerManager", "GetBatchPlayContext");
-
-	Params::SequencerManager_GetBatchPlayContext Parms{};
-
-	Parms.Context = Context;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.SequencerManager.GetSequenceLoadState
-// (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
-// Parameters:
-// class UObject*                          Context                                                (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FSoftObjectPath                  Path                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// ESequenceLoadState                      ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-ESequenceLoadState USequencerManager::GetSequenceLoadState(const class UObject* Context, const struct FSoftObjectPath& Path)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("SequencerManager", "GetSequenceLoadState");
-
-	Params::SequencerManager_GetSequenceLoadState Parms{};
-
-	Parms.Context = Context;
-	Parms.Path = std::move(Path);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.SequencerManager.LoadSequenceAssetAsync
-// (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
-// Parameters:
-// class UObject*                          Context                                                (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FSoftObjectPath                  Path                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(class ULevelSequence* Sequence)>OnLoad                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void USequencerManager::LoadSequenceAssetAsync(const class UObject* Context, const struct FSoftObjectPath& Path, const TDelegate<void(class ULevelSequence* Sequence)>& OnLoad)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("SequencerManager", "LoadSequenceAssetAsync");
-
-	Params::SequencerManager_LoadSequenceAssetAsync Parms{};
-
-	Parms.Context = Context;
-	Parms.Path = std::move(Path);
-	Parms.OnLoad = OnLoad;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.SequencerManager.ClearInvalidBind
-// (Final, Native, Public)
-// Parameters:
-// class ALevelSequenceActor*              SeqActor                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void USequencerManager::ClearInvalidBind(class ALevelSequenceActor* SeqActor)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("SequencerManager", "ClearInvalidBind");
-
-	Params::SequencerManager_ClearInvalidBind Parms{};
-
-	Parms.SeqActor = SeqActor;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.SpriteTransitionUtil.SetSpriteByTransitionInfo
-// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// class UUISprite*                        Sprite                                                 (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FSpriteTransitionOfState         Info                                                   (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void USpriteTransitionUtil::SetSpriteByTransitionInfo(class UUISprite* Sprite, const struct FSpriteTransitionOfState& Info)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("SpriteTransitionUtil", "SetSpriteByTransitionInfo");
-
-	Params::SpriteTransitionUtil_SetSpriteByTransitionInfo Parms{};
-
-	Parms.Sprite = Sprite;
-	Parms.Info = std::move(Info);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.SpriteTransitionUtil.SetSpriteSize
-// (Final, Native, Static, Public, BlueprintCallable)
-// Parameters:
-// class UUISprite*                        Sprite                                                 (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    bSnapSize                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Width                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Height                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void USpriteTransitionUtil::SetSpriteSize(class UUISprite* Sprite, bool bSnapSize, float Width, float Height)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("SpriteTransitionUtil", "SetSpriteSize");
-
-	Params::SpriteTransitionUtil_SetSpriteSize Parms{};
-
-	Parms.Sprite = Sprite;
-	Parms.bSnapSize = bSnapSize;
-	Parms.Width = Width;
-	Parms.Height = Height;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISpriteBase.SetSizeFromSpriteData
-// (Final, Native, Public, BlueprintCallable)
-
-void UUISpriteBase::SetSizeFromSpriteData()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteBase", "SetSizeFromSpriteData");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISpriteBase.SetSprite
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class ULGUISpriteData_BaseObject*       NewSprite                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    SetSize                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISpriteBase::SetSprite(class ULGUISpriteData_BaseObject* NewSprite, bool SetSize)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteBase", "SetSprite");
-
-	Params::UISpriteBase_SetSprite Parms{};
-
-	Parms.NewSprite = NewSprite;
-	Parms.SetSize = SetSize;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISpriteBase.GetSprite
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class ULGUISpriteData_BaseObject*       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULGUISpriteData_BaseObject* UUISpriteBase::GetSprite() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteBase", "GetSprite");
-
-	Params::UISpriteBase_GetSprite Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.OnTsLanguageChange
-// (Final, Native, Static, Public, BlueprintCallable)
-
-void UUIText::OnTsLanguageChange()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UIText", "OnTsLanguageChange");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetLocalTextDelegate
-// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(class FString& TableName, int32 TextKey, class UUIText* UiText)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUIText::SetLocalTextDelegate(const TDelegate<void(class FString& TableName, int32 TextKey, class UUIText* UiText)>& Delegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UIText", "SetLocalTextDelegate");
-
-	Params::UIText_SetLocalTextDelegate Parms{};
-
-	Parms.Delegate = Delegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetLocalTextNewDelegate
-// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(class FString& TextKey, class UUIText* UiText)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUIText::SetLocalTextNewDelegate(const TDelegate<void(class FString& TextKey, class UUIText* UiText)>& Delegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UIText", "SetLocalTextNewDelegate");
-
-	Params::UIText_SetLocalTextNewDelegate Parms{};
-
-	Parms.Delegate = Delegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetTextTranslateDelegate
-// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(class UUIText* UiText)>  Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUIText::SetTextTranslateDelegate(const TDelegate<void(class UUIText* UiText)>& Delegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UIText", "SetTextTranslateDelegate");
-
-	Params::UIText_SetTextTranslateDelegate Parms{};
-
-	Parms.Delegate = Delegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.AddFloatArgs
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::AddFloatArgs(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "AddFloatArgs");
-
-	Params::UIText_AddFloatArgs Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.AddFormatTableInfo
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// class FString                           ConfigTableName                                        (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// int32                                   Key                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::AddFormatTableInfo(const class FString& ConfigTableName, int32 Key)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "AddFormatTableInfo");
-
-	Params::UIText_AddFormatTableInfo Parms{};
-
-	Parms.ConfigTableName = std::move(ConfigTableName);
-	Parms.Key = Key;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.AddFormatTableInfoNew
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// class FString                           Key                                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::AddFormatTableInfoNew(const class FString& Key)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "AddFormatTableInfoNew");
-
-	Params::UIText_AddFormatTableInfoNew Parms{};
-
-	Parms.Key = std::move(Key);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.AddInt64Args
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// int64                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::AddInt64Args(int64 Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "AddInt64Args");
-
-	Params::UIText_AddInt64Args Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.AddIntArgs
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::AddIntArgs(int32 Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "AddIntArgs");
-
-	Params::UIText_AddIntArgs Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.AddStringArgs
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// class FString                           Value                                                  (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::AddStringArgs(const class FString& Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "AddStringArgs");
-
-	Params::UIText_AddStringArgs Parms{};
-
-	Parms.Value = std::move(Value);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.Clear
-// (Native, Public, BlueprintCallable)
-
-void UUIText::Clear()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "Clear");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.GetDisplayCharLength
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIText::GetDisplayCharLength()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetDisplayCharLength");
-
-	Params::UIText_GetDisplayCharLength Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetRealSize
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector2D UUIText::GetRealSize()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetRealSize");
-
-	Params::UIText_GetRealSize Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetTextLineNumArray
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TArray<int32>                           OutArray                                               (Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
-
-void UUIText::GetTextLineNumArray(TArray<int32>* OutArray)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetTextLineNumArray");
-
-	Params::UIText_GetTextLineNumArray Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	if (OutArray != nullptr)
-		*OutArray = std::move(Parms.OutArray);
-}
-
-
-// Function LGUI.UIText.GetTextRenderSize
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector2D UUIText::GetTextRenderSize()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetTextRenderSize");
-
-	Params::UIText_GetTextRenderSize Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.OnTextTextureLoaded
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// TArray<struct FDynamicAtlasSlotManagedHandle>ManagedHandle                                          (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
-
-void UUIText::OnTextTextureLoaded(const TArray<struct FDynamicAtlasSlotManagedHandle>& ManagedHandle)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "OnTextTextureLoaded");
-
-	Params::UIText_OnTextTextureLoaded Parms{};
-
-	Parms.ManagedHandle = std::move(ManagedHandle);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetAdjustHeight
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    NewAdjustHeight                                        (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetAdjustHeight(bool NewAdjustHeight)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetAdjustHeight");
-
-	Params::UIText_SetAdjustHeight Parms{};
-
-	Parms.NewAdjustHeight = NewAdjustHeight;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetAdjustWidth
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    NewAdjustWidth                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetAdjustWidth(bool NewAdjustWidth)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetAdjustWidth");
-
-	Params::UIText_SetAdjustWidth Parms{};
-
-	Parms.NewAdjustWidth = NewAdjustWidth;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetFont
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class ULGUIFontData_BaseObject*         NewFont                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetFont(class ULGUIFontData_BaseObject* NewFont)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetFont");
-
-	Params::UIText_SetFont Parms{};
-
-	Parms.NewFont = NewFont;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetFontSize
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewSize                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetFontSize(float NewSize)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetFontSize");
-
-	Params::UIText_SetFontSize Parms{};
-
-	Parms.NewSize = NewSize;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetFontSpace
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// struct FVector2D                        NewSpace                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetFontSpace(const struct FVector2D& NewSpace)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetFontSpace");
-
-	Params::UIText_SetFontSpace Parms{};
-
-	Parms.NewSpace = std::move(NewSpace);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetFontSpacePercentage
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// struct FVector2D                        NewSpace                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetFontSpacePercentage(const struct FVector2D& NewSpace)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetFontSpacePercentage");
-
-	Params::UIText_SetFontSpacePercentage Parms{};
-
-	Parms.NewSpace = std::move(NewSpace);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetFontStyle
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUITextFontStyle                        NewFontStyle                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetFontStyle(EUITextFontStyle NewFontStyle)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetFontStyle");
-
-	Params::UIText_SetFontStyle Parms{};
-
-	Parms.NewFontStyle = NewFontStyle;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetMaxHeight
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   NewMaxHeight                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetMaxHeight(int32 NewMaxHeight)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetMaxHeight");
-
-	Params::UIText_SetMaxHeight Parms{};
-
-	Parms.NewMaxHeight = NewMaxHeight;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetMaxWidth
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   NewMaxWidth                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetMaxWidth(int32 NewMaxWidth)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetMaxWidth");
-
-	Params::UIText_SetMaxWidth Parms{};
-
-	Parms.NewMaxWidth = NewMaxWidth;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetOverflowType
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUITextOverflowType                     NewOverflowType                                        (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetOverflowType(EUITextOverflowType NewOverflowType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetOverflowType");
-
-	Params::UIText_SetOverflowType Parms{};
-
-	Parms.NewOverflowType = NewOverflowType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetParagraphHorizontalAlignment
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUITextParagraphHorizontalAlign         NewHAlign                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetParagraphHorizontalAlignment(EUITextParagraphHorizontalAlign NewHAlign)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetParagraphHorizontalAlignment");
-
-	Params::UIText_SetParagraphHorizontalAlignment Parms{};
-
-	Parms.NewHAlign = NewHAlign;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetParagraphVerticalAlignment
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUITextParagraphVerticalAlign           NewVAlign                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetParagraphVerticalAlignment(EUITextParagraphVerticalAlign NewVAlign)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetParagraphVerticalAlignment");
-
-	Params::UIText_SetParagraphVerticalAlignment Parms{};
-
-	Parms.NewVAlign = NewVAlign;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetRichText
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    NewRichText                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetRichText(bool NewRichText)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetRichText");
-
-	Params::UIText_SetRichText Parms{};
-
-	Parms.NewRichText = NewRichText;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.SetText
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class FString                           NewText                                                (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    DisableTranslate                                       (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::SetText(const class FString& NewText, bool DisableTranslate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "SetText");
-
-	Params::UIText_SetText Parms{};
-
-	Parms.NewText = std::move(NewText);
-	Parms.DisableTranslate = DisableTranslate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.ShowText
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// class FString                           ConfigTableName                                        (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// int32                                   Key                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::ShowText(const class FString& ConfigTableName, int32 Key)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "ShowText");
-
-	Params::UIText_ShowText Parms{};
-
-	Parms.ConfigTableName = std::move(ConfigTableName);
-	Parms.Key = Key;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.ShowTextNew
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// class FString                           Key                                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIText::ShowTextNew(const class FString& Key)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "ShowTextNew");
-
-	Params::UIText_ShowTextNew Parms{};
-
-	Parms.Key = std::move(Key);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIText.GetAdjustHeight
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIText::GetAdjustHeight() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetAdjustHeight");
-
-	Params::UIText_GetAdjustHeight Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetAdjustWidth
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIText::GetAdjustWidth() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetAdjustWidth");
-
-	Params::UIText_GetAdjustWidth Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetAlignCenter
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIText::GetAlignCenter() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetAlignCenter");
-
-	Params::UIText_GetAlignCenter Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetAutoEllipsis
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIText::GetAutoEllipsis() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetAutoEllipsis");
-
-	Params::UIText_GetAutoEllipsis Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetAutoEllipsisSplitWord
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIText::GetAutoEllipsisSplitWord() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetAutoEllipsisSplitWord");
-
-	Params::UIText_GetAutoEllipsisSplitWord Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetFont
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class ULGUIFontData_BaseObject*         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULGUIFontData_BaseObject* UUIText::GetFont() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetFont");
-
-	Params::UIText_GetFont Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetFontOutlineColor
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FColor                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FColor UUIText::GetFontOutlineColor() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetFontOutlineColor");
-
-	Params::UIText_GetFontOutlineColor Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetFontOutlineSize
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIText::GetFontOutlineSize() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetFontOutlineSize");
-
-	Params::UIText_GetFontOutlineSize Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetFontSpace
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector2D UUIText::GetFontSpace() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetFontSpace");
-
-	Params::UIText_GetFontSpace Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetFontSpaceFinal
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector2D UUIText::GetFontSpaceFinal() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetFontSpaceFinal");
-
-	Params::UIText_GetFontSpaceFinal Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetFontSpacePercentage
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector2D UUIText::GetFontSpacePercentage() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetFontSpacePercentage");
-
-	Params::UIText_GetFontSpacePercentage Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetFontStyle
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EUITextFontStyle                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EUITextFontStyle UUIText::GetFontStyle() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetFontStyle");
-
-	Params::UIText_GetFontStyle Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetHyperlinks
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// TArray<class FString>                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
-
-TArray<class FString> UUIText::GetHyperlinks() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetHyperlinks");
-
-	Params::UIText_GetHyperlinks Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetMaxHeight
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIText::GetMaxHeight() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetMaxHeight");
-
-	Params::UIText_GetMaxHeight Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetMaxWidth
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIText::GetMaxWidth() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetMaxWidth");
-
-	Params::UIText_GetMaxWidth Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetOverflowType
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EUITextOverflowType                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EUITextOverflowType UUIText::GetOverflowType() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetOverflowType");
-
-	Params::UIText_GetOverflowType Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetRichText
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIText::GetRichText() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetRichText");
-
-	Params::UIText_GetRichText Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetSize
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIText::GetSize() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetSize");
-
-	Params::UIText_GetSize Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIText.GetText
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class FString                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class FString UUIText::GetText() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIText", "GetText");
-
-	Params::UIText_GetText Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UI2DLineRendererBase.LineWidthTo
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULTweener* UUI2DLineRendererBase::LineWidthTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UI2DLineRendererBase", "LineWidthTo");
-
-	Params::UI2DLineRendererBase_LineWidthTo Parms{};
-
-	Parms.EndValue = EndValue;
-	Parms.Duration = Duration;
-	Parms.Delay = Delay;
-	Parms.EaseType = EaseType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UI2DLineRendererBase.SetEndType
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUI2DLineRenderer_EndType               NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUI2DLineRendererBase::SetEndType(EUI2DLineRenderer_EndType NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UI2DLineRendererBase", "SetEndType");
-
-	Params::UI2DLineRendererBase_SetEndType Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UI2DLineRendererBase.SetLineWidth
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUI2DLineRendererBase::SetLineWidth(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UI2DLineRendererBase", "SetLineWidth");
-
-	Params::UI2DLineRendererBase_SetLineWidth Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UI2DLineRendererBase.SetLineWidthOffset
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUI2DLineRendererBase::SetLineWidthOffset(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UI2DLineRendererBase", "SetLineWidthOffset");
-
-	Params::UI2DLineRendererBase_SetLineWidthOffset Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UI2DLineRendererBase.GetEndType
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EUI2DLineRenderer_EndType               ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EUI2DLineRenderer_EndType UUI2DLineRendererBase::GetEndType() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UI2DLineRendererBase", "GetEndType");
-
-	Params::UI2DLineRendererBase_GetEndType Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UI2DLineRendererBase.GetLineWidth
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUI2DLineRendererBase::GetLineWidth() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UI2DLineRendererBase", "GetLineWidth");
-
-	Params::UI2DLineRendererBase_GetLineWidth Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UI2DLineRendererBase.GetLineWidthOffset
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUI2DLineRendererBase::GetLineWidthOffset() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UI2DLineRendererBase", "GetLineWidthOffset");
-
-	Params::UI2DLineRendererBase_GetLineWidthOffset Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UI2DLineRaw.AdjustSize
-// (Final, Native, Public, BlueprintCallable)
-
-void UUI2DLineRaw::AdjustSize()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UI2DLineRaw", "AdjustSize");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UI2DLineRaw.SetPoints
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TArray<struct FVector2D>                InPoints                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
-// bool                                    bAdjustSize                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUI2DLineRaw::SetPoints(const TArray<struct FVector2D>& InPoints, bool bAdjustSize)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UI2DLineRaw", "SetPoints");
-
-	Params::UI2DLineRaw_SetPoints Parms{};
-
-	Parms.InPoints = std::move(InPoints);
-	Parms.bAdjustSize = bAdjustSize;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIVerticalLayout.SetAlign
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// ELGUILayoutAlignmentType                Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIVerticalLayout::SetAlign(ELGUILayoutAlignmentType Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "SetAlign");
-
-	Params::UIVerticalLayout_SetAlign Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIVerticalLayout.SetExpendChildrenHeight
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIVerticalLayout::SetExpendChildrenHeight(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "SetExpendChildrenHeight");
-
-	Params::UIVerticalLayout_SetExpendChildrenHeight Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIVerticalLayout.SetExpendChildrenWidth
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIVerticalLayout::SetExpendChildrenWidth(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "SetExpendChildrenWidth");
-
-	Params::UIVerticalLayout_SetExpendChildrenWidth Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIVerticalLayout.SetHeightFitToChildren
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIVerticalLayout::SetHeightFitToChildren(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "SetHeightFitToChildren");
-
-	Params::UIVerticalLayout_SetHeightFitToChildren Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIVerticalLayout.SetPadding
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// struct FMargin                          Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUIVerticalLayout::SetPadding(const struct FMargin& Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "SetPadding");
-
-	Params::UIVerticalLayout_SetPadding Parms{};
-
-	Parms.Value = std::move(Value);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIVerticalLayout.SetSpacing
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIVerticalLayout::SetSpacing(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "SetSpacing");
-
-	Params::UIVerticalLayout_SetSpacing Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIVerticalLayout.SetWidthFitToChildren
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIVerticalLayout::SetWidthFitToChildren(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "SetWidthFitToChildren");
-
-	Params::UIVerticalLayout_SetWidthFitToChildren Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIVerticalLayout.GetActuralRange
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIVerticalLayout::GetActuralRange() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "GetActuralRange");
-
-	Params::UIVerticalLayout_GetActuralRange Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIVerticalLayout.GetAlign
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// ELGUILayoutAlignmentType                ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-ELGUILayoutAlignmentType UUIVerticalLayout::GetAlign() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "GetAlign");
-
-	Params::UIVerticalLayout_GetAlign Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIVerticalLayout.GetExpendChildrenHeight
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIVerticalLayout::GetExpendChildrenHeight() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "GetExpendChildrenHeight");
-
-	Params::UIVerticalLayout_GetExpendChildrenHeight Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIVerticalLayout.GetExpendChildrenWidth
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIVerticalLayout::GetExpendChildrenWidth() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "GetExpendChildrenWidth");
-
-	Params::UIVerticalLayout_GetExpendChildrenWidth Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIVerticalLayout.GetHeightFitToChildren
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIVerticalLayout::GetHeightFitToChildren() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "GetHeightFitToChildren");
-
-	Params::UIVerticalLayout_GetHeightFitToChildren Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIVerticalLayout.GetPadding
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FMargin                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FMargin UUIVerticalLayout::GetPadding() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "GetPadding");
-
-	Params::UIVerticalLayout_GetPadding Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIVerticalLayout.GetSpacing
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIVerticalLayout::GetSpacing() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "GetSpacing");
-
-	Params::UIVerticalLayout_GetSpacing Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIVerticalLayout.GetWidthFitToChildren
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIVerticalLayout::GetWidthFitToChildren() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIVerticalLayout", "GetWidthFitToChildren");
-
-	Params::UIVerticalLayout_GetWidthFitToChildren Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIAndroidBackComponent.ClearAndroidBackComponent
-// (Final, Native, Static, Public, BlueprintCallable)
-
-void UUIAndroidBackComponent::ClearAndroidBackComponent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UIAndroidBackComponent", "ClearAndroidBackComponent");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIAndroidBackComponent.GetActiveAndroidBackComponentSize
-// (Final, Native, Static, Public, BlueprintCallable)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIAndroidBackComponent::GetActiveAndroidBackComponentSize()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UIAndroidBackComponent", "GetActiveAndroidBackComponentSize");
-
-	Params::UIAndroidBackComponent_GetActiveAndroidBackComponentSize Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIAndroidBackComponent.GetTopActiveAndroidBack
-// (Final, Native, Static, Public, BlueprintCallable)
-// Parameters:
-// class UUIAndroidBackComponent*          ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UUIAndroidBackComponent* UUIAndroidBackComponent::GetTopActiveAndroidBack()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UIAndroidBackComponent", "GetTopActiveAndroidBack");
-
-	Params::UIAndroidBackComponent_GetTopActiveAndroidBack Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPostProcessRenderable.SetMaskTexture
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class UTexture2D*                       NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIPostProcessRenderable::SetMaskTexture(class UTexture2D* NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPostProcessRenderable", "SetMaskTexture");
-
-	Params::UIPostProcessRenderable_SetMaskTexture Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIPostProcessRenderable.GetMaskTexture
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class UTexture2D*                       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UTexture2D* UUIPostProcessRenderable::GetMaskTexture() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPostProcessRenderable", "GetMaskTexture");
-
-	Params::UIPostProcessRenderable_GetMaskTexture Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIBackgroundBlur.SetApplyAlphaToBlur
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIBackgroundBlur::SetApplyAlphaToBlur(bool NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundBlur", "SetApplyAlphaToBlur");
-
-	Params::UIBackgroundBlur_SetApplyAlphaToBlur Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIBackgroundBlur.SetBlurStrength
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIBackgroundBlur::SetBlurStrength(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundBlur", "SetBlurStrength");
-
-	Params::UIBackgroundBlur_SetBlurStrength Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIBackgroundBlur.SetMaxDownSampleLevel
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIBackgroundBlur::SetMaxDownSampleLevel(int32 NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundBlur", "SetMaxDownSampleLevel");
-
-	Params::UIBackgroundBlur_SetMaxDownSampleLevel Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIBackgroundBlur.SetStrengthTexture
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class UTexture2D*                       NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIBackgroundBlur::SetStrengthTexture(class UTexture2D* NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundBlur", "SetStrengthTexture");
-
-	Params::UIBackgroundBlur_SetStrengthTexture Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIBackgroundBlur.GetApplyAlphaToBlur
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIBackgroundBlur::GetApplyAlphaToBlur() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundBlur", "GetApplyAlphaToBlur");
-
-	Params::UIBackgroundBlur_GetApplyAlphaToBlur Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIBackgroundBlur.GetBlurStrength
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIBackgroundBlur::GetBlurStrength() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundBlur", "GetBlurStrength");
-
-	Params::UIBackgroundBlur_GetBlurStrength Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIBackgroundBlur.GetMaxDownSampleLevel
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIBackgroundBlur::GetMaxDownSampleLevel() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundBlur", "GetMaxDownSampleLevel");
-
-	Params::UIBackgroundBlur_GetMaxDownSampleLevel Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIBackgroundBlur.GetStrengthTexture
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class UTexture2D*                       ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UTexture2D* UUIBackgroundBlur::GetStrengthTexture() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundBlur", "GetStrengthTexture");
-
-	Params::UIBackgroundBlur_GetStrengthTexture Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIBackgroundPixelate.SetApplyAlphaToStrength
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIBackgroundPixelate::SetApplyAlphaToStrength(bool NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundPixelate", "SetApplyAlphaToStrength");
-
-	Params::UIBackgroundPixelate_SetApplyAlphaToStrength Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIBackgroundPixelate.SetPixelateStrength
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIBackgroundPixelate::SetPixelateStrength(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundPixelate", "SetPixelateStrength");
-
-	Params::UIBackgroundPixelate_SetPixelateStrength Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIBackgroundPixelate.GetApplyAlphaToStrength
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIBackgroundPixelate::GetApplyAlphaToStrength() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundPixelate", "GetApplyAlphaToStrength");
-
-	Params::UIBackgroundPixelate_GetApplyAlphaToStrength Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIBackgroundPixelate.GetPixelateStrength
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIBackgroundPixelate::GetPixelateStrength() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBackgroundPixelate", "GetPixelateStrength");
-
-	Params::UIBackgroundPixelate_GetPixelateStrength Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIToggleComponent.RegisterToggleEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(bool InBool)>            InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FLGUIDelegateHandleWrapper UUIToggleComponent::RegisterToggleEvent(const TDelegate<void(bool InBool)>& InDelegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleComponent", "RegisterToggleEvent");
-
-	Params::UIToggleComponent_RegisterToggleEvent Parms{};
-
-	Parms.InDelegate = InDelegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIToggleComponent.SetState
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    NewState                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIToggleComponent::SetState(bool NewState, bool FireEvent)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleComponent", "SetState");
-
-	Params::UIToggleComponent_SetState Parms{};
-
-	Parms.NewState = NewState;
-	Parms.FireEvent = FireEvent;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIToggleComponent.SetToggleGroup
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class UUIToggleGroupComponent*          InGroupComp                                            (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIToggleComponent::SetToggleGroup(class UUIToggleGroupComponent* InGroupComp)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleComponent", "SetToggleGroup");
-
-	Params::UIToggleComponent_SetToggleGroup Parms{};
-
-	Parms.InGroupComp = InGroupComp;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIToggleComponent.SetValue
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIToggleComponent::SetValue(bool NewValue, bool FireEvent)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleComponent", "SetValue");
-
-	Params::UIToggleComponent_SetValue Parms{};
-
-	Parms.NewValue = NewValue;
-	Parms.FireEvent = FireEvent;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIToggleComponent.UnregisterToggleEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUIToggleComponent::UnregisterToggleEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleComponent", "UnregisterToggleEvent");
-
-	Params::UIToggleComponent_UnregisterToggleEvent Parms{};
-
-	Parms.InDelegateHandle = std::move(InDelegateHandle);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIToggleComponent.GetIndexInGroup
-// (Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIToggleComponent::GetIndexInGroup() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleComponent", "GetIndexInGroup");
-
-	Params::UIToggleComponent_GetIndexInGroup Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIToggleComponent.GetState
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIToggleComponent::GetState() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleComponent", "GetState");
-
-	Params::UIToggleComponent_GetState Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIToggleComponent.GetToggleGroupActor
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class AActor*                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class AActor* UUIToggleComponent::GetToggleGroupActor() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleComponent", "GetToggleGroupActor");
-
-	Params::UIToggleComponent_GetToggleGroupActor Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIToggleComponent.GetValue
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUIToggleComponent::GetValue() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleComponent", "GetValue");
-
-	Params::UIToggleComponent_GetValue Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUICreateGeometryHelper.AddTriangle
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   Index0                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// int32                                   Index1                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// int32                                   Index2                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUICreateGeometryHelper::AddTriangle(int32 Index0, int32 Index1, int32 Index2)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUICreateGeometryHelper", "AddTriangle");
-
-	Params::LGUICreateGeometryHelper_AddTriangle Parms{};
-
-	Parms.Index0 = Index0;
-	Parms.Index1 = Index1;
-	Parms.Index2 = Index2;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUICreateGeometryHelper.AddVertexFull
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// struct FVector                          Position                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FColor                           Color                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector2D                        Uv0                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector2D                        Uv1                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector2D                        Uv2                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector2D                        Uv3                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector                          Normal                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector                          Tangent                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUICreateGeometryHelper::AddVertexFull(const struct FVector& Position, const struct FColor& Color, const struct FVector2D& Uv0, const struct FVector2D& Uv1, const struct FVector2D& Uv2, const struct FVector2D& Uv3, const struct FVector& Normal, const struct FVector& Tangent)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUICreateGeometryHelper", "AddVertexFull");
-
-	Params::LGUICreateGeometryHelper_AddVertexFull Parms{};
-
-	Parms.Position = std::move(Position);
-	Parms.Color = std::move(Color);
-	Parms.Uv0 = std::move(Uv0);
-	Parms.Uv1 = std::move(Uv1);
-	Parms.Uv2 = std::move(Uv2);
-	Parms.Uv3 = std::move(Uv3);
-	Parms.Normal = std::move(Normal);
-	Parms.Tangent = std::move(Tangent);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUICreateGeometryHelper.AddVertexSimple
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// struct FVector                          Position                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FColor                           Color                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector2D                        Uv0                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void ULGUICreateGeometryHelper::AddVertexSimple(const struct FVector& Position, const struct FColor& Color, const struct FVector2D& Uv0)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUICreateGeometryHelper", "AddVertexSimple");
-
-	Params::LGUICreateGeometryHelper_AddVertexSimple Parms{};
-
-	Parms.Position = std::move(Position);
-	Parms.Color = std::move(Color);
-	Parms.Uv0 = std::move(Uv0);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUICreateGeometryHelper.AddVertexStruct
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// struct FLGUIGeometryVertex              Vertex                                                 (Parm, NoDestructor, NativeAccessSpecifierPublic)
-
-void ULGUICreateGeometryHelper::AddVertexStruct(const struct FLGUIGeometryVertex& Vertex)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUICreateGeometryHelper", "AddVertexStruct");
-
-	Params::LGUICreateGeometryHelper_AddVertexStruct Parms{};
-
-	Parms.Vertex = std::move(Vertex);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIViewTweenParams.GetTweenAlpha
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIViewTweenParams::GetTweenAlpha() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIViewTweenParams", "GetTweenAlpha");
-
-	Params::UIViewTweenParams_GetTweenAlpha Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIViewTweenParams.GetTweenSize
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIViewTweenParams::GetTweenSize() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIViewTweenParams", "GetTweenSize");
-
-	Params::UIViewTweenParams_GetTweenSize Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIViewTweenParams.GetTweenTime
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIViewTweenParams::GetTweenTime() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIViewTweenParams", "GetTweenTime");
-
-	Params::UIViewTweenParams_GetTweenTime Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIViewTweenParams.GetViewNameBlackList
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// const TArray<class FString>             ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
-
-const TArray<class FString> UUIViewTweenParams::GetViewNameBlackList() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIViewTweenParams", "GetViewNameBlackList");
-
-	Params::UIViewTweenParams_GetViewNameBlackList Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.LGUIUpdateGeometryHelper.BeginUpdateVertices
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIUpdateGeometryHelper::BeginUpdateVertices()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIUpdateGeometryHelper", "BeginUpdateVertices");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.LGUIUpdateGeometryHelper.EndUpdateVertices
-// (Final, Native, Public, BlueprintCallable)
-
-void ULGUIUpdateGeometryHelper::EndUpdateVertices()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LGUIUpdateGeometryHelper", "EndUpdateVertices");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIBatchGeometryRenderable_BP.MarkRebuildGeometry_BP
-// (Final, Native, Public, BlueprintCallable)
-
-void UUIBatchGeometryRenderable_BP::MarkRebuildGeometry_BP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBatchGeometryRenderable_BP", "MarkRebuildGeometry_BP");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIBatchGeometryRenderable_BP.MarkVertexChanged_BP
-// (Final, Native, Public, BlueprintCallable)
-
-void UUIBatchGeometryRenderable_BP::MarkVertexChanged_BP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBatchGeometryRenderable_BP", "MarkVertexChanged_BP");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIBatchGeometryRenderable_BP.OnBeforeCreateOrUpdateGeometry_BP
-// (Event, Protected, BlueprintEvent)
-
-void UUIBatchGeometryRenderable_BP::OnBeforeCreateOrUpdateGeometry_BP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBatchGeometryRenderable_BP", "OnBeforeCreateOrUpdateGeometry_BP");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function LGUI.UIBatchGeometryRenderable_BP.OnCreateGeometry_BP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class ULGUICreateGeometryHelper*        InCreateGeometryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIBatchGeometryRenderable_BP::OnCreateGeometry_BP(class ULGUICreateGeometryHelper* InCreateGeometryHelper)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBatchGeometryRenderable_BP", "OnCreateGeometry_BP");
-
-	Params::UIBatchGeometryRenderable_BP_OnCreateGeometry_BP Parms{};
-
-	Parms.InCreateGeometryHelper = InCreateGeometryHelper;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UIBatchGeometryRenderable_BP.OnUpdateGeometry_BP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class ULGUIUpdateGeometryHelper*        InUpdateGoemetryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    InVertexPositionChanged                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    InVertexUVChanged                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    InVertexColorChanged                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIBatchGeometryRenderable_BP::OnUpdateGeometry_BP(class ULGUIUpdateGeometryHelper* InUpdateGoemetryHelper, bool InVertexPositionChanged, bool InVertexUVChanged, bool InVertexColorChanged)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIBatchGeometryRenderable_BP", "OnUpdateGeometry_BP");
-
-	Params::UIBatchGeometryRenderable_BP_OnUpdateGeometry_BP Parms{};
-
-	Parms.InUpdateGoemetryHelper = InUpdateGoemetryHelper;
-	Parms.InVertexPositionChanged = InVertexPositionChanged;
-	Parms.InVertexUVChanged = InVertexUVChanged;
-	Parms.InVertexColorChanged = InVertexColorChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UITextureTransitionComponent.SetAllStateTexture
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class UTexture*                         NewTexture                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITextureTransitionComponent::SetAllStateTexture(class UTexture* NewTexture)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextureTransitionComponent", "SetAllStateTexture");
-
-	Params::UITextureTransitionComponent_SetAllStateTexture Parms{};
-
-	Parms.NewTexture = NewTexture;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITextureTransitionComponent.SetStateTexture
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUISelectableSelectionState             State                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class UTexture*                         NewTexture                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITextureTransitionComponent::SetStateTexture(EUISelectableSelectionState State, class UTexture* NewTexture)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextureTransitionComponent", "SetStateTexture");
-
-	Params::UITextureTransitionComponent_SetStateTexture Parms{};
-
-	Parms.State = State;
-	Parms.NewTexture = NewTexture;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.WwiseAudioComponent.GetAudioStateSystemLevel
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UWwiseAudioComponent::GetAudioStateSystemLevel() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WwiseAudioComponent", "GetAudioStateSystemLevel");
-
-	Params::WwiseAudioComponent_GetAudioStateSystemLevel Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
 // Function LGUI.UIComboBox.CreateComboBoxFromArray
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // TArray<class FString>                   InItemNameArray                                        (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(int32 InSelectIndex, const class FString& InSelectItem)>InCallback                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int32 InSelectIndex, const class FString& InSelectItem)>InCallback                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class AUIBaseActor*                     InParentActor                                          (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   InSelectedItemIndex                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // EComboBoxPosition                       InPosition                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -20352,471 +19968,6 @@ int32 UUICustomDepthStencilMask::GetStencilValue() const
 }
 
 
-// Function LGUI.UITexture.SetCurFrame
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewCurFrame                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITexture::SetCurFrame(float NewCurFrame)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "SetCurFrame");
-
-	Params::UITexture_SetCurFrame Parms{};
-
-	Parms.NewCurFrame = NewCurFrame;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITexture.SetFillAmount
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITexture::SetFillAmount(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "SetFillAmount");
-
-	Params::UITexture_SetFillAmount Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITexture.SetFillDirectionFlip
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITexture::SetFillDirectionFlip(bool NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "SetFillDirectionFlip");
-
-	Params::UITexture_SetFillDirectionFlip Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITexture.SetFillMethod
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUISpriteFillMethod                     NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITexture::SetFillMethod(EUISpriteFillMethod NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "SetFillMethod");
-
-	Params::UITexture_SetFillMethod Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITexture.SetFillOrigin
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// uint8                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITexture::SetFillOrigin(uint8 NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "SetFillOrigin");
-
-	Params::UITexture_SetFillOrigin Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITexture.SetSpriteData
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// struct FLGUISpriteInfo                  NewSpriteData                                          (Parm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUITexture::SetSpriteData(const struct FLGUISpriteInfo& NewSpriteData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "SetSpriteData");
-
-	Params::UITexture_SetSpriteData Parms{};
-
-	Parms.NewSpriteData = std::move(NewSpriteData);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITexture.SetTextureType
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUITextureType                          NewType                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITexture::SetTextureType(EUITextureType NewType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "SetTextureType");
-
-	Params::UITexture_SetTextureType Parms{};
-
-	Parms.NewType = NewType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITexture.SetUVRect
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// struct FVector4                         NewUVRect                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITexture::SetUVRect(const struct FVector4& NewUVRect)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "SetUVRect");
-
-	Params::UITexture_SetUVRect Parms{};
-
-	Parms.NewUVRect = std::move(NewUVRect);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITexture.GetFillAmount
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUITexture::GetFillAmount() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "GetFillAmount");
-
-	Params::UITexture_GetFillAmount Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITexture.GetFillDirectionFlip
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUITexture::GetFillDirectionFlip() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "GetFillDirectionFlip");
-
-	Params::UITexture_GetFillDirectionFlip Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITexture.GetFillMethod
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EUISpriteFillMethod                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EUISpriteFillMethod UUITexture::GetFillMethod() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "GetFillMethod");
-
-	Params::UITexture_GetFillMethod Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITexture.GetFillOrigin
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// uint8                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-uint8 UUITexture::GetFillOrigin() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "GetFillOrigin");
-
-	Params::UITexture_GetFillOrigin Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITexture.GetSpriteData
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FLGUISpriteInfo                  ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FLGUISpriteInfo UUITexture::GetSpriteData() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "GetSpriteData");
-
-	Params::UITexture_GetSpriteData Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITexture.GetTextureType
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EUITextureType                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EUITextureType UUITexture::GetTextureType() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "GetTextureType");
-
-	Params::UITexture_GetTextureType Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITexture.GetUVRect
-// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector4                         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector4 UUITexture::GetUVRect() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITexture", "GetUVRect");
-
-	Params::UITexture_GetUVRect Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.ViewportUITexture.GetSceneCapture
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class USceneCaptureComponent2D*         ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class USceneCaptureComponent2D* UViewportUITexture::GetSceneCapture() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ViewportUITexture", "GetSceneCapture");
-
-	Params::ViewportUITexture_GetSceneCapture Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.ViewportUITexture.ViewPointToWorld
-// (Final, Native, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector2D                        InViewPoint                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector                          OutWorldLocation                                       (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector                          OutWorldDirection                                      (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UViewportUITexture::ViewPointToWorld(const struct FVector2D& InViewPoint, struct FVector* OutWorldLocation, struct FVector* OutWorldDirection) const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ViewportUITexture", "ViewPointToWorld");
-
-	Params::ViewportUITexture_ViewPointToWorld Parms{};
-
-	Parms.InViewPoint = std::move(InViewPoint);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	if (OutWorldLocation != nullptr)
-		*OutWorldLocation = std::move(Parms.OutWorldLocation);
-
-	if (OutWorldDirection != nullptr)
-		*OutWorldDirection = std::move(Parms.OutWorldDirection);
-}
-
-
-// Function LGUI.ViewportUITexture.WorldToViewPoint
-// (Final, Native, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FVector                          InWorldLocation                                        (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector2D                        OutViewPoint                                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UViewportUITexture::WorldToViewPoint(const struct FVector& InWorldLocation, struct FVector2D* OutViewPoint) const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ViewportUITexture", "WorldToViewPoint");
-
-	Params::ViewportUITexture_WorldToViewPoint Parms{};
-
-	Parms.InWorldLocation = std::move(InWorldLocation);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	if (OutViewPoint != nullptr)
-		*OutViewPoint = std::move(Parms.OutViewPoint);
-
-	return Parms.ReturnValue;
-}
-
-
 // Function LGUI.UIDraggableComponent.NotifyNavigateToNext
 // (Final, Native, Public, BlueprintCallable)
 
@@ -20921,7 +20072,7 @@ void UUIDropdownComponent::MarkRecreateList()
 // Function LGUI.UIDropdownComponent.RegisterSelectionChangeEvent
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(int32 InSelectIndex)>    InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int32 InSelectIndex)>    InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIDropdownComponent::RegisterSelectionChangeEvent(const TDelegate<void(int32 InSelectIndex)>& InDelegate)
@@ -21364,6 +20515,31 @@ EUIDropdownVerticalPosition UUIDropdownComponent::GetVerticalPosition() const
 }
 
 
+// Function LGUI.UIDynmaicTextureAtlasMgr.OnDynamicAtlasExpandCallback
+// (Final, Native, Private, HasOutParams)
+// Parameters:
+// struct FTextureExpandParam              TextureExpandParam                                     (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+
+void UUIDynmaicTextureAtlasMgr::OnDynamicAtlasExpandCallback(const struct FTextureExpandParam& TextureExpandParam)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIDynmaicTextureAtlasMgr", "OnDynamicAtlasExpandCallback");
+
+	Params::UIDynmaicTextureAtlasMgr_OnDynamicAtlasExpandCallback Parms{};
+
+	Parms.TextureExpandParam = std::move(TextureExpandParam);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function LGUI.UIScrollViewComponent.GetDecelerationRateDegbug
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
@@ -21614,6 +20790,31 @@ void UUIScrollViewComponent::SetScrollUseDebug(bool Value)
 }
 
 
+// Function LGUI.UIScrollViewComponent.SetCanScroll
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    bCanScroll                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIScrollViewComponent::SetCanScroll(bool bCanScroll)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIScrollViewComponent", "SetCanScroll");
+
+	Params::UIScrollViewComponent_SetCanScroll Parms{};
+
+	Parms.bCanScroll = bCanScroll;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function LGUI.UIScrollViewComponent.SetHorizontal
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
@@ -21629,6 +20830,31 @@ void UUIScrollViewComponent::SetHorizontal(bool Value)
 	Params::UIScrollViewComponent_SetHorizontal Parms{};
 
 	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIScrollViewComponent.SetRayCastTargetForScrollView
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    NewRayCastTarget                                       (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIScrollViewComponent::SetRayCastTargetForScrollView(bool NewRayCastTarget)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIScrollViewComponent", "SetRayCastTargetForScrollView");
+
+	Params::UIScrollViewComponent_SetRayCastTargetForScrollView Parms{};
+
+	Parms.NewRayCastTarget = NewRayCastTarget;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -21783,6 +21009,31 @@ void UUIScrollViewComponent::StopMovement()
 }
 
 
+// Function LGUI.UIScrollViewComponent.GetCanScroll
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIScrollViewComponent::GetCanScroll() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIScrollViewComponent", "GetCanScroll");
+
+	Params::UIScrollViewComponent_GetCanScroll Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function LGUI.UIScrollViewComponent.GetContent
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
@@ -21821,6 +21072,31 @@ bool UUIScrollViewComponent::GetHorizontal() const
 		Func = Class->GetFunction("UIScrollViewComponent", "GetHorizontal");
 
 	Params::UIScrollViewComponent_GetHorizontal Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIScrollViewComponent.GetRayCastTargetForScrollView
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIScrollViewComponent::GetRayCastTargetForScrollView() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIScrollViewComponent", "GetRayCastTargetForScrollView");
+
+	Params::UIScrollViewComponent_GetRayCastTargetForScrollView Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -22360,6 +21636,62 @@ class AUIBaseActor* UUIScrollViewWithScrollbarComponent::GetViewport() const
 }
 
 
+// Function LGUI.UIDynScrollViewComponent.GetItemPositionToContent
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// class UUIItem*                          TargetItem                                             (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector UUIDynScrollViewComponent::GetItemPositionToContent(class UUIItem* TargetItem)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIDynScrollViewComponent", "GetItemPositionToContent");
+
+	Params::UIDynScrollViewComponent_GetItemPositionToContent Parms{};
+
+	Parms.TargetItem = TargetItem;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIDynScrollViewComponent.GetItemPositionToViewport
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// class UUIItem*                          TargetItem                                             (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector UUIDynScrollViewComponent::GetItemPositionToViewport(class UUIItem* TargetItem)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIDynScrollViewComponent", "GetItemPositionToViewport");
+
+	Params::UIDynScrollViewComponent_GetItemPositionToViewport Parms{};
+
+	Parms.TargetItem = TargetItem;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function LGUI.UIDynScrollViewComponent.GetRealUsingItem
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
@@ -22465,6 +21797,31 @@ void UUIDynScrollViewComponent::RefreshByData(class AUIBaseActor* Item, int32 It
 }
 
 
+// Function LGUI.UIDynScrollViewComponent.ScrollItemIndex
+// (Final, Native, Public)
+// Parameters:
+// bool                                    bReversed                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIDynScrollViewComponent::ScrollItemIndex(bool bReversed)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIDynScrollViewComponent", "ScrollItemIndex");
+
+	Params::UIDynScrollViewComponent_ScrollItemIndex Parms{};
+
+	Parms.bReversed = bReversed;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function LGUI.UIDynScrollViewComponent.ScrollToEndItemIndex
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
@@ -22555,6 +21912,31 @@ void UUIDynScrollViewComponent::ScrollToNextLine(bool bReversed)
 	Params::UIDynScrollViewComponent_ScrollToNextLine Parms{};
 
 	Parms.bReversed = bReversed;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIDynScrollViewComponent.ScrollToOffset
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Offset                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIDynScrollViewComponent::ScrollToOffset(float Offset)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIDynScrollViewComponent", "ScrollToOffset");
+
+	Params::UIDynScrollViewComponent_ScrollToOffset Parms{};
+
+	Parms.Offset = Offset;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -22861,6 +22243,274 @@ bool UUIDynScrollViewComponent::GetItemIndex(int32 DisplayIndex, int32* ItemInde
 }
 
 
+// Function LGUI.UIPolygonLine.EndAngleTo
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULTweener* UUIPolygonLine::EndAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygonLine", "EndAngleTo");
+
+	Params::UIPolygonLine_EndAngleTo Parms{};
+
+	Parms.EndValue = EndValue;
+	Parms.Duration = Duration;
+	Parms.Delay = Delay;
+	Parms.EaseType = EaseType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIPolygonLine.SetEndAngle
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIPolygonLine::SetEndAngle(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygonLine", "SetEndAngle");
+
+	Params::UIPolygonLine_SetEndAngle Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIPolygonLine.SetSides
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIPolygonLine::SetSides(int32 Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygonLine", "SetSides");
+
+	Params::UIPolygonLine_SetSides Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIPolygonLine.SetStartAngle
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIPolygonLine::SetStartAngle(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygonLine", "SetStartAngle");
+
+	Params::UIPolygonLine_SetStartAngle Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIPolygonLine.SetVertexOffsetArray
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TArray<float>                           Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+
+void UUIPolygonLine::SetVertexOffsetArray(const TArray<float>& Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygonLine", "SetVertexOffsetArray");
+
+	Params::UIPolygonLine_SetVertexOffsetArray Parms{};
+
+	Parms.Value = std::move(Value);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIPolygonLine.StartAngleTo
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULTweener* UUIPolygonLine::StartAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygonLine", "StartAngleTo");
+
+	Params::UIPolygonLine_StartAngleTo Parms{};
+
+	Parms.EndValue = EndValue;
+	Parms.Duration = Duration;
+	Parms.Delay = Delay;
+	Parms.EaseType = EaseType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIPolygonLine.GetEndAngle
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIPolygonLine::GetEndAngle() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygonLine", "GetEndAngle");
+
+	Params::UIPolygonLine_GetEndAngle Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIPolygonLine.GetSides
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIPolygonLine::GetSides() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygonLine", "GetSides");
+
+	Params::UIPolygonLine_GetSides Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIPolygonLine.GetStartAngle
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIPolygonLine::GetStartAngle() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygonLine", "GetStartAngle");
+
+	Params::UIPolygonLine_GetStartAngle Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIPolygonLine.GetVertexOffsetArray
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// const TArray<float>                     ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
+
+const TArray<float> UUIPolygonLine::GetVertexOffsetArray() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygonLine", "GetVertexOffsetArray");
+
+	Params::UIPolygonLine_GetVertexOffsetArray Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function LGUI.UIEffectLongShadow.SetGradientColor
 // (Final, Native, Public, HasDefaults, BlueprintCallable)
 // Parameters:
@@ -23099,224 +22749,6 @@ bool UUIEffectLongShadow::GetUseGradientColor() const
 		Func = Class->GetFunction("UIEffectLongShadow", "GetUseGradientColor");
 
 	Params::UIEffectLongShadow_GetUseGradientColor Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIRing.EndAngleTo
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULTweener* UUIRing::EndAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIRing", "EndAngleTo");
-
-	Params::UIRing_EndAngleTo Parms{};
-
-	Parms.EndValue = EndValue;
-	Parms.Duration = Duration;
-	Parms.Delay = Delay;
-	Parms.EaseType = EaseType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIRing.SetEndAngle
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIRing::SetEndAngle(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIRing", "SetEndAngle");
-
-	Params::UIRing_SetEndAngle Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIRing.SetSegment
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIRing::SetSegment(int32 NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIRing", "SetSegment");
-
-	Params::UIRing_SetSegment Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIRing.SetStartAngle
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIRing::SetStartAngle(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIRing", "SetStartAngle");
-
-	Params::UIRing_SetStartAngle Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIRing.StartAngleTo
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULTweener* UUIRing::StartAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIRing", "StartAngleTo");
-
-	Params::UIRing_StartAngleTo Parms{};
-
-	Parms.EndValue = EndValue;
-	Parms.Duration = Duration;
-	Parms.Delay = Delay;
-	Parms.EaseType = EaseType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIRing.GetEndAngle
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIRing::GetEndAngle() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIRing", "GetEndAngle");
-
-	Params::UIRing_GetEndAngle Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIRing.GetSegment
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIRing::GetSegment() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIRing", "GetSegment");
-
-	Params::UIRing_GetSegment Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIRing.GetStartAngle
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIRing::GetStartAngle() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIRing", "GetStartAngle");
-
-	Params::UIRing_GetStartAngle Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -23629,91 +23061,28 @@ float UUIEffectTextAnimation_Selector::GetOffset() const
 }
 
 
-// Function LGUI.UIScrollbarComponent.ResetScrollbarDelegate
-// (Final, Native, Static, Private, BlueprintCallable)
-
-void UUIScrollbarComponent::ResetScrollbarDelegate()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UIScrollbarComponent", "ResetScrollbarDelegate");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIScrollbarComponent.SetScrollbarDelegate
-// (Final, Native, Static, Private, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(class UUIScrollbarComponent* ScrollbarComponent, bool AtiveOrInactive)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUIScrollbarComponent::SetScrollbarDelegate(const TDelegate<void(class UUIScrollbarComponent* ScrollbarComponent, bool AtiveOrInactive)>& Delegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UIScrollbarComponent", "SetScrollbarDelegate");
-
-	Params::UIScrollbarComponent_SetScrollbarDelegate Parms{};
-
-	Parms.Delegate = Delegate;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIScrollbarComponent.ChangeSchedule
+// Function LGUI.UIPolygon.EndAngleTo
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// ELGUINavigationDirection                InDirection                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UUIScrollbarComponent::ChangeSchedule(ELGUINavigationDirection InDirection)
+class ULTweener* UUIPolygon::EndAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIScrollbarComponent", "ChangeSchedule");
+		Func = Class->GetFunction("UIPolygon", "EndAngleTo");
 
-	Params::UIScrollbarComponent_ChangeSchedule Parms{};
+	Params::UIPolygon_EndAngleTo Parms{};
 
-	Parms.InDirection = InDirection;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIScrollbarComponent.RegisterSlideEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(float InFloat)>          InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FLGUIDelegateHandleWrapper UUIScrollbarComponent::RegisterSlideEvent(const TDelegate<void(float InFloat)>& InDelegate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIScrollbarComponent", "RegisterSlideEvent");
-
-	Params::UIScrollbarComponent_RegisterSlideEvent Parms{};
-
-	Parms.InDelegate = InDelegate;
+	Parms.EndValue = EndValue;
+	Parms.Duration = Duration;
+	Parms.Delay = Delay;
+	Parms.EaseType = EaseType;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -23726,21 +23095,21 @@ struct FLGUIDelegateHandleWrapper UUIScrollbarComponent::RegisterSlideEvent(cons
 }
 
 
-// Function LGUI.UIScrollbarComponent.SetSize
+// Function LGUI.UIPolygon.SetEndAngle
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// float                                   InSize                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UUIScrollbarComponent::SetSize(float InSize)
+void UUIPolygon::SetEndAngle(float Value)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIScrollbarComponent", "SetSize");
+		Func = Class->GetFunction("UIPolygon", "SetEndAngle");
 
-	Params::UIScrollbarComponent_SetSize Parms{};
+	Params::UIPolygon_SetEndAngle Parms{};
 
-	Parms.InSize = InSize;
+	Parms.Value = Value;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -23751,23 +23120,21 @@ void UUIScrollbarComponent::SetSize(float InSize)
 }
 
 
-// Function LGUI.UIScrollbarComponent.SetValue
+// Function LGUI.UIPolygon.SetSides
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// float                                   InValue                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UUIScrollbarComponent::SetValue(float InValue, bool FireEvent)
+void UUIPolygon::SetSides(int32 Value)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIScrollbarComponent", "SetValue");
+		Func = Class->GetFunction("UIPolygon", "SetSides");
 
-	Params::UIScrollbarComponent_SetValue Parms{};
+	Params::UIPolygon_SetSides Parms{};
 
-	Parms.InValue = InValue;
-	Parms.FireEvent = FireEvent;
+	Parms.Value = Value;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -23778,25 +23145,21 @@ void UUIScrollbarComponent::SetValue(float InValue, bool FireEvent)
 }
 
 
-// Function LGUI.UIScrollbarComponent.SetValueAndSize
+// Function LGUI.UIPolygon.SetStartAngle
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// float                                   InValue                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   InSize                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UUIScrollbarComponent::SetValueAndSize(float InValue, float InSize, bool FireEvent)
+void UUIPolygon::SetStartAngle(float Value)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIScrollbarComponent", "SetValueAndSize");
+		Func = Class->GetFunction("UIPolygon", "SetStartAngle");
 
-	Params::UIScrollbarComponent_SetValueAndSize Parms{};
+	Params::UIPolygon_SetStartAngle Parms{};
 
-	Parms.InValue = InValue;
-	Parms.InSize = InSize;
-	Parms.FireEvent = FireEvent;
+	Parms.Value = Value;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -23807,21 +23170,46 @@ void UUIScrollbarComponent::SetValueAndSize(float InValue, float InSize, bool Fi
 }
 
 
-// Function LGUI.UIScrollbarComponent.UnregisterSlideEvent
+// Function LGUI.UIPolygon.SetUVType
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUIPolygonUVType                        Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIPolygon::SetUVType(EUIPolygonUVType Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygon", "SetUVType");
+
+	Params::UIPolygon_SetUVType Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIPolygon.SetVertexOffsetArray
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TArray<float>                           Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
-void UUIScrollbarComponent::UnregisterSlideEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
+void UUIPolygon::SetVertexOffsetArray(const TArray<float>& Value)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIScrollbarComponent", "UnregisterSlideEvent");
+		Func = Class->GetFunction("UIPolygon", "SetVertexOffsetArray");
 
-	Params::UIScrollbarComponent_UnregisterSlideEvent Parms{};
+	Params::UIPolygon_SetVertexOffsetArray Parms{};
 
-	Parms.InDelegateHandle = std::move(InDelegateHandle);
+	Parms.Value = std::move(Value);
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -23832,19 +23220,28 @@ void UUIScrollbarComponent::UnregisterSlideEvent(const struct FLGUIDelegateHandl
 }
 
 
-// Function LGUI.UIScrollbarComponent.GetSize
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Function LGUI.UIPolygon.StartAngleTo
+// (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-float UUIScrollbarComponent::GetSize() const
+class ULTweener* UUIPolygon::StartAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIScrollbarComponent", "GetSize");
+		Func = Class->GetFunction("UIPolygon", "StartAngleTo");
 
-	Params::UIScrollbarComponent_GetSize Parms{};
+	Params::UIPolygon_StartAngleTo Parms{};
+
+	Parms.EndValue = EndValue;
+	Parms.Duration = Duration;
+	Parms.Delay = Delay;
+	Parms.EaseType = EaseType;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -23857,19 +23254,119 @@ float UUIScrollbarComponent::GetSize() const
 }
 
 
-// Function LGUI.UIScrollbarComponent.GetValue
+// Function LGUI.UIPolygon.GetEndAngle
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
 // float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-float UUIScrollbarComponent::GetValue() const
+float UUIPolygon::GetEndAngle() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIScrollbarComponent", "GetValue");
+		Func = Class->GetFunction("UIPolygon", "GetEndAngle");
 
-	Params::UIScrollbarComponent_GetValue Parms{};
+	Params::UIPolygon_GetEndAngle Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIPolygon.GetSides
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIPolygon::GetSides() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygon", "GetSides");
+
+	Params::UIPolygon_GetSides Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIPolygon.GetStartAngle
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIPolygon::GetStartAngle() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygon", "GetStartAngle");
+
+	Params::UIPolygon_GetStartAngle Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIPolygon.GetUVType
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// EUIPolygonUVType                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+EUIPolygonUVType UUIPolygon::GetUVType() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygon", "GetUVType");
+
+	Params::UIPolygon_GetUVType Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIPolygon.GetVertexOffsetArray
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// const TArray<float>                     ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
+
+const TArray<float> UUIPolygon::GetVertexOffsetArray() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIPolygon", "GetVertexOffsetArray");
+
+	Params::UIPolygon_GetVertexOffsetArray Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -25840,7 +25337,7 @@ const class FName UUIEffectTextAnimation_RichTextTagSelector::GetTagName() const
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerBeginDrag
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerBeginDrag(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -25868,7 +25365,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerBeg
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerClick
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerClick(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -25896,7 +25393,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerCli
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerDeselect
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIBaseEventData* EventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIBaseEventData* EventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDeselect(const TDelegate<void(class ULGUIBaseEventData* EventData)>& InDelegate)
@@ -25924,7 +25421,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDes
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerDown
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDown(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -25952,7 +25449,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDow
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerDrag
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDrag(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -25980,7 +25477,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDra
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerDragDrop
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDragDrop(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -26008,7 +25505,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDra
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerDragEnter
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDragEnter(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -26036,7 +25533,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDra
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerDragExit
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDragExit(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -26064,7 +25561,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerDra
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerEndDrag
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerEndDrag(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -26092,7 +25589,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerEnd
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerEnter
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerEnter(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -26120,7 +25617,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerEnt
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerExit
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerExit(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -26148,7 +25645,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerExi
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerScroll
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerScroll(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -26176,7 +25673,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerScr
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerSelect
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIBaseEventData* EventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIBaseEventData* EventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerSelect(const TDelegate<void(class ULGUIBaseEventData* EventData)>& InDelegate)
@@ -26204,7 +25701,7 @@ struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerSel
 // Function LGUI.UIEventTriggerComponent.RegisterOnPointerUp
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class ULGUIPointerEventData* PointerEventData)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLGUIDelegateHandleWrapper UUIEventTriggerComponent::RegisterOnPointerUp(const TDelegate<void(class ULGUIPointerEventData* PointerEventData)>& InDelegate)
@@ -26582,7 +26079,7 @@ void UUIEventTriggerComponent::UnregisterOnPointerUp(const struct FLGUIDelegateH
 // Function LGUI.UIExtendButtonComponent.SetDelegateForHelpClick
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(int32 HelpGroupId)>      DelegateObj                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int32 HelpGroupId)>      DelegateObj                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UUIExtendButtonComponent::SetDelegateForHelpClick(const TDelegate<void(int32 HelpGroupId)>& DelegateObj)
 {
@@ -26766,7 +26263,7 @@ EToggleState UUIExtendToggle::GetToggleState() const
 // Function LGUI.UIExtendToggleGroup.BindOnExtendToggleGroupActive
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class UUIExtendToggleGroup* ExtendToggleGroup, bool bCreate)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class UUIExtendToggleGroup* ExtendToggleGroup, bool bCreate)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UUIExtendToggleGroup::BindOnExtendToggleGroupActive(const TDelegate<void(class UUIExtendToggleGroup* ExtendToggleGroup, bool bCreate)>& Delegate)
 {
@@ -26907,60 +26404,6 @@ class UUIExtendToggle* UUIExtendToggleGroup::GetCurSelection() const
 }
 
 
-// Function LGUI.UIExtendToggleSpriteTransition.SetAllStateSprite
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class ULGUISpriteData_BaseObject*       NewSprite                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIExtendToggleSpriteTransition::SetAllStateSprite(class ULGUISpriteData_BaseObject* NewSprite)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIExtendToggleSpriteTransition", "SetAllStateSprite");
-
-	Params::UIExtendToggleSpriteTransition_SetAllStateSprite Parms{};
-
-	Parms.NewSprite = NewSprite;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIExtendToggleSpriteTransition.SetStateSprite
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EToggleTransitionState                  State                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULGUISpriteData_BaseObject*       NewSprite                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ForceNoTriggerOnChange                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIExtendToggleSpriteTransition::SetStateSprite(EToggleTransitionState State, class ULGUISpriteData_BaseObject* NewSprite, bool ForceNoTriggerOnChange)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIExtendToggleSpriteTransition", "SetStateSprite");
-
-	Params::UIExtendToggleSpriteTransition_SetStateSprite Parms{};
-
-	Parms.State = State;
-	Parms.NewSprite = NewSprite;
-	Parms.ForceNoTriggerOnChange = ForceNoTriggerOnChange;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
 // Function LGUI.UIExtendToggleTextureTransition.SetAllTransitionStateTexture
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
@@ -27019,7 +26462,7 @@ void UUIExtendToggleTextureTransition::SetTargetStateTexture(EToggleTransitionSt
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // TArray<class FString>                   InItemNameArray                                        (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(int32 InSelectIndex, const class FString& InSelectItem)>InCallback                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int32 InSelectIndex, const class FString& InSelectItem)>InCallback                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class AUIBaseActor*                     InParentActor                                          (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   InWidth                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // EFlyoutMenuVerticalPosition             InVerticalPosition                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -27135,19 +26578,19 @@ void UUIFrameAnimController::Stop()
 }
 
 
-// Function LGUI.UIHorizontalLayout.SetAlign
+// Function LGUI.UIGridLayout.SetAlign
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
 // ELGUILayoutAlignmentType                Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UUIHorizontalLayout::SetAlign(ELGUILayoutAlignmentType Value)
+void UUIGridLayout::SetAlign(ELGUILayoutAlignmentType Value)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "SetAlign");
+		Func = Class->GetFunction("UIGridLayout", "SetAlign");
 
-	Params::UIHorizontalLayout_SetAlign Parms{};
+	Params::UIGridLayout_SetAlign Parms{};
 
 	Parms.Value = Value;
 
@@ -27160,94 +26603,19 @@ void UUIHorizontalLayout::SetAlign(ELGUILayoutAlignmentType Value)
 }
 
 
-// Function LGUI.UIHorizontalLayout.SetExpendChildrenHeight
-// (Final, Native, Public, BlueprintCallable)
+// Function LGUI.UIGridLayout.SetCellSize
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
 // Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector2D                        Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UUIHorizontalLayout::SetExpendChildrenHeight(bool Value)
+void UUIGridLayout::SetCellSize(const struct FVector2D& Value)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "SetExpendChildrenHeight");
+		Func = Class->GetFunction("UIGridLayout", "SetCellSize");
 
-	Params::UIHorizontalLayout_SetExpendChildrenHeight Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIHorizontalLayout.SetExpendChildrenWidth
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIHorizontalLayout::SetExpendChildrenWidth(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "SetExpendChildrenWidth");
-
-	Params::UIHorizontalLayout_SetExpendChildrenWidth Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIHorizontalLayout.SetHeightFitToChildren
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIHorizontalLayout::SetHeightFitToChildren(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "SetHeightFitToChildren");
-
-	Params::UIHorizontalLayout_SetHeightFitToChildren Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIHorizontalLayout.SetPadding
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// struct FMargin                          Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUIHorizontalLayout::SetPadding(const struct FMargin& Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "SetPadding");
-
-	Params::UIHorizontalLayout_SetPadding Parms{};
+	Params::UIGridLayout_SetCellSize Parms{};
 
 	Parms.Value = std::move(Value);
 
@@ -27260,44 +26628,19 @@ void UUIHorizontalLayout::SetPadding(const struct FMargin& Value)
 }
 
 
-// Function LGUI.UIHorizontalLayout.SetSpacing
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIHorizontalLayout::SetSpacing(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "SetSpacing");
-
-	Params::UIHorizontalLayout_SetSpacing Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIHorizontalLayout.SetWidthFitToChildren
+// Function LGUI.UIGridLayout.SetDependOnSizeOrCount
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
 // bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UUIHorizontalLayout::SetWidthFitToChildren(bool Value)
+void UUIGridLayout::SetDependOnSizeOrCount(bool Value)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "SetWidthFitToChildren");
+		Func = Class->GetFunction("UIGridLayout", "SetDependOnSizeOrCount");
 
-	Params::UIHorizontalLayout_SetWidthFitToChildren Parms{};
+	Params::UIGridLayout_SetDependOnSizeOrCount Parms{};
 
 	Parms.Value = Value;
 
@@ -27310,19 +26653,244 @@ void UUIHorizontalLayout::SetWidthFitToChildren(bool Value)
 }
 
 
-// Function LGUI.UIHorizontalLayout.GetActuralRange
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Function LGUI.UIGridLayout.SetExpendChildSize
+// (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-float UUIHorizontalLayout::GetActuralRange() const
+void UUIGridLayout::SetExpendChildSize(bool Value)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "GetActuralRange");
+		Func = Class->GetFunction("UIGridLayout", "SetExpendChildSize");
 
-	Params::UIHorizontalLayout_GetActuralRange Parms{};
+	Params::UIGridLayout_SetExpendChildSize Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIGridLayout.SetHeightFitToChildren
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIGridLayout::SetHeightFitToChildren(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "SetHeightFitToChildren");
+
+	Params::UIGridLayout_SetHeightFitToChildren Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIGridLayout.SetHorizontalOrVertical
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIGridLayout::SetHorizontalOrVertical(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "SetHorizontalOrVertical");
+
+	Params::UIGridLayout_SetHorizontalOrVertical Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIGridLayout.SetLastLineCanAlign
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIGridLayout::SetLastLineCanAlign(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "SetLastLineCanAlign");
+
+	Params::UIGridLayout_SetLastLineCanAlign Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIGridLayout.SetLineCount
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIGridLayout::SetLineCount(int32 Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "SetLineCount");
+
+	Params::UIGridLayout_SetLineCount Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIGridLayout.SetMaxItemCountInOneLine
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIGridLayout::SetMaxItemCountInOneLine(int32 Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "SetMaxItemCountInOneLine");
+
+	Params::UIGridLayout_SetMaxItemCountInOneLine Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIGridLayout.SetPadding
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// struct FMargin                          Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUIGridLayout::SetPadding(const struct FMargin& Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "SetPadding");
+
+	Params::UIGridLayout_SetPadding Parms{};
+
+	Parms.Value = std::move(Value);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIGridLayout.SetSpacing
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector2D                        Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIGridLayout::SetSpacing(const struct FVector2D& Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "SetSpacing");
+
+	Params::UIGridLayout_SetSpacing Parms{};
+
+	Parms.Value = std::move(Value);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIGridLayout.SetWidthFitToChildren
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIGridLayout::SetWidthFitToChildren(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "SetWidthFitToChildren");
+
+	Params::UIGridLayout_SetWidthFitToChildren Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIGridLayout.GetActuralRange
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector2D UUIGridLayout::GetActuralRange() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "GetActuralRange");
+
+	Params::UIGridLayout_GetActuralRange Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -27335,19 +26903,19 @@ float UUIHorizontalLayout::GetActuralRange() const
 }
 
 
-// Function LGUI.UIHorizontalLayout.GetAlign
+// Function LGUI.UIGridLayout.GetAlign
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
 // ELGUILayoutAlignmentType                ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-ELGUILayoutAlignmentType UUIHorizontalLayout::GetAlign() const
+ELGUILayoutAlignmentType UUIGridLayout::GetAlign() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "GetAlign");
+		Func = Class->GetFunction("UIGridLayout", "GetAlign");
 
-	Params::UIHorizontalLayout_GetAlign Parms{};
+	Params::UIGridLayout_GetAlign Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -27360,19 +26928,44 @@ ELGUILayoutAlignmentType UUIHorizontalLayout::GetAlign() const
 }
 
 
-// Function LGUI.UIHorizontalLayout.GetExpendChildrenHeight
+// Function LGUI.UIGridLayout.GetCellSize
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector2D UUIGridLayout::GetCellSize() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "GetCellSize");
+
+	Params::UIGridLayout_GetCellSize Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIGridLayout.GetDependOnSizeOrCount
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool UUIHorizontalLayout::GetExpendChildrenHeight() const
+bool UUIGridLayout::GetDependOnSizeOrCount() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "GetExpendChildrenHeight");
+		Func = Class->GetFunction("UIGridLayout", "GetDependOnSizeOrCount");
 
-	Params::UIHorizontalLayout_GetExpendChildrenHeight Parms{};
+	Params::UIGridLayout_GetDependOnSizeOrCount Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -27385,19 +26978,19 @@ bool UUIHorizontalLayout::GetExpendChildrenHeight() const
 }
 
 
-// Function LGUI.UIHorizontalLayout.GetExpendChildrenWidth
+// Function LGUI.UIGridLayout.GetExpendChildSize
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool UUIHorizontalLayout::GetExpendChildrenWidth() const
+bool UUIGridLayout::GetExpendChildSize() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "GetExpendChildrenWidth");
+		Func = Class->GetFunction("UIGridLayout", "GetExpendChildSize");
 
-	Params::UIHorizontalLayout_GetExpendChildrenWidth Parms{};
+	Params::UIGridLayout_GetExpendChildSize Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -27410,19 +27003,19 @@ bool UUIHorizontalLayout::GetExpendChildrenWidth() const
 }
 
 
-// Function LGUI.UIHorizontalLayout.GetHeightFitToChildren
+// Function LGUI.UIGridLayout.GetHeightFitToChildren
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool UUIHorizontalLayout::GetHeightFitToChildren() const
+bool UUIGridLayout::GetHeightFitToChildren() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "GetHeightFitToChildren");
+		Func = Class->GetFunction("UIGridLayout", "GetHeightFitToChildren");
 
-	Params::UIHorizontalLayout_GetHeightFitToChildren Parms{};
+	Params::UIGridLayout_GetHeightFitToChildren Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -27435,19 +27028,119 @@ bool UUIHorizontalLayout::GetHeightFitToChildren() const
 }
 
 
-// Function LGUI.UIHorizontalLayout.GetPadding
+// Function LGUI.UIGridLayout.GetHorizontalOrVertical
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIGridLayout::GetHorizontalOrVertical() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "GetHorizontalOrVertical");
+
+	Params::UIGridLayout_GetHorizontalOrVertical Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIGridLayout.GetLastLineCanAlign
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIGridLayout::GetLastLineCanAlign() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "GetLastLineCanAlign");
+
+	Params::UIGridLayout_GetLastLineCanAlign Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIGridLayout.GetLineCount
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIGridLayout::GetLineCount() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "GetLineCount");
+
+	Params::UIGridLayout_GetLineCount Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIGridLayout.GetMaxItemCountInOneLine
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIGridLayout::GetMaxItemCountInOneLine() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIGridLayout", "GetMaxItemCountInOneLine");
+
+	Params::UIGridLayout_GetMaxItemCountInOneLine Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIGridLayout.GetPadding
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
 // struct FMargin                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 
-struct FMargin UUIHorizontalLayout::GetPadding() const
+struct FMargin UUIGridLayout::GetPadding() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "GetPadding");
+		Func = Class->GetFunction("UIGridLayout", "GetPadding");
 
-	Params::UIHorizontalLayout_GetPadding Parms{};
+	Params::UIGridLayout_GetPadding Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -27460,19 +27153,19 @@ struct FMargin UUIHorizontalLayout::GetPadding() const
 }
 
 
-// Function LGUI.UIHorizontalLayout.GetSpacing
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Function LGUI.UIGridLayout.GetSpacing
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-float UUIHorizontalLayout::GetSpacing() const
+struct FVector2D UUIGridLayout::GetSpacing() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "GetSpacing");
+		Func = Class->GetFunction("UIGridLayout", "GetSpacing");
 
-	Params::UIHorizontalLayout_GetSpacing Parms{};
+	Params::UIGridLayout_GetSpacing Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -27485,19 +27178,169 @@ float UUIHorizontalLayout::GetSpacing() const
 }
 
 
-// Function LGUI.UIHorizontalLayout.GetWidthFitToChildren
+// Function LGUI.UIGridLayout.GetWidthFitToChildren
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool UUIHorizontalLayout::GetWidthFitToChildren() const
+bool UUIGridLayout::GetWidthFitToChildren() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIHorizontalLayout", "GetWidthFitToChildren");
+		Func = Class->GetFunction("UIGridLayout", "GetWidthFitToChildren");
 
-	Params::UIHorizontalLayout_GetWidthFitToChildren Parms{};
+	Params::UIGridLayout_GetWidthFitToChildren Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIInputAdaptZone.OnMouseMoved
+// (Final, Native, Protected)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIInputAdaptZone::OnMouseMoved(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIInputAdaptZone", "OnMouseMoved");
+
+	Params::UIInputAdaptZone_OnMouseMoved Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIInputAdaptZone.OnPressAnyKey
+// (Final, Native, Protected, HasOutParams)
+// Parameters:
+// struct FKey                             Key                                                    (ConstParm, Parm, OutParm, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIInputAdaptZone::OnPressAnyKey(const struct FKey& Key)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIInputAdaptZone", "OnPressAnyKey");
+
+	Params::UIInputAdaptZone_OnPressAnyKey Parms{};
+
+	Parms.Key = std::move(Key);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIInteractionGroup.SetIgnoreParentGroup
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIInteractionGroup::SetIgnoreParentGroup(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIInteractionGroup", "SetIgnoreParentGroup");
+
+	Params::UIInteractionGroup_SetIgnoreParentGroup Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIInteractionGroup.SetInteractable
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIInteractionGroup::SetInteractable(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIInteractionGroup", "SetInteractable");
+
+	Params::UIInteractionGroup_SetInteractable Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIInteractionGroup.GetIgnoreParentGroup
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIInteractionGroup::GetIgnoreParentGroup() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIInteractionGroup", "GetIgnoreParentGroup");
+
+	Params::UIInteractionGroup_GetIgnoreParentGroup Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIInteractionGroup.GetInteractable
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIInteractionGroup::GetInteractable() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIInteractionGroup", "GetInteractable");
+
+	Params::UIInteractionGroup_GetInteractable Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -28220,15 +28063,443 @@ bool UUILoopScrollViewComponent::GetInAnimation() const
 }
 
 
-// Function LGUI.UINavigationGroupComponent.ResetNavigateGroupDelegate
-// (Final, Native, Static, Public, BlueprintCallable)
+// Function LGUI.UINavigationBehaviour.OnCheckCanSetNavigationBP
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UUINavigationGroupComponent::ResetNavigateGroupDelegate()
+bool UUINavigationBehaviour::OnCheckCanSetNavigationBP()
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UINavigationGroupComponent", "ResetNavigateGroupDelegate");
+		Func = Class->GetFunction("UINavigationBehaviour", "OnCheckCanSetNavigationBP");
+
+	Params::UINavigationBehaviour_OnCheckCanSetNavigationBP Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UINavigationBehaviour.OnCheckLoopScrollChangeNavigationBP
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUINavigationBehaviour::OnCheckLoopScrollChangeNavigationBP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINavigationBehaviour", "OnCheckLoopScrollChangeNavigationBP");
+
+	Params::UINavigationBehaviour_OnCheckLoopScrollChangeNavigationBP Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UINavigationBehaviour.OnNotifyInteractiveBP
+// (Event, Protected, BlueprintEvent)
+
+void UUINavigationBehaviour::OnNotifyInteractiveBP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINavigationBehaviour", "OnNotifyInteractiveBP");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function LGUI.UINavigationBehaviour.OnNotifyNavigationEnterBP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINavigationBehaviour::OnNotifyNavigationEnterBP(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINavigationBehaviour", "OnNotifyNavigationEnterBP");
+
+	Params::UINavigationBehaviour_OnNotifyNavigationEnterBP Parms{};
+
+	Parms.EventData = EventData;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UINavigationBehaviour.OnNotifyNavigationSelectBP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class ULGUIPointerEventData*            EventData                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINavigationBehaviour::OnNotifyNavigationSelectBP(class ULGUIPointerEventData* EventData)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINavigationBehaviour", "OnNotifyNavigationSelectBP");
+
+	Params::UINavigationBehaviour_OnNotifyNavigationSelectBP Parms{};
+
+	Parms.EventData = EventData;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UINavigationBehaviour.OnNotifyNotInteractiveBP
+// (Event, Protected, BlueprintEvent)
+
+void UUINavigationBehaviour::OnNotifyNotInteractiveBP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINavigationBehaviour", "OnNotifyNotInteractiveBP");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function LGUI.UINavigationTextChangeListener.OnNotifyTextChangeBP
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class FString                           NotifyText                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUINavigationTextChangeListener::OnNotifyTextChangeBP(const class FString& NotifyText)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINavigationTextChangeListener", "OnNotifyTextChangeBP");
+
+	Params::UINavigationTextChangeListener_OnNotifyTextChangeBP Parms{};
+
+	Parms.NotifyText = std::move(NotifyText);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function LGUI.UINiagaraActor.ActivateSystem
+// (Final, Native, Public, BlueprintCallable)
+
+void AUINiagaraActor::ActivateSystem()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagaraActor", "ActivateSystem");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagaraActor.DeactivateSystem
+// (Final, Native, Public, BlueprintCallable)
+
+void AUINiagaraActor::DeactivateSystem()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagaraActor", "DeactivateSystem");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagaraActor.SwitchToStop
+// (Final, Native, Public, BlueprintCallable)
+
+void AUINiagaraActor::SwitchToStop()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagaraActor", "SwitchToStop");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UINiagaraActor.GetUINiagara
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class UUINiagara*                       ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UUINiagara* AUINiagaraActor::GetUINiagara() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UINiagaraActor", "GetUINiagara");
+
+	Params::UINiagaraActor_GetUINiagara Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIRing.EndAngleTo
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULTweener* UUIRing::EndAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIRing", "EndAngleTo");
+
+	Params::UIRing_EndAngleTo Parms{};
+
+	Parms.EndValue = EndValue;
+	Parms.Duration = Duration;
+	Parms.Delay = Delay;
+	Parms.EaseType = EaseType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIRing.SetEndAngle
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIRing::SetEndAngle(float NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIRing", "SetEndAngle");
+
+	Params::UIRing_SetEndAngle Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIRing.SetSegment
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIRing::SetSegment(int32 NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIRing", "SetSegment");
+
+	Params::UIRing_SetSegment Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIRing.SetStartAngle
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIRing::SetStartAngle(float NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIRing", "SetStartAngle");
+
+	Params::UIRing_SetStartAngle Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIRing.StartAngleTo
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULTweener* UUIRing::StartAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIRing", "StartAngleTo");
+
+	Params::UIRing_StartAngleTo Parms{};
+
+	Parms.EndValue = EndValue;
+	Parms.Duration = Duration;
+	Parms.Delay = Delay;
+	Parms.EaseType = EaseType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIRing.GetEndAngle
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIRing::GetEndAngle() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIRing", "GetEndAngle");
+
+	Params::UIRing_GetEndAngle Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIRing.GetSegment
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIRing::GetSegment() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIRing", "GetSegment");
+
+	Params::UIRing_GetSegment Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIRing.GetStartAngle
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIRing::GetStartAngle() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIRing", "GetStartAngle");
+
+	Params::UIRing_GetStartAngle Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIScrollbarComponent.ResetScrollbarDelegate
+// (Final, Native, Static, Private, BlueprintCallable)
+
+void UUIScrollbarComponent::ResetScrollbarDelegate()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("UIScrollbarComponent", "ResetScrollbarDelegate");
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -28239,19 +28510,19 @@ void UUINavigationGroupComponent::ResetNavigateGroupDelegate()
 }
 
 
-// Function LGUI.UINavigationGroupComponent.SetNavigateGroupDelegate
-// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
+// Function LGUI.UIScrollbarComponent.SetScrollbarDelegate
+// (Final, Native, Static, Private, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class UUINavigationGroupComponent* NavigationGroupComponent, EUINavigationGroupMode Mode)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class UUIScrollbarComponent* ScrollbarComponent, bool AtiveOrInactive)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
-void UUINavigationGroupComponent::SetNavigateGroupDelegate(const TDelegate<void(class UUINavigationGroupComponent* NavigationGroupComponent, EUINavigationGroupMode Mode)>& Delegate)
+void UUIScrollbarComponent::SetScrollbarDelegate(const TDelegate<void(class UUIScrollbarComponent* ScrollbarComponent, bool AtiveOrInactive)>& Delegate)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UINavigationGroupComponent", "SetNavigateGroupDelegate");
+		Func = StaticClass()->GetFunction("UIScrollbarComponent", "SetScrollbarDelegate");
 
-	Params::UINavigationGroupComponent_SetNavigateGroupDelegate Parms{};
+	Params::UIScrollbarComponent_SetScrollbarDelegate Parms{};
 
 	Parms.Delegate = Delegate;
 
@@ -28264,2600 +28535,45 @@ void UUINavigationGroupComponent::SetNavigateGroupDelegate(const TDelegate<void(
 }
 
 
-// Function LGUI.UINavigationGroupComponent.SetNavigateTolerance
-// (Final, Native, Static, Public, BlueprintCallable)
+// Function LGUI.UIScrollbarComponent.ChangeSchedule
+// (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// float                                   Tolerance                                              (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// ELGUINavigationDirection                InDirection                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UUINavigationGroupComponent::SetNavigateTolerance(const float Tolerance)
+void UUIScrollbarComponent::ChangeSchedule(ELGUINavigationDirection InDirection)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UINavigationGroupComponent", "SetNavigateTolerance");
+		Func = Class->GetFunction("UIScrollbarComponent", "ChangeSchedule");
 
-	Params::UINavigationGroupComponent_SetNavigateTolerance Parms{};
+	Params::UIScrollbarComponent_ChangeSchedule Parms{};
 
-	Parms.Tolerance = Tolerance;
+	Parms.InDirection = InDirection;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, &Parms);
 
 	Func->FunctionFlags = Flgs;
 }
 
 
-// Function LGUI.UINavigationGroupComponent.GetRootNavigationGrade
+// Function LGUI.UIScrollbarComponent.RegisterSlideEvent
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TArray<class UUISelectableComponent*>   Result                                                 (Parm, OutParm, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
-
-void UUINavigationGroupComponent::GetRootNavigationGrade(TArray<class UUISelectableComponent*>* Result)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINavigationGroupComponent", "GetRootNavigationGrade");
-
-	Params::UINavigationGroupComponent_GetRootNavigationGrade Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	if (Result != nullptr)
-		*Result = std::move(Parms.Result);
-}
-
-
-// Function LGUI.UINavigationGroupComponent.Navigate
-// (Final, Native, Public, BlueprintCallable)
-
-void UUINavigationGroupComponent::Navigate()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINavigationGroupComponent", "Navigate");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINavigationGroupComponent.NavigateToNextGroup
-// (Final, Native, Public, BlueprintCallable)
-
-void UUINavigationGroupComponent::NavigateToNextGroup()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINavigationGroupComponent", "NavigateToNextGroup");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINavigationGroupComponent.NavigateToPrevGroup
-// (Final, Native, Public, BlueprintCallable)
-
-void UUINavigationGroupComponent::NavigateToPrevGroup()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINavigationGroupComponent", "NavigateToPrevGroup");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.ActivateSystem
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Reset                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINiagara::ActivateSystem(bool Reset)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "ActivateSystem");
-
-	Params::UINiagara_ActivateSystem Parms{};
-
-	Parms.Reset = Reset;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.DeactivateSystem
-// (Final, Native, Public, BlueprintCallable)
-
-void UUINiagara::DeactivateSystem()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "DeactivateSystem");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.GetIsActive
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUINiagara::GetIsActive()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "GetIsActive");
-
-	Params::UINiagara_GetIsActive Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UINiagara.IsCircleClipEnable
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUINiagara::IsCircleClipEnable()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "IsCircleClipEnable");
-
-	Params::UINiagara_IsCircleClipEnable Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UINiagara.ReinitializeSystem
-// (Final, Native, Public, BlueprintCallable)
-
-void UUINiagara::ReinitializeSystem()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "ReinitializeSystem");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.SetCircleClipEnable
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Enable                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINiagara::SetCircleClipEnable(bool Enable)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "SetCircleClipEnable");
-
-	Params::UINiagara_SetCircleClipEnable Parms{};
-
-	Parms.Enable = Enable;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.SetCircleClipParameters
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// struct FCircleClipParameters            NewCircleClipParameters                                (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UUINiagara::SetCircleClipParameters(const struct FCircleClipParameters& NewCircleClipParameters)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "SetCircleClipParameters");
-
-	Params::UINiagara_SetCircleClipParameters Parms{};
-
-	Parms.NewCircleClipParameters = std::move(NewCircleClipParameters);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.SetNiagaraEmitterCustomTexture
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class FString                           InEmitterName                                          (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class FString                           InVariableName                                         (Parm, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class UTexture*                         InTexture                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINiagara::SetNiagaraEmitterCustomTexture(const class FString& InEmitterName, const class FString& InVariableName, class UTexture* InTexture)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "SetNiagaraEmitterCustomTexture");
-
-	Params::UINiagara_SetNiagaraEmitterCustomTexture Parms{};
-
-	Parms.InEmitterName = std::move(InEmitterName);
-	Parms.InVariableName = std::move(InVariableName);
-	Parms.InTexture = InTexture;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.SetNiagaraEmitterFloatParam
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class FString                           InEmitterName                                          (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class FString                           InVariableName                                         (Parm, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   InValue                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINiagara::SetNiagaraEmitterFloatParam(const class FString& InEmitterName, const class FString& InVariableName, float InValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "SetNiagaraEmitterFloatParam");
-
-	Params::UINiagara_SetNiagaraEmitterFloatParam Parms{};
-
-	Parms.InEmitterName = std::move(InEmitterName);
-	Parms.InVariableName = std::move(InVariableName);
-	Parms.InValue = InValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.SetNiagaraEmitterVectorParam
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// class FString                           InEmitterName                                          (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class FString                           InVariableName                                         (Parm, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector4                         InVector                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINiagara::SetNiagaraEmitterVectorParam(const class FString& InEmitterName, const class FString& InVariableName, const struct FVector4& InVector)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "SetNiagaraEmitterVectorParam");
-
-	Params::UINiagara_SetNiagaraEmitterVectorParam Parms{};
-
-	Parms.InEmitterName = std::move(InEmitterName);
-	Parms.InVariableName = std::move(InVariableName);
-	Parms.InVector = std::move(InVector);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.SetNiagaraSystem
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class UNiagaraSystem*                   InSystem                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINiagara::SetNiagaraSystem(class UNiagaraSystem* InSystem)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "SetNiagaraSystem");
-
-	Params::UINiagara_SetNiagaraSystem Parms{};
-
-	Parms.InSystem = InSystem;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.SetNiagaraUIActive
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Active                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    bInResetNiagara                                        (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINiagara::SetNiagaraUIActive(bool Active, bool bInResetNiagara)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "SetNiagaraUIActive");
-
-	Params::UINiagara_SetNiagaraUIActive Parms{};
-
-	Parms.Active = Active;
-	Parms.bInResetNiagara = bInResetNiagara;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.SetNiagaraVarFloat
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class FString                           VarName                                                (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINiagara::SetNiagaraVarFloat(const class FString& VarName, float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "SetNiagaraVarFloat");
-
-	Params::UINiagara_SetNiagaraVarFloat Parms{};
-
-	Parms.VarName = std::move(VarName);
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.SetNiagaraVarLinearColor
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// class FString                           VarName                                                (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FLinearColor                     Value                                                  (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUINiagara::SetNiagaraVarLinearColor(const class FString& VarName, const struct FLinearColor& Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "SetNiagaraVarLinearColor");
-
-	Params::UINiagara_SetNiagaraVarLinearColor Parms{};
-
-	Parms.VarName = std::move(VarName);
-	Parms.Value = std::move(Value);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.SwitchToStop
-// (Final, Native, Public, BlueprintCallable)
-
-void UUINiagara::SwitchToStop()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "SwitchToStop");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UINiagara.GetCircleClipParameters
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// struct FCircleClipParameters            ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
-
-struct FCircleClipParameters UUINiagara::GetCircleClipParameters() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UINiagara", "GetCircleClipParameters");
-
-	Params::UINiagara_GetCircleClipParameters Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygon.EndAngleTo
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULTweener* UUIPolygon::EndAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "EndAngleTo");
-
-	Params::UIPolygon_EndAngleTo Parms{};
-
-	Parms.EndValue = EndValue;
-	Parms.Duration = Duration;
-	Parms.Delay = Delay;
-	Parms.EaseType = EaseType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygon.SetEndAngle
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIPolygon::SetEndAngle(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "SetEndAngle");
-
-	Params::UIPolygon_SetEndAngle Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIPolygon.SetSides
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIPolygon::SetSides(int32 Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "SetSides");
-
-	Params::UIPolygon_SetSides Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIPolygon.SetStartAngle
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIPolygon::SetStartAngle(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "SetStartAngle");
-
-	Params::UIPolygon_SetStartAngle Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIPolygon.SetUVType
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUIPolygonUVType                        Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIPolygon::SetUVType(EUIPolygonUVType Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "SetUVType");
-
-	Params::UIPolygon_SetUVType Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIPolygon.SetVertexOffsetArray
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TArray<float>                           Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
-
-void UUIPolygon::SetVertexOffsetArray(const TArray<float>& Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "SetVertexOffsetArray");
-
-	Params::UIPolygon_SetVertexOffsetArray Parms{};
-
-	Parms.Value = std::move(Value);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIPolygon.StartAngleTo
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULTweener* UUIPolygon::StartAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "StartAngleTo");
-
-	Params::UIPolygon_StartAngleTo Parms{};
-
-	Parms.EndValue = EndValue;
-	Parms.Duration = Duration;
-	Parms.Delay = Delay;
-	Parms.EaseType = EaseType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygon.GetEndAngle
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIPolygon::GetEndAngle() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "GetEndAngle");
-
-	Params::UIPolygon_GetEndAngle Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygon.GetSides
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIPolygon::GetSides() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "GetSides");
-
-	Params::UIPolygon_GetSides Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygon.GetStartAngle
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIPolygon::GetStartAngle() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "GetStartAngle");
-
-	Params::UIPolygon_GetStartAngle Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygon.GetUVType
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EUIPolygonUVType                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EUIPolygonUVType UUIPolygon::GetUVType() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "GetUVType");
-
-	Params::UIPolygon_GetUVType Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygon.GetVertexOffsetArray
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// const TArray<float>                     ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
-
-const TArray<float> UUIPolygon::GetVertexOffsetArray() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygon", "GetVertexOffsetArray");
-
-	Params::UIPolygon_GetVertexOffsetArray Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygonLine.EndAngleTo
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULTweener* UUIPolygonLine::EndAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygonLine", "EndAngleTo");
-
-	Params::UIPolygonLine_EndAngleTo Parms{};
-
-	Parms.EndValue = EndValue;
-	Parms.Duration = Duration;
-	Parms.Delay = Delay;
-	Parms.EaseType = EaseType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygonLine.SetEndAngle
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIPolygonLine::SetEndAngle(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygonLine", "SetEndAngle");
-
-	Params::UIPolygonLine_SetEndAngle Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIPolygonLine.SetSides
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIPolygonLine::SetSides(int32 Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygonLine", "SetSides");
-
-	Params::UIPolygonLine_SetSides Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIPolygonLine.SetStartAngle
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIPolygonLine::SetStartAngle(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygonLine", "SetStartAngle");
-
-	Params::UIPolygonLine_SetStartAngle Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIPolygonLine.SetVertexOffsetArray
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TArray<float>                           Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
-
-void UUIPolygonLine::SetVertexOffsetArray(const TArray<float>& Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygonLine", "SetVertexOffsetArray");
-
-	Params::UIPolygonLine_SetVertexOffsetArray Parms{};
-
-	Parms.Value = std::move(Value);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIPolygonLine.StartAngleTo
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// ELTweenEase                             EaseType                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULTweener* UUIPolygonLine::StartAngleTo(float EndValue, float Duration, float Delay, ELTweenEase EaseType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygonLine", "StartAngleTo");
-
-	Params::UIPolygonLine_StartAngleTo Parms{};
-
-	Parms.EndValue = EndValue;
-	Parms.Duration = Duration;
-	Parms.Delay = Delay;
-	Parms.EaseType = EaseType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygonLine.GetEndAngle
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIPolygonLine::GetEndAngle() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygonLine", "GetEndAngle");
-
-	Params::UIPolygonLine_GetEndAngle Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygonLine.GetSides
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUIPolygonLine::GetSides() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygonLine", "GetSides");
-
-	Params::UIPolygonLine_GetSides Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygonLine.GetStartAngle
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUIPolygonLine::GetStartAngle() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygonLine", "GetStartAngle");
-
-	Params::UIPolygonLine_GetStartAngle Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIPolygonLine.GetVertexOffsetArray
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// const TArray<float>                     ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
-
-const TArray<float> UUIPolygonLine::GetVertexOffsetArray() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIPolygonLine", "GetVertexOffsetArray");
-
-	Params::UIPolygonLine_GetVertexOffsetArray Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISafeZone.SetWidthAndHeightRadio
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Left                                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Right                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Top                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Bottom                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISafeZone::SetWidthAndHeightRadio(float Left, float Right, float Top, float Bottom)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISafeZone", "SetWidthAndHeightRadio");
-
-	Params::UISafeZone_SetWidthAndHeightRadio Parms{};
-
-	Parms.Left = Left;
-	Parms.Right = Right;
-	Parms.Top = Top;
-	Parms.Bottom = Bottom;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISelectableGroupComponent.OnComponentHighlighted
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class UUISelectableComponent*           Component                                              (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISelectableGroupComponent::OnComponentHighlighted(class UUISelectableComponent* Component)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableGroupComponent", "OnComponentHighlighted");
-
-	Params::UISelectableGroupComponent_OnComponentHighlighted Parms{};
-
-	Parms.Component = Component;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISelectableGroupComponent.OnComponentSelected
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class UUISelectableComponent*           Component                                              (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISelectableGroupComponent::OnComponentSelected(class UUISelectableComponent* Component)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableGroupComponent", "OnComponentSelected");
-
-	Params::UISelectableGroupComponent_OnComponentSelected Parms{};
-
-	Parms.Component = Component;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISelectableGroupComponent.OnComponentUnhighlighted
-// (Final, Native, Public, BlueprintCallable)
-
-void UUISelectableGroupComponent::OnComponentUnhighlighted()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableGroupComponent", "OnComponentUnhighlighted");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISelectableGroupComponent.OnComponentUnselected
-// (Final, Native, Public, BlueprintCallable)
-
-void UUISelectableGroupComponent::OnComponentUnselected()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableGroupComponent", "OnComponentUnselected");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISelectableStateHolder.SetAllTransitionsEnable
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    bEnable                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISelectableStateHolder::SetAllTransitionsEnable(bool bEnable)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISelectableStateHolder", "SetAllTransitionsEnable");
-
-	Params::UISelectableStateHolder_SetAllTransitionsEnable Parms{};
-
-	Parms.bEnable = bEnable;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISizeControlByAspectRatio.SetAspectRatio
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISizeControlByAspectRatio::SetAspectRatio(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByAspectRatio", "SetAspectRatio");
-
-	Params::UISizeControlByAspectRatio_SetAspectRatio Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISizeControlByAspectRatio.SetControlMode
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUISizeControlByAspectRatioMode         Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISizeControlByAspectRatio::SetControlMode(EUISizeControlByAspectRatioMode Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByAspectRatio", "SetControlMode");
-
-	Params::UISizeControlByAspectRatio_SetControlMode Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISizeControlByAspectRatio.GetAspectRatio
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUISizeControlByAspectRatio::GetAspectRatio() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByAspectRatio", "GetAspectRatio");
-
-	Params::UISizeControlByAspectRatio_GetAspectRatio Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISizeControlByAspectRatio.GetControlMode
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EUISizeControlByAspectRatioMode         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EUISizeControlByAspectRatioMode UUISizeControlByAspectRatio::GetControlMode() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByAspectRatio", "GetControlMode");
-
-	Params::UISizeControlByAspectRatio_GetControlMode Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISizeControlByOther.SetAdditionalHeight
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISizeControlByOther::SetAdditionalHeight(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByOther", "SetAdditionalHeight");
-
-	Params::UISizeControlByOther_SetAdditionalHeight Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISizeControlByOther.SetAdditionalWidth
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISizeControlByOther::SetAdditionalWidth(float Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByOther", "SetAdditionalWidth");
-
-	Params::UISizeControlByOther_SetAdditionalWidth Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISizeControlByOther.SetControlHeight
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISizeControlByOther::SetControlHeight(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByOther", "SetControlHeight");
-
-	Params::UISizeControlByOther_SetControlHeight Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISizeControlByOther.SetControlWidth
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISizeControlByOther::SetControlWidth(bool Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByOther", "SetControlWidth");
-
-	Params::UISizeControlByOther_SetControlWidth Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISizeControlByOther.SetTargetActor
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class AUIBaseActor*                     NewTargetActor                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISizeControlByOther::SetTargetActor(class AUIBaseActor* NewTargetActor)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByOther", "SetTargetActor");
-
-	Params::UISizeControlByOther_SetTargetActor Parms{};
-
-	Parms.NewTargetActor = NewTargetActor;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISizeControlByOther.GetAdditionalHeight
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUISizeControlByOther::GetAdditionalHeight() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByOther", "GetAdditionalHeight");
-
-	Params::UISizeControlByOther_GetAdditionalHeight Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISizeControlByOther.GetAdditionalWidth
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUISizeControlByOther::GetAdditionalWidth() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByOther", "GetAdditionalWidth");
-
-	Params::UISizeControlByOther_GetAdditionalWidth Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISizeControlByOther.GetControlHeight
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUISizeControlByOther::GetControlHeight() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByOther", "GetControlHeight");
-
-	Params::UISizeControlByOther_GetControlHeight Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISizeControlByOther.GetControlWidth
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUISizeControlByOther::GetControlWidth() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByOther", "GetControlWidth");
-
-	Params::UISizeControlByOther_GetControlWidth Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISizeControlByOther.GetTargetActor
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class AUIBaseActor*                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class AUIBaseActor* UUISizeControlByOther::GetTargetActor() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISizeControlByOther", "GetTargetActor");
-
-	Params::UISizeControlByOther_GetTargetActor Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISprite.SetFillAmount
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISprite::SetFillAmount(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "SetFillAmount");
-
-	Params::UISprite_SetFillAmount Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISprite.SetFillDirectionFlip
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISprite::SetFillDirectionFlip(bool NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "SetFillDirectionFlip");
-
-	Params::UISprite_SetFillDirectionFlip Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISprite.SetFillMethod
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUISpriteFillMethod                     NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISprite::SetFillMethod(EUISpriteFillMethod NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "SetFillMethod");
-
-	Params::UISprite_SetFillMethod Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISprite.SetFillOrigin
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// uint8                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISprite::SetFillOrigin(uint8 NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "SetFillOrigin");
-
-	Params::UISprite_SetFillOrigin Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISprite.SetOffsetX
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISprite::SetOffsetX(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "SetOffsetX");
-
-	Params::UISprite_SetOffsetX Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISprite.SetOffsetY
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISprite::SetOffsetY(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "SetOffsetY");
-
-	Params::UISprite_SetOffsetY Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISprite.SetSpriteType
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUISpriteType                           NewType                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISprite::SetSpriteType(EUISpriteType NewType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "SetSpriteType");
-
-	Params::UISprite_SetSpriteType Parms{};
-
-	Parms.NewType = NewType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISprite.SetTileOffset
-// (Final, Native, Public, HasOutParams, HasDefaults, BlueprintCallable)
-// Parameters:
-// struct FLinearColor                     In                                                     (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISprite::SetTileOffset(const struct FLinearColor& In)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "SetTileOffset");
-
-	Params::UISprite_SetTileOffset Parms{};
-
-	Parms.In = std::move(In);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISprite.SetTileX
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISprite::SetTileX(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "SetTileX");
-
-	Params::UISprite_SetTileX Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISprite.SetTileY
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// float                                   NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISprite::SetTileY(float NewValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "SetTileY");
-
-	Params::UISprite_SetTileY Parms{};
-
-	Parms.NewValue = NewValue;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISprite.GetFillAmount
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UUISprite::GetFillAmount() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "GetFillAmount");
-
-	Params::UISprite_GetFillAmount Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISprite.GetFillDirectionFlip
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UUISprite::GetFillDirectionFlip() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "GetFillDirectionFlip");
-
-	Params::UISprite_GetFillDirectionFlip Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISprite.GetFillMethod
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EUISpriteFillMethod                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EUISpriteFillMethod UUISprite::GetFillMethod() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "GetFillMethod");
-
-	Params::UISprite_GetFillMethod Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISprite.GetFillOrigin
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// uint8                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-uint8 UUISprite::GetFillOrigin() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "GetFillOrigin");
-
-	Params::UISprite_GetFillOrigin Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISprite.GetSpriteType
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EUISpriteType                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EUISpriteType UUISprite::GetSpriteType() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISprite", "GetSpriteType");
-
-	Params::UISprite_GetSpriteType Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISpriteBase_BP.MarkRebuildGeometry_BP
-// (Final, Native, Public, BlueprintCallable)
-
-void UUISpriteBase_BP::MarkRebuildGeometry_BP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteBase_BP", "MarkRebuildGeometry_BP");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISpriteBase_BP.MarkVertexChanged_BP
-// (Final, Native, Public, BlueprintCallable)
-
-void UUISpriteBase_BP::MarkVertexChanged_BP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteBase_BP", "MarkVertexChanged_BP");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISpriteBase_BP.OnBeforeCreateOrUpdateGeometry_BP
-// (Event, Protected, BlueprintEvent)
-
-void UUISpriteBase_BP::OnBeforeCreateOrUpdateGeometry_BP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteBase_BP", "OnBeforeCreateOrUpdateGeometry_BP");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function LGUI.UISpriteBase_BP.OnCreateGeometry_BP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class ULGUICreateGeometryHelper*        InCreateGeometryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULGUISpriteData_BaseObject*       InSpriteData                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISpriteBase_BP::OnCreateGeometry_BP(class ULGUICreateGeometryHelper* InCreateGeometryHelper, class ULGUISpriteData_BaseObject* InSpriteData)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteBase_BP", "OnCreateGeometry_BP");
-
-	Params::UISpriteBase_BP_OnCreateGeometry_BP Parms{};
-
-	Parms.InCreateGeometryHelper = InCreateGeometryHelper;
-	Parms.InSpriteData = InSpriteData;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UISpriteBase_BP.OnUpdateGeometry_BP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class ULGUIUpdateGeometryHelper*        InUpdateGoemetryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULGUISpriteData_BaseObject*       InSpriteData                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    InVertexPositionChanged                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    InVertexUVChanged                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    InVertexColorChanged                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISpriteBase_BP::OnUpdateGeometry_BP(class ULGUIUpdateGeometryHelper* InUpdateGoemetryHelper, class ULGUISpriteData_BaseObject* InSpriteData, bool InVertexPositionChanged, bool InVertexUVChanged, bool InVertexColorChanged)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteBase_BP", "OnUpdateGeometry_BP");
-
-	Params::UISpriteBase_BP_OnUpdateGeometry_BP Parms{};
-
-	Parms.InUpdateGoemetryHelper = InUpdateGoemetryHelper;
-	Parms.InSpriteData = InSpriteData;
-	Parms.InVertexPositionChanged = InVertexPositionChanged;
-	Parms.InVertexUVChanged = InVertexUVChanged;
-	Parms.InVertexColorChanged = InVertexColorChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UISpriteSheetTexturePlayer.SetHeightCount
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISpriteSheetTexturePlayer::SetHeightCount(int32 Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteSheetTexturePlayer", "SetHeightCount");
-
-	Params::UISpriteSheetTexturePlayer_SetHeightCount Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISpriteSheetTexturePlayer.SetWidthCount
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISpriteSheetTexturePlayer::SetWidthCount(int32 Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteSheetTexturePlayer", "SetWidthCount");
-
-	Params::UISpriteSheetTexturePlayer_SetWidthCount Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISpriteSheetTexturePlayer.GetHeightCount
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUISpriteSheetTexturePlayer::GetHeightCount() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteSheetTexturePlayer", "GetHeightCount");
-
-	Params::UISpriteSheetTexturePlayer_GetHeightCount Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISpriteSheetTexturePlayer.GetWidthCount
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-int32 UUISpriteSheetTexturePlayer::GetWidthCount() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteSheetTexturePlayer", "GetWidthCount");
-
-	Params::UISpriteSheetTexturePlayer_GetWidthCount Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UISpriteTransition.SetAllTransitionSprite
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class ULGUISpriteData_BaseObject*       NewSprite                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISpriteTransition::SetAllTransitionSprite(class ULGUISpriteData_BaseObject* NewSprite)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteTransition", "SetAllTransitionSprite");
-
-	Params::UISpriteTransition_SetAllTransitionSprite Parms{};
-
-	Parms.NewSprite = NewSprite;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UISpriteTransition.SetStateSprite
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUISelectableSelectionState             State                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULGUISpriteData_BaseObject*       NewSprite                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUISpriteTransition::SetStateSprite(EUISelectableSelectionState State, class ULGUISpriteData_BaseObject* NewSprite)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UISpriteTransition", "SetStateSprite");
-
-	Params::UISpriteTransition_SetStateSprite Parms{};
-
-	Parms.State = State;
-	Parms.NewSprite = NewSprite;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIStaticMesh.SetMesh
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class UStaticMesh*                      Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIStaticMesh::SetMesh(class UStaticMesh* Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIStaticMesh", "SetMesh");
-
-	Params::UIStaticMesh_SetMesh Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIStaticMesh.SetVertexColorType
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EUIStaticMeshVertexColorType            Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIStaticMesh::SetVertexColorType(EUIStaticMeshVertexColorType Value)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIStaticMesh", "SetVertexColorType");
-
-	Params::UIStaticMesh_SetVertexColorType Parms{};
-
-	Parms.Value = Value;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIStaticMesh.GetMesh
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class UStaticMesh*                      ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UStaticMesh* UUIStaticMesh::GetMesh() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIStaticMesh", "GetMesh");
-
-	Params::UIStaticMesh_GetMesh Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UIStaticMesh.GetVertexColorType
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EUIStaticMeshVertexColorType            ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EUIStaticMeshVertexColorType UUIStaticMesh::GetVertexColorType() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIStaticMesh", "GetVertexColorType");
-
-	Params::UIStaticMesh_GetVertexColorType Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LGUI.UITextureBase_BP.MarkRebuildGeometry_BP
-// (Final, Native, Public, BlueprintCallable)
-
-void UUITextureBase_BP::MarkRebuildGeometry_BP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextureBase_BP", "MarkRebuildGeometry_BP");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITextureBase_BP.MarkVertexChanged_BP
-// (Final, Native, Public, BlueprintCallable)
-
-void UUITextureBase_BP::MarkVertexChanged_BP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextureBase_BP", "MarkVertexChanged_BP");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UITextureBase_BP.OnBeforeCreateOrUpdateGeometry_BP
-// (Event, Protected, BlueprintEvent)
-
-void UUITextureBase_BP::OnBeforeCreateOrUpdateGeometry_BP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextureBase_BP", "OnBeforeCreateOrUpdateGeometry_BP");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function LGUI.UITextureBase_BP.OnCreateGeometry_BP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class ULGUICreateGeometryHelper*        InCreateGeometryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITextureBase_BP::OnCreateGeometry_BP(class ULGUICreateGeometryHelper* InCreateGeometryHelper)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextureBase_BP", "OnCreateGeometry_BP");
-
-	Params::UITextureBase_BP_OnCreateGeometry_BP Parms{};
-
-	Parms.InCreateGeometryHelper = InCreateGeometryHelper;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.UITextureBase_BP.OnUpdateGeometry_BP
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class ULGUIUpdateGeometryHelper*        InUpdateGoemetryHelper                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    InVertexPositionChanged                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    InVertexUVChanged                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    InVertexColorChanged                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUITextureBase_BP::OnUpdateGeometry_BP(class ULGUIUpdateGeometryHelper* InUpdateGoemetryHelper, bool InVertexPositionChanged, bool InVertexUVChanged, bool InVertexColorChanged)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UITextureBase_BP", "OnUpdateGeometry_BP");
-
-	Params::UITextureBase_BP_OnUpdateGeometry_BP Parms{};
-
-	Parms.InUpdateGoemetryHelper = InUpdateGoemetryHelper;
-	Parms.InVertexPositionChanged = InVertexPositionChanged;
-	Parms.InVertexUVChanged = InVertexUVChanged;
-	Parms.InVertexColorChanged = InVertexColorChanged;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function LGUI.TextureTransitionUtil.SetTextureByTransitionInfo
-// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// class UUITexture*                       Texture                                                (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FTextureTransitionOfState        Info                                                   (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-
-void UTextureTransitionUtil::SetTextureByTransitionInfo(class UUITexture* Texture, const struct FTextureTransitionOfState& Info)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("TextureTransitionUtil", "SetTextureByTransitionInfo");
-
-	Params::TextureTransitionUtil_SetTextureByTransitionInfo Parms{};
-
-	Parms.Texture = Texture;
-	Parms.Info = std::move(Info);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.TextureTransitionUtil.SetTextureSize
-// (Final, Native, Static, Public, BlueprintCallable)
-// Parameters:
-// class UUITexture*                       Texture                                                (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    bIsSnapSize                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Width                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   Height                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UTextureTransitionUtil::SetTextureSize(class UUITexture* Texture, bool bIsSnapSize, float Width, float Height)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("TextureTransitionUtil", "SetTextureSize");
-
-	Params::TextureTransitionUtil_SetTextureSize Parms{};
-
-	Parms.Texture = Texture;
-	Parms.bIsSnapSize = bIsSnapSize;
-	Parms.Width = Width;
-	Parms.Height = Height;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIToggleGroupComponent.ClearSelection
-// (Final, Native, Public, BlueprintCallable)
-
-void UUIToggleGroupComponent::ClearSelection()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "ClearSelection");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIToggleGroupComponent.OnComponentHighlighted
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class UUIToggleComponent*               Component                                              (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIToggleGroupComponent::OnComponentHighlighted(class UUIToggleComponent* Component)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "OnComponentHighlighted");
-
-	Params::UIToggleGroupComponent_OnComponentHighlighted Parms{};
-
-	Parms.Component = Component;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIToggleGroupComponent.OnComponentSelected
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class UUIToggleComponent*               Component                                              (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UUIToggleGroupComponent::OnComponentSelected(class UUIToggleComponent* Component)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "OnComponentSelected");
-
-	Params::UIToggleGroupComponent_OnComponentSelected Parms{};
-
-	Parms.Component = Component;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIToggleGroupComponent.OnComponentUnhighlighted
-// (Final, Native, Public, BlueprintCallable)
-
-void UUIToggleGroupComponent::OnComponentUnhighlighted()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "OnComponentUnhighlighted");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIToggleGroupComponent.OnComponentUnselected
-// (Final, Native, Public, BlueprintCallable)
-
-void UUIToggleGroupComponent::OnComponentUnselected()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "OnComponentUnselected");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LGUI.UIToggleGroupComponent.RegisterToggleEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// TDelegate<void(int32 Index)>            InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(float InFloat)>          InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
-struct FLGUIDelegateHandleWrapper UUIToggleGroupComponent::RegisterToggleEvent(const TDelegate<void(int32 Index)>& InDelegate)
+struct FLGUIDelegateHandleWrapper UUIScrollbarComponent::RegisterSlideEvent(const TDelegate<void(float InFloat)>& InDelegate)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "RegisterToggleEvent");
+		Func = Class->GetFunction("UIScrollbarComponent", "RegisterSlideEvent");
 
-	Params::UIToggleGroupComponent_RegisterToggleEvent Parms{};
+	Params::UIScrollbarComponent_RegisterSlideEvent Parms{};
 
 	Parms.InDelegate = InDelegate;
 
@@ -30872,21 +28588,21 @@ struct FLGUIDelegateHandleWrapper UUIToggleGroupComponent::RegisterToggleEvent(c
 }
 
 
-// Function LGUI.UIToggleGroupComponent.SetAllowNoneSelected
+// Function LGUI.UIScrollbarComponent.SetSize
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// bool                                    InBool                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   InSize                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UUIToggleGroupComponent::SetAllowNoneSelected(bool InBool)
+void UUIScrollbarComponent::SetSize(float InSize)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "SetAllowNoneSelected");
+		Func = Class->GetFunction("UIScrollbarComponent", "SetSize");
 
-	Params::UIToggleGroupComponent_SetAllowNoneSelected Parms{};
+	Params::UIScrollbarComponent_SetSize Parms{};
 
-	Parms.InBool = InBool;
+	Parms.InSize = InSize;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -30897,21 +28613,23 @@ void UUIToggleGroupComponent::SetAllowNoneSelected(bool InBool)
 }
 
 
-// Function LGUI.UIToggleGroupComponent.SetSelection
+// Function LGUI.UIScrollbarComponent.SetValue
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// class UUIToggleComponent*               Target                                                 (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   InValue                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UUIToggleGroupComponent::SetSelection(class UUIToggleComponent* Target)
+void UUIScrollbarComponent::SetValue(float InValue, bool FireEvent)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "SetSelection");
+		Func = Class->GetFunction("UIScrollbarComponent", "SetValue");
 
-	Params::UIToggleGroupComponent_SetSelection Parms{};
+	Params::UIScrollbarComponent_SetValue Parms{};
 
-	Parms.Target = Target;
+	Parms.InValue = InValue;
+	Parms.FireEvent = FireEvent;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -30922,19 +28640,48 @@ void UUIToggleGroupComponent::SetSelection(class UUIToggleComponent* Target)
 }
 
 
-// Function LGUI.UIToggleGroupComponent.UnregisterToggleEvent
+// Function LGUI.UIScrollbarComponent.SetValueAndSize
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   InValue                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   InSize                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIScrollbarComponent::SetValueAndSize(float InValue, float InSize, bool FireEvent)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIScrollbarComponent", "SetValueAndSize");
+
+	Params::UIScrollbarComponent_SetValueAndSize Parms{};
+
+	Parms.InValue = InValue;
+	Parms.InSize = InSize;
+	Parms.FireEvent = FireEvent;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIScrollbarComponent.UnregisterSlideEvent
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
 
-void UUIToggleGroupComponent::UnregisterToggleEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
+void UUIScrollbarComponent::UnregisterSlideEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "UnregisterToggleEvent");
+		Func = Class->GetFunction("UIScrollbarComponent", "UnregisterSlideEvent");
 
-	Params::UIToggleGroupComponent_UnregisterToggleEvent Parms{};
+	Params::UIScrollbarComponent_UnregisterSlideEvent Parms{};
 
 	Parms.InDelegateHandle = std::move(InDelegateHandle);
 
@@ -30947,19 +28694,1437 @@ void UUIToggleGroupComponent::UnregisterToggleEvent(const struct FLGUIDelegateHa
 }
 
 
-// Function LGUI.UIToggleGroupComponent.GetAllowNoneSelected
+// Function LGUI.UIScrollbarComponent.GetSize
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIScrollbarComponent::GetSize() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIScrollbarComponent", "GetSize");
+
+	Params::UIScrollbarComponent_GetSize Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIScrollbarComponent.GetValue
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIScrollbarComponent::GetValue() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIScrollbarComponent", "GetValue");
+
+	Params::UIScrollbarComponent_GetValue Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISelectableButtonComponent.SetForceSelect
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    ForceSelect                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISelectableButtonComponent::SetForceSelect(bool ForceSelect)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISelectableButtonComponent", "SetForceSelect");
+
+	Params::UISelectableButtonComponent_SetForceSelect Parms{};
+
+	Parms.ForceSelect = ForceSelect;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISliderComponent.RegisterSlideEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(float InFloat)>          InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FLGUIDelegateHandleWrapper UUISliderComponent::RegisterSlideEvent(const TDelegate<void(float InFloat)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISliderComponent", "RegisterSlideEvent");
+
+	Params::UISliderComponent_RegisterSlideEvent Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISliderComponent.SetMaxValue
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   InMaxValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    KeepRelativeValue                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISliderComponent::SetMaxValue(float InMaxValue, bool KeepRelativeValue, bool FireEvent)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISliderComponent", "SetMaxValue");
+
+	Params::UISliderComponent_SetMaxValue Parms{};
+
+	Parms.InMaxValue = InMaxValue;
+	Parms.KeepRelativeValue = KeepRelativeValue;
+	Parms.FireEvent = FireEvent;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISliderComponent.SetMinValue
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   InMinValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    KeepRelativeValue                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISliderComponent::SetMinValue(float InMinValue, bool KeepRelativeValue, bool FireEvent)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISliderComponent", "SetMinValue");
+
+	Params::UISliderComponent_SetMinValue Parms{};
+
+	Parms.InMinValue = InMinValue;
+	Parms.KeepRelativeValue = KeepRelativeValue;
+	Parms.FireEvent = FireEvent;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISliderComponent.SetProgressIncrement
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   IncrementValue                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    NeedRound                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISliderComponent::SetProgressIncrement(float IncrementValue, bool NeedRound)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISliderComponent", "SetProgressIncrement");
+
+	Params::UISliderComponent_SetProgressIncrement Parms{};
+
+	Parms.IncrementValue = IncrementValue;
+	Parms.NeedRound = NeedRound;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISliderComponent.SetValue
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   InValue                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISliderComponent::SetValue(float InValue, bool FireEvent)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISliderComponent", "SetValue");
+
+	Params::UISliderComponent_SetValue Parms{};
+
+	Parms.InValue = InValue;
+	Parms.FireEvent = FireEvent;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISliderComponent.UnregisterSlideEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUISliderComponent::UnregisterSlideEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISliderComponent", "UnregisterSlideEvent");
+
+	Params::UISliderComponent_UnregisterSlideEvent Parms{};
+
+	Parms.InDelegateHandle = std::move(InDelegateHandle);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISliderComponent.GetMaxValue
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUISliderComponent::GetMaxValue() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISliderComponent", "GetMaxValue");
+
+	Params::UISliderComponent_GetMaxValue Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISliderComponent.GetMinValue
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUISliderComponent::GetMinValue() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISliderComponent", "GetMinValue");
+
+	Params::UISliderComponent_GetMinValue Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISliderComponent.GetValue
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUISliderComponent::GetValue() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISliderComponent", "GetValue");
+
+	Params::UISliderComponent_GetValue Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISpineRenderable.AdjustSize
+// (Final, Native, Public, BlueprintCallable)
+
+void UUISpineRenderable::AdjustSize()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpineRenderable", "AdjustSize");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISpineRenderable.AfterSkeletonUpdate
+// (Final, Native, Protected)
+// Parameters:
+// class USpineSkeletonComponent*          SkeletonComponent                                      (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUISpineRenderable::AfterSkeletonUpdate(class USpineSkeletonComponent* SkeletonComponent)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpineRenderable", "AfterSkeletonUpdate");
+
+	Params::UISpineRenderable_AfterSkeletonUpdate Parms{};
+
+	Parms.SkeletonComponent = SkeletonComponent;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISpineRenderable.GetMeshesNum
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUISpineRenderable::GetMeshesNum() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpineRenderable", "GetMeshesNum");
+
+	Params::UISpineRenderable_GetMeshesNum Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISpineRenderable.GetTotalVerticeNum
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUISpineRenderable::GetTotalVerticeNum() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpineRenderable", "GetTotalVerticeNum");
+
+	Params::UISpineRenderable_GetTotalVerticeNum Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UISpriteSequencePlayer.SetSpriteSequence
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// TArray<class ULGUISpriteData_BaseObject*>Value                                                  (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+
+void UUISpriteSequencePlayer::SetSpriteSequence(const TArray<class ULGUISpriteData_BaseObject*>& Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteSequencePlayer", "SetSpriteSequence");
+
+	Params::UISpriteSequencePlayer_SetSpriteSequence Parms{};
+
+	Parms.Value = std::move(Value);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UISpriteSequencePlayer.GetSpriteSequence
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// const TArray<class ULGUISpriteData_BaseObject*>ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
+
+const TArray<class ULGUISpriteData_BaseObject*> UUISpriteSequencePlayer::GetSpriteSequence() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UISpriteSequencePlayer", "GetSpriteSequence");
+
+	Params::UISpriteSequencePlayer_GetSpriteSequence Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.SpriteTransitionUtil.SetSpriteByTransitionInfo
+// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// class UUISprite*                        Sprite                                                 (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FSpriteTransitionOfState         Info                                                   (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void USpriteTransitionUtil::SetSpriteByTransitionInfo(class UUISprite* Sprite, const struct FSpriteTransitionOfState& Info)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("SpriteTransitionUtil", "SetSpriteByTransitionInfo");
+
+	Params::SpriteTransitionUtil_SetSpriteByTransitionInfo Parms{};
+
+	Parms.Sprite = Sprite;
+	Parms.Info = std::move(Info);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.SpriteTransitionUtil.SetSpriteSize
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class UUISprite*                        Sprite                                                 (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    bSnapSize                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Width                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Height                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void USpriteTransitionUtil::SetSpriteSize(class UUISprite* Sprite, bool bSnapSize, float Width, float Height)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("SpriteTransitionUtil", "SetSpriteSize");
+
+	Params::SpriteTransitionUtil_SetSpriteSize Parms{};
+
+	Parms.Sprite = Sprite;
+	Parms.bSnapSize = bSnapSize;
+	Parms.Width = Width;
+	Parms.Height = Height;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.OnTsLanguageChange
+// (Final, Native, Static, Public, BlueprintCallable)
+
+void UUIText::OnTsLanguageChange()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("UIText", "OnTsLanguageChange");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetLocalTextDelegate
+// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(class FString& TableName, int32 TextKey, class UUIText* UiText)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+
+void UUIText::SetLocalTextDelegate(const TDelegate<void(class FString& TableName, int32 TextKey, class UUIText* UiText)>& Delegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("UIText", "SetLocalTextDelegate");
+
+	Params::UIText_SetLocalTextDelegate Parms{};
+
+	Parms.Delegate = Delegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetLocalTextNewDelegate
+// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(class FString& TextKey, class UUIText* UiText)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+
+void UUIText::SetLocalTextNewDelegate(const TDelegate<void(class FString& TextKey, class UUIText* UiText)>& Delegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("UIText", "SetLocalTextNewDelegate");
+
+	Params::UIText_SetLocalTextNewDelegate Parms{};
+
+	Parms.Delegate = Delegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetTextTranslateDelegate
+// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(class UUIText* UiText)>  Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+
+void UUIText::SetTextTranslateDelegate(const TDelegate<void(class UUIText* UiText)>& Delegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("UIText", "SetTextTranslateDelegate");
+
+	Params::UIText_SetTextTranslateDelegate Parms{};
+
+	Parms.Delegate = Delegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.AddFloatArgs
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::AddFloatArgs(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "AddFloatArgs");
+
+	Params::UIText_AddFloatArgs Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.AddFormatTableInfo
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// class FString                           ConfigTableName                                        (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Key                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::AddFormatTableInfo(const class FString& ConfigTableName, int32 Key)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "AddFormatTableInfo");
+
+	Params::UIText_AddFormatTableInfo Parms{};
+
+	Parms.ConfigTableName = std::move(ConfigTableName);
+	Parms.Key = Key;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.AddFormatTableInfoNew
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// class FString                           Key                                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::AddFormatTableInfoNew(const class FString& Key)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "AddFormatTableInfoNew");
+
+	Params::UIText_AddFormatTableInfoNew Parms{};
+
+	Parms.Key = std::move(Key);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.AddInt64Args
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// int64                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::AddInt64Args(int64 Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "AddInt64Args");
+
+	Params::UIText_AddInt64Args Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.AddIntArgs
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::AddIntArgs(int32 Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "AddIntArgs");
+
+	Params::UIText_AddIntArgs Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.AddStringArgs
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// class FString                           Value                                                  (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::AddStringArgs(const class FString& Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "AddStringArgs");
+
+	Params::UIText_AddStringArgs Parms{};
+
+	Parms.Value = std::move(Value);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.Clear
+// (Native, Public, BlueprintCallable)
+
+void UUIText::Clear()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "Clear");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.GetDisplayCharLength
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIText::GetDisplayCharLength()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetDisplayCharLength");
+
+	Params::UIText_GetDisplayCharLength Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetRealFontSize
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIText::GetRealFontSize()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetRealFontSize");
+
+	Params::UIText_GetRealFontSize Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetRealSize
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector2D UUIText::GetRealSize()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetRealSize");
+
+	Params::UIText_GetRealSize Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetRenderLineCharNum
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   Param_Index                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIText::GetRenderLineCharNum(int32 Param_Index)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetRenderLineCharNum");
+
+	Params::UIText_GetRenderLineCharNum Parms{};
+
+	Parms.Param_Index = Param_Index;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetRenderLineHeight
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   LineIndex                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIText::GetRenderLineHeight(int32 LineIndex)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetRenderLineHeight");
+
+	Params::UIText_GetRenderLineHeight Parms{};
+
+	Parms.LineIndex = LineIndex;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetRenderLineNum
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIText::GetRenderLineNum()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetRenderLineNum");
+
+	Params::UIText_GetRenderLineNum Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetTextLineNumArray
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TArray<int32>                           OutArray                                               (Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
+
+void UUIText::GetTextLineNumArray(TArray<int32>* OutArray)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetTextLineNumArray");
+
+	Params::UIText_GetTextLineNumArray Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (OutArray != nullptr)
+		*OutArray = std::move(Parms.OutArray);
+}
+
+
+// Function LGUI.UIText.GetTextRenderSize
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector2D UUIText::GetTextRenderSize()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetTextRenderSize");
+
+	Params::UIText_GetTextRenderSize Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.OnTextTextureLoaded
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TArray<struct FDynamicAtlasSlotManagedHandle>ManagedHandle                                          (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+
+void UUIText::OnTextTextureLoaded(const TArray<struct FDynamicAtlasSlotManagedHandle>& ManagedHandle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "OnTextTextureLoaded");
+
+	Params::UIText_OnTextTextureLoaded Parms{};
+
+	Parms.ManagedHandle = std::move(ManagedHandle);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetAdjustHeight
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    NewAdjustHeight                                        (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetAdjustHeight(bool NewAdjustHeight)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetAdjustHeight");
+
+	Params::UIText_SetAdjustHeight Parms{};
+
+	Parms.NewAdjustHeight = NewAdjustHeight;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetAdjustWidth
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    NewAdjustWidth                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetAdjustWidth(bool NewAdjustWidth)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetAdjustWidth");
+
+	Params::UIText_SetAdjustWidth Parms{};
+
+	Parms.NewAdjustWidth = NewAdjustWidth;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetFont
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class ULGUIFontData_BaseObject*         NewFont                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetFont(class ULGUIFontData_BaseObject* NewFont)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetFont");
+
+	Params::UIText_SetFont Parms{};
+
+	Parms.NewFont = NewFont;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetFontSize
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   NewSize                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetFontSize(float NewSize)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetFontSize");
+
+	Params::UIText_SetFontSize Parms{};
+
+	Parms.NewSize = NewSize;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetFontSpace
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector2D                        NewSpace                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetFontSpace(const struct FVector2D& NewSpace)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetFontSpace");
+
+	Params::UIText_SetFontSpace Parms{};
+
+	Parms.NewSpace = std::move(NewSpace);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetFontSpacePercentage
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector2D                        NewSpace                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetFontSpacePercentage(const struct FVector2D& NewSpace)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetFontSpacePercentage");
+
+	Params::UIText_SetFontSpacePercentage Parms{};
+
+	Parms.NewSpace = std::move(NewSpace);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetFontStyle
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUITextFontStyle                        NewFontStyle                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetFontStyle(EUITextFontStyle NewFontStyle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetFontStyle");
+
+	Params::UIText_SetFontStyle Parms{};
+
+	Parms.NewFontStyle = NewFontStyle;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetMaxHeight
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   NewMaxHeight                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetMaxHeight(int32 NewMaxHeight)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetMaxHeight");
+
+	Params::UIText_SetMaxHeight Parms{};
+
+	Parms.NewMaxHeight = NewMaxHeight;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetMaxWidth
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   NewMaxWidth                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetMaxWidth(int32 NewMaxWidth)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetMaxWidth");
+
+	Params::UIText_SetMaxWidth Parms{};
+
+	Parms.NewMaxWidth = NewMaxWidth;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetOverflowType
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUITextOverflowType                     NewOverflowType                                        (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetOverflowType(EUITextOverflowType NewOverflowType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetOverflowType");
+
+	Params::UIText_SetOverflowType Parms{};
+
+	Parms.NewOverflowType = NewOverflowType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetParagraphHorizontalAlignment
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUITextParagraphHorizontalAlign         NewHAlign                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetParagraphHorizontalAlignment(EUITextParagraphHorizontalAlign NewHAlign)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetParagraphHorizontalAlignment");
+
+	Params::UIText_SetParagraphHorizontalAlignment Parms{};
+
+	Parms.NewHAlign = NewHAlign;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetParagraphVerticalAlignment
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUITextParagraphVerticalAlign           NewVAlign                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetParagraphVerticalAlignment(EUITextParagraphVerticalAlign NewVAlign)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetParagraphVerticalAlignment");
+
+	Params::UIText_SetParagraphVerticalAlignment Parms{};
+
+	Parms.NewVAlign = NewVAlign;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetRichText
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    NewRichText                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetRichText(bool NewRichText)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetRichText");
+
+	Params::UIText_SetRichText Parms{};
+
+	Parms.NewRichText = NewRichText;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.SetText
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class FString                           NewText                                                (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    DisableTranslate                                       (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::SetText(const class FString& NewText, bool DisableTranslate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "SetText");
+
+	Params::UIText_SetText Parms{};
+
+	Parms.NewText = std::move(NewText);
+	Parms.DisableTranslate = DisableTranslate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.ShowText
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// class FString                           ConfigTableName                                        (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Key                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::ShowText(const class FString& ConfigTableName, int32 Key)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "ShowText");
+
+	Params::UIText_ShowText Parms{};
+
+	Parms.ConfigTableName = std::move(ConfigTableName);
+	Parms.Key = Key;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.ShowTextNew
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// class FString                           Key                                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIText::ShowTextNew(const class FString& Key)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "ShowTextNew");
+
+	Params::UIText_ShowTextNew Parms{};
+
+	Parms.Key = std::move(Key);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIText.GetAdjustHeight
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool UUIToggleGroupComponent::GetAllowNoneSelected() const
+bool UUIText::GetAdjustHeight() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "GetAllowNoneSelected");
+		Func = Class->GetFunction("UIText", "GetAdjustHeight");
 
-	Params::UIToggleGroupComponent_GetAllowNoneSelected Parms{};
+	Params::UIText_GetAdjustHeight Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -30972,19 +30137,19 @@ bool UUIToggleGroupComponent::GetAllowNoneSelected() const
 }
 
 
-// Function LGUI.UIToggleGroupComponent.GetSelectedItem
+// Function LGUI.UIText.GetAdjustWidth
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// class UUIToggleComponent*               ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-class UUIToggleComponent* UUIToggleGroupComponent::GetSelectedItem() const
+bool UUIText::GetAdjustWidth() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "GetSelectedItem");
+		Func = Class->GetFunction("UIText", "GetAdjustWidth");
 
-	Params::UIToggleGroupComponent_GetSelectedItem Parms{};
+	Params::UIText_GetAdjustWidth Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -30997,22 +30162,19 @@ class UUIToggleComponent* UUIToggleGroupComponent::GetSelectedItem() const
 }
 
 
-// Function LGUI.UIToggleGroupComponent.GetToggleByIndex
+// Function LGUI.UIText.GetAlignCenter
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// int32                                   InIndex                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class UUIToggleComponent*               ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-class UUIToggleComponent* UUIToggleGroupComponent::GetToggleByIndex(int32 InIndex) const
+bool UUIText::GetAlignCenter() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "GetToggleByIndex");
+		Func = Class->GetFunction("UIText", "GetAlignCenter");
 
-	Params::UIToggleGroupComponent_GetToggleByIndex Parms{};
-
-	Parms.InIndex = InIndex;
+	Params::UIText_GetAlignCenter Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -31025,22 +30187,119 @@ class UUIToggleComponent* UUIToggleGroupComponent::GetToggleByIndex(int32 InInde
 }
 
 
-// Function LGUI.UIToggleGroupComponent.GetToggleIndex
+// Function LGUI.UIText.GetAutoEllipsis
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// class UUIToggleComponent*               InComp                                                 (ConstParm, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIText::GetAutoEllipsis() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetAutoEllipsis");
+
+	Params::UIText_GetAutoEllipsis Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetAutoEllipsisSplitWord
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIText::GetAutoEllipsisSplitWord() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetAutoEllipsisSplitWord");
+
+	Params::UIText_GetAutoEllipsisSplitWord Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetFont
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class ULGUIFontData_BaseObject*         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULGUIFontData_BaseObject* UUIText::GetFont() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetFont");
+
+	Params::UIText_GetFont Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetFontOutlineColor
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FColor                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FColor UUIText::GetFontOutlineColor() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetFontOutlineColor");
+
+	Params::UIText_GetFontOutlineColor Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetFontOutlineSize
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
 // int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-int32 UUIToggleGroupComponent::GetToggleIndex(const class UUIToggleComponent* InComp) const
+int32 UUIText::GetFontOutlineSize() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("UIToggleGroupComponent", "GetToggleIndex");
+		Func = Class->GetFunction("UIText", "GetFontOutlineSize");
 
-	Params::UIToggleGroupComponent_GetToggleIndex Parms{};
-
-	Parms.InComp = InComp;
+	Params::UIText_GetFontOutlineSize Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -31053,19 +30312,1536 @@ int32 UUIToggleGroupComponent::GetToggleIndex(const class UUIToggleComponent* In
 }
 
 
-// Function LGUI.ViewportUITextureActor.GetUITexture
-// (Final, Native, Public, BlueprintCallable)
+// Function LGUI.UIText.GetFontSpace
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// class UViewportUITexture*               ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-class UViewportUITexture* AViewportUITextureActor::GetUITexture()
+struct FVector2D UUIText::GetFontSpace() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("ViewportUITextureActor", "GetUITexture");
+		Func = Class->GetFunction("UIText", "GetFontSpace");
 
-	Params::ViewportUITextureActor_GetUITexture Parms{};
+	Params::UIText_GetFontSpace Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetFontSpaceFinal
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector2D UUIText::GetFontSpaceFinal() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetFontSpaceFinal");
+
+	Params::UIText_GetFontSpaceFinal Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetFontSpacePercentage
+// (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector2D UUIText::GetFontSpacePercentage() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetFontSpacePercentage");
+
+	Params::UIText_GetFontSpacePercentage Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetFontStyle
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// EUITextFontStyle                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+EUITextFontStyle UUIText::GetFontStyle() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetFontStyle");
+
+	Params::UIText_GetFontStyle Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetHyperlinks
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// TArray<class FString>                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
+
+TArray<class FString> UUIText::GetHyperlinks() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetHyperlinks");
+
+	Params::UIText_GetHyperlinks Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetMaxHeight
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIText::GetMaxHeight() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetMaxHeight");
+
+	Params::UIText_GetMaxHeight Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetMaxWidth
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIText::GetMaxWidth() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetMaxWidth");
+
+	Params::UIText_GetMaxWidth Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetOverflowType
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// EUITextOverflowType                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+EUITextOverflowType UUIText::GetOverflowType() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetOverflowType");
+
+	Params::UIText_GetOverflowType Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetRichText
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIText::GetRichText() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetRichText");
+
+	Params::UIText_GetRichText Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetSize
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIText::GetSize() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetSize");
+
+	Params::UIText_GetSize Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIText.GetText
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class FString                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class FString UUIText::GetText() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIText", "GetText");
+
+	Params::UIText_GetText Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UITextInputComponent.ActivateInputText
+// (Final, Native, Public, BlueprintCallable)
+
+void UUITextInputComponent::ActivateInputText()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "ActivateInputText");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextInputComponent.ClearCustomInputTypeEvent
+// (Final, Native, Public, BlueprintCallable)
+
+void UUITextInputComponent::ClearCustomInputTypeEvent()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "ClearCustomInputTypeEvent");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextInputComponent.DeactivateInputText
+// (Final, Native, Public, BlueprintCallable)
+
+void UUITextInputComponent::DeactivateInputText()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "DeactivateInputText");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextInputComponent.IsInputActive
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUITextInputComponent::IsInputActive()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "IsInputActive");
+
+	Params::UITextInputComponent_IsInputActive Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UITextInputComponent.RegisterInputActivateEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(bool InActivate)>        InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FLGUIDelegateHandleWrapper UUITextInputComponent::RegisterInputActivateEvent(const TDelegate<void(bool InActivate)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "RegisterInputActivateEvent");
+
+	Params::UITextInputComponent_RegisterInputActivateEvent Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UITextInputComponent.RegisterSubmitEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(const class FString& InString)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FLGUIDelegateHandleWrapper UUITextInputComponent::RegisterSubmitEvent(const TDelegate<void(const class FString& InString)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "RegisterSubmitEvent");
+
+	Params::UITextInputComponent_RegisterSubmitEvent Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UITextInputComponent.RegisterValueChangeEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(const class FString& InString)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FLGUIDelegateHandleWrapper UUITextInputComponent::RegisterValueChangeEvent(const TDelegate<void(const class FString& InString)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "RegisterValueChangeEvent");
+
+	Params::UITextInputComponent_RegisterValueChangeEvent Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UITextInputComponent.SetCustomInputTypeFunction
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(const class FString& InString)>InFunction                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+
+void UUITextInputComponent::SetCustomInputTypeFunction(const TDelegate<void(const class FString& InString)>& InFunction)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "SetCustomInputTypeFunction");
+
+	Params::UITextInputComponent_SetCustomInputTypeFunction Parms{};
+
+	Parms.InFunction = InFunction;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextInputComponent.SetInputType
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// ELGUITextInputType                      NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUITextInputComponent::SetInputType(ELGUITextInputType NewValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "SetInputType");
+
+	Params::UITextInputComponent_SetInputType Parms{};
+
+	Parms.NewValue = NewValue;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextInputComponent.SetText
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class FString                           InText                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    InFireEvent                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUITextInputComponent::SetText(const class FString& InText, bool InFireEvent)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "SetText");
+
+	Params::UITextInputComponent_SetText Parms{};
+
+	Parms.InText = std::move(InText);
+	Parms.InFireEvent = InFireEvent;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextInputComponent.UnregisterInputActivateEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUITextInputComponent::UnregisterInputActivateEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "UnregisterInputActivateEvent");
+
+	Params::UITextInputComponent_UnregisterInputActivateEvent Parms{};
+
+	Parms.InDelegateHandle = std::move(InDelegateHandle);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextInputComponent.UnregisterSubmitEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUITextInputComponent::UnregisterSubmitEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "UnregisterSubmitEvent");
+
+	Params::UITextInputComponent_UnregisterSubmitEvent Parms{};
+
+	Parms.InDelegateHandle = std::move(InDelegateHandle);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextInputComponent.UnregisterValueChangeEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUITextInputComponent::UnregisterValueChangeEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "UnregisterValueChangeEvent");
+
+	Params::UITextInputComponent_UnregisterValueChangeEvent Parms{};
+
+	Parms.InDelegateHandle = std::move(InDelegateHandle);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextInputComponent.GetInputType
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// ELGUITextInputType                      ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+ELGUITextInputType UUITextInputComponent::GetInputType() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "GetInputType");
+
+	Params::UITextInputComponent_GetInputType Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UITextInputComponent.GetText
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class FString                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class FString UUITextInputComponent::GetText() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "GetText");
+
+	Params::UITextInputComponent_GetText Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UITextInputComponent.GetTextComponent
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class UUIText*                          ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UUIText* UUITextInputComponent::GetTextComponent() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextInputComponent", "GetTextComponent");
+
+	Params::UITextInputComponent_GetTextComponent Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UITextureTransitionComponent.SetAllStateTexture
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UTexture*                         NewTexture                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUITextureTransitionComponent::SetAllStateTexture(class UTexture* NewTexture)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextureTransitionComponent", "SetAllStateTexture");
+
+	Params::UITextureTransitionComponent_SetAllStateTexture Parms{};
+
+	Parms.NewTexture = NewTexture;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UITextureTransitionComponent.SetStateTexture
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EUISelectableSelectionState             State                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UTexture*                         NewTexture                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUITextureTransitionComponent::SetStateTexture(EUISelectableSelectionState State, class UTexture* NewTexture)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UITextureTransitionComponent", "SetStateTexture");
+
+	Params::UITextureTransitionComponent_SetStateTexture Parms{};
+
+	Parms.State = State;
+	Parms.NewTexture = NewTexture;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleComponent.RegisterToggleEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(bool InBool)>            InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// struct FLGUIDelegateHandleWrapper       ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FLGUIDelegateHandleWrapper UUIToggleComponent::RegisterToggleEvent(const TDelegate<void(bool InBool)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleComponent", "RegisterToggleEvent");
+
+	Params::UIToggleComponent_RegisterToggleEvent Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIToggleComponent.SetState
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    NewState                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIToggleComponent::SetState(bool NewState, bool FireEvent)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleComponent", "SetState");
+
+	Params::UIToggleComponent_SetState Parms{};
+
+	Parms.NewState = NewState;
+	Parms.FireEvent = FireEvent;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleComponent.SetToggleGroup
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UUIToggleGroupComponent*          InGroupComp                                            (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIToggleComponent::SetToggleGroup(class UUIToggleGroupComponent* InGroupComp)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleComponent", "SetToggleGroup");
+
+	Params::UIToggleComponent_SetToggleGroup Parms{};
+
+	Parms.InGroupComp = InGroupComp;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleComponent.SetValue
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    NewValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    FireEvent                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIToggleComponent::SetValue(bool NewValue, bool FireEvent)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleComponent", "SetValue");
+
+	Params::UIToggleComponent_SetValue Parms{};
+
+	Parms.NewValue = NewValue;
+	Parms.FireEvent = FireEvent;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleComponent.UnregisterToggleEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// struct FLGUIDelegateHandleWrapper       InDelegateHandle                                       (ConstParm, Parm, OutParm, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUIToggleComponent::UnregisterToggleEvent(const struct FLGUIDelegateHandleWrapper& InDelegateHandle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleComponent", "UnregisterToggleEvent");
+
+	Params::UIToggleComponent_UnregisterToggleEvent Parms{};
+
+	Parms.InDelegateHandle = std::move(InDelegateHandle);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIToggleComponent.GetIndexInGroup
+// (Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UUIToggleComponent::GetIndexInGroup() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleComponent", "GetIndexInGroup");
+
+	Params::UIToggleComponent_GetIndexInGroup Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIToggleComponent.GetState
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIToggleComponent::GetState() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleComponent", "GetState");
+
+	Params::UIToggleComponent_GetState Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIToggleComponent.GetToggleGroupActor
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class AActor*                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class AActor* UUIToggleComponent::GetToggleGroupActor() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleComponent", "GetToggleGroupActor");
+
+	Params::UIToggleComponent_GetToggleGroupActor Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIToggleComponent.GetValue
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIToggleComponent::GetValue() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIToggleComponent", "GetValue");
+
+	Params::UIToggleComponent_GetValue Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIVerticalLayout.SetAlign
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// ELGUILayoutAlignmentType                Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIVerticalLayout::SetAlign(ELGUILayoutAlignmentType Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "SetAlign");
+
+	Params::UIVerticalLayout_SetAlign Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIVerticalLayout.SetExpendChildrenHeight
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIVerticalLayout::SetExpendChildrenHeight(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "SetExpendChildrenHeight");
+
+	Params::UIVerticalLayout_SetExpendChildrenHeight Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIVerticalLayout.SetExpendChildrenWidth
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIVerticalLayout::SetExpendChildrenWidth(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "SetExpendChildrenWidth");
+
+	Params::UIVerticalLayout_SetExpendChildrenWidth Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIVerticalLayout.SetHeightFitToChildren
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIVerticalLayout::SetHeightFitToChildren(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "SetHeightFitToChildren");
+
+	Params::UIVerticalLayout_SetHeightFitToChildren Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIVerticalLayout.SetPadding
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// struct FMargin                          Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+
+void UUIVerticalLayout::SetPadding(const struct FMargin& Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "SetPadding");
+
+	Params::UIVerticalLayout_SetPadding Parms{};
+
+	Parms.Value = std::move(Value);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIVerticalLayout.SetSpacing
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIVerticalLayout::SetSpacing(float Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "SetSpacing");
+
+	Params::UIVerticalLayout_SetSpacing Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIVerticalLayout.SetWidthFitToChildren
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UUIVerticalLayout::SetWidthFitToChildren(bool Value)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "SetWidthFitToChildren");
+
+	Params::UIVerticalLayout_SetWidthFitToChildren Parms{};
+
+	Parms.Value = Value;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LGUI.UIVerticalLayout.GetActuralRange
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIVerticalLayout::GetActuralRange() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "GetActuralRange");
+
+	Params::UIVerticalLayout_GetActuralRange Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIVerticalLayout.GetAlign
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// ELGUILayoutAlignmentType                ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+ELGUILayoutAlignmentType UUIVerticalLayout::GetAlign() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "GetAlign");
+
+	Params::UIVerticalLayout_GetAlign Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIVerticalLayout.GetExpendChildrenHeight
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIVerticalLayout::GetExpendChildrenHeight() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "GetExpendChildrenHeight");
+
+	Params::UIVerticalLayout_GetExpendChildrenHeight Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIVerticalLayout.GetExpendChildrenWidth
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIVerticalLayout::GetExpendChildrenWidth() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "GetExpendChildrenWidth");
+
+	Params::UIVerticalLayout_GetExpendChildrenWidth Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIVerticalLayout.GetHeightFitToChildren
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIVerticalLayout::GetHeightFitToChildren() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "GetHeightFitToChildren");
+
+	Params::UIVerticalLayout_GetHeightFitToChildren Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIVerticalLayout.GetPadding
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FMargin                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FMargin UUIVerticalLayout::GetPadding() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "GetPadding");
+
+	Params::UIVerticalLayout_GetPadding Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIVerticalLayout.GetSpacing
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIVerticalLayout::GetSpacing() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "GetSpacing");
+
+	Params::UIVerticalLayout_GetSpacing Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIVerticalLayout.GetWidthFitToChildren
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UUIVerticalLayout::GetWidthFitToChildren() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIVerticalLayout", "GetWidthFitToChildren");
+
+	Params::UIVerticalLayout_GetWidthFitToChildren Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIViewTweenParams.GetTweenAlpha
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIViewTweenParams::GetTweenAlpha() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIViewTweenParams", "GetTweenAlpha");
+
+	Params::UIViewTweenParams_GetTweenAlpha Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIViewTweenParams.GetTweenSize
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIViewTweenParams::GetTweenSize() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIViewTweenParams", "GetTweenSize");
+
+	Params::UIViewTweenParams_GetTweenSize Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIViewTweenParams.GetTweenTime
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UUIViewTweenParams::GetTweenTime() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIViewTweenParams", "GetTweenTime");
+
+	Params::UIViewTweenParams_GetTweenTime Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.UIViewTweenParams.GetViewNameBlackList
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// const TArray<class FString>             ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
+
+const TArray<class FString> UUIViewTweenParams::GetViewNameBlackList() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("UIViewTweenParams", "GetViewNameBlackList");
+
+	Params::UIViewTweenParams_GetViewNameBlackList Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.ViewportUITexture.GetSceneCapture
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class USceneCaptureComponent2D*         ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class USceneCaptureComponent2D* UViewportUITexture::GetSceneCapture() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ViewportUITexture", "GetSceneCapture");
+
+	Params::ViewportUITexture_GetSceneCapture Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.ViewportUITexture.ViewPointToWorld
+// (Final, Native, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector2D                        InViewPoint                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector                          OutWorldLocation                                       (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector                          OutWorldDirection                                      (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UViewportUITexture::ViewPointToWorld(const struct FVector2D& InViewPoint, struct FVector* OutWorldLocation, struct FVector* OutWorldDirection) const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ViewportUITexture", "ViewPointToWorld");
+
+	Params::ViewportUITexture_ViewPointToWorld Parms{};
+
+	Parms.InViewPoint = std::move(InViewPoint);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (OutWorldLocation != nullptr)
+		*OutWorldLocation = std::move(Parms.OutWorldLocation);
+
+	if (OutWorldDirection != nullptr)
+		*OutWorldDirection = std::move(Parms.OutWorldDirection);
+}
+
+
+// Function LGUI.ViewportUITexture.WorldToViewPoint
+// (Final, Native, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// struct FVector                          InWorldLocation                                        (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector2D                        OutViewPoint                                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UViewportUITexture::WorldToViewPoint(const struct FVector& InWorldLocation, struct FVector2D* OutViewPoint) const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ViewportUITexture", "WorldToViewPoint");
+
+	Params::ViewportUITexture_WorldToViewPoint Parms{};
+
+	Parms.InWorldLocation = std::move(InWorldLocation);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (OutViewPoint != nullptr)
+		*OutViewPoint = std::move(Parms.OutViewPoint);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LGUI.WwiseAudioComponent.GetAudioStateSystemLevel
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UWwiseAudioComponent::GetAudioStateSystemLevel() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WwiseAudioComponent", "GetAudioStateSystemLevel");
+
+	Params::WwiseAudioComponent_GetAudioStateSystemLevel Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;

@@ -85,5 +85,15 @@ enum class EKuroSceneItemStopRotateMethod : uint8
 	EKuroSceneItemStopRotateMethod_MAX       = 3,
 };
 
+// Enum KuroComponent.ESimpleRunState
+// NumValues: 0x0004
+enum class ESimpleRunState : uint8
+{
+	Stop                                     = 0,
+	Run                                      = 1,
+	Wait                                     = 2,
+	ESimpleRunState_MAX                      = 3,
+};
+
 }
 

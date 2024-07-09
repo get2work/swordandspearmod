@@ -26,6 +26,7 @@ public:
 
 public:
 	void ExecuteUbergraph_SequenceDirector(int32 EntryPoint);
+	void PnlSubTitle_Event_0(class AUIContainerActor* PnlSubTitle);
 	void PnlParentEvent(class AUIContainerActor* PnlParent, const class FString& SequenceName, const class FString& EventName);
 	void SequenceEvent__ENTRYPOINTSequenceDirector_0(class AUIContainerActor* PnlParent);
 	void SequenceEvent__ENTRYPOINTSequenceDirector_1(class AUIContainerActor* PnlParent);

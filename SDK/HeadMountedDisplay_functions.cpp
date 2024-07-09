@@ -17,284 +17,6 @@
 namespace SDK
 {
 
-// Function HeadMountedDisplay.MotionControllerComponent.GetHandJointPosition
-// (Final, Native, Protected, HasOutParams, HasDefaults, BlueprintCallable)
-// Parameters:
-// int32                                   JointIndex                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    bValueFound                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-struct FVector UMotionControllerComponent::GetHandJointPosition(int32 JointIndex, bool* bValueFound)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MotionControllerComponent", "GetHandJointPosition");
-
-	Params::MotionControllerComponent_GetHandJointPosition Parms{};
-
-	Parms.JointIndex = JointIndex;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	if (bValueFound != nullptr)
-		*bValueFound = Parms.bValueFound;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function HeadMountedDisplay.MotionControllerComponent.GetParameterValue
-// (Final, Native, Protected, HasOutParams, BlueprintCallable)
-// Parameters:
-// class FName                             InName                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    bValueFound                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UMotionControllerComponent::GetParameterValue(class FName InName, bool* bValueFound)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MotionControllerComponent", "GetParameterValue");
-
-	Params::MotionControllerComponent_GetParameterValue Parms{};
-
-	Parms.InName = InName;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	if (bValueFound != nullptr)
-		*bValueFound = Parms.bValueFound;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function HeadMountedDisplay.MotionControllerComponent.OnMotionControllerUpdated
-// (Event, Protected, BlueprintEvent)
-
-void UMotionControllerComponent::OnMotionControllerUpdated()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MotionControllerComponent", "OnMotionControllerUpdated");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function HeadMountedDisplay.MotionControllerComponent.SetAssociatedPlayerIndex
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// int32                                   NewPlayer                                              (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UMotionControllerComponent::SetAssociatedPlayerIndex(const int32 NewPlayer)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MotionControllerComponent", "SetAssociatedPlayerIndex");
-
-	Params::MotionControllerComponent_SetAssociatedPlayerIndex Parms{};
-
-	Parms.NewPlayer = NewPlayer;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function HeadMountedDisplay.MotionControllerComponent.SetCustomDisplayMesh
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class UStaticMesh*                      NewDisplayMesh                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UMotionControllerComponent::SetCustomDisplayMesh(class UStaticMesh* NewDisplayMesh)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MotionControllerComponent", "SetCustomDisplayMesh");
-
-	Params::MotionControllerComponent_SetCustomDisplayMesh Parms{};
-
-	Parms.NewDisplayMesh = NewDisplayMesh;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function HeadMountedDisplay.MotionControllerComponent.SetDisplayModelSource
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class FName                             NewDisplayModelSource                                  (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UMotionControllerComponent::SetDisplayModelSource(const class FName NewDisplayModelSource)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MotionControllerComponent", "SetDisplayModelSource");
-
-	Params::MotionControllerComponent_SetDisplayModelSource Parms{};
-
-	Parms.NewDisplayModelSource = NewDisplayModelSource;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function HeadMountedDisplay.MotionControllerComponent.SetShowDeviceModel
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    bShowControllerModel                                   (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UMotionControllerComponent::SetShowDeviceModel(const bool bShowControllerModel)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MotionControllerComponent", "SetShowDeviceModel");
-
-	Params::MotionControllerComponent_SetShowDeviceModel Parms{};
-
-	Parms.bShowControllerModel = bShowControllerModel;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function HeadMountedDisplay.MotionControllerComponent.SetTrackingMotionSource
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// class FName                             NewSource                                              (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UMotionControllerComponent::SetTrackingMotionSource(const class FName NewSource)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MotionControllerComponent", "SetTrackingMotionSource");
-
-	Params::MotionControllerComponent_SetTrackingMotionSource Parms{};
-
-	Parms.NewSource = NewSource;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function HeadMountedDisplay.MotionControllerComponent.SetTrackingSource
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// EControllerHand                         NewSource                                              (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UMotionControllerComponent::SetTrackingSource(const EControllerHand NewSource)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MotionControllerComponent", "SetTrackingSource");
-
-	Params::MotionControllerComponent_SetTrackingSource Parms{};
-
-	Parms.NewSource = NewSource;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function HeadMountedDisplay.MotionControllerComponent.GetTrackingSource
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// EControllerHand                         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-EControllerHand UMotionControllerComponent::GetTrackingSource() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MotionControllerComponent", "GetTrackingSource");
-
-	Params::MotionControllerComponent_GetTrackingSource Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function HeadMountedDisplay.MotionControllerComponent.IsTracked
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UMotionControllerComponent::IsTracked() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MotionControllerComponent", "IsTracked");
-
-	Params::MotionControllerComponent_IsTracked Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
 // Function HeadMountedDisplay.HeadMountedDisplayFunctionLibrary.CalibrateExternalTrackingToHMD
 // (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
 // Parameters:
@@ -1491,7 +1213,7 @@ void UHeadMountedDisplayFunctionLibrary::SetWorldToMetersScale(class UObject* Wo
 // Function HeadMountedDisplay.HeadMountedDisplayFunctionLibrary.SetXRDisconnectDelegate
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(class FString& OutReason)>InDisconnectedDelegate                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class FString& OutReason)>InDisconnectedDelegate                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UHeadMountedDisplayFunctionLibrary::SetXRDisconnectDelegate(const TDelegate<void(class FString& OutReason)>& InDisconnectedDelegate)
 {
@@ -1517,7 +1239,7 @@ void UHeadMountedDisplayFunctionLibrary::SetXRDisconnectDelegate(const TDelegate
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // class FName                             ActionName                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(float Value, struct FTimespan& Time)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(float Value, struct FTimespan& Time)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UHeadMountedDisplayFunctionLibrary::SetXRTimedInputActionDelegate(const class FName& ActionName, const TDelegate<void(float Value, struct FTimespan& Time)>& InDelegate)
 {
@@ -1562,6 +1284,284 @@ void UHeadMountedDisplayFunctionLibrary::UpdateExternalTrackingHMDPosition(const
 	GetDefaultObj()->ProcessEvent(Func, &Parms);
 
 	Func->FunctionFlags = Flgs;
+}
+
+
+// Function HeadMountedDisplay.MotionControllerComponent.GetHandJointPosition
+// (Final, Native, Protected, HasOutParams, HasDefaults, BlueprintCallable)
+// Parameters:
+// int32                                   JointIndex                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    bValueFound                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector UMotionControllerComponent::GetHandJointPosition(int32 JointIndex, bool* bValueFound)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("MotionControllerComponent", "GetHandJointPosition");
+
+	Params::MotionControllerComponent_GetHandJointPosition Parms{};
+
+	Parms.JointIndex = JointIndex;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (bValueFound != nullptr)
+		*bValueFound = Parms.bValueFound;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function HeadMountedDisplay.MotionControllerComponent.GetParameterValue
+// (Final, Native, Protected, HasOutParams, BlueprintCallable)
+// Parameters:
+// class FName                             InName                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    bValueFound                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UMotionControllerComponent::GetParameterValue(class FName InName, bool* bValueFound)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("MotionControllerComponent", "GetParameterValue");
+
+	Params::MotionControllerComponent_GetParameterValue Parms{};
+
+	Parms.InName = InName;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (bValueFound != nullptr)
+		*bValueFound = Parms.bValueFound;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function HeadMountedDisplay.MotionControllerComponent.OnMotionControllerUpdated
+// (Event, Protected, BlueprintEvent)
+
+void UMotionControllerComponent::OnMotionControllerUpdated()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("MotionControllerComponent", "OnMotionControllerUpdated");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function HeadMountedDisplay.MotionControllerComponent.SetAssociatedPlayerIndex
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// int32                                   NewPlayer                                              (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UMotionControllerComponent::SetAssociatedPlayerIndex(const int32 NewPlayer)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("MotionControllerComponent", "SetAssociatedPlayerIndex");
+
+	Params::MotionControllerComponent_SetAssociatedPlayerIndex Parms{};
+
+	Parms.NewPlayer = NewPlayer;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function HeadMountedDisplay.MotionControllerComponent.SetCustomDisplayMesh
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class UStaticMesh*                      NewDisplayMesh                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UMotionControllerComponent::SetCustomDisplayMesh(class UStaticMesh* NewDisplayMesh)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("MotionControllerComponent", "SetCustomDisplayMesh");
+
+	Params::MotionControllerComponent_SetCustomDisplayMesh Parms{};
+
+	Parms.NewDisplayMesh = NewDisplayMesh;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function HeadMountedDisplay.MotionControllerComponent.SetDisplayModelSource
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class FName                             NewDisplayModelSource                                  (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UMotionControllerComponent::SetDisplayModelSource(const class FName NewDisplayModelSource)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("MotionControllerComponent", "SetDisplayModelSource");
+
+	Params::MotionControllerComponent_SetDisplayModelSource Parms{};
+
+	Parms.NewDisplayModelSource = NewDisplayModelSource;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function HeadMountedDisplay.MotionControllerComponent.SetShowDeviceModel
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    bShowControllerModel                                   (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UMotionControllerComponent::SetShowDeviceModel(const bool bShowControllerModel)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("MotionControllerComponent", "SetShowDeviceModel");
+
+	Params::MotionControllerComponent_SetShowDeviceModel Parms{};
+
+	Parms.bShowControllerModel = bShowControllerModel;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function HeadMountedDisplay.MotionControllerComponent.SetTrackingMotionSource
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class FName                             NewSource                                              (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UMotionControllerComponent::SetTrackingMotionSource(const class FName NewSource)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("MotionControllerComponent", "SetTrackingMotionSource");
+
+	Params::MotionControllerComponent_SetTrackingMotionSource Parms{};
+
+	Parms.NewSource = NewSource;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function HeadMountedDisplay.MotionControllerComponent.SetTrackingSource
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// EControllerHand                         NewSource                                              (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UMotionControllerComponent::SetTrackingSource(const EControllerHand NewSource)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("MotionControllerComponent", "SetTrackingSource");
+
+	Params::MotionControllerComponent_SetTrackingSource Parms{};
+
+	Parms.NewSource = NewSource;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function HeadMountedDisplay.MotionControllerComponent.GetTrackingSource
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// EControllerHand                         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+EControllerHand UMotionControllerComponent::GetTrackingSource() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("MotionControllerComponent", "GetTrackingSource");
+
+	Params::MotionControllerComponent_GetTrackingSource Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function HeadMountedDisplay.MotionControllerComponent.IsTracked
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UMotionControllerComponent::IsTracked() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("MotionControllerComponent", "IsTracked");
+
+	Params::MotionControllerComponent_IsTracked Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
 }
 
 

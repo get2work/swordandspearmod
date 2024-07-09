@@ -12,8 +12,8 @@
 
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "EEffectPlay_structs.hpp"
 #include "EEffectType_structs.hpp"
+#include "EEffectPlay_structs.hpp"
 
 
 namespace SDK
@@ -39,6 +39,10 @@ public:
 	static void SetEffectHiddenInGame(int32 Handle1, bool Value1, class UObject* __WorldContext);
 	static int32 SpawnEffectUI(class UObject* WorldContext, class UObject* CallObject, const class FString& Path, const struct FTransform& Transform, const class FString& Reason, class UObject* __WorldContext);
 	static void SetEffectIgnoreVisibilityOptimize(int32 Handle, bool Ignore, class UObject* __WorldContext);
+	static void SetGlobalStoppingTime(bool StoppingTime, float PlayTime, class UObject* __WorldContext);
+	static void SetEffectStoppingTime(int32 Handle, bool StoppingTime, class UObject* __WorldContext);
+	static void SetPublicToSequence(int32 Handle, class ABP_EffectActor_C* Actor, class UObject* __WorldContext);
+	static void SetSimulateFromSequence(int32 Handle, class ABP_EffectActor_C* Actor, class UObject* __WorldContext);
 
 public:
 	static class UClass* StaticClass()

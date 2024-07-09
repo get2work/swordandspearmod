@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "CoreUObject_classes.hpp"
-#include "Engine_classes.hpp"
 #include "UMG_classes.hpp"
+#include "Engine_classes.hpp"
 #include "JsEnv_structs.hpp"
 
 
@@ -24,7 +24,7 @@ namespace SDK
 class UJSAnimGeneratedClass final : public UAnimBlueprintGeneratedClass
 {
 public:
-	uint8                                         Pad_1B7A[0x20];                                    // 0x05D0(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1BD8[0x20];                                    // 0x05D0(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -40,14 +40,113 @@ static_assert(alignof(UJSAnimGeneratedClass) == 0x000008, "Wrong alignment on UJ
 static_assert(sizeof(UJSAnimGeneratedClass) == 0x0005F0, "Wrong size on UJSAnimGeneratedClass");
 
 // Class JsEnv.DynamicDelegateProxy
-// 0x0028 (0x0058 - 0x0030)
+// 0x0078 (0x00A8 - 0x0030)
 class UDynamicDelegateProxy final : public UObject
 {
 public:
-	uint8                                         Pad_1B7B[0x28];                                    // 0x0030(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1BD9[0x78];                                    // 0x0030(0x0078)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
-	void Fire();
+	void Fire1();
+	void Fire10();
+	void Fire100();
+	void Fire11();
+	void Fire12();
+	void Fire13();
+	void Fire14();
+	void Fire15();
+	void Fire16();
+	void Fire17();
+	void Fire18();
+	void Fire19();
+	void Fire2();
+	void Fire20();
+	void Fire21();
+	void Fire22();
+	void Fire23();
+	void Fire24();
+	void Fire25();
+	void Fire26();
+	void Fire27();
+	void Fire28();
+	void Fire29();
+	void Fire3();
+	void Fire30();
+	void Fire31();
+	void Fire32();
+	void Fire33();
+	void Fire34();
+	void Fire35();
+	void Fire36();
+	void Fire37();
+	void Fire38();
+	void Fire39();
+	void Fire4();
+	void Fire40();
+	void Fire41();
+	void Fire42();
+	void Fire43();
+	void Fire44();
+	void Fire45();
+	void Fire46();
+	void Fire47();
+	void Fire48();
+	void Fire49();
+	void Fire5();
+	void Fire50();
+	void Fire51();
+	void Fire52();
+	void Fire53();
+	void Fire54();
+	void Fire55();
+	void Fire56();
+	void Fire57();
+	void Fire58();
+	void Fire59();
+	void Fire6();
+	void Fire60();
+	void Fire61();
+	void Fire62();
+	void Fire63();
+	void Fire64();
+	void Fire65();
+	void Fire66();
+	void Fire67();
+	void Fire68();
+	void Fire69();
+	void Fire7();
+	void Fire70();
+	void Fire71();
+	void Fire72();
+	void Fire73();
+	void Fire74();
+	void Fire75();
+	void Fire76();
+	void Fire77();
+	void Fire78();
+	void Fire79();
+	void Fire8();
+	void Fire80();
+	void Fire81();
+	void Fire82();
+	void Fire83();
+	void Fire84();
+	void Fire85();
+	void Fire86();
+	void Fire87();
+	void Fire88();
+	void Fire89();
+	void Fire9();
+	void Fire90();
+	void Fire91();
+	void Fire92();
+	void Fire93();
+	void Fire94();
+	void Fire95();
+	void Fire96();
+	void Fire97();
+	void Fire98();
+	void Fire99();
 
 public:
 	static class UClass* StaticClass()
@@ -60,7 +159,7 @@ public:
 	}
 };
 static_assert(alignof(UDynamicDelegateProxy) == 0x000008, "Wrong alignment on UDynamicDelegateProxy");
-static_assert(sizeof(UDynamicDelegateProxy) == 0x000058, "Wrong size on UDynamicDelegateProxy");
+static_assert(sizeof(UDynamicDelegateProxy) == 0x0000A8, "Wrong size on UDynamicDelegateProxy");
 
 // Class JsEnv.JsEnvSetting
 // 0x0060 (0x0090 - 0x0030)
@@ -71,7 +170,7 @@ public:
 	class FString                                 RawJsRootPath;                                     // 0x0040(0x0010)(Edit, ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 V8Flags;                                           // 0x0050(0x0010)(Edit, ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EV8GCType                                     MemoryWaringBehavior;                              // 0x0060(0x0001)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1B7C[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1BDA[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	uint32                                        MaxYoungGenerationSizeInMB;                        // 0x0064(0x0004)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint32                                        EditorMaxOldGenerationSizeInMB;                    // 0x0068(0x0004)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint32                                        MinorGCIdleBudgetInMicroSec;                       // 0x006C(0x0004)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -87,7 +186,8 @@ public:
 	bool                                          EnableGCHeapLayoutTrace;                           // 0x0088(0x0001)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          EnableGCHeapStatsTrace;                            // 0x0089(0x0001)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          UseRelativeScriptOrigin;                           // 0x008A(0x0001)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1B7D[0x5];                                     // 0x008B(0x0005)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	bool                                          JsAbsPathSupportPak;                               // 0x008B(0x0001)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1BDB[0x4];                                     // 0x008C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -120,6 +220,7 @@ static_assert(offsetof(UJsEnvSetting, EnableV8Print) == 0x000087, "Member 'UJsEn
 static_assert(offsetof(UJsEnvSetting, EnableGCHeapLayoutTrace) == 0x000088, "Member 'UJsEnvSetting::EnableGCHeapLayoutTrace' has a wrong offset!");
 static_assert(offsetof(UJsEnvSetting, EnableGCHeapStatsTrace) == 0x000089, "Member 'UJsEnvSetting::EnableGCHeapStatsTrace' has a wrong offset!");
 static_assert(offsetof(UJsEnvSetting, UseRelativeScriptOrigin) == 0x00008A, "Member 'UJsEnvSetting::UseRelativeScriptOrigin' has a wrong offset!");
+static_assert(offsetof(UJsEnvSetting, JsAbsPathSupportPak) == 0x00008B, "Member 'UJsEnvSetting::JsAbsPathSupportPak' has a wrong offset!");
 
 // Class JsEnv.ExtensionMethods
 // 0x0000 (0x0030 - 0x0030)
@@ -143,7 +244,7 @@ static_assert(sizeof(UExtensionMethods) == 0x000030, "Wrong size on UExtensionMe
 class UJSGeneratedClass final : public UBlueprintGeneratedClass
 {
 public:
-	uint8                                         Pad_1B7E[0x20];                                    // 0x0338(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1BDC[0x20];                                    // 0x0338(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -163,7 +264,7 @@ static_assert(sizeof(UJSGeneratedClass) == 0x000358, "Wrong size on UJSGenerated
 class UJSGeneratedFunction final : public UFunction
 {
 public:
-	uint8                                         Pad_1B7F[0x20];                                    // 0x00E8(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1BDD[0x20];                                    // 0x00E8(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -183,7 +284,7 @@ static_assert(sizeof(UJSGeneratedFunction) == 0x000108, "Wrong size on UJSGenera
 class UJSWidgetGeneratedClass final : public UWidgetBlueprintGeneratedClass
 {
 public:
-	uint8                                         Pad_1B80[0x20];                                    // 0x0378(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1BDE[0x20];                                    // 0x0378(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -199,12 +300,11 @@ static_assert(alignof(UJSWidgetGeneratedClass) == 0x000008, "Wrong alignment on 
 static_assert(sizeof(UJSWidgetGeneratedClass) == 0x000398, "Wrong size on UJSWidgetGeneratedClass");
 
 // Class JsEnv.KuroPreloadJSCallback
-// 0x0018 (0x0048 - 0x0030)
+// 0x0028 (0x0058 - 0x0030)
 class UKuroPreloadJSCallback final : public UObject
 {
 public:
-	TDelegate<void()>                             CompletedDelegate;                                 // 0x0030(0x0014)(ZeroConstructor, InstancedReference, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1B81[0x4];                                     // 0x0044(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             CompletedDelegate;                                 // 0x0030(0x0028)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -217,7 +317,7 @@ public:
 	}
 };
 static_assert(alignof(UKuroPreloadJSCallback) == 0x000008, "Wrong alignment on UKuroPreloadJSCallback");
-static_assert(sizeof(UKuroPreloadJSCallback) == 0x000048, "Wrong size on UKuroPreloadJSCallback");
+static_assert(sizeof(UKuroPreloadJSCallback) == 0x000058, "Wrong size on UKuroPreloadJSCallback");
 static_assert(offsetof(UKuroPreloadJSCallback, CompletedDelegate) == 0x000030, "Member 'UKuroPreloadJSCallback::CompletedDelegate' has a wrong offset!");
 
 // Class JsEnv.TypeScriptBlueprint
@@ -242,9 +342,9 @@ static_assert(sizeof(UTypeScriptBlueprint) == 0x0000A8, "Wrong size on UTypeScri
 class UTypeScriptGeneratedClass final : public UBlueprintGeneratedClass
 {
 public:
-	uint8                                         Pad_1B82[0x69];                                    // 0x0338(0x0069)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1BDF[0x69];                                    // 0x0338(0x0069)(Fixing Size After Last Property [ Dumper-7 ])
 	bool                                          HasConstructor;                                    // 0x03A1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1B83[0x6];                                     // 0x03A2(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1BE0[0x6];                                     // 0x03A2(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()

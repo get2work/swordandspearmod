@@ -39,7 +39,7 @@ static_assert(sizeof(AT4MLandscapeActor) == 0x0002B0, "Wrong size on AT4MLandsca
 static_assert(offsetof(AT4MLandscapeActor, T4MLandscapeComponent) == 0x0002A8, "Member 'AT4MLandscapeActor::T4MLandscapeComponent' has a wrong offset!");
 
 // Class T4MRuntime.T4MLandscapeComponent
-// 0x0090 (0x0620 - 0x0590)
+// 0x00A0 (0x0630 - 0x0590)
 class UT4MLandscapeComponent final : public UStaticMeshComponent
 {
 public:
@@ -49,22 +49,26 @@ public:
 	int32                                         ComponentSizeQuads;                                // 0x05A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         SubsectionSizeQuads;                               // 0x05A4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         NumSubsections;                                    // 0x05A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_22FD[0x4];                                     // 0x05AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2357[0x4];                                     // 0x05AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector4                               WeightmapScaleBias;                                // 0x05B0(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         WeightmapSubsectionOffset;                         // 0x05C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         HeightmapSubsectionOffsetU;                        // 0x05C4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         HeightmapSubsectionOffsetV;                        // 0x05C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_22FE[0x4];                                     // 0x05CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2358[0x4];                                     // 0x05CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector4                               HeightmapScaleBias;                                // 0x05D0(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         BlendableLayerMask;                                // 0x05E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_22FF[0x3];                                     // 0x05E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2359[0x3];                                     // 0x05E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         StaticLightingLOD;                                 // 0x05E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         StaticLightingResolution;                          // 0x05E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2300[0x4];                                     // 0x05EC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_235A[0x4];                                     // 0x05EC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UTexture2D*                             NormalmapTexture;                                  // 0x05F0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, TextExportTransient, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TArray<class UTexture2D*>                     WeightmapTextures;                                 // 0x05F8(0x0010)(ZeroConstructor, TextExportTransient, NativeAccessSpecifierPublic)
 	class UTexture2D*                             IndexmapTexture;                                   // 0x0608(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, TextExportTransient, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UMaterialInstanceConstant*>      MaterialInstances;                                 // 0x0610(0x0010)(ZeroConstructor, TextExportTransient, NativeAccessSpecifierPrivate)
+	TArray<struct FVector4>                       LandscapeLayerParams;                              // 0x0610(0x0010)(ZeroConstructor, TextExportTransient, NativeAccessSpecifierPublic)
+	TArray<class UMaterialInstanceConstant*>      MaterialInstances;                                 // 0x0620(0x0010)(ZeroConstructor, TextExportTransient, NativeAccessSpecifierPrivate)
+
+public:
+	void GenerateLandscapeLayerParams(bool bMarkRenderStateDirty);
 
 public:
 	static class UClass* StaticClass()
@@ -77,7 +81,7 @@ public:
 	}
 };
 static_assert(alignof(UT4MLandscapeComponent) == 0x000010, "Wrong alignment on UT4MLandscapeComponent");
-static_assert(sizeof(UT4MLandscapeComponent) == 0x000620, "Wrong size on UT4MLandscapeComponent");
+static_assert(sizeof(UT4MLandscapeComponent) == 0x000630, "Wrong size on UT4MLandscapeComponent");
 static_assert(offsetof(UT4MLandscapeComponent, MapBuildDataId) == 0x000588, "Member 'UT4MLandscapeComponent::MapBuildDataId' has a wrong offset!");
 static_assert(offsetof(UT4MLandscapeComponent, SectionBaseX) == 0x000598, "Member 'UT4MLandscapeComponent::SectionBaseX' has a wrong offset!");
 static_assert(offsetof(UT4MLandscapeComponent, SectionBaseY) == 0x00059C, "Member 'UT4MLandscapeComponent::SectionBaseY' has a wrong offset!");
@@ -95,7 +99,8 @@ static_assert(offsetof(UT4MLandscapeComponent, StaticLightingResolution) == 0x00
 static_assert(offsetof(UT4MLandscapeComponent, NormalmapTexture) == 0x0005F0, "Member 'UT4MLandscapeComponent::NormalmapTexture' has a wrong offset!");
 static_assert(offsetof(UT4MLandscapeComponent, WeightmapTextures) == 0x0005F8, "Member 'UT4MLandscapeComponent::WeightmapTextures' has a wrong offset!");
 static_assert(offsetof(UT4MLandscapeComponent, IndexmapTexture) == 0x000608, "Member 'UT4MLandscapeComponent::IndexmapTexture' has a wrong offset!");
-static_assert(offsetof(UT4MLandscapeComponent, MaterialInstances) == 0x000610, "Member 'UT4MLandscapeComponent::MaterialInstances' has a wrong offset!");
+static_assert(offsetof(UT4MLandscapeComponent, LandscapeLayerParams) == 0x000610, "Member 'UT4MLandscapeComponent::LandscapeLayerParams' has a wrong offset!");
+static_assert(offsetof(UT4MLandscapeComponent, MaterialInstances) == 0x000620, "Member 'UT4MLandscapeComponent::MaterialInstances' has a wrong offset!");
 
 }
 

@@ -18,31 +18,43 @@ namespace SDK::Params
 {
 
 // Function TASdkPlugin.ThinkingAnalytics.CalibrateTime
-// 0x0018 (0x0018 - 0x0000)
+// 0x0030 (0x0030 - 0x0000)
 struct ThinkingAnalytics_CalibrateTime final
 {
 public:
-	TDelegate<void(int32 Index)>                  OnTimeCalibrated;                                  // 0x0000(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-	int32                                         Param_Index;                                       // 0x0014(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(int32 Index)>                  OnTimeCalibrated;                                  // 0x0000(0x0028)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+	int32                                         Param_Index;                                       // 0x0028(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1CEC[0x4];                                     // 0x002C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_CalibrateTime) == 0x000004, "Wrong alignment on ThinkingAnalytics_CalibrateTime");
-static_assert(sizeof(ThinkingAnalytics_CalibrateTime) == 0x000018, "Wrong size on ThinkingAnalytics_CalibrateTime");
+static_assert(sizeof(ThinkingAnalytics_CalibrateTime) == 0x000030, "Wrong size on ThinkingAnalytics_CalibrateTime");
 static_assert(offsetof(ThinkingAnalytics_CalibrateTime, OnTimeCalibrated) == 0x000000, "Member 'ThinkingAnalytics_CalibrateTime::OnTimeCalibrated' has a wrong offset!");
-static_assert(offsetof(ThinkingAnalytics_CalibrateTime, Param_Index) == 0x000014, "Member 'ThinkingAnalytics_CalibrateTime::Param_Index' has a wrong offset!");
+static_assert(offsetof(ThinkingAnalytics_CalibrateTime, Param_Index) == 0x000028, "Member 'ThinkingAnalytics_CalibrateTime::Param_Index' has a wrong offset!");
 
 // Function TASdkPlugin.ThinkingAnalytics.CreateSimpleInstance
-// 0x0080 (0x0080 - 0x0000)
+// 0x0098 (0x0098 - 0x0000)
 struct ThinkingAnalytics_CreateSimpleInstance final
 {
 public:
-	struct FCreateInstanceParam                   Param;                                             // 0x0000(0x0078)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x0078(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CAB[0x7];                                     // 0x0079(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FCreateInstanceParam                   Param;                                             // 0x0000(0x0090)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0090(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1CED[0x7];                                     // 0x0091(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_CreateSimpleInstance) == 0x000008, "Wrong alignment on ThinkingAnalytics_CreateSimpleInstance");
-static_assert(sizeof(ThinkingAnalytics_CreateSimpleInstance) == 0x000080, "Wrong size on ThinkingAnalytics_CreateSimpleInstance");
+static_assert(sizeof(ThinkingAnalytics_CreateSimpleInstance) == 0x000098, "Wrong size on ThinkingAnalytics_CreateSimpleInstance");
 static_assert(offsetof(ThinkingAnalytics_CreateSimpleInstance, Param) == 0x000000, "Member 'ThinkingAnalytics_CreateSimpleInstance::Param' has a wrong offset!");
-static_assert(offsetof(ThinkingAnalytics_CreateSimpleInstance, ReturnValue) == 0x000078, "Member 'ThinkingAnalytics_CreateSimpleInstance::ReturnValue' has a wrong offset!");
+static_assert(offsetof(ThinkingAnalytics_CreateSimpleInstance, ReturnValue) == 0x000090, "Member 'ThinkingAnalytics_CreateSimpleInstance::ReturnValue' has a wrong offset!");
+
+// Function TASdkPlugin.ThinkingAnalytics.DestroyAllInstance
+// 0x0001 (0x0001 - 0x0000)
+struct ThinkingAnalytics_DestroyAllInstance final
+{
+public:
+	bool                                          Param_Flush;                                       // 0x0000(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(ThinkingAnalytics_DestroyAllInstance) == 0x000001, "Wrong alignment on ThinkingAnalytics_DestroyAllInstance");
+static_assert(sizeof(ThinkingAnalytics_DestroyAllInstance) == 0x000001, "Wrong size on ThinkingAnalytics_DestroyAllInstance");
+static_assert(offsetof(ThinkingAnalytics_DestroyAllInstance, Param_Flush) == 0x000000, "Member 'ThinkingAnalytics_DestroyAllInstance::Param_Flush' has a wrong offset!");
 
 // Function TASdkPlugin.ThinkingAnalytics.DestroyInstance
 // 0x0008 (0x0008 - 0x0000)
@@ -51,7 +63,7 @@ struct ThinkingAnalytics_DestroyInstance final
 public:
 	int32                                         Param_Index;                                       // 0x0000(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Param_Flush;                                       // 0x0004(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CAC[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CEE[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_DestroyInstance) == 0x000004, "Wrong alignment on ThinkingAnalytics_DestroyInstance");
 static_assert(sizeof(ThinkingAnalytics_DestroyInstance) == 0x000008, "Wrong size on ThinkingAnalytics_DestroyInstance");
@@ -76,7 +88,7 @@ struct ThinkingAnalytics_EnableAutoTrackWithType final
 public:
 	TArray<class FString>                         EventTypeList;                                     // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CAD[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CEF[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_EnableAutoTrackWithType) == 0x000008, "Wrong alignment on ThinkingAnalytics_EnableAutoTrackWithType");
 static_assert(sizeof(ThinkingAnalytics_EnableAutoTrackWithType) == 0x000018, "Wrong size on ThinkingAnalytics_EnableAutoTrackWithType");
@@ -91,7 +103,7 @@ public:
 	TArray<class FString>                         EventTypeList;                                     // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	class FString                                 Properties;                                        // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0020(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CAE[0x4];                                     // 0x0024(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CF0[0x4];                                     // 0x0024(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_EnableAutoTrackWithTypeAndProperties) == 0x000008, "Wrong alignment on ThinkingAnalytics_EnableAutoTrackWithTypeAndProperties");
 static_assert(sizeof(ThinkingAnalytics_EnableAutoTrackWithTypeAndProperties) == 0x000028, "Wrong size on ThinkingAnalytics_EnableAutoTrackWithTypeAndProperties");
@@ -106,7 +118,7 @@ struct ThinkingAnalytics_EnableThirdPartySharing final
 public:
 	TArray<class FString>                         EventTypeList;                                     // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CAF[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CF1[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_EnableThirdPartySharing) == 0x000008, "Wrong alignment on ThinkingAnalytics_EnableThirdPartySharing");
 static_assert(sizeof(ThinkingAnalytics_EnableThirdPartySharing) == 0x000018, "Wrong size on ThinkingAnalytics_EnableThirdPartySharing");
@@ -119,7 +131,7 @@ struct ThinkingAnalytics_EnableTracking final
 {
 public:
 	bool                                          bIsEnable;                                         // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CB0[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CF2[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Param_Index;                                       // 0x0004(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(ThinkingAnalytics_EnableTracking) == 0x000004, "Wrong alignment on ThinkingAnalytics_EnableTracking");
@@ -137,6 +149,20 @@ public:
 static_assert(alignof(ThinkingAnalytics_Flush) == 0x000004, "Wrong alignment on ThinkingAnalytics_Flush");
 static_assert(sizeof(ThinkingAnalytics_Flush) == 0x000004, "Wrong size on ThinkingAnalytics_Flush");
 static_assert(offsetof(ThinkingAnalytics_Flush, Param_Index) == 0x000000, "Member 'ThinkingAnalytics_Flush::Param_Index' has a wrong offset!");
+
+// Function TASdkPlugin.ThinkingAnalytics.GetAppId
+// 0x0018 (0x0018 - 0x0000)
+struct ThinkingAnalytics_GetAppId final
+{
+public:
+	int32                                         Param_Index;                                       // 0x0000(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1CF3[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 ReturnValue;                                       // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(ThinkingAnalytics_GetAppId) == 0x000008, "Wrong alignment on ThinkingAnalytics_GetAppId");
+static_assert(sizeof(ThinkingAnalytics_GetAppId) == 0x000018, "Wrong size on ThinkingAnalytics_GetAppId");
+static_assert(offsetof(ThinkingAnalytics_GetAppId, Param_Index) == 0x000000, "Member 'ThinkingAnalytics_GetAppId::Param_Index' has a wrong offset!");
+static_assert(offsetof(ThinkingAnalytics_GetAppId, ReturnValue) == 0x000008, "Member 'ThinkingAnalytics_GetAppId::ReturnValue' has a wrong offset!");
 
 // Function TASdkPlugin.ThinkingAnalytics.GetCurrentCPUSampledAvgFrequency
 // 0x0004 (0x0004 - 0x0000)
@@ -166,7 +192,7 @@ struct ThinkingAnalytics_GetDeviceId final
 {
 public:
 	int32                                         Param_Index;                                       // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CB1[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CF4[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 ReturnValue;                                       // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(ThinkingAnalytics_GetDeviceId) == 0x000008, "Wrong alignment on ThinkingAnalytics_GetDeviceId");
@@ -180,7 +206,7 @@ struct ThinkingAnalytics_GetDistinctId final
 {
 public:
 	int32                                         Param_Index;                                       // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CB2[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CF5[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 ReturnValue;                                       // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(ThinkingAnalytics_GetDistinctId) == 0x000008, "Wrong alignment on ThinkingAnalytics_GetDistinctId");
@@ -205,7 +231,7 @@ struct ThinkingAnalytics_GetPresetProperties final
 {
 public:
 	int32                                         Param_Index;                                       // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CB3[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CF6[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 ReturnValue;                                       // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(ThinkingAnalytics_GetPresetProperties) == 0x000008, "Wrong alignment on ThinkingAnalytics_GetPresetProperties");
@@ -213,13 +239,27 @@ static_assert(sizeof(ThinkingAnalytics_GetPresetProperties) == 0x000018, "Wrong 
 static_assert(offsetof(ThinkingAnalytics_GetPresetProperties, Param_Index) == 0x000000, "Member 'ThinkingAnalytics_GetPresetProperties::Param_Index' has a wrong offset!");
 static_assert(offsetof(ThinkingAnalytics_GetPresetProperties, ReturnValue) == 0x000008, "Member 'ThinkingAnalytics_GetPresetProperties::ReturnValue' has a wrong offset!");
 
+// Function TASdkPlugin.ThinkingAnalytics.GetServerUrl
+// 0x0018 (0x0018 - 0x0000)
+struct ThinkingAnalytics_GetServerUrl final
+{
+public:
+	int32                                         Param_Index;                                       // 0x0000(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1CF7[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 ReturnValue;                                       // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(ThinkingAnalytics_GetServerUrl) == 0x000008, "Wrong alignment on ThinkingAnalytics_GetServerUrl");
+static_assert(sizeof(ThinkingAnalytics_GetServerUrl) == 0x000018, "Wrong size on ThinkingAnalytics_GetServerUrl");
+static_assert(offsetof(ThinkingAnalytics_GetServerUrl, Param_Index) == 0x000000, "Member 'ThinkingAnalytics_GetServerUrl::Param_Index' has a wrong offset!");
+static_assert(offsetof(ThinkingAnalytics_GetServerUrl, ReturnValue) == 0x000008, "Member 'ThinkingAnalytics_GetServerUrl::ReturnValue' has a wrong offset!");
+
 // Function TASdkPlugin.ThinkingAnalytics.GetSuperProperties
 // 0x0018 (0x0018 - 0x0000)
 struct ThinkingAnalytics_GetSuperProperties final
 {
 public:
 	int32                                         Param_Index;                                       // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CB4[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CF8[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 ReturnValue;                                       // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(ThinkingAnalytics_GetSuperProperties) == 0x000008, "Wrong alignment on ThinkingAnalytics_GetSuperProperties");
@@ -245,7 +285,7 @@ struct ThinkingAnalytics_HasInstanceInitialized final
 public:
 	int32                                         Param_Index;                                       // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0004(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CB5[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CF9[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_HasInstanceInitialized) == 0x000004, "Wrong alignment on ThinkingAnalytics_HasInstanceInitialized");
 static_assert(sizeof(ThinkingAnalytics_HasInstanceInitialized) == 0x000008, "Wrong size on ThinkingAnalytics_HasInstanceInitialized");
@@ -259,7 +299,7 @@ struct ThinkingAnalytics_HasInstanceTimeCalibrated final
 public:
 	int32                                         Param_Index;                                       // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0004(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CB6[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CFA[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_HasInstanceTimeCalibrated) == 0x000004, "Wrong alignment on ThinkingAnalytics_HasInstanceTimeCalibrated");
 static_assert(sizeof(ThinkingAnalytics_HasInstanceTimeCalibrated) == 0x000008, "Wrong size on ThinkingAnalytics_HasInstanceTimeCalibrated");
@@ -273,7 +313,7 @@ struct ThinkingAnalytics_Identify final
 public:
 	class FString                                 DistinctId;                                        // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CB7[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CFB[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_Identify) == 0x000008, "Wrong alignment on ThinkingAnalytics_Identify");
 static_assert(sizeof(ThinkingAnalytics_Identify) == 0x000018, "Wrong size on ThinkingAnalytics_Identify");
@@ -281,35 +321,44 @@ static_assert(offsetof(ThinkingAnalytics_Identify, DistinctId) == 0x000000, "Mem
 static_assert(offsetof(ThinkingAnalytics_Identify, Param_Index) == 0x000010, "Member 'ThinkingAnalytics_Identify::Param_Index' has a wrong offset!");
 
 // Function TASdkPlugin.ThinkingAnalytics.Initialize
-// 0x0002 (0x0002 - 0x0000)
+// 0x0001 (0x0001 - 0x0000)
 struct ThinkingAnalytics_Initialize final
 {
 public:
-	bool                                          bUseUtf8;                                          // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x0001(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(ThinkingAnalytics_Initialize) == 0x000001, "Wrong alignment on ThinkingAnalytics_Initialize");
-static_assert(sizeof(ThinkingAnalytics_Initialize) == 0x000002, "Wrong size on ThinkingAnalytics_Initialize");
-static_assert(offsetof(ThinkingAnalytics_Initialize, bUseUtf8) == 0x000000, "Member 'ThinkingAnalytics_Initialize::bUseUtf8' has a wrong offset!");
-static_assert(offsetof(ThinkingAnalytics_Initialize, ReturnValue) == 0x000001, "Member 'ThinkingAnalytics_Initialize::ReturnValue' has a wrong offset!");
+static_assert(sizeof(ThinkingAnalytics_Initialize) == 0x000001, "Wrong size on ThinkingAnalytics_Initialize");
+static_assert(offsetof(ThinkingAnalytics_Initialize, ReturnValue) == 0x000000, "Member 'ThinkingAnalytics_Initialize::ReturnValue' has a wrong offset!");
 
 // Function TASdkPlugin.ThinkingAnalytics.InitializeDefaultInsWithURL_Appid
-// 0x0028 (0x0028 - 0x0000)
+// 0x0038 (0x0038 - 0x0000)
 struct ThinkingAnalytics_InitializeDefaultInsWithURL_Appid final
 {
 public:
 	class FString                                 ServerURL;                                         // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 Appid;                                             // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bUseUtf8;                                          // 0x0020(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x0021(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CB8[0x6];                                     // 0x0022(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	float                                         ExitWaitTime;                                      // 0x0020(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         MaxPendingLog;                                     // 0x0024(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SendHttpTimeout;                                   // 0x0028(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bExitFlush;                                        // 0x002C(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1CFC[0x3];                                     // 0x002D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CalibrateIntervalTime;                             // 0x0030(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bCalibratedStopTimer;                              // 0x0034(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0035(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1CFD[0x2];                                     // 0x0036(0x0002)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid) == 0x000008, "Wrong alignment on ThinkingAnalytics_InitializeDefaultInsWithURL_Appid");
-static_assert(sizeof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid) == 0x000028, "Wrong size on ThinkingAnalytics_InitializeDefaultInsWithURL_Appid");
+static_assert(sizeof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid) == 0x000038, "Wrong size on ThinkingAnalytics_InitializeDefaultInsWithURL_Appid");
 static_assert(offsetof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid, ServerURL) == 0x000000, "Member 'ThinkingAnalytics_InitializeDefaultInsWithURL_Appid::ServerURL' has a wrong offset!");
 static_assert(offsetof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid, Appid) == 0x000010, "Member 'ThinkingAnalytics_InitializeDefaultInsWithURL_Appid::Appid' has a wrong offset!");
-static_assert(offsetof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid, bUseUtf8) == 0x000020, "Member 'ThinkingAnalytics_InitializeDefaultInsWithURL_Appid::bUseUtf8' has a wrong offset!");
-static_assert(offsetof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid, ReturnValue) == 0x000021, "Member 'ThinkingAnalytics_InitializeDefaultInsWithURL_Appid::ReturnValue' has a wrong offset!");
+static_assert(offsetof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid, ExitWaitTime) == 0x000020, "Member 'ThinkingAnalytics_InitializeDefaultInsWithURL_Appid::ExitWaitTime' has a wrong offset!");
+static_assert(offsetof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid, MaxPendingLog) == 0x000024, "Member 'ThinkingAnalytics_InitializeDefaultInsWithURL_Appid::MaxPendingLog' has a wrong offset!");
+static_assert(offsetof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid, SendHttpTimeout) == 0x000028, "Member 'ThinkingAnalytics_InitializeDefaultInsWithURL_Appid::SendHttpTimeout' has a wrong offset!");
+static_assert(offsetof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid, bExitFlush) == 0x00002C, "Member 'ThinkingAnalytics_InitializeDefaultInsWithURL_Appid::bExitFlush' has a wrong offset!");
+static_assert(offsetof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid, CalibrateIntervalTime) == 0x000030, "Member 'ThinkingAnalytics_InitializeDefaultInsWithURL_Appid::CalibrateIntervalTime' has a wrong offset!");
+static_assert(offsetof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid, bCalibratedStopTimer) == 0x000034, "Member 'ThinkingAnalytics_InitializeDefaultInsWithURL_Appid::bCalibratedStopTimer' has a wrong offset!");
+static_assert(offsetof(ThinkingAnalytics_InitializeDefaultInsWithURL_Appid, ReturnValue) == 0x000035, "Member 'ThinkingAnalytics_InitializeDefaultInsWithURL_Appid::ReturnValue' has a wrong offset!");
 
 // Function TASdkPlugin.ThinkingAnalytics.InitializeEncryptInstance
 // 0x0078 (0x0078 - 0x0000)
@@ -320,13 +369,13 @@ public:
 	class FString                                 Serverurl;                                         // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ETAMode                                       Mode;                                              // 0x0020(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableLog;                                        // 0x0021(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CB9[0x6];                                     // 0x0022(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CFE[0x6];                                     // 0x0022(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 TimeZone;                                          // 0x0028(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableEncrypt;                                    // 0x0038(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CBA[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CFF[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 EncryptPublicKey;                                  // 0x0040(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         EncryptVersion;                                    // 0x0050(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CBB[0x4];                                     // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D00[0x4];                                     // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 SymmetricEncryption;                               // 0x0058(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 AsymmetricEncryption;                              // 0x0068(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
@@ -350,7 +399,7 @@ struct ThinkingAnalytics_Login final
 public:
 	class FString                                 AccountId;                                         // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CBC[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D01[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_Login) == 0x000008, "Wrong alignment on ThinkingAnalytics_Login");
 static_assert(sizeof(ThinkingAnalytics_Login) == 0x000018, "Wrong size on ThinkingAnalytics_Login");
@@ -410,7 +459,7 @@ struct ThinkingAnalytics_TimeEvent final
 public:
 	class FString                                 EventName;                                         // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CBD[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D02[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_TimeEvent) == 0x000008, "Wrong alignment on ThinkingAnalytics_TimeEvent");
 static_assert(sizeof(ThinkingAnalytics_TimeEvent) == 0x000018, "Wrong size on ThinkingAnalytics_TimeEvent");
@@ -423,7 +472,7 @@ struct ThinkingAnalytics_ToggleSampleCPUFrequency final
 {
 public:
 	bool                                          bActive;                                           // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CBE[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D03[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         SampleInterval;                                    // 0x0004(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(ThinkingAnalytics_ToggleSampleCPUFrequency) == 0x000004, "Wrong alignment on ThinkingAnalytics_ToggleSampleCPUFrequency");
@@ -440,7 +489,7 @@ public:
 	class FString                                 Properties;                                        // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0020(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0024(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CBF[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D04[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_Track) == 0x000008, "Wrong alignment on ThinkingAnalytics_Track");
 static_assert(sizeof(ThinkingAnalytics_Track) == 0x000028, "Wrong size on ThinkingAnalytics_Track");
@@ -458,7 +507,7 @@ public:
 	struct FArrayBuffer                           Properties;                                        // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0020(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0024(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CC0[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D05[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_Track_Utf8) == 0x000008, "Wrong alignment on ThinkingAnalytics_Track_Utf8");
 static_assert(sizeof(ThinkingAnalytics_Track_Utf8) == 0x000028, "Wrong size on ThinkingAnalytics_Track_Utf8");
@@ -476,7 +525,7 @@ public:
 	class FString                                 Properties;                                        // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0020(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0024(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CC1[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D06[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_TrackFirst) == 0x000008, "Wrong alignment on ThinkingAnalytics_TrackFirst");
 static_assert(sizeof(ThinkingAnalytics_TrackFirst) == 0x000028, "Wrong size on ThinkingAnalytics_TrackFirst");
@@ -495,7 +544,7 @@ public:
 	class FString                                 FirstCheckId;                                      // 0x0020(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0030(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0034(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CC2[0x3];                                     // 0x0035(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D07[0x3];                                     // 0x0035(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_TrackFirstWithId) == 0x000008, "Wrong alignment on ThinkingAnalytics_TrackFirstWithId");
 static_assert(sizeof(ThinkingAnalytics_TrackFirstWithId) == 0x000038, "Wrong size on ThinkingAnalytics_TrackFirstWithId");
@@ -515,7 +564,7 @@ public:
 	class FString                                 EventId;                                           // 0x0020(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0030(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0034(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CC3[0x3];                                     // 0x0035(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D08[0x3];                                     // 0x0035(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_TrackOverwrite) == 0x000008, "Wrong alignment on ThinkingAnalytics_TrackOverwrite");
 static_assert(sizeof(ThinkingAnalytics_TrackOverwrite) == 0x000038, "Wrong size on ThinkingAnalytics_TrackOverwrite");
@@ -535,7 +584,7 @@ public:
 	class FString                                 EventId;                                           // 0x0020(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0030(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0034(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CC4[0x3];                                     // 0x0035(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D09[0x3];                                     // 0x0035(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_TrackUpdate) == 0x000008, "Wrong alignment on ThinkingAnalytics_TrackUpdate");
 static_assert(sizeof(ThinkingAnalytics_TrackUpdate) == 0x000038, "Wrong size on ThinkingAnalytics_TrackUpdate");
@@ -567,7 +616,7 @@ struct ThinkingAnalytics_UserAppend final
 public:
 	class FString                                 Properties;                                        // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CC5[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D0A[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_UserAppend) == 0x000008, "Wrong alignment on ThinkingAnalytics_UserAppend");
 static_assert(sizeof(ThinkingAnalytics_UserAppend) == 0x000018, "Wrong size on ThinkingAnalytics_UserAppend");
@@ -592,7 +641,7 @@ struct ThinkingAnalytics_UserSet final
 public:
 	class FString                                 Properties;                                        // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CC6[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D0B[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_UserSet) == 0x000008, "Wrong alignment on ThinkingAnalytics_UserSet");
 static_assert(sizeof(ThinkingAnalytics_UserSet) == 0x000018, "Wrong size on ThinkingAnalytics_UserSet");
@@ -606,7 +655,7 @@ struct ThinkingAnalytics_UserSetOnce final
 public:
 	class FString                                 Properties;                                        // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CC7[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D0C[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_UserSetOnce) == 0x000008, "Wrong alignment on ThinkingAnalytics_UserSetOnce");
 static_assert(sizeof(ThinkingAnalytics_UserSetOnce) == 0x000018, "Wrong size on ThinkingAnalytics_UserSetOnce");
@@ -620,7 +669,7 @@ struct ThinkingAnalytics_UserUniqueAppend final
 public:
 	class FString                                 Properties;                                        // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CC8[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D0D[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_UserUniqueAppend) == 0x000008, "Wrong alignment on ThinkingAnalytics_UserUniqueAppend");
 static_assert(sizeof(ThinkingAnalytics_UserUniqueAppend) == 0x000018, "Wrong size on ThinkingAnalytics_UserUniqueAppend");
@@ -634,7 +683,7 @@ struct ThinkingAnalytics_UserUnset final
 public:
 	class FString                                 Property;                                          // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Param_Index;                                       // 0x0010(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CC9[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D0E[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(ThinkingAnalytics_UserUnset) == 0x000008, "Wrong alignment on ThinkingAnalytics_UserUnset");
 static_assert(sizeof(ThinkingAnalytics_UserUnset) == 0x000018, "Wrong size on ThinkingAnalytics_UserUnset");

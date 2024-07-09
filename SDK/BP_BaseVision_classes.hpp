@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "TsBaseCharacter_classes.hpp"
+#include "Engine_structs.hpp"
 
 
 namespace SDK
@@ -22,7 +22,7 @@ namespace SDK
 class ABP_BaseVision_C : public ATsBaseCharacter_C
 {
 public:
-	uint8                                         Pad_2C7A[0x7];                                     // 0x0771(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_395C[0x7];                                     // 0x0771(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame_BP_BaseVision_C;                    // 0x0778(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:

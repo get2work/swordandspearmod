@@ -74,6 +74,31 @@ void UKuroChainComponent::InitChain()
 }
 
 
+// Function KuroComponent.KuroCharacterAnimationComponent.AddModelLocation
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector                          Offset                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroCharacterAnimationComponent::AddModelLocation(const struct FVector& Offset)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("KuroCharacterAnimationComponent", "AddModelLocation");
+
+	Params::KuroCharacterAnimationComponent_AddModelLocation Parms{};
+
+	Parms.Offset = std::move(Offset);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function KuroComponent.KuroCharacterAnimationComponent.AddModelQuat
 // (Final, Native, Public, HasDefaults, BlueprintCallable)
 // Parameters:
@@ -123,6 +148,25 @@ void UKuroCharacterAnimationComponent::GetTransformOffsetInWorld(const struct FT
 	Func->FunctionFlags |= 0x400;
 
 	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroComponent.KuroCharacterAnimationComponent.ResetModelLocation
+// (Final, Native, Public, BlueprintCallable)
+
+void UKuroCharacterAnimationComponent::ResetModelLocation()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("KuroCharacterAnimationComponent", "ResetModelLocation");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
 
 	Func->FunctionFlags = Flgs;
 }
@@ -340,8 +384,10 @@ void UKuroSceneItemGuidePathComponent::StartTick(const struct FLinearColor& Norm
 // struct FVector                          Loc                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   MoveTime                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   WaitTime                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   MaxSpeed                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Acceleration                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UKuroSceneItemMoveComponent::AddMoveTarget(const struct FVector& Loc, float MoveTime, float WaitTime)
+void UKuroSceneItemMoveComponent::AddMoveTarget(const struct FVector& Loc, float MoveTime, float WaitTime, float MaxSpeed, float Acceleration)
 {
 	static class UFunction* Func = nullptr;
 
@@ -353,6 +399,8 @@ void UKuroSceneItemMoveComponent::AddMoveTarget(const struct FVector& Loc, float
 	Parms.Loc = std::move(Loc);
 	Parms.MoveTime = MoveTime;
 	Parms.WaitTime = WaitTime;
+	Parms.MaxSpeed = MaxSpeed;
+	Parms.Acceleration = Acceleration;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -394,6 +442,39 @@ bool UKuroSceneItemMoveComponent::AddRotationStep(const struct FRotator& BeginRo
 	UObject::ProcessEvent(Func, &Parms);
 
 	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroComponent.KuroSceneItemMoveComponent.GetNextMoveTarget
+// (Final, Native, Public, HasOutParams, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector                          NextTarget                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FVector                          CurrentVelocity                                        (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroSceneItemMoveComponent::GetNextMoveTarget(struct FVector* NextTarget, struct FVector* CurrentVelocity)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("KuroSceneItemMoveComponent", "GetNextMoveTarget");
+
+	Params::KuroSceneItemMoveComponent_GetNextMoveTarget Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	if (NextTarget != nullptr)
+		*NextTarget = std::move(Parms.NextTarget);
+
+	if (CurrentVelocity != nullptr)
+		*CurrentVelocity = std::move(Parms.CurrentVelocity);
 
 	return Parms.ReturnValue;
 }
@@ -556,6 +637,25 @@ bool UKuroSceneItemMoveComponent::StartRotate()
 }
 
 
+// Function KuroComponent.KuroSceneItemMoveComponent.StopAllMove
+// (Final, Native, Public, BlueprintCallable)
+
+void UKuroSceneItemMoveComponent::StopAllMove()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("KuroSceneItemMoveComponent", "StopAllMove");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function KuroComponent.KuroSceneItemMoveComponent.StopRotate
 // (Final, Native, Public)
 // Parameters:
@@ -572,6 +672,31 @@ bool UKuroSceneItemMoveComponent::StopRotate(EKuroSceneItemStopRotateMethod Stop
 	Params::KuroSceneItemMoveComponent_StopRotate Parms{};
 
 	Parms.StopMethod = StopMethod;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroComponent.KuroSceneItemMoveComponent.GetSimpleRunState
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// ESimpleRunState                         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+ESimpleRunState UKuroSceneItemMoveComponent::GetSimpleRunState() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("KuroSceneItemMoveComponent", "GetSimpleRunState");
+
+	Params::KuroSceneItemMoveComponent_GetSimpleRunState Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;

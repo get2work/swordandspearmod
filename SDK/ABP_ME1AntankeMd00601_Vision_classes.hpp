@@ -17,7 +17,7 @@ namespace SDK
 {
 
 // AnimBlueprintGeneratedClass ABP_ME1AntankeMd00601_Vision.ABP_ME1AntankeMd00601_Vision_C
-// 0x0000 (0x22D0 - 0x22D0)
+// 0x0000 (0x2320 - 0x2320)
 class UABP_ME1AntankeMd00601_Vision_C final : public UABP_VisionCommon_C
 {
 public:
@@ -31,7 +31,7 @@ public:
 	}
 };
 static_assert(alignof(UABP_ME1AntankeMd00601_Vision_C) == 0x000010, "Wrong alignment on UABP_ME1AntankeMd00601_Vision_C");
-static_assert(sizeof(UABP_ME1AntankeMd00601_Vision_C) == 0x0022D0, "Wrong size on UABP_ME1AntankeMd00601_Vision_C");
+static_assert(sizeof(UABP_ME1AntankeMd00601_Vision_C) == 0x002320, "Wrong size on UABP_ME1AntankeMd00601_Vision_C");
 
 }
 

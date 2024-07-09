@@ -12,15 +12,16 @@
 
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "E_BillboardMode_structs.hpp"
 #include "KuroRenderingRuntimeBPPlugin_structs.hpp"
+#include "E_BillboardMode_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 namespace SDK
 {
 
 // BlueprintGeneratedClass BP_HaloPointLight.BP_HaloPointLight_C
-// 0x0088 (0x0348 - 0x02C0)
+// 0x00A0 (0x0360 - 0x02C0)
 class ABP_HaloPointLight_C final : public APointLight
 {
 public:
@@ -28,7 +29,8 @@ public:
 	class UMaterialInstanceDynamic*               DynamicMaterialInstance;                           // 0x02C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Enable;                                            // 0x02D0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          bAcceptGI;                                         // 0x02D1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3943[0x2];                                     // 0x02D2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          FaceToCamera;                                      // 0x02D2(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3BB3[0x1];                                     // 0x02D3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         SizeScale;                                         // 0x02D4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         IntensityScale;                                    // 0x02D8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         LightExponent;                                     // 0x02DC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -38,21 +40,23 @@ public:
 	float                                         DepthFadeDistance;                                 // 0x02F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         AspectRatio;                                       // 0x02F4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	E_BillboardMode                               FaceCameraMode;                                    // 0x02F8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3944[0x7];                                     // 0x02F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3BB4[0x7];                                     // 0x02F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UStaticMesh*                            HaloMesh;                                          // 0x0300(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	float                                         MinDrawDistance;                                   // 0x0308(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         MaxDrawDistance;                                   // 0x030C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         MinDrawRange;                                      // 0x0310(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         MaxDrawRange;                                      // 0x0314(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         UseShapeTex;                                       // 0x0318(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3945[0x4];                                     // 0x031C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3BB5[0x4];                                     // 0x031C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UTexture2D*                             VolumeTex;                                         // 0x0320(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         PointLinghtIntenty;                                // 0x0328(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3946[0x4];                                     // 0x032C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3BB6[0x4];                                     // 0x032C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UPD_HaloPointLightConfig_C*             HaloPointConfig;                                   // 0x0330(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EKuroFeatureLevel                             CurrentFeatureLevel;                               // 0x0338(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3947[0x7];                                     // 0x0339(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3BB7[0x7];                                     // 0x0339(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInterface*                     HaloMaterial;                                      // 0x0340(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UMaterialInterface*                     HaloMaterial_NoBillboard;                          // 0x0348(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                NoFaceCameraSize;                                  // 0x0350(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_BP_HaloPointLight(int32 EntryPoint);
@@ -73,11 +77,12 @@ public:
 	}
 };
 static_assert(alignof(ABP_HaloPointLight_C) == 0x000008, "Wrong alignment on ABP_HaloPointLight_C");
-static_assert(sizeof(ABP_HaloPointLight_C) == 0x000348, "Wrong size on ABP_HaloPointLight_C");
+static_assert(sizeof(ABP_HaloPointLight_C) == 0x000360, "Wrong size on ABP_HaloPointLight_C");
 static_assert(offsetof(ABP_HaloPointLight_C, UberGraphFrame) == 0x0002C0, "Member 'ABP_HaloPointLight_C::UberGraphFrame' has a wrong offset!");
 static_assert(offsetof(ABP_HaloPointLight_C, DynamicMaterialInstance) == 0x0002C8, "Member 'ABP_HaloPointLight_C::DynamicMaterialInstance' has a wrong offset!");
 static_assert(offsetof(ABP_HaloPointLight_C, Enable) == 0x0002D0, "Member 'ABP_HaloPointLight_C::Enable' has a wrong offset!");
 static_assert(offsetof(ABP_HaloPointLight_C, bAcceptGI) == 0x0002D1, "Member 'ABP_HaloPointLight_C::bAcceptGI' has a wrong offset!");
+static_assert(offsetof(ABP_HaloPointLight_C, FaceToCamera) == 0x0002D2, "Member 'ABP_HaloPointLight_C::FaceToCamera' has a wrong offset!");
 static_assert(offsetof(ABP_HaloPointLight_C, SizeScale) == 0x0002D4, "Member 'ABP_HaloPointLight_C::SizeScale' has a wrong offset!");
 static_assert(offsetof(ABP_HaloPointLight_C, IntensityScale) == 0x0002D8, "Member 'ABP_HaloPointLight_C::IntensityScale' has a wrong offset!");
 static_assert(offsetof(ABP_HaloPointLight_C, LightExponent) == 0x0002DC, "Member 'ABP_HaloPointLight_C::LightExponent' has a wrong offset!");
@@ -98,6 +103,8 @@ static_assert(offsetof(ABP_HaloPointLight_C, PointLinghtIntenty) == 0x000328, "M
 static_assert(offsetof(ABP_HaloPointLight_C, HaloPointConfig) == 0x000330, "Member 'ABP_HaloPointLight_C::HaloPointConfig' has a wrong offset!");
 static_assert(offsetof(ABP_HaloPointLight_C, CurrentFeatureLevel) == 0x000338, "Member 'ABP_HaloPointLight_C::CurrentFeatureLevel' has a wrong offset!");
 static_assert(offsetof(ABP_HaloPointLight_C, HaloMaterial) == 0x000340, "Member 'ABP_HaloPointLight_C::HaloMaterial' has a wrong offset!");
+static_assert(offsetof(ABP_HaloPointLight_C, HaloMaterial_NoBillboard) == 0x000348, "Member 'ABP_HaloPointLight_C::HaloMaterial_NoBillboard' has a wrong offset!");
+static_assert(offsetof(ABP_HaloPointLight_C, NoFaceCameraSize) == 0x000350, "Member 'ABP_HaloPointLight_C::NoFaceCameraSize' has a wrong offset!");
 
 }
 

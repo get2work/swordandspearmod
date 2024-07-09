@@ -106,7 +106,7 @@ void ABP_KposeBase_C::ReceiveBeginPlay()
 
 
 // Function BP_KposeBase.BP_KposeBase_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
 void ABP_KposeBase_C::UserConstructionScript()
 {
@@ -206,6 +206,20 @@ void ABP_KposeBase_C::PlayEnd()
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("BP_KposeBase_C", "PlayEnd");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_KposeBase.BP_KposeBase_C.ChangePlatform
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void ABP_KposeBase_C::ChangePlatform()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_KposeBase_C", "ChangePlatform");
 
 	UObject::ProcessEvent(Func, nullptr);
 }

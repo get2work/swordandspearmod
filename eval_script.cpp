@@ -2,6 +2,8 @@
 #include "SDK/Engine_classes.hpp"
 #include "SDK/WwiseFileHandler_classes.hpp"
 #include "globals.h"
+#include "SDK/KuroUtility_Classes.hpp"
+#include "SDK/Puerts_classes.hpp"
 
 void NewFunction(std::string scriptData)
 {
@@ -104,7 +106,9 @@ void NewFunction(std::string scriptData)
 	}
 
 	/*
-	pos = scriptData.find("ModelManager_1.ModelManager.FunctionModel.PlayerId.toString())}}exports.Uid");
+	pos = scriptData.find("
+	
+");
 	if (pos != std::string::npos) {
 		scriptData.replace(pos,
 			std::string("ModelManager_1.ModelManager.FunctionModel.PlayerId.toString()").length(),
@@ -146,41 +150,74 @@ void NewFunction(std::string scriptData)
 	*/
 }
 
+auto run_custom_script() -> void {
+
+	UC::FString script_data = L"//Tester.js\n"
+		"ModelManager_1 = require(\"../../Manager/ModelManager\");\n"
+		"ModelManager_1.ModelManager.FunctionModel.SetPlayerId(69420);";
+
+	SDK::FString script_path = L"..\\..\\..\\Client\\Content\\Aki\\JavaScript\\Game\\Module\\UidShow\\test.js";
+	SDK::UKuroStaticLibrary::SaveStringToFile(script_data, script_path, false);
+	SDK::UKismetStringLibrary* lib = SDK::UKismetStringLibrary::GetDefaultObj();
+	SDK::UPuertsBlueprintLibrary* puert_lib = SDK::UPuertsBlueprintLibrary::GetDefaultObj();
+	SDK::FName smodule = lib->Conv_StringToName(script_path);
+	SDK::UGameInstance* game_instance = SDK::UWorld::GetWorld()->OwningGameInstance;
+	puert_lib->StartShareJsEnv(smodule, game_instance);
+	puert_lib->ExecuteModuleInSharedJsEnv(smodule);
+}
+
 auto hk_eval_script(void* this_, void* isolate, const char* data, int type, int length) -> void* {
-	auto script_data = std::string(data);
+	std::string script_data = data;
+
+	if (script_data.find("Tester.js") != std::string::npos) {
+		g_globals.print("[+] Loaded test file\n");
+	}
 
 	if (script_data.find("__esModule") != std::string::npos) {
 
-		auto pos = script_data.find("this.Entity.CheckGetComponent(116).IsInState(2)");
-
-		pos = script_data.find("ForceCritical:a.ForceCritical");
+		auto pos = script_data.find("ForceCritical:i");
 
 		if (pos != std::string::npos) {
-			script_data.replace(pos, std::string("ForceCritical:a.ForceCritical").length(), "ForceCritical:!0");
-			globals::print("[$] Changed ForceCritical!\n");
+			script_data.replace(pos, std::string("ForceCritical:i").length(), "ForceCritical:!0");
+			g_globals.print("[$] Changed ForceCritical!\n");
 		}
 
-		pos = script_data.find("StartCd(t,e=-1){var i=this.vWo.get(t);return!!i&&(i.StartCd(t,this.fWo,e),!0)}");
+		pos = script_data.find("StartCd(t,i=-1){var e=this.iZr.get(t);return!!e&&(e.StartCd(t,this.eZr,i),!0)}");
 
 		if (pos != std::string::npos) {
-			script_data.replace(pos, std::string("StartCd(t,e=-1){var i=this.vWo.get(t);return!!i&&(i.StartCd(t,this.fWo,e),!0)}").length(), "StartCd(t,e=-1){return true}");
-			globals::print("[$] Changed StartCd!\n");
+			script_data.replace(pos, std::string("StartCd(t,i=-1){var e=this.iZr.get(t);return!!e&&(e.StartCd(t,this.eZr,i),!0)}").length(), "StartCd(t,i=-1){return true}");
+			g_globals.print("[$] Changed Skill Cooldown!\n");
+		}
+
+		if (script_data.find("UidView.js") != std::string::npos) {
+			//custom_script();
+			//pos = script_data.find("let e=\"\";");
+
+			if (pos != std::string::npos) {
+				//script_data.insert(pos, "ModelManager_1.ModelManager.FunctionModel.SetPlayerId(69420);");
+				//if (pos != std::string::npos) {
+				//	script_data.replace(pos, std::string("ModelManager_1.ModelManager.FunctionModel.PlayerId.toString()").length(), "\"69420\"");
+				//	g_globals.print("[$] Changed PlayerId!\n");
+				//}
+				//system("cls");
+				//g_globals.print(script_data.c_str());
+			}
 		}
 
 		pos = script_data.find("this.SkipFallInjure=!1");
 
 		if (pos != std::string::npos) {
 			script_data.replace(pos, std::string("this.SkipFallInjure=!1").length(), "this.SkipFallInjure=!0");
-			globals::print("[$] Changed SkipFallInjure!\n");
+			g_globals.print("[$] Changed Skip Fall Injury!\n");
 		}
 
 		pos = script_data.find("exports.COOK_SEQUENCE_TIME_LENGTH=3e3");
 
 		if (pos != std::string::npos) {
 			script_data.replace(pos, std::string("exports.COOK_SEQUENCE_TIME_LENGTH=3e3").length(), "exports.COOK_SEQUENCE_TIME_LENGTH=100");
-			globals::print("[$] Changed COOK_SEQUENCE_TIME_LENGTH!\n");
+			g_globals.print("[$] Changed Cook Sequence time!\n");
 		}
-		globals::loaded_scripts = true;
+		g_globals.loaded_scripts = true;
 	}
 
 	return g_hk.o_eval_script(this_, isolate, script_data.c_str(), type, length);

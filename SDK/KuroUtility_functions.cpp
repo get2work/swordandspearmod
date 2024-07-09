@@ -397,6 +397,31 @@ TArray<class FString> UKuroActorManager::GetAllAcquiredComponents(class AActor* 
 }
 
 
+// Function KuroUtility.KuroActorManager.GetDummySequence
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class ULevelSequence*                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ULevelSequence* UKuroActorManager::GetDummySequence()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroActorManager", "GetDummySequence");
+
+	Params::KuroActorManager_GetDummySequence Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function KuroUtility.KuroActorManager.GetResourceSizeBytes
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
@@ -697,7 +722,7 @@ void UKuroActorManager::UnregisterComponent(class UActorComponent* Componet)
 // Function KuroUtility.KuroApplicationLibrary.AddApplicationLifetimeDelegate
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(int32 Type)>             InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int32 Type)>             InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 bool UKuroApplicationLibrary::AddApplicationLifetimeDelegate(const TDelegate<void(int32 Type)>& InDelegate)
@@ -725,7 +750,7 @@ bool UKuroApplicationLibrary::AddApplicationLifetimeDelegate(const TDelegate<voi
 // Function KuroUtility.KuroApplicationLibrary.AddEditorPreEndPIEDelegate
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(bool bSimulateInEditor)> InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(bool bSimulateInEditor)> InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 bool UKuroApplicationLibrary::AddEditorPreEndPIEDelegate(const TDelegate<void(bool bSimulateInEditor)>& InDelegate)
@@ -838,9 +863,9 @@ class AActor* UKuroCollectActorComponent::GetActorWithTag(class FName Tag, EColl
 // Parameters:
 // class FString                           Path                                                   (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // class FString                           DestPath                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(float Rate)>             OnProgress                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// TDelegate<void(TArray<class FString>& SuccessedPaths)>OnCompressComplete                                     (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// TDelegate<void()>                       OnFail                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(float Rate)>             OnProgress                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// TDelegate<void(TArray<class FString>& SuccessedPaths)>OnCompressComplete                                     (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       OnFail                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // int64                                   MaxSingleFileReadSize                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UKuroCompressLibrary::CompressFileOrFolder(const class FString& Path, const class FString& DestPath, const TDelegate<void(float Rate)>& OnProgress, const TDelegate<void(TArray<class FString>& SuccessedPaths)>& OnCompressComplete, const TDelegate<void()>& OnFail, int64 MaxSingleFileReadSize)
@@ -873,9 +898,9 @@ void UKuroCompressLibrary::CompressFileOrFolder(const class FString& Path, const
 // Parameters:
 // TArray<class FString>                   Paths                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class FString                           DestPath                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(float Rate)>             OnProgress                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// TDelegate<void(TArray<class FString>& SuccessedPaths)>OnCompressComplete                                     (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// TDelegate<void()>                       OnFail                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(float Rate)>             OnProgress                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// TDelegate<void(TArray<class FString>& SuccessedPaths)>OnCompressComplete                                     (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       OnFail                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // bool                                    bAutoIncludeFilesUnderFolder                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int64                                   MaxSingleFileReadSize                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
@@ -1289,6 +1314,151 @@ struct FVector2D UKuroMathLibrary::Min(const struct FVector2D& A, const struct F
 }
 
 
+// Function KuroUtility.KuroMeshTextureFunctionLibrary.AddMeshesBundleStreamedAllMipsDelegate
+// (Final, Native, Static, Private, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(TArray<class USkeletalMesh*>& SkeletalMeshes, TArray<class UStaticMesh*>& StaticMeshes)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroMeshTextureFunctionLibrary::AddMeshesBundleStreamedAllMipsDelegate(const TDelegate<void(TArray<class USkeletalMesh*>& SkeletalMeshes, TArray<class UStaticMesh*>& StaticMeshes)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroMeshTextureFunctionLibrary", "AddMeshesBundleStreamedAllMipsDelegate");
+
+	Params::KuroMeshTextureFunctionLibrary_AddMeshesBundleStreamedAllMipsDelegate Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroMeshTextureFunctionLibrary.AddSkeletalStreamedAllMipsDelegate
+// (Final, Native, Static, Private, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(class USkeletalMesh* SkeletalMesh)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroMeshTextureFunctionLibrary::AddSkeletalStreamedAllMipsDelegate(const TDelegate<void(class USkeletalMesh* SkeletalMesh)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroMeshTextureFunctionLibrary", "AddSkeletalStreamedAllMipsDelegate");
+
+	Params::KuroMeshTextureFunctionLibrary_AddSkeletalStreamedAllMipsDelegate Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroMeshTextureFunctionLibrary.AddStaticMeshStreamedAllMipsDelegate
+// (Final, Native, Static, Private, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(class UStaticMesh* StaticMesh)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroMeshTextureFunctionLibrary::AddStaticMeshStreamedAllMipsDelegate(const TDelegate<void(class UStaticMesh* StaticMesh)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroMeshTextureFunctionLibrary", "AddStaticMeshStreamedAllMipsDelegate");
+
+	Params::KuroMeshTextureFunctionLibrary_AddStaticMeshStreamedAllMipsDelegate Parms{};
+
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroMeshTextureFunctionLibrary.ForceMeshesBundleStreamingInAllMips
+// (Final, Native, Static, Private, HasOutParams, BlueprintCallable)
+// Parameters:
+// TArray<class USkeletalMesh*>            MeshBundleSkeletalMeshes                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// TArray<class UStaticMesh*>              MeshBundleStaticMeshes                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// TDelegate<void(TArray<class USkeletalMesh*>& SkeletalMeshes, TArray<class UStaticMesh*>& StaticMeshes)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UKuroMeshTextureFunctionLibrary::ForceMeshesBundleStreamingInAllMips(const TArray<class USkeletalMesh*>& MeshBundleSkeletalMeshes, const TArray<class UStaticMesh*>& MeshBundleStaticMeshes, const TDelegate<void(TArray<class USkeletalMesh*>& SkeletalMeshes, TArray<class UStaticMesh*>& StaticMeshes)>& InDelegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroMeshTextureFunctionLibrary", "ForceMeshesBundleStreamingInAllMips");
+
+	Params::KuroMeshTextureFunctionLibrary_ForceMeshesBundleStreamingInAllMips Parms{};
+
+	Parms.MeshBundleSkeletalMeshes = std::move(MeshBundleSkeletalMeshes);
+	Parms.MeshBundleStaticMeshes = std::move(MeshBundleStaticMeshes);
+	Parms.InDelegate = InDelegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroMeshTextureFunctionLibrary.HandleMeshesComponentsBundleStreaming
+// (Final, Native, Static, Private, HasOutParams, BlueprintCallable)
+// Parameters:
+// TArray<class USkeletalMesh*>            MeshBundleSkeletalMeshes                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// TArray<class UStaticMesh*>              MeshBundleStaticMeshes                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// bool                                    bStartForceStreamIn                                    (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroMeshTextureFunctionLibrary::HandleMeshesComponentsBundleStreaming(const TArray<class USkeletalMesh*>& MeshBundleSkeletalMeshes, const TArray<class UStaticMesh*>& MeshBundleStaticMeshes, const bool bStartForceStreamIn)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroMeshTextureFunctionLibrary", "HandleMeshesComponentsBundleStreaming");
+
+	Params::KuroMeshTextureFunctionLibrary_HandleMeshesComponentsBundleStreaming Parms{};
+
+	Parms.MeshBundleSkeletalMeshes = std::move(MeshBundleSkeletalMeshes);
+	Parms.MeshBundleStaticMeshes = std::move(MeshBundleStaticMeshes);
+	Parms.bStartForceStreamIn = bStartForceStreamIn;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function KuroUtility.KuroMeshTextureFunctionLibrary.HandleSkeletalMeshComponentStreaming
 // (Final, Native, Static, Private, BlueprintCallable)
 // Parameters:
@@ -1305,6 +1475,33 @@ void UKuroMeshTextureFunctionLibrary::HandleSkeletalMeshComponentStreaming(class
 	Params::KuroMeshTextureFunctionLibrary_HandleSkeletalMeshComponentStreaming Parms{};
 
 	Parms.SkeletalMesh = SkeletalMesh;
+	Parms.bStartForceStreamIn = bStartForceStreamIn;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroUtility.KuroMeshTextureFunctionLibrary.HandleStaticMeshComponentStreaming
+// (Final, Native, Static, Private, BlueprintCallable)
+// Parameters:
+// class UStaticMesh*                      StaticMesh                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    bStartForceStreamIn                                    (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroMeshTextureFunctionLibrary::HandleStaticMeshComponentStreaming(class UStaticMesh* StaticMesh, const bool bStartForceStreamIn)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroMeshTextureFunctionLibrary", "HandleStaticMeshComponentStreaming");
+
+	Params::KuroMeshTextureFunctionLibrary_HandleStaticMeshComponentStreaming Parms{};
+
+	Parms.StaticMesh = StaticMesh;
 	Parms.bStartForceStreamIn = bStartForceStreamIn;
 
 	auto Flgs = Func->FunctionFlags;
@@ -1360,6 +1557,109 @@ bool UKuroMeshTextureFunctionLibrary::IsStaticMeshComponentStreamingComplete(cla
 	Params::KuroMeshTextureFunctionLibrary_IsStaticMeshComponentStreamingComplete Parms{};
 
 	Parms.StaticMesh = StaticMesh;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroMeshTextureFunctionLibrary.StopMeshesBundleStreamingInAllMips
+// (Final, Native, Static, Private, BlueprintCallable)
+// Parameters:
+// int32                                   UniqueInstanceID                                       (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroMeshTextureFunctionLibrary::StopMeshesBundleStreamingInAllMips(const int32 UniqueInstanceID)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroMeshTextureFunctionLibrary", "StopMeshesBundleStreamingInAllMips");
+
+	Params::KuroMeshTextureFunctionLibrary_StopMeshesBundleStreamingInAllMips Parms{};
+
+	Parms.UniqueInstanceID = UniqueInstanceID;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroMeshTextureFunctionLibrary.UnbindMeshesBundleStreamedAllMipsDelegate
+// (Final, Native, Static, Private, BlueprintCallable)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroMeshTextureFunctionLibrary::UnbindMeshesBundleStreamedAllMipsDelegate()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroMeshTextureFunctionLibrary", "UnbindMeshesBundleStreamedAllMipsDelegate");
+
+	Params::KuroMeshTextureFunctionLibrary_UnbindMeshesBundleStreamedAllMipsDelegate Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroMeshTextureFunctionLibrary.UnbindSkeletalStreamedAllMipsDelegate
+// (Final, Native, Static, Private, BlueprintCallable)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroMeshTextureFunctionLibrary::UnbindSkeletalStreamedAllMipsDelegate()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroMeshTextureFunctionLibrary", "UnbindSkeletalStreamedAllMipsDelegate");
+
+	Params::KuroMeshTextureFunctionLibrary_UnbindSkeletalStreamedAllMipsDelegate Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroMeshTextureFunctionLibrary.UnbindStaticMeshStreamedAllMipsDelegate
+// (Final, Native, Static, Private, BlueprintCallable)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroMeshTextureFunctionLibrary::UnbindStaticMeshStreamedAllMipsDelegate()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroMeshTextureFunctionLibrary", "UnbindStaticMeshStreamedAllMipsDelegate");
+
+	Params::KuroMeshTextureFunctionLibrary_UnbindStaticMeshStreamedAllMipsDelegate Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -1476,7 +1776,7 @@ void AKuroSilenceGameMode::GameInitialized()
 // Function KuroUtility.KuroStaticAndroidLibrary.AddAndroidScreenChangeDelegate
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void()>                       Handler                                                (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       Handler                                                (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UKuroStaticAndroidLibrary::AddAndroidScreenChangeDelegate(const TDelegate<void()>& Handler)
 {
@@ -1567,6 +1867,33 @@ bool UKuroStaticAndroidLibrary::GetDeviceIsRooted()
 }
 
 
+// Function KuroUtility.KuroStaticAndroidLibrary.OpenAppWithUrl
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class FString                           Schema                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           FailSchema                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticAndroidLibrary::OpenAppWithUrl(const class FString& Schema, const class FString& FailSchema)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticAndroidLibrary", "OpenAppWithUrl");
+
+	Params::KuroStaticAndroidLibrary_OpenAppWithUrl Parms{};
+
+	Parms.Schema = std::move(Schema);
+	Parms.FailSchema = std::move(FailSchema);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function KuroUtility.KuroStaticiOSLibrary.GetDeviceJailbroken
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
@@ -1589,6 +1916,33 @@ bool UKuroStaticiOSLibrary::GetDeviceJailbroken()
 	Func->FunctionFlags = Flgs;
 
 	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroStaticiOSLibrary.OpenAppWithUrl
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class FString                           Url                                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           FailUrl                                                (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticiOSLibrary::OpenAppWithUrl(const class FString& Url, const class FString& FailUrl)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticiOSLibrary", "OpenAppWithUrl");
+
+	Params::KuroStaticiOSLibrary_OpenAppWithUrl Parms{};
+
+	Parms.Url = std::move(Url);
+	Parms.FailUrl = std::move(FailUrl);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
 }
 
 
@@ -1637,6 +1991,50 @@ void UKuroStaticLibrary::ApplyChangeToBlueprint(class AActor* Actor)
 	Func->FunctionFlags |= 0x400;
 
 	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.BindCustomGetTimeBetweenGarbageCollectionPassesDelegate
+// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// TDelegate<void(float MBFree, float ExtraDevelopmentMemorySize, int32 NumObjects)>Delegate                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+
+void UKuroStaticLibrary::BindCustomGetTimeBetweenGarbageCollectionPassesDelegate(const TDelegate<void(float MBFree, float ExtraDevelopmentMemorySize, int32 NumObjects)>& Delegate)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "BindCustomGetTimeBetweenGarbageCollectionPassesDelegate");
+
+	Params::KuroStaticLibrary_BindCustomGetTimeBetweenGarbageCollectionPassesDelegate Parms{};
+
+	Parms.Delegate = Delegate;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.ClearCustomGetTimeBetweenGarbageCollectionPassesDelegate
+// (Final, Native, Static, Public, BlueprintCallable)
+
+void UKuroStaticLibrary::ClearCustomGetTimeBetweenGarbageCollectionPassesDelegate()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "ClearCustomGetTimeBetweenGarbageCollectionPassesDelegate");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, nullptr);
 
 	Func->FunctionFlags = Flgs;
 }
@@ -1914,6 +2312,35 @@ bool UKuroStaticLibrary::DirectoryExists(const class FString& Path)
 	Func->FunctionFlags = Flgs;
 
 	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.DoGameViewPortMouseEnter
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class UGameViewportClient*              InViewport                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   X                                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Y                                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticLibrary::DoGameViewPortMouseEnter(class UGameViewportClient* InViewport, int32 X, int32 Y)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "DoGameViewPortMouseEnter");
+
+	Params::KuroStaticLibrary_DoGameViewPortMouseEnter Parms{};
+
+	Parms.InViewport = InViewport;
+	Parms.X = X;
+	Parms.Y = Y;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
 }
 
 
@@ -2774,6 +3201,31 @@ struct FVector UKuroStaticLibrary::GetFrameInfo()
 }
 
 
+// Function KuroUtility.KuroStaticLibrary.GetGameViewPort
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class UGameViewportClient*              ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UGameViewportClient* UKuroStaticLibrary::GetGameViewPort()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "GetGameViewPort");
+
+	Params::KuroStaticLibrary_GetGameViewPort Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function KuroUtility.KuroStaticLibrary.GetGPUFrameTime
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
@@ -2931,6 +3383,31 @@ void UKuroStaticLibrary::GetLocalHostAddresses(TArray<class FString>* OutAddress
 
 	if (OutAddresses != nullptr)
 		*OutAddresses = std::move(Parms.OutAddresses);
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.GetMacAddress
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class FString                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class FString UKuroStaticLibrary::GetMacAddress()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "GetMacAddress");
+
+	Params::KuroStaticLibrary_GetMacAddress Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
 }
 
 
@@ -3206,6 +3683,31 @@ TArray<class UMovieSceneTrack*> UKuroStaticLibrary::GetSequenceTracksForObjectBi
 }
 
 
+// Function KuroUtility.KuroStaticLibrary.GetSlateApplicationCursorPos
+// (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector2D UKuroStaticLibrary::GetSlateApplicationCursorPos()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "GetSlateApplicationCursorPos");
+
+	Params::KuroStaticLibrary_GetSlateApplicationCursorPos Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function KuroUtility.KuroStaticLibrary.GetSlotNamesByAnimMontage
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
@@ -3447,6 +3949,31 @@ float UKuroStaticLibrary::GetUseMemoryProportion()
 }
 
 
+// Function KuroUtility.KuroStaticLibrary.GetViewPortMousePosition
+// (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
+// Parameters:
+// struct FVector2D                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+struct FVector2D UKuroStaticLibrary::GetViewPortMousePosition()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "GetViewPortMousePosition");
+
+	Params::KuroStaticLibrary_GetViewPortMousePosition Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function KuroUtility.KuroStaticLibrary.HashStringWithSHA1
 // (Final, Native, Static, Private, BlueprintCallable)
 // Parameters:
@@ -3480,7 +4007,7 @@ class FString UKuroStaticLibrary::HashStringWithSHA1(const class FString& InStri
 // Parameters:
 // class FString                           IpAddress                                              (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Timeout                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(const class FString& Address, float Time, int32 ResponseState)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const class FString& Address, float Time, int32 ResponseState)>InDelegate                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UKuroStaticLibrary::IcmpPing(const class FString& IpAddress, float Timeout, const TDelegate<void(const class FString& Address, float Time, int32 ResponseState)>& InDelegate)
 {
@@ -3607,6 +4134,31 @@ bool UKuroStaticLibrary::IsEditor(const class UObject* WorldContextObject)
 }
 
 
+// Function KuroUtility.KuroStaticLibrary.IsForegroundWindow
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroStaticLibrary::IsForegroundWindow()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "IsForegroundWindow");
+
+	Params::KuroStaticLibrary_IsForegroundWindow Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function KuroUtility.KuroStaticLibrary.IsImplementInterface
 // (Final, Native, Static, Private, BlueprintCallable)
 // Parameters:
@@ -3695,6 +4247,56 @@ bool UKuroStaticLibrary::IsObjectClassByName(class UObject* Object, class FName 
 }
 
 
+// Function KuroUtility.KuroStaticLibrary.IsViewportFocus
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroStaticLibrary::IsViewportFocus()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "IsViewportFocus");
+
+	Params::KuroStaticLibrary_IsViewportFocus Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.IsWithEditor
+// (Final, Native, Static, Public, BlueprintCallable, BlueprintPure)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroStaticLibrary::IsWithEditor()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "IsWithEditor");
+
+	Params::KuroStaticLibrary_IsWithEditor Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function KuroUtility.KuroStaticLibrary.IsWorldTearingDown
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
@@ -3711,6 +4313,31 @@ bool UKuroStaticLibrary::IsWorldTearingDown(const class UWorld* World)
 	Params::KuroStaticLibrary_IsWorldTearingDown Parms{};
 
 	Parms.World = World;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.KuroEnableCustomAffinity
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroStaticLibrary::KuroEnableCustomAffinity()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "KuroEnableCustomAffinity");
+
+	Params::KuroStaticLibrary_KuroEnableCustomAffinity Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -3908,7 +4535,7 @@ void UKuroStaticLibrary::PerceptionConfigureSense(class UAIPerceptionComponent* 
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // class FString                           Category                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(const class FString& Command)>Processor                                              (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const class FString& Command)>Processor                                              (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UKuroStaticLibrary::RegisterCustomCommandProcessor(const class FString& Category, const TDelegate<void(const class FString& Command)>& Processor)
 {
@@ -4069,6 +4696,31 @@ void UKuroStaticLibrary::SetBaseAndSaveBaseLocation(class UCharacterMovementComp
 }
 
 
+// Function KuroUtility.KuroStaticLibrary.SetCursorVisibility
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Visible                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticLibrary::SetCursorVisibility(bool Visible)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "SetCursorVisibility");
+
+	Params::KuroStaticLibrary_SetCursorVisibility Parms{};
+
+	Parms.Visible = Visible;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function KuroUtility.KuroStaticLibrary.SetEditorWidgetSkipTick
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
@@ -4109,6 +4761,56 @@ void UKuroStaticLibrary::SetGameThreadAffinity(bool bIsInFighting)
 	Params::KuroStaticLibrary_SetGameThreadAffinity Parms{};
 
 	Parms.bIsInFighting = bIsInFighting;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.SetHttpThreadActiveMinimumSleepTimeInSeconds
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// float                                   InHttpThreadActiveMinimumSleepTimeInSeconds            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticLibrary::SetHttpThreadActiveMinimumSleepTimeInSeconds(float InHttpThreadActiveMinimumSleepTimeInSeconds)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "SetHttpThreadActiveMinimumSleepTimeInSeconds");
+
+	Params::KuroStaticLibrary_SetHttpThreadActiveMinimumSleepTimeInSeconds Parms{};
+
+	Parms.InHttpThreadActiveMinimumSleepTimeInSeconds = InHttpThreadActiveMinimumSleepTimeInSeconds;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.SetHttpThreadIdleMinimumSleepTimeInSeconds
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// float                                   InHttpThreadIdleMinimumSleepTimeInSeconds              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticLibrary::SetHttpThreadIdleMinimumSleepTimeInSeconds(float InHttpThreadIdleMinimumSleepTimeInSeconds)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "SetHttpThreadIdleMinimumSleepTimeInSeconds");
+
+	Params::KuroStaticLibrary_SetHttpThreadIdleMinimumSleepTimeInSeconds Parms{};
+
+	Parms.InHttpThreadIdleMinimumSleepTimeInSeconds = InHttpThreadIdleMinimumSleepTimeInSeconds;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -4194,6 +4896,176 @@ void UKuroStaticLibrary::SetStaticMeshVelocity(const TArray<class AActor*>& Acto
 
 	Parms.Actors = std::move(Actors);
 	Parms.NewVelocity = std::move(NewVelocity);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.SetThreadAffinity
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class FString                           ThreadName                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   AffinityHigh                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   AffinityLow                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticLibrary::SetThreadAffinity(const class FString& ThreadName, int32 AffinityHigh, int32 AffinityLow)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "SetThreadAffinity");
+
+	Params::KuroStaticLibrary_SetThreadAffinity Parms{};
+
+	Parms.ThreadName = std::move(ThreadName);
+	Parms.AffinityHigh = AffinityHigh;
+	Parms.AffinityLow = AffinityLow;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.SetThreadPolicy
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class FString                           ThreadName                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Policy                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticLibrary::SetThreadPolicy(const class FString& ThreadName, int32 Policy)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "SetThreadPolicy");
+
+	Params::KuroStaticLibrary_SetThreadPolicy Parms{};
+
+	Parms.ThreadName = std::move(ThreadName);
+	Parms.Policy = Policy;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.SetThreadPriority
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class FString                           ThreadName                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Priority                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticLibrary::SetThreadPriority(const class FString& ThreadName, int32 Priority)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "SetThreadPriority");
+
+	Params::KuroStaticLibrary_SetThreadPriority Parms{};
+
+	Parms.ThreadName = std::move(ThreadName);
+	Parms.Priority = Priority;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.SetThreadPriorityAndPolicy
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class FString                           ThreadName                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Priority                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Policy                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticLibrary::SetThreadPriorityAndPolicy(const class FString& ThreadName, int32 Priority, int32 Policy)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "SetThreadPriorityAndPolicy");
+
+	Params::KuroStaticLibrary_SetThreadPriorityAndPolicy Parms{};
+
+	Parms.ThreadName = std::move(ThreadName);
+	Parms.Priority = Priority;
+	Parms.Policy = Policy;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.SetThreadPriorityAndPolicyAndAffinity
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class FString                           ThreadName                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Priority                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   Policy                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   AffinityHigh                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   AffinityLow                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticLibrary::SetThreadPriorityAndPolicyAndAffinity(const class FString& ThreadName, int32 Priority, int32 Policy, int32 AffinityHigh, int32 AffinityLow)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "SetThreadPriorityAndPolicyAndAffinity");
+
+	Params::KuroStaticLibrary_SetThreadPriorityAndPolicyAndAffinity Parms{};
+
+	Parms.ThreadName = std::move(ThreadName);
+	Parms.Priority = Priority;
+	Parms.Policy = Policy;
+	Parms.AffinityHigh = AffinityHigh;
+	Parms.AffinityLow = AffinityLow;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroUtility.KuroStaticLibrary.ShowSoftwareCursor
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Visible                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UKuroStaticLibrary::ShowSoftwareCursor(bool Visible)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroStaticLibrary", "ShowSoftwareCursor");
+
+	Params::KuroStaticLibrary_ShowSoftwareCursor Parms{};
+
+	Parms.Visible = Visible;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -4543,7 +5415,7 @@ void UKuroTencentCOSLibrary::SendFileToTencentCOS(const class FString& Path, con
 // Function KuroUtility.KuroTencentCOSLibrary.SendLogToTencentCOS
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(int32 State, float Rate)>OnProgress                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int32 State, float Rate)>OnProgress                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UKuroTencentCOSLibrary::SendLogToTencentCOS(const TDelegate<void(int32 State, float Rate)>& OnProgress)
 {
@@ -4618,8 +5490,8 @@ void UKuroTencentCOSLibrary::SetFilesToSend(const TArray<class FString>& FilePat
 // Function KuroUtility.KuroTencentCOSLibrary.SetHandleFunc
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(TArray<class FString>& FileNames)>PrepareFunc                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// TDelegate<void(TArray<class FString>& SendedFiles)>PostSend                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(TArray<class FString>& FileNames)>PrepareFunc                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// TDelegate<void(TArray<class FString>& SendedFiles)>PostSend                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UKuroTencentCOSLibrary::SetHandleFunc(const TDelegate<void(TArray<class FString>& FileNames)>& PrepareFunc, const TDelegate<void(TArray<class FString>& SendedFiles)>& PostSend)
 {
@@ -4727,7 +5599,7 @@ void UKuroTencentCOSLibrary::SetSendLogZipName(const class FString& ZipFileName)
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
 // class UObject*                          InOwner                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(float DeltaSeconds)>     TickableHandler                                        (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(float DeltaSeconds)>     TickableHandler                                        (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void UKuroTickableManager::CreateTickableFunc(class UObject* InOwner, TDelegate<void(float DeltaSeconds)> TickableHandler)
 {
@@ -4806,7 +5678,7 @@ class AActor* UKuroTriggerVolumeManager::GetKuroTriggerVolume(class FName ActorK
 // Function KuroUtility.LoadMapNotify.BindBeginLoadMap
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// TDelegate<void(const class FString& MapName)>BeginLoadMapHandler                                    (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const class FString& MapName)>BeginLoadMapHandler                                    (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void ULoadMapNotify::BindBeginLoadMap(TDelegate<void(const class FString& MapName)> BeginLoadMapHandler)
 {
@@ -4831,7 +5703,7 @@ void ULoadMapNotify::BindBeginLoadMap(TDelegate<void(const class FString& MapNam
 // Function KuroUtility.LoadMapNotify.BindBeginTravelLoadMap
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// TDelegate<void(const class FString& MapName)>BeginTravelLoadMapHandler                              (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const class FString& MapName)>BeginTravelLoadMapHandler                              (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void ULoadMapNotify::BindBeginTravelLoadMap(TDelegate<void(const class FString& MapName)> BeginTravelLoadMapHandler)
 {
@@ -4856,7 +5728,7 @@ void ULoadMapNotify::BindBeginTravelLoadMap(TDelegate<void(const class FString& 
 // Function KuroUtility.LoadMapNotify.BindEndLoadMap
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// TDelegate<void(const class FString& MapName)>EndLoadMapHandler                                      (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const class FString& MapName)>EndLoadMapHandler                                      (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void ULoadMapNotify::BindEndLoadMap(TDelegate<void(const class FString& MapName)> EndLoadMapHandler)
 {
@@ -4881,7 +5753,7 @@ void ULoadMapNotify::BindEndLoadMap(TDelegate<void(const class FString& MapName)
 // Function KuroUtility.LoadMapNotify.BindEndLoadTransitionMap
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// TDelegate<void()>                       EndLoadTransitionMapHandler                            (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       EndLoadTransitionMapHandler                            (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void ULoadMapNotify::BindEndLoadTransitionMap(TDelegate<void()> EndLoadTransitionMapHandler)
 {
@@ -4906,7 +5778,7 @@ void ULoadMapNotify::BindEndLoadTransitionMap(TDelegate<void()> EndLoadTransitio
 // Function KuroUtility.LoadMapNotify.BindLoadStreamLevel
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// TDelegate<void(int32 LinkId, class FName& LevelName, class ULevelStreaming* StreamingLevel)>LoadStreamLevelHandler                                 (ConstParm, Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int32 LinkId, class FName& LevelName, class ULevelStreaming* StreamingLevel)>LoadStreamLevelHandler                                 (ConstParm, Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void ULoadMapNotify::BindLoadStreamLevel(const TDelegate<void(int32 LinkId, class FName& LevelName, class ULevelStreaming* StreamingLevel)> LoadStreamLevelHandler)
 {
@@ -4931,7 +5803,7 @@ void ULoadMapNotify::BindLoadStreamLevel(const TDelegate<void(int32 LinkId, clas
 // Function KuroUtility.LoadMapNotify.BindUnLoadStreamLevel
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// TDelegate<void(int32 LinkId, class FName& LevelName)>UnLoadStreamLevelHandler                               (ConstParm, Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int32 LinkId, class FName& LevelName)>UnLoadStreamLevelHandler                               (ConstParm, Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void ULoadMapNotify::BindUnLoadStreamLevel(const TDelegate<void(int32 LinkId, class FName& LevelName)> UnLoadStreamLevelHandler)
 {
@@ -5115,7 +5987,7 @@ void UKuroTickManager::AddPrerequisiteActorComponent(const ETickingGroup Ticking
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
 // ETickingGroup                           TickingGroup                                           (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(float DeltaSeconds)>     TickHandler                                            (ConstParm, Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(float DeltaSeconds)>     TickHandler                                            (ConstParm, Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 bool UKuroTickManager::AddTick(const ETickingGroup TickingGroup, const TDelegate<void(float DeltaSeconds)> TickHandler)

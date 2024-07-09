@@ -37,26 +37,6 @@ void UGA_Skill_Destroy_Zhaohuan_Vision_C::ExecuteUbergraph_GA_Skill_Destroy_Zhao
 }
 
 
-// Function GA_Skill_Destroy_Zhaohuan_Vision.GA_Skill_Destroy_Zhaohuan_Vision_C.P(Ó_
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   P_ID                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UGA_Skill_Destroy_Zhaohuan_Vision_C::P___(int32 P_ID)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Skill_Destroy_Zhaohuan_Vision_C", "P(Ó_");
-
-	Params::GA_Skill_Destroy_Zhaohuan_Vision_C_P___ Parms{};
-
-	Parms.P_ID = P_ID;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function GA_Skill_Destroy_Zhaohuan_Vision.GA_Skill_Destroy_Zhaohuan_Vision_C.K2_OnEndAbility
 // (Event, Protected, BlueprintEvent)
 // Parameters:
@@ -88,6 +68,66 @@ void UGA_Skill_Destroy_Zhaohuan_Vision_C::K2_ActivateAbility()
 		Func = Class->GetFunction("GA_Skill_Destroy_Zhaohuan_Vision_C", "K2_ActivateAbility");
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function GA_Skill_Destroy_Zhaohuan_Vision.GA_Skill_Destroy_Zhaohuan_Vision_C.EventReceived_18B59F5945020DB23C42FD88C3741FC0
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UGA_Skill_Destroy_Zhaohuan_Vision_C::EventReceived_18B59F5945020DB23C42FD88C3741FC0(const struct FGameplayEventData& Payload)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Skill_Destroy_Zhaohuan_Vision_C", "EventReceived_18B59F5945020DB23C42FD88C3741FC0");
+
+	Params::GA_Skill_Destroy_Zhaohuan_Vision_C_EventReceived_18B59F5945020DB23C42FD88C3741FC0 Parms{};
+
+	Parms.Payload = std::move(Payload);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function GA_Skill_Destroy_Zhaohuan_Vision.GA_Skill_Destroy_Zhaohuan_Vision_C.EventReceived_18B59F5945020DB23C42FD88ADE7C2AB
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UGA_Skill_Destroy_Zhaohuan_Vision_C::EventReceived_18B59F5945020DB23C42FD88ADE7C2AB(const struct FGameplayEventData& Payload)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Skill_Destroy_Zhaohuan_Vision_C", "EventReceived_18B59F5945020DB23C42FD88ADE7C2AB");
+
+	Params::GA_Skill_Destroy_Zhaohuan_Vision_C_EventReceived_18B59F5945020DB23C42FD88ADE7C2AB Parms{};
+
+	Parms.Payload = std::move(Payload);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function GA_Skill_Destroy_Zhaohuan_Vision.GA_Skill_Destroy_Zhaohuan_Vision_C.Added_21071CB943CD992BF8EFD6A38F97C8BA
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayTag                     Tag                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash)
+
+void UGA_Skill_Destroy_Zhaohuan_Vision_C::Added_21071CB943CD992BF8EFD6A38F97C8BA(const struct FGameplayTag& Tag)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Skill_Destroy_Zhaohuan_Vision_C", "Added_21071CB943CD992BF8EFD6A38F97C8BA");
+
+	Params::GA_Skill_Destroy_Zhaohuan_Vision_C_Added_21071CB943CD992BF8EFD6A38F97C8BA Parms{};
+
+	Parms.Tag = std::move(Tag);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -161,21 +201,21 @@ void UGA_Skill_Destroy_Zhaohuan_Vision_C::OnTick_5D118C384AE61F1C80292E81A3FE8FC
 }
 
 
-// Function GA_Skill_Destroy_Zhaohuan_Vision.GA_Skill_Destroy_Zhaohuan_Vision_C.EventReceived_18B59F5945020DB23C42FD88E89070D5
-// (BlueprintCallable, BlueprintEvent)
+// Function GA_Skill_Destroy_Zhaohuan_Vision.GA_Skill_Destroy_Zhaohuan_Vision_C.Added_21071CB943CD992BF8EFD6A313C14AE3
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+// struct FGameplayTag                     Tag                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash)
 
-void UGA_Skill_Destroy_Zhaohuan_Vision_C::EventReceived_18B59F5945020DB23C42FD88E89070D5(const struct FGameplayEventData& Payload)
+void UGA_Skill_Destroy_Zhaohuan_Vision_C::Added_21071CB943CD992BF8EFD6A313C14AE3(const struct FGameplayTag& Tag)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Skill_Destroy_Zhaohuan_Vision_C", "EventReceived_18B59F5945020DB23C42FD88E89070D5");
+		Func = Class->GetFunction("GA_Skill_Destroy_Zhaohuan_Vision_C", "Added_21071CB943CD992BF8EFD6A313C14AE3");
 
-	Params::GA_Skill_Destroy_Zhaohuan_Vision_C_EventReceived_18B59F5945020DB23C42FD88E89070D5 Parms{};
+	Params::GA_Skill_Destroy_Zhaohuan_Vision_C_Added_21071CB943CD992BF8EFD6A313C14AE3 Parms{};
 
-	Parms.Payload = std::move(Payload);
+	Parms.Tag = std::move(Tag);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

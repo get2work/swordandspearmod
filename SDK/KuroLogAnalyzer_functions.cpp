@@ -46,10 +46,11 @@ bool UKuroLogAnalyzerLibrary::Clear()
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // int32                                   InVerbosity                                            (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(class FName& Category, int32 Verbosity, const class FString& Format, const class FString& Message)>InLogDelegate                                          (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(class FName& Category, int32 Verbosity, const class FString& Format, const class FString& Message)>InLogDelegate                                          (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
+// int32                                   InMessageMaxSize                                       (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool UKuroLogAnalyzerLibrary::Initialize(const int32 InVerbosity, const TDelegate<void(class FName& Category, int32 Verbosity, const class FString& Format, const class FString& Message)>& InLogDelegate)
+bool UKuroLogAnalyzerLibrary::Initialize(const int32 InVerbosity, const TDelegate<void(class FName& Category, int32 Verbosity, const class FString& Format, const class FString& Message)>& InLogDelegate, const int32 InMessageMaxSize)
 {
 	static class UFunction* Func = nullptr;
 
@@ -60,6 +61,7 @@ bool UKuroLogAnalyzerLibrary::Initialize(const int32 InVerbosity, const TDelegat
 
 	Parms.InVerbosity = InVerbosity;
 	Parms.InLogDelegate = InLogDelegate;
+	Parms.InMessageMaxSize = InMessageMaxSize;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;

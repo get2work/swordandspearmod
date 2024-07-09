@@ -52,6 +52,7 @@ Client-Win64-Shipping.exe+44BB799: FF 15 49 71 BE 01     - call qword ptr [Clien
 Client-Win64-Shipping.exe+44BB79F: 3B 05 EB 18 7D 03     - cmp eax,[Client-Win64-Shipping.exe+7C8D090]
 Client-Win64-Shipping.exe+44BB7A5: 0F 95 C3              - setne bl
 // ---------- INJECTING HERE ----------
+//0x04610D08 15 5560
 Client-Win64-Shipping.exe+44BB7A8: F3 0F 10 04 9F        - movss xmm0,[rdi+rbx*4]
 // ---------- DONE INJECTING  ----------
 Client-Win64-Shipping.exe+44BB7AD: EB 03                 - jmp Client-Win64-Shipping.exe+44BB7B2

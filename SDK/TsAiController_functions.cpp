@@ -1118,5 +1118,32 @@ void ATsAiController_C::ChangeDebugDraw()
 	Func->FunctionFlags = Flgs;
 }
 
+
+// Function TsAiController.TsAiController_C.AicApplyBuffToTarget
+// (Native, Public, Protected, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   TargetId                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int64                                   buffId                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ATsAiController_C::AicApplyBuffToTarget(int32 TargetId, int64 buffId)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("TsAiController_C", "AicApplyBuffToTarget");
+
+	Params::TsAiController_C_AicApplyBuffToTarget Parms{};
+
+	Parms.TargetId = TargetId;
+	Parms.buffId = buffId;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
 }
 

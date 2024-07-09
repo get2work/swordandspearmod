@@ -24,7 +24,7 @@ namespace SDK
 // TMap<class FString, class FString>      HeaderParam                                            (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
 // ECompressMethod                         CompressMethod                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // struct FArrayBuffer                     Buffer                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-// TDelegate<void(bool Successed)>         PostHandle                                             (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(bool Successed)>         PostHandle                                             (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // float                                   InTimeout                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UKuroHttp::CompressAndPostDataAsync(const class FString& URL, const TMap<class FString, class FString>& HeaderParam, ECompressMethod CompressMethod, const struct FArrayBuffer& Buffer, TDelegate<void(bool Successed)> PostHandle, float InTimeout)
@@ -57,7 +57,7 @@ void UKuroHttp::CompressAndPostDataAsync(const class FString& URL, const TMap<cl
 // Parameters:
 // struct FArrayBuffer                     InBuffer                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 // ECompressMethod                         CompressMethod                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(TArray<uint8>& Data, int32 SizeNeededForDecompress)>OnCompressed                                           (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(TArray<uint8>& Data, int32 SizeNeededForDecompress)>OnCompressed                                           (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UKuroHttp::CompressDataAsync(const struct FArrayBuffer& InBuffer, ECompressMethod CompressMethod, const TDelegate<void(TArray<uint8>& Data, int32 SizeNeededForDecompress)>& OnCompressed)
 {
@@ -86,7 +86,7 @@ void UKuroHttp::CompressDataAsync(const struct FArrayBuffer& InBuffer, ECompress
 // Parameters:
 // class FString                           InString                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // ECompressMethod                         CompressMethod                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(TArray<uint8>& Data, int32 SizeNeededForDecompress)>OnCompressed                                           (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(TArray<uint8>& Data, int32 SizeNeededForDecompress)>OnCompressed                                           (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UKuroHttp::CompressStringAsync(const class FString& InString, ECompressMethod CompressMethod, const TDelegate<void(TArray<uint8>& Data, int32 SizeNeededForDecompress)>& OnCompressed)
 {
@@ -115,7 +115,7 @@ void UKuroHttp::CompressStringAsync(const class FString& InString, ECompressMeth
 // Parameters:
 // class FString                           URL                                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // TMap<class FString, class FString>      HeaderParam                                            (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(bool Success, int32 Code, const class FString& Data)>Handle                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(bool Success, int32 Code, const class FString& Data)>Handle                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // float                                   InTimeout                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UKuroHttp::Get(const class FString& URL, const TMap<class FString, class FString>& HeaderParam, TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle, float InTimeout)
@@ -172,7 +172,7 @@ TMap<class FString, class FString> UKuroHttp::GetDefaultHeader()
 // class FString                           URL                                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // TMap<class FString, class FString>      HeaderParam                                            (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
 // class FString                           Content                                                (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(bool Success, int32 Code, const class FString& Data)>Handle                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(bool Success, int32 Code, const class FString& Data)>Handle                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // float                                   InTimeout                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UKuroHttp::Post(const class FString& URL, const TMap<class FString, class FString>& HeaderParam, const class FString& Content, TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle, float InTimeout)
@@ -205,7 +205,7 @@ void UKuroHttp::Post(const class FString& URL, const TMap<class FString, class F
 // class FString                           URL                                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // TMap<class FString, class FString>      HeaderParam                                            (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
 // TArray<uint8>                           Content                                                (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
-// TDelegate<void(bool Success, int32 Code, const class FString& Data)>Handle                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(bool Success, int32 Code, const class FString& Data)>Handle                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // float                                   InTimeout                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UKuroHttp::PostWithData(const class FString& URL, const TMap<class FString, class FString>& HeaderParam, const TArray<uint8>& Content, TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle, float InTimeout)
@@ -238,7 +238,7 @@ void UKuroHttp::PostWithData(const class FString& URL, const TMap<class FString,
 // class FString                           URL                                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // TMap<class FString, class FString>      HeaderParam                                            (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
 // class FString                           FilePath                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(bool Success, int32 Code, const class FString& Data)>Handle                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(bool Success, int32 Code, const class FString& Data)>Handle                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // float                                   InTimeout                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UKuroHttp::PostWithFile(const class FString& URL, const TMap<class FString, class FString>& HeaderParam, const class FString& FilePath, TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle, float InTimeout)
@@ -271,7 +271,7 @@ void UKuroHttp::PostWithFile(const class FString& URL, const TMap<class FString,
 // TArray<uint8>                           Data                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // ECompressMethod                         CompressMethod                                         (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   PresumedUnCompressedSize                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(const class FString& String)>OnDecompressed                                         (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(const class FString& String)>OnDecompressed                                         (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void UKuroHttp::UnCompressDataToStringAsync(const TArray<uint8>& Data, ECompressMethod CompressMethod, int32 PresumedUnCompressedSize, TDelegate<void(const class FString& String)> OnDecompressed)
 {

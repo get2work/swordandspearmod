@@ -10,64 +10,166 @@ auto c_hooks::hook() -> BOOL
 {
 	MH_Initialize();
 
-	if (MH_CreateHook(p_present, &hk_present, (LPVOID*)(&o_present)) == MH_OK)
-	{
-		MH_STATUS stat = MH_EnableHook(p_present);
-		globals::print("Status: %d\n", stat);
-		globals::print("hkPresent Hook enabled\n");
+	/*
+		auto h_ntdll = GetModuleHandleW(L"ntdll.dll");
+
+	if (h_ntdll) {
+		p_ldrloaddll = (LPVOID)GetProcAddress(h_ntdll, "LdrLoadDll");
+		CloseHandle(h_ntdll);
+	}
+
+	auto h_kernel32 = GetModuleHandleW(L"kernel32.dll");
+
+	if (h_kernel32) {
+		p_loadlibraryw = (LPVOID)GetProcAddress(h_kernel32, "LoadLibraryW");
+		p_loadlibraryexw = (LPVOID)GetProcAddress(h_kernel32, "LoadLibraryExW");
+		p_createprocessw = (LPVOID)GetProcAddress(h_kernel32, "CreateProcessW");
+		p_getprocaddress = (LPVOID)GetProcAddress(h_kernel32, "GetProcAddress");
+
+		CloseHandle(h_kernel32);
+	}
+
+	if (p_loadlibraryw) {
+		if (MH_CreateHook(p_loadlibraryw, &hk_load_libraryw, (LPVOID*)(&o_load_libraryw)) == MH_OK)
+		{
+			MH_STATUS stat = MH_EnableHook(p_loadlibraryw);
+			g_globals.print("Status: %d\n", stat);
+			g_globals.print("LoadLibraryW Hook enabled\n");
+		}
+		else
+		{
+			g_globals.print("Failed to hook LoadLibraryW\n");
+			return FALSE;
+		}
 	}
 	else
 	{
-		globals::print("Failed to hook hkPresent\n");
+		g_globals.print("Failed to get address of LoadLibraryW\n");
+		return FALSE;
+	}
+
+	if (p_loadlibraryexw) {
+		if (MH_CreateHook(p_loadlibraryexw, &hk_loadlibraryexw, (LPVOID*)(&o_loadlibraryexw)) == MH_OK)
+		{
+			MH_STATUS stat = MH_EnableHook(p_loadlibraryexw);
+			g_globals.print("Status: %d\n", stat);
+			g_globals.print("LoadLibraryExW Hook enabled\n");
+		}
+		else
+		{
+			g_globals.print("Failed to hook LoadLibraryExW\n");
+			return FALSE;
+		}
+	}
+	else
+	{
+		g_globals.print("Failed to get address of LoadLibraryExW\n");
+		return FALSE;
+	}
+
+	if (p_createprocessw) {
+		if (MH_CreateHook(p_createprocessw, &hk_createprocessw, (LPVOID*)(&o_create_processw)) == MH_OK)
+		{
+			MH_STATUS stat = MH_EnableHook(p_createprocessw);
+			g_globals.print("Status: %d\n", stat);
+			g_globals.print("CreateProcessW Hook enabled\n");
+		}
+		else
+		{
+			g_globals.print("Failed to hook CreateProcessW\n");
+			return FALSE;
+		}
+	}
+	else
+	{
+		g_globals.print("Failed to get address of CreateProcessW\n");
+		return FALSE;
+	}
+
+	if (p_getprocaddress) {
+		if (MH_CreateHook(p_getprocaddress, &hk_get_proc_address, (LPVOID*)(&o_get_proc_address)) == MH_OK)
+		{
+			MH_STATUS stat = MH_EnableHook(p_getprocaddress);
+			g_globals.print("Status: %d\n", stat);
+			g_globals.print("GetProcAddress Hook enabled\n");
+		}
+		else
+		{
+			g_globals.print("Failed to hook GetProcAddress\n");
+			return FALSE;
+		}
+	}
+	else
+	{
+		g_globals.print("Failed to get address of GetProcAddress\n");
+		return FALSE;
+	}
+
+	*/
+
+
+	g_globals.print("[?] Finding DirectX11 Device..\n");
+	if (rd11.DummyDeviceGetPresent())
+		g_globals.print("[+] DirectX11 Device found!\n");
+	else {
+		g_globals.print("[!] Failed to locate DirectX11 Device... exiting\n");
+		std::this_thread::sleep_for(std::chrono::milliseconds(5000));
+	}
+
+	if (MH_CreateHook(p_present, &hk_present, (LPVOID*)(&o_present)) == MH_OK)
+	{
+		MH_STATUS stat = MH_EnableHook(p_present);
+		g_globals.print("[+] hkPresent Hook enabled\n");
+	}
+	else
+	{
+		g_globals.print("[!] Failed to hook hkPresent at %p\n", p_present);
 		return FALSE;
 	}
 
 	if (MH_CreateHook(p_resizebuffers, &hk_resize_buffers, (LPVOID*)(&o_resize_buffers)) == MH_OK)
 	{
 		MH_STATUS stat = MH_EnableHook(p_resizebuffers);
-		globals::print("Status: %d\n", stat);
-		globals::print("hkResizeBuffers Hook enabled\n");
+		g_globals.print("[+] hkResizeBuffers Hook enabled\n");
 	}
 	else
 	{
-		globals::print("Failed to hook hkResizeBuffers\n");
+		g_globals.print("[!] Failed to hook hkResizeBuffers at %p\n", p_resizebuffers);
 		return FALSE;
 	}
 
-	if (MH_CreateHook(p_drawindexed, &hk_draw_indexed, (LPVOID*)(&o_draw_indexed)) == MH_OK)
+	auto result = MH_CreateHook(p_drawindexed, &hk_draw_indexed, (LPVOID*)(&o_draw_indexed));
+	if (result == MH_OK)
 	{
 		MH_STATUS stat = MH_EnableHook(p_drawindexed);
-		globals::print("Status: %d\n", stat);
-		globals::print("hkDrawIndexed Hook enabled\n");
+		g_globals.print("[+] hkDrawIndexed Hook enabled\n");
 	}
 	else
 	{
-		globals::print("Failed to hook hkDrawIndexed\n");
+		g_globals.print("[!] Failed to hook hkDrawIndexed at %p\n", p_drawindexed);
+		g_globals.print("\t[!] Address: %p\n", p_drawindexed);
+		g_globals.print("\t[!] Status: %s\n", MH_StatusToString(result));
 		return FALSE;
 	}
 
 	while (!g_mem.init()) {
-		globals::print("Failed to initialize memory system. Retrying in 0.5s\n");
+		g_globals.print("[!] Failed to initialize memory system. Retrying in 0.5s\n");
 		std::this_thread::sleep_for(std::chrono::milliseconds(500));
 	}
 
 	p_newstring = reinterpret_cast<LPVOID*>(g_mem.offset_newstring);
-	globals::print("Base of newstring %p\n", p_newstring);
 	p_procevent = reinterpret_cast<LPVOID*>(g_mem.offset_procevent);
-	globals::print("Base of proc_event %p\n", p_procevent);
 
 	while (!hooked_proc_event) {
 		if (MH_CreateHook(p_procevent, &hk_proc_event, (LPVOID*)(&o_proc_event)) == MH_OK)
 		{
-			globals::print("Created ProcessEvent Hook.\n");
 			MH_STATUS stat = MH_EnableHook(p_procevent);
-			globals::print("Status: %d\n", stat);
-			globals::print("ProcessEvent Hook enabled\n");
+			g_globals.print("[+] ProcessEvent Hook enabled\n");
 			hooked_proc_event = true;
 		}
 		else
 		{
-			globals::print("Failed to create ProcessEvent. Retrying in 0.5s\n");
+			g_globals.print("[!] Failed to create ProcessEvent. Retrying in 0.5s\n");
 			std::this_thread::sleep_for(std::chrono::milliseconds(500));
 		}
 	}
@@ -75,12 +177,11 @@ auto c_hooks::hook() -> BOOL
 	if (MH_CreateHook(p_newstring, &hk_eval_script, (LPVOID*)(&o_eval_script)) == MH_OK)
 	{
 		MH_STATUS stat = MH_EnableHook(p_newstring);
-		globals::print("Status: %d\n", stat);
-		globals::print("NewString Hook enabled\n");
+		g_globals.print("[+] NewString Hook enabled\n");
 	}
 	else
 	{
-		globals::print("Failed to hook NewString\n");
+		g_globals.print("[!] Failed to hook NewString\n");
 		return FALSE;
 	}
 	return TRUE;
@@ -88,32 +189,69 @@ auto c_hooks::hook() -> BOOL
 
 auto c_hooks::unhook() -> BOOL
 {
-	if (auto res = MH_DisableHook(p_present) != MH_OK) {
-		globals::print("Failed to disable present hook: %d\n", res);
+	/*
+	if (auto res = MH_DisableHook(p_ldrloaddll) != MH_OK) {
+		g_globals.print("Failed to disable ldrloaddll hook: %d\n", res);
 		system("pause");
 		return FALSE;
 	}
 
-	if (auto res = MH_DisableHook(p_resizebuffers) != MH_OK) {
-		globals::print("Failed to disable p_resizebuffers hook: %d\n", res);
+	if (auto res = MH_DisableHook(p_loadlibraryw) != MH_OK) {
+		g_globals.print("Failed to disable loadlibraryw hook: %d\n", res);
 		system("pause");
 		return FALSE;
 	}
 
-	if (auto res = MH_DisableHook(p_drawindexed) != MH_OK) {
-		globals::print("Failed to disable p_drawindexed hook: %d\n", res);
+	if (auto res = MH_DisableHook(p_loadlibraryexw) != MH_OK) {
+		g_globals.print("Failed to disable loadlibraryexw hook: %d\n", res);
 		system("pause");
 		return FALSE;
 	}
 
-	if (auto res = MH_DisableHook(p_procevent) != MH_OK) {
-		globals::print("Failed to disable present hook: %d\n", res);
+	if (auto res = MH_DisableHook(p_createprocessw) != MH_OK) {
+		g_globals.print("Failed to disable createprocessw hook: %d\n", res);
 		system("pause");
 		return FALSE;
 	}
 
-	if (auto res = MH_DisableHook(p_newstring) != MH_OK) {
-		globals::print("Failed to disable present hook: %d\n", res);
+	if (auto res = MH_DisableHook(p_getprocaddress) != MH_OK) {
+		g_globals.print("Failed to disable getprocaddress hook: %d\n", res);
+		system("pause");
+		return FALSE;
+	}
+	*/
+
+	auto res = MH_DisableHook(p_procevent);
+	if (res != MH_OK) {
+		g_globals.print("[!] Failed to disable present hook: %d\n", MH_StatusToString(res));
+		system("pause");
+		return FALSE;
+	}
+
+	res = MH_DisableHook(p_newstring);
+	if (res != MH_OK) {
+		g_globals.print("[!] Failed to disable present hook: %d\n", MH_StatusToString(res));
+		system("pause");
+		return FALSE;
+	}
+
+	res = MH_DisableHook(p_resizebuffers);
+	if (res != MH_OK) {
+		g_globals.print("[!] Failed to disable p_resizebuffers hook: %d\n", MH_StatusToString(res));
+		system("pause");
+		return FALSE;
+	}
+
+	res = MH_DisableHook(p_drawindexed);
+	if (res != MH_OK) {
+		g_globals.print("[!] Failed to disable p_drawindexed hook: %d\n", MH_StatusToString(res));
+		system("pause");
+		return FALSE;
+	}
+
+	res = MH_DisableHook(p_present);
+	if (res != MH_OK) {
+		g_globals.print("[!] Failed to disable present hook: %s\n", MH_StatusToString(res));
 		system("pause");
 		return FALSE;
 	}

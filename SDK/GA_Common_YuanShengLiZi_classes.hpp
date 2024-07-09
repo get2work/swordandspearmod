@@ -25,13 +25,13 @@ class UGA_Common_YuanShengLiZi_C final : public UGa_Passive_C
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_Common_YuanShengLiZi_C;          // 0x0538(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class UEffectModelGroup_C*                    DAD_;                                              // 0x0540(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3B1D[0x8];                                     // 0x0548(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3994[0x8];                                     // 0x0548(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             O__o;                                              // 0x0550(0x0030)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	class FName                                   _____;                                             // 0x0580(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EAttachmentRule                               Location_Rule;                                     // 0x058C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EAttachmentRule                               Rotation_Rule;                                     // 0x058D(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EAttachmentRule                               Scale_Rule;                                        // 0x058E(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3B1E[0x1];                                     // 0x058F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3995[0x1];                                     // 0x058F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         TempEffectHandle;                                  // 0x0590(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

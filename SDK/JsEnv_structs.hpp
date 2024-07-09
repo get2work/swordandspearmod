@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "Engine_structs.hpp"
 #include "SCameraConfig_structs.hpp"
 
 
@@ -32,29 +32,40 @@ enum class EV8GCType : uint8
 	EV8GCType_MAX                            = 7,
 };
 
+// ScriptStruct JsEnv.JsObject
+// 0x0018 (0x0018 - 0x0000)
+struct alignas(0x08) FJsObject final
+{
+public:
+	uint8                                         Pad_1BD6[0x18];                                    // 0x0000(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(FJsObject) == 0x000008, "Wrong alignment on FJsObject");
+static_assert(sizeof(FJsObject) == 0x000018, "Wrong size on FJsObject");
+
 // ScriptStruct JsEnv.PropertyMetaRoot
 // 0x0010 (0x0010 - 0x0000)
 struct FPropertyMetaRoot final
 {
 public:
-	struct FSplinePoint                           None;                                              // 0x0000(0x0044)(NoDestructor, HasGetValueTypeHash)
+	class UUIItem*                                None;                                              // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         None_0;                                            // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UItemMaterialControllerActorData_C*     None_1;                                            // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         None_1;                                            // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FTransform                             None_2;                                            // 0x0000(0x0030)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         None_3;                                            // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FWorldPartitionStreamingQuerySource    None_4;                                            // 0x0000(0x0030)(HasGetValueTypeHash)
-	struct FVector                                None_5;                                            // 0x0000(0x000C)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSCameraConfig                         None_6;                                            // 0x0000(0x0738)(HasGetValueTypeHash)
-	class AActor*                                 None_7;                                            // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FIntPoint                              None_8;                                            // 0x0000(0x0008)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         None_9;                                            // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAnimationAsset*                        None_10;                                           // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FAnimNotifyEvent                       None_11;                                           // 0x0000(0x00C8)(HasGetValueTypeHash)
-	class UAnimSequenceBase*                      None_12;                                           // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FGuid                                  None_13;                                           // 0x0000(0x0010)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FName                                   None_14;                                           // 0x0000(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UClass*                                 None_15;                                           // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 None_16;                                           // 0x0000(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	struct FSplinePoint                           None_3;                                            // 0x0000(0x0044)(NoDestructor, HasGetValueTypeHash)
+	struct FWorldPartitionStreamingQuerySource    None_4;                                            // 0x0000(0x0080)(HasGetValueTypeHash)
+	class USkeletalMesh*                          None_5;                                            // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                None_6;                                            // 0x0000(0x000C)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSCameraConfig                         None_7;                                            // 0x0000(0x0738)(HasGetValueTypeHash)
+	class AActor*                                 None_8;                                            // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FIntPoint                              None_9;                                            // 0x0000(0x0008)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         None_10;                                           // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UAnimationAsset*                        None_11;                                           // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FAnimNotifyEvent                       None_12;                                           // 0x0000(0x00C8)(HasGetValueTypeHash)
+	class UAnimSequenceBase*                      None_13;                                           // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 None_14;                                           // 0x0000(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	struct FGuid                                  None_15;                                           // 0x0000(0x0010)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FName                                   None_16;                                           // 0x0000(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UClass*                                 None_17;                                           // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(FPropertyMetaRoot) == 0x000010, "Wrong alignment on FPropertyMetaRoot");
 static_assert(sizeof(FPropertyMetaRoot) == 0x000010, "Wrong size on FPropertyMetaRoot");
@@ -76,26 +87,17 @@ static_assert(offsetof(FPropertyMetaRoot, None_13) == 0x000000, "Member 'FProper
 static_assert(offsetof(FPropertyMetaRoot, None_14) == 0x000000, "Member 'FPropertyMetaRoot::None_14' has a wrong offset!");
 static_assert(offsetof(FPropertyMetaRoot, None_15) == 0x000000, "Member 'FPropertyMetaRoot::None_15' has a wrong offset!");
 static_assert(offsetof(FPropertyMetaRoot, None_16) == 0x000000, "Member 'FPropertyMetaRoot::None_16' has a wrong offset!");
+static_assert(offsetof(FPropertyMetaRoot, None_17) == 0x000000, "Member 'FPropertyMetaRoot::None_17' has a wrong offset!");
 
 // ScriptStruct JsEnv.ArrayBuffer
 // 0x0010 (0x0010 - 0x0000)
 struct alignas(0x08) FArrayBuffer final
 {
 public:
-	uint8                                         Pad_1B78[0x10];                                    // 0x0000(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1BD7[0x10];                                    // 0x0000(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FArrayBuffer) == 0x000008, "Wrong alignment on FArrayBuffer");
 static_assert(sizeof(FArrayBuffer) == 0x000010, "Wrong size on FArrayBuffer");
-
-// ScriptStruct JsEnv.JsObject
-// 0x0018 (0x0018 - 0x0000)
-struct alignas(0x08) FJsObject final
-{
-public:
-	uint8                                         Pad_1B79[0x18];                                    // 0x0000(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-static_assert(alignof(FJsObject) == 0x000008, "Wrong alignment on FJsObject");
-static_assert(sizeof(FJsObject) == 0x000018, "Wrong size on FJsObject");
 
 }
 

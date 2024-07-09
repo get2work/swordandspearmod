@@ -5,35 +5,73 @@
 
 rD3D11 rd11;
 
+struct param_data
+{
+    DWORD pid = NULL;
+    HWND h_wnd = NULL;
+};
+
+static auto find_current_process_window() -> HWND
+{
+    const auto& dw_pid = GetCurrentProcessId();
+    param_data function_data{ 0 };
+    function_data.pid = dw_pid;
+
+    EnumWindows([](HWND cur_wnd, LPARAM l_param) -> BOOL {
+
+        auto& data = *(param_data*)l_param;
+        auto pid = DWORD{ NULL };
+
+        GetWindowThreadProcessId(cur_wnd, &pid);
+
+        if (pid == data.pid && GetWindow(cur_wnd, GW_OWNER) == HWND(0) && IsWindowVisible(cur_wnd))
+        {
+            data.h_wnd = cur_wnd;
+            //end enumeration since we found the window
+            return FALSE;
+        }
+
+        return TRUE;
+
+        }, (LPARAM)&function_data
+    );
+
+    return function_data.h_wnd;
+}
+
 bool rD3D11::GetDeviceContextRenderTarget(IDXGISwapChain* pSwapchain)
 {
-	//Get the device, context and render target
-	HRESULT hr = pSwapchain->GetDevice(__uuidof(ID3D11Device), (void**)&pDevice);
-	if (FAILED(hr))
-		return false;
+    //Get the device, context and render target
+    auto hr = pSwapchain->GetDevice(IID_PPV_ARGS(&pDevice));
 
-	pDevice->GetImmediateContext(&pContext);
-	pContext->OMGetRenderTargets(1, &pRenderTargetView, nullptr);
+    if (FAILED(hr)) {
+        g_globals.print("Failed to get device\n");
+        return false;
+    }
 
-	// If for some reason we fail to get a render target, create one.
-	if (!pRenderTargetView)
-	{
-		// Get a pointer to the back buffer for the render target view
-		ID3D11Texture2D* pBackbuffer = nullptr;
-		auto hr = pSwapchain->GetBuffer(0, __uuidof(ID3D11Texture2D), reinterpret_cast<void**>(&pBackbuffer));
-		if (FAILED(hr))
-			return false;
+    pDevice->GetImmediateContext(&pContext);
+    pContext->OMGetRenderTargets(1, &pRenderTargetView, nullptr);
 
-		// Create render target view
-		hr = pDevice->CreateRenderTargetView(pBackbuffer, nullptr, &pRenderTargetView);
-		pBackbuffer->Release();
-		if (FAILED(hr))
-			return false;
+    // If for some reason we fail to get a render target, create one.
+    if (!pRenderTargetView)
+    {
+        // Get a pointer to the back buffer for the render target view
+        ID3D11Texture2D* pBackbuffer = nullptr;
+        hr = pSwapchain->GetBuffer(0, __uuidof(ID3D11Texture2D), reinterpret_cast<void**>(&pBackbuffer));
+        if (FAILED(hr))
+            return false;
 
-		// Make sure our render target is set, only needed if creating our own, if it already exists just use the original
-		pContext->OMSetRenderTargets(1, &pRenderTargetView, nullptr);
-	}
-	return true;
+        // Create render target view
+        hr = pDevice->CreateRenderTargetView(pBackbuffer, nullptr, &pRenderTargetView);
+        pBackbuffer->Release();
+        if (FAILED(hr))
+            return false;
+
+        // Make sure our render target is set, only needed if creating our own, if it already exists just use the original
+        pContext->OMSetRenderTargets(1, &pRenderTargetView, nullptr);
+    }
+
+    return true;
 }
 
 
@@ -52,7 +90,7 @@ bool rD3D11::DummyDeviceGetPresent()
 	sd.BufferCount = 1;
 	sd.BufferUsage = DXGI_USAGE_RENDER_TARGET_OUTPUT;
 	sd.BufferDesc.Format = DXGI_FORMAT_R8G8B8A8_UNORM;
-	sd.OutputWindow = GetDesktopWindow();
+	sd.OutputWindow = find_current_process_window();
 	sd.Windowed = TRUE;
 	sd.SwapEffect = DXGI_SWAP_EFFECT_DISCARD;
 	sd.SampleDesc.Count = 1;
@@ -81,28 +119,7 @@ bool rD3D11::DummyDeviceGetPresent()
 	return true;
 }
 
-HWND FindMainWindow(DWORD dwPID)
-{
-	HandleData handleData{ 0 };
-	handleData.pid = dwPID;
-	EnumWindows(EnumWindowsCallback, (LPARAM)&handleData);
-	return handleData.hWnd;
-}
 
-BOOL CALLBACK EnumWindowsCallback(HWND hWnd, LPARAM lParam)
-{
-	HandleData& data = *(HandleData*)lParam;
-	DWORD pid = 0;
-	GetWindowThreadProcessId(hWnd, &pid);
-	if (pid == data.pid && GetWindow(hWnd, GW_OWNER) == HWND(0) && IsWindowVisible(hWnd))
-	{
-		globals::h_wnd = hWnd;
-		data.hWnd = hWnd;
-		return FALSE;
-	}
-
-	return TRUE;
-}
 
 void rD3D11::CleanupD3D()
 {

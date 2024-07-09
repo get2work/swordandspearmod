@@ -11,6 +11,7 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "KuroRenderingRuntimeBPPlugin_classes.hpp"
 
 
@@ -18,14 +19,14 @@ namespace SDK
 {
 
 // BlueprintGeneratedClass BP_Cinematics_Tick.BP_Cinematics_Tick_C
-// 0x0130 (0x03E8 - 0x02B8)
+// 0x0168 (0x0420 - 0x02B8)
 class ABP_Cinematics_Tick_C final : public AKuroEditorTickActor
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02B8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class USceneComponent*                        DefaultSceneRoot;                                  // 0x02C0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	int32                                         Is_Tick;                                           // 0x02C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3327[0x4];                                     // 0x02CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3133[0x4];                                     // 0x02CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class ABaseCharacter*                         BP_Character_1;                                    // 0x02D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Character_1_LightYaw;                              // 0x02D8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Character_1_FaceLightYaw;                          // 0x02DC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -78,19 +79,32 @@ public:
 	float                                         Target_6_FaceLightYaw;                             // 0x03DC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	bool                                          IsHideMesh;                                        // 0x03E0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor)
 	bool                                          IsHideEffect;                                      // 0x03E1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor)
+	uint8                                         Pad_3134[0x2];                                     // 0x03E2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         LightShakeSpeed_Float;                             // 0x03E4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
+	float                                         LightShakeSpeed_Float_Default;                     // 0x03E8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         LightShakePositionX_Float;                         // 0x03EC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
+	float                                         LightShakePositionX_Float_Default;                 // 0x03F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         LightShakePositionY_Float;                         // 0x03F4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
+	float                                         LightShakePositionY_Float_Default;                 // 0x03F8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         LightShakeScale_Float;                             // 0x03FC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         LightShakeScale_Float_Default;                     // 0x0400(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                MainTexColorTint_Vector;                           // 0x0404(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                MainTexColorTint_Vector_Default;                   // 0x0410(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
+	bool                                          MaterialControllerToggle;                          // 0x041C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor)
 
 public:
 	void ExecuteUbergraph_BP_Cinematics_Tick(int32 EntryPoint);
+	void ReceiveTick(float DeltaSeconds);
 	void ReceiveBeginPlay();
 	void ReceiveDestroyed();
 	void EditorTick(float DeltaSeconds);
-	void ReceiveTick(float DeltaSeconds);
 	void UserConstructionScript();
 	void SetLightDirection(class USkeletalMeshComponent* Mesh, float LightYaw, float FaceLightYaw);
 	void RevertLightDirection(class USkeletalMeshComponent* Mesh);
 	void ProcessCombinNPC(class ABP_SeqNPC_C* Mesh, float LightYaw, float FaceLightYaw);
 	void SetActorLight(class AActor* InActor, float LightYaw, float FaceLightYaw, bool IsRevert);
 	void UpdateMeshAndEffectState(class AActor* InActor, bool Param_IsHideMesh, bool Param_IsHideEffect);
+	struct FVector EulerToForward(float Pitch, float Yaw);
 
 public:
 	static class UClass* StaticClass()
@@ -103,7 +117,7 @@ public:
 	}
 };
 static_assert(alignof(ABP_Cinematics_Tick_C) == 0x000008, "Wrong alignment on ABP_Cinematics_Tick_C");
-static_assert(sizeof(ABP_Cinematics_Tick_C) == 0x0003E8, "Wrong size on ABP_Cinematics_Tick_C");
+static_assert(sizeof(ABP_Cinematics_Tick_C) == 0x000420, "Wrong size on ABP_Cinematics_Tick_C");
 static_assert(offsetof(ABP_Cinematics_Tick_C, UberGraphFrame) == 0x0002B8, "Member 'ABP_Cinematics_Tick_C::UberGraphFrame' has a wrong offset!");
 static_assert(offsetof(ABP_Cinematics_Tick_C, DefaultSceneRoot) == 0x0002C0, "Member 'ABP_Cinematics_Tick_C::DefaultSceneRoot' has a wrong offset!");
 static_assert(offsetof(ABP_Cinematics_Tick_C, Is_Tick) == 0x0002C8, "Member 'ABP_Cinematics_Tick_C::Is_Tick' has a wrong offset!");
@@ -159,6 +173,17 @@ static_assert(offsetof(ABP_Cinematics_Tick_C, Target_6_LightYaw) == 0x0003D8, "M
 static_assert(offsetof(ABP_Cinematics_Tick_C, Target_6_FaceLightYaw) == 0x0003DC, "Member 'ABP_Cinematics_Tick_C::Target_6_FaceLightYaw' has a wrong offset!");
 static_assert(offsetof(ABP_Cinematics_Tick_C, IsHideMesh) == 0x0003E0, "Member 'ABP_Cinematics_Tick_C::IsHideMesh' has a wrong offset!");
 static_assert(offsetof(ABP_Cinematics_Tick_C, IsHideEffect) == 0x0003E1, "Member 'ABP_Cinematics_Tick_C::IsHideEffect' has a wrong offset!");
+static_assert(offsetof(ABP_Cinematics_Tick_C, LightShakeSpeed_Float) == 0x0003E4, "Member 'ABP_Cinematics_Tick_C::LightShakeSpeed_Float' has a wrong offset!");
+static_assert(offsetof(ABP_Cinematics_Tick_C, LightShakeSpeed_Float_Default) == 0x0003E8, "Member 'ABP_Cinematics_Tick_C::LightShakeSpeed_Float_Default' has a wrong offset!");
+static_assert(offsetof(ABP_Cinematics_Tick_C, LightShakePositionX_Float) == 0x0003EC, "Member 'ABP_Cinematics_Tick_C::LightShakePositionX_Float' has a wrong offset!");
+static_assert(offsetof(ABP_Cinematics_Tick_C, LightShakePositionX_Float_Default) == 0x0003F0, "Member 'ABP_Cinematics_Tick_C::LightShakePositionX_Float_Default' has a wrong offset!");
+static_assert(offsetof(ABP_Cinematics_Tick_C, LightShakePositionY_Float) == 0x0003F4, "Member 'ABP_Cinematics_Tick_C::LightShakePositionY_Float' has a wrong offset!");
+static_assert(offsetof(ABP_Cinematics_Tick_C, LightShakePositionY_Float_Default) == 0x0003F8, "Member 'ABP_Cinematics_Tick_C::LightShakePositionY_Float_Default' has a wrong offset!");
+static_assert(offsetof(ABP_Cinematics_Tick_C, LightShakeScale_Float) == 0x0003FC, "Member 'ABP_Cinematics_Tick_C::LightShakeScale_Float' has a wrong offset!");
+static_assert(offsetof(ABP_Cinematics_Tick_C, LightShakeScale_Float_Default) == 0x000400, "Member 'ABP_Cinematics_Tick_C::LightShakeScale_Float_Default' has a wrong offset!");
+static_assert(offsetof(ABP_Cinematics_Tick_C, MainTexColorTint_Vector) == 0x000404, "Member 'ABP_Cinematics_Tick_C::MainTexColorTint_Vector' has a wrong offset!");
+static_assert(offsetof(ABP_Cinematics_Tick_C, MainTexColorTint_Vector_Default) == 0x000410, "Member 'ABP_Cinematics_Tick_C::MainTexColorTint_Vector_Default' has a wrong offset!");
+static_assert(offsetof(ABP_Cinematics_Tick_C, MaterialControllerToggle) == 0x00041C, "Member 'ABP_Cinematics_Tick_C::MaterialControllerToggle' has a wrong offset!");
 
 }
 

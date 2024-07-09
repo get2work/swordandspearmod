@@ -37,26 +37,6 @@ void UGA_Destroy_Bianshen_Vision_C::ExecuteUbergraph_GA_Destroy_Bianshen_Vision(
 }
 
 
-// Function GA_Destroy_Bianshen_Vision.GA_Destroy_Bianshen_Vision_C.P(Ó_
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   P_ID                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UGA_Destroy_Bianshen_Vision_C::P___(int32 P_ID)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Destroy_Bianshen_Vision_C", "P(Ó_");
-
-	Params::GA_Destroy_Bianshen_Vision_C_P___ Parms{};
-
-	Parms.P_ID = P_ID;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function GA_Destroy_Bianshen_Vision.GA_Destroy_Bianshen_Vision_C.K2_OnEndAbility
 // (Event, Protected, BlueprintEvent)
 // Parameters:
@@ -88,6 +68,86 @@ void UGA_Destroy_Bianshen_Vision_C::K2_ActivateAbility()
 		Func = Class->GetFunction("GA_Destroy_Bianshen_Vision_C", "K2_ActivateAbility");
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function GA_Destroy_Bianshen_Vision.GA_Destroy_Bianshen_Vision_C.EventReceived_18B59F5945020DB23C42FD88740B0A0F
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UGA_Destroy_Bianshen_Vision_C::EventReceived_18B59F5945020DB23C42FD88740B0A0F(const struct FGameplayEventData& Payload)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Destroy_Bianshen_Vision_C", "EventReceived_18B59F5945020DB23C42FD88740B0A0F");
+
+	Params::GA_Destroy_Bianshen_Vision_C_EventReceived_18B59F5945020DB23C42FD88740B0A0F Parms{};
+
+	Parms.Payload = std::move(Payload);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function GA_Destroy_Bianshen_Vision.GA_Destroy_Bianshen_Vision_C.EventReceived_18B59F5945020DB23C42FD881A98D764
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UGA_Destroy_Bianshen_Vision_C::EventReceived_18B59F5945020DB23C42FD881A98D764(const struct FGameplayEventData& Payload)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Destroy_Bianshen_Vision_C", "EventReceived_18B59F5945020DB23C42FD881A98D764");
+
+	Params::GA_Destroy_Bianshen_Vision_C_EventReceived_18B59F5945020DB23C42FD881A98D764 Parms{};
+
+	Parms.Payload = std::move(Payload);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function GA_Destroy_Bianshen_Vision.GA_Destroy_Bianshen_Vision_C.Added_21071CB943CD992BF8EFD6A3567B001E
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayTag                     Tag                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash)
+
+void UGA_Destroy_Bianshen_Vision_C::Added_21071CB943CD992BF8EFD6A3567B001E(const struct FGameplayTag& Tag)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Destroy_Bianshen_Vision_C", "Added_21071CB943CD992BF8EFD6A3567B001E");
+
+	Params::GA_Destroy_Bianshen_Vision_C_Added_21071CB943CD992BF8EFD6A3567B001E Parms{};
+
+	Parms.Tag = std::move(Tag);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function GA_Destroy_Bianshen_Vision.GA_Destroy_Bianshen_Vision_C.Added_21071CB943CD992BF8EFD6A3CA2D8247
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayTag                     Tag                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash)
+
+void UGA_Destroy_Bianshen_Vision_C::Added_21071CB943CD992BF8EFD6A3CA2D8247(const struct FGameplayTag& Tag)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Destroy_Bianshen_Vision_C", "Added_21071CB943CD992BF8EFD6A3CA2D8247");
+
+	Params::GA_Destroy_Bianshen_Vision_C_Added_21071CB943CD992BF8EFD6A3CA2D8247 Parms{};
+
+	Parms.Tag = std::move(Tag);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -158,66 +218,6 @@ void UGA_Destroy_Bianshen_Vision_C::OnTick_5D118C384AE61F1C80292E81E2A60EB1()
 		Func = Class->GetFunction("GA_Destroy_Bianshen_Vision_C", "OnTick_5D118C384AE61F1C80292E81E2A60EB1");
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function GA_Destroy_Bianshen_Vision.GA_Destroy_Bianshen_Vision_C.Added_21071CB943CD992BF8EFD6A3A31C2888
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FGameplayTag                     Tag                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash)
-
-void UGA_Destroy_Bianshen_Vision_C::Added_21071CB943CD992BF8EFD6A3A31C2888(const struct FGameplayTag& Tag)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Destroy_Bianshen_Vision_C", "Added_21071CB943CD992BF8EFD6A3A31C2888");
-
-	Params::GA_Destroy_Bianshen_Vision_C_Added_21071CB943CD992BF8EFD6A3A31C2888 Parms{};
-
-	Parms.Tag = std::move(Tag);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function GA_Destroy_Bianshen_Vision.GA_Destroy_Bianshen_Vision_C.Added_21071CB943CD992BF8EFD6A3E4B1914F
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FGameplayTag                     Tag                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash)
-
-void UGA_Destroy_Bianshen_Vision_C::Added_21071CB943CD992BF8EFD6A3E4B1914F(const struct FGameplayTag& Tag)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Destroy_Bianshen_Vision_C", "Added_21071CB943CD992BF8EFD6A3E4B1914F");
-
-	Params::GA_Destroy_Bianshen_Vision_C_Added_21071CB943CD992BF8EFD6A3E4B1914F Parms{};
-
-	Parms.Tag = std::move(Tag);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function GA_Destroy_Bianshen_Vision.GA_Destroy_Bianshen_Vision_C.EventReceived_18B59F5945020DB23C42FD881B6D49FA
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UGA_Destroy_Bianshen_Vision_C::EventReceived_18B59F5945020DB23C42FD881B6D49FA(const struct FGameplayEventData& Payload)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Destroy_Bianshen_Vision_C", "EventReceived_18B59F5945020DB23C42FD881B6D49FA");
-
-	Params::GA_Destroy_Bianshen_Vision_C_EventReceived_18B59F5945020DB23C42FD881B6D49FA Parms{};
-
-	Parms.Payload = std::move(Payload);
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 

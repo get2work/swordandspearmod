@@ -23,10 +23,10 @@ public:
 	float                                         CallFunc_GetSplineLength_ReturnValue;              // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Divide_FloatFloat_ReturnValue;            // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_FloatFloat_ReturnValue;           // 0x000C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2BCC[0x3];                                     // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3132[0x3];                                     // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_FCeil_ReturnValue;                        // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Max_ReturnValue;                          // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         K2Node_Event_DeltaSeconds;                         // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         K2Node_Event_DeltaSeconds;                         // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Max_ReturnValue;                          // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding) == 0x000004, "Wrong alignment on BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding");
 static_assert(sizeof(BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding) == 0x00001C, "Wrong size on BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding");
@@ -35,8 +35,8 @@ static_assert(offsetof(BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding, Cal
 static_assert(offsetof(BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding, CallFunc_Divide_FloatFloat_ReturnValue) == 0x000008, "Member 'BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding::CallFunc_Divide_FloatFloat_ReturnValue' has a wrong offset!");
 static_assert(offsetof(BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding, CallFunc_Greater_FloatFloat_ReturnValue) == 0x00000C, "Member 'BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding::CallFunc_Greater_FloatFloat_ReturnValue' has a wrong offset!");
 static_assert(offsetof(BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding, CallFunc_FCeil_ReturnValue) == 0x000010, "Member 'BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding::CallFunc_FCeil_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding, CallFunc_Max_ReturnValue) == 0x000014, "Member 'BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding::CallFunc_Max_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding, K2Node_Event_DeltaSeconds) == 0x000018, "Member 'BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding::K2Node_Event_DeltaSeconds' has a wrong offset!");
+static_assert(offsetof(BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding, K2Node_Event_DeltaSeconds) == 0x000014, "Member 'BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding::K2Node_Event_DeltaSeconds' has a wrong offset!");
+static_assert(offsetof(BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding, CallFunc_Max_ReturnValue) == 0x000018, "Member 'BP_Fx_WayFinding_C_ExecuteUbergraph_BP_Fx_WayFinding::CallFunc_Max_ReturnValue' has a wrong offset!");
 
 // Function BP_Fx_WayFinding.BP_Fx_WayFinding_C.ReceiveTick
 // 0x0004 (0x0004 - 0x0000)

@@ -18,118 +18,117 @@ namespace SDK::Params
 {
 
 // Function GA_Burst02_Soul.GA_Burst02_Soul_C.ExecuteUbergraph_GA_Burst02_Soul
-// 0x0330 (0x0330 - 0x0000)
+// 0x03A8 (0x03A8 - 0x0000)
 struct GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FRotator                               CallFunc_K2_GetActorRotation_ReturnValue;          // 0x0004(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue;          // 0x0010(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate;              // 0x001C(0x0014)(ZeroConstructor, NoDestructor)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_1;            // 0x0030(0x0014)(ZeroConstructor, NoDestructor)
-	float                                         CallFunc_Conv_IntToFloat_ReturnValue;              // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAnimMontage*                           CallFunc__________;                                // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0050(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_2;            // 0x0060(0x0014)(ZeroConstructor, NoDestructor)
-	uint8                                         Pad_3D4E[0x4];                                     // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UClass*                                 CallFunc_GetObjectClass_ReturnValue;               // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ClassClass_ReturnValue;        // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3D4F[0x7];                                     // 0x0081(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_____GA______________;                     // 0x0088(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_3;            // 0x0098(0x0014)(ZeroConstructor, NoDestructor)
-	uint8                                         Pad_3D50[0x4];                                     // 0x00AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x00B0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class UAnimMontage*                           CallFunc___________1;                              // 0x00C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_4;            // 0x00C8(0x0014)(ZeroConstructor, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x00DC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3D51[0x3];                                     // 0x00DD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________2;                              // 0x00E0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(const struct FGameplayEventData& Payload)> K2Node_CreateDelegate_OutputDelegate_5;            // 0x00E8(0x0014)(ZeroConstructor, NoDestructor)
-	uint8                                         Pad_3D52[0x4];                                     // 0x00FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAbilityTask_WaitGameplayEvent*         CallFunc_WaitGameplayEvent_ReturnValue;            // 0x0100(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0108(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          K2Node_Event_bWasCancelled;                        // 0x0109(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3D53[0x6];                                     // 0x010A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayEventData                     ___struct_Variable;                                // 0x0110(0x00B8)()
-	class ATsBaseCharacter_C*                     CallFunc___________3;                              // 0x01C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________4;                              // 0x01D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc______________;                            // 0x01D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3D54[0x7];                                     // 0x01D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayEventData                     K2Node_CustomEvent_Payload;                        // 0x01E0(0x00B8)()
-	class AActor*                                 CallFunc_GetOwningActorFromActorInfo_ReturnValue;  // 0x0298(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     K2Node_DynamicCast_AsTs_Base_Character;            // 0x02A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x02A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3D55[0x3];                                     // 0x02A9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc__________SpeedRatio;                      // 0x02AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAbilityTask_PlayMontageAndWait*        CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue; // 0x02B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x02B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3D56[0x7];                                     // 0x02B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________5;                              // 0x02C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________6;                              // 0x02C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_______________1;                          // 0x02D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3D57[0x7];                                     // 0x02D1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________7;                              // 0x02D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________8;                              // 0x02E0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________9;                              // 0x02E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________10;                             // 0x02F0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_GetDisplayName_ReturnValue_1;             // 0x02F8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	int32                                         CallFunc_____ID___ID;                              // 0x0308(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_GetSummonerEntityId_ReturnValue;          // 0x030C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc_____ID_______;                            // 0x0310(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_____ID___________;                        // 0x0318(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3D58[0x7];                                     // 0x0319(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________11;                             // 0x0320(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________12;                             // 0x0328(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2E4A[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate;              // 0x0020(0x0028)(ZeroConstructor)
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_1;            // 0x0048(0x0028)(ZeroConstructor)
+	float                                         CallFunc_Conv_IntToFloat_ReturnValue;              // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2E4B[0x4];                                     // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAnimMontage*                           CallFunc__________;                                // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0080(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_2;            // 0x0090(0x0028)(ZeroConstructor)
+	class UClass*                                 CallFunc_GetObjectClass_ReturnValue;               // 0x00B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ClassClass_ReturnValue;        // 0x00C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2E4C[0x7];                                     // 0x00C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_____GA______________;                     // 0x00C8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_3;            // 0x00D8(0x0028)(ZeroConstructor)
+	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0100(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class UAnimMontage*                           CallFunc___________1;                              // 0x0110(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_4;            // 0x0118(0x0028)(ZeroConstructor)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2E4D[0x7];                                     // 0x0141(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     CallFunc___________2;                              // 0x0148(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(const struct FGameplayEventData& Payload)> K2Node_CreateDelegate_OutputDelegate_5;            // 0x0150(0x0028)(ZeroConstructor)
+	class UAbilityTask_WaitGameplayEvent*         CallFunc_WaitGameplayEvent_ReturnValue;            // 0x0178(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0180(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          K2Node_Event_bWasCancelled;                        // 0x0181(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2E4E[0x6];                                     // 0x0182(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FGameplayEventData                     ___struct_Variable;                                // 0x0188(0x00B8)()
+	class ATsBaseCharacter_C*                     CallFunc___________3;                              // 0x0240(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc___________4;                              // 0x0248(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc______________;                            // 0x0250(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2E4F[0x7];                                     // 0x0251(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FGameplayEventData                     K2Node_CustomEvent_Payload;                        // 0x0258(0x00B8)()
+	class AActor*                                 CallFunc_GetOwningActorFromActorInfo_ReturnValue;  // 0x0310(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     K2Node_DynamicCast_AsTs_Base_Character;            // 0x0318(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0320(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2E50[0x3];                                     // 0x0321(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc__________SpeedRatio;                      // 0x0324(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UAbilityTask_PlayMontageAndWait*        CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue; // 0x0328(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x0330(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2E51[0x7];                                     // 0x0331(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     CallFunc___________5;                              // 0x0338(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc___________6;                              // 0x0340(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_______________1;                          // 0x0348(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2E52[0x7];                                     // 0x0349(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     CallFunc___________7;                              // 0x0350(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc___________8;                              // 0x0358(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc___________9;                              // 0x0360(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc___________10;                             // 0x0368(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_GetDisplayName_ReturnValue_1;             // 0x0370(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	int32                                         CallFunc_____ID___ID;                              // 0x0380(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_GetSummonerEntityId_ReturnValue;          // 0x0384(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc_____ID_______;                            // 0x0388(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_____ID___________;                        // 0x0390(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2E53[0x7];                                     // 0x0391(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     CallFunc___________11;                             // 0x0398(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc___________12;                             // 0x03A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul) == 0x000008, "Wrong alignment on GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul");
-static_assert(sizeof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul) == 0x000330, "Wrong size on GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul");
+static_assert(sizeof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul) == 0x0003A8, "Wrong size on GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul");
 static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, EntryPoint) == 0x000000, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::EntryPoint' has a wrong offset!");
 static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_K2_GetActorRotation_ReturnValue) == 0x000004, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_K2_GetActorRotation_ReturnValue' has a wrong offset!");
 static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_K2_GetActorLocation_ReturnValue) == 0x000010, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_K2_GetActorLocation_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate) == 0x00001C, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate_1) == 0x000030, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate_1' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_Conv_IntToFloat_ReturnValue) == 0x000044, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_Conv_IntToFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc__________) == 0x000048, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc__________' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_GetDisplayName_ReturnValue) == 0x000050, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_GetDisplayName_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate_2) == 0x000060, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate_2' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_GetObjectClass_ReturnValue) == 0x000078, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_GetObjectClass_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_EqualEqual_ClassClass_ReturnValue) == 0x000080, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_EqualEqual_ClassClass_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_____GA______________) == 0x000088, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_____GA______________' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate_3) == 0x000098, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate_3' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_Conv_NameToString_ReturnValue) == 0x0000B0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_Conv_NameToString_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________1) == 0x0000C0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________1' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate_4) == 0x0000C8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate_4' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_IsValid_ReturnValue) == 0x0000DC, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________2) == 0x0000E0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________2' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate_5) == 0x0000E8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate_5' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_WaitGameplayEvent_ReturnValue) == 0x000100, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_WaitGameplayEvent_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_IsValid_ReturnValue_1) == 0x000108, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_Event_bWasCancelled) == 0x000109, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_Event_bWasCancelled' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, ___struct_Variable) == 0x000110, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::___struct_Variable' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________3) == 0x0001C8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________3' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________4) == 0x0001D0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________4' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc______________) == 0x0001D8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc______________' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CustomEvent_Payload) == 0x0001E0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CustomEvent_Payload' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_GetOwningActorFromActorInfo_ReturnValue) == 0x000298, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_GetOwningActorFromActorInfo_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_DynamicCast_AsTs_Base_Character) == 0x0002A0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_DynamicCast_AsTs_Base_Character' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_DynamicCast_bSuccess) == 0x0002A8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_DynamicCast_bSuccess' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc__________SpeedRatio) == 0x0002AC, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc__________SpeedRatio' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue) == 0x0002B0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_IsValid_ReturnValue_2) == 0x0002B8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_IsValid_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________5) == 0x0002C0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________5' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________6) == 0x0002C8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________6' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_______________1) == 0x0002D0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_______________1' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________7) == 0x0002D8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________7' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________8) == 0x0002E0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________8' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________9) == 0x0002E8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________9' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________10) == 0x0002F0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________10' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_GetDisplayName_ReturnValue_1) == 0x0002F8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_GetDisplayName_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_____ID___ID) == 0x000308, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_____ID___ID' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_GetSummonerEntityId_ReturnValue) == 0x00030C, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_GetSummonerEntityId_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_____ID_______) == 0x000310, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_____ID_______' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_____ID___________) == 0x000318, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_____ID___________' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________11) == 0x000320, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________11' has a wrong offset!");
-static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________12) == 0x000328, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________12' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate) == 0x000020, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate_1) == 0x000048, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate_1' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_Conv_IntToFloat_ReturnValue) == 0x000070, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_Conv_IntToFloat_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc__________) == 0x000078, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc__________' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_GetDisplayName_ReturnValue) == 0x000080, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_GetDisplayName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate_2) == 0x000090, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate_2' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_GetObjectClass_ReturnValue) == 0x0000B8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_GetObjectClass_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_EqualEqual_ClassClass_ReturnValue) == 0x0000C0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_EqualEqual_ClassClass_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_____GA______________) == 0x0000C8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_____GA______________' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate_3) == 0x0000D8, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate_3' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_Conv_NameToString_ReturnValue) == 0x000100, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_Conv_NameToString_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________1) == 0x000110, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________1' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate_4) == 0x000118, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate_4' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_IsValid_ReturnValue) == 0x000140, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_IsValid_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________2) == 0x000148, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________2' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CreateDelegate_OutputDelegate_5) == 0x000150, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CreateDelegate_OutputDelegate_5' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_WaitGameplayEvent_ReturnValue) == 0x000178, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_WaitGameplayEvent_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_IsValid_ReturnValue_1) == 0x000180, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_Event_bWasCancelled) == 0x000181, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_Event_bWasCancelled' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, ___struct_Variable) == 0x000188, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::___struct_Variable' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________3) == 0x000240, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________3' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________4) == 0x000248, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________4' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc______________) == 0x000250, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc______________' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_CustomEvent_Payload) == 0x000258, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_CustomEvent_Payload' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_GetOwningActorFromActorInfo_ReturnValue) == 0x000310, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_GetOwningActorFromActorInfo_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_DynamicCast_AsTs_Base_Character) == 0x000318, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_DynamicCast_AsTs_Base_Character' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, K2Node_DynamicCast_bSuccess) == 0x000320, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::K2Node_DynamicCast_bSuccess' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc__________SpeedRatio) == 0x000324, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc__________SpeedRatio' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue) == 0x000328, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_IsValid_ReturnValue_2) == 0x000330, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_IsValid_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________5) == 0x000338, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________5' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________6) == 0x000340, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________6' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_______________1) == 0x000348, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_______________1' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________7) == 0x000350, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________7' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________8) == 0x000358, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________8' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________9) == 0x000360, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________9' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________10) == 0x000368, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________10' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_GetDisplayName_ReturnValue_1) == 0x000370, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_GetDisplayName_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_____ID___ID) == 0x000380, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_____ID___ID' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_GetSummonerEntityId_ReturnValue) == 0x000384, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_GetSummonerEntityId_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_____ID_______) == 0x000388, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_____ID_______' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc_____ID___________) == 0x000390, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc_____ID___________' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________11) == 0x000398, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________11' has a wrong offset!");
+static_assert(offsetof(GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul, CallFunc___________12) == 0x0003A0, "Member 'GA_Burst02_Soul_C_ExecuteUbergraph_GA_Burst02_Soul::CallFunc___________12' has a wrong offset!");
 
 // Function GA_Burst02_Soul.GA_Burst02_Soul_C.K2_OnEndAbility
 // 0x0001 (0x0001 - 0x0000)

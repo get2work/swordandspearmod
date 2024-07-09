@@ -20,7 +20,7 @@ namespace SDK
 {
 
 // Class SequenceDialogue.MovieSceneAutoTransformSection
-// 0x0000 (0x00F0 - 0x00F0)
+// 0x0000 (0x00F8 - 0x00F8)
 class UMovieSceneAutoTransformSection final : public UMovieSceneSection
 {
 public:
@@ -34,14 +34,14 @@ public:
 	}
 };
 static_assert(alignof(UMovieSceneAutoTransformSection) == 0x000008, "Wrong alignment on UMovieSceneAutoTransformSection");
-static_assert(sizeof(UMovieSceneAutoTransformSection) == 0x0000F0, "Wrong size on UMovieSceneAutoTransformSection");
+static_assert(sizeof(UMovieSceneAutoTransformSection) == 0x0000F8, "Wrong size on UMovieSceneAutoTransformSection");
 
 // Class SequenceDialogue.MovieSceneAutoTransformTrack
 // 0x0018 (0x0098 - 0x0080)
 class UMovieSceneAutoTransformTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_22DE[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2328[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             Sections;                                          // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
@@ -59,13 +59,13 @@ static_assert(sizeof(UMovieSceneAutoTransformTrack) == 0x000098, "Wrong size on 
 static_assert(offsetof(UMovieSceneAutoTransformTrack, Sections) == 0x000088, "Member 'UMovieSceneAutoTransformTrack::Sections' has a wrong offset!");
 
 // Class SequenceDialogue.MovieSceneDialogueAudioSection
-// 0x0018 (0x0108 - 0x00F0)
+// 0x0018 (0x0110 - 0x00F8)
 class UMovieSceneDialogueAudioSection final : public UMovieSceneSection
 {
 public:
-	class FString                                 AudioKey;                                          // 0x00F0(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	int32                                         AudioTransitionDuration;                           // 0x0100(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_22DF[0x4];                                     // 0x0104(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	class FString                                 AudioKey;                                          // 0x00F8(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	int32                                         AudioTransitionDuration;                           // 0x0108(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_2329[0x4];                                     // 0x010C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -78,16 +78,16 @@ public:
 	}
 };
 static_assert(alignof(UMovieSceneDialogueAudioSection) == 0x000008, "Wrong alignment on UMovieSceneDialogueAudioSection");
-static_assert(sizeof(UMovieSceneDialogueAudioSection) == 0x000108, "Wrong size on UMovieSceneDialogueAudioSection");
-static_assert(offsetof(UMovieSceneDialogueAudioSection, AudioKey) == 0x0000F0, "Member 'UMovieSceneDialogueAudioSection::AudioKey' has a wrong offset!");
-static_assert(offsetof(UMovieSceneDialogueAudioSection, AudioTransitionDuration) == 0x000100, "Member 'UMovieSceneDialogueAudioSection::AudioTransitionDuration' has a wrong offset!");
+static_assert(sizeof(UMovieSceneDialogueAudioSection) == 0x000110, "Wrong size on UMovieSceneDialogueAudioSection");
+static_assert(offsetof(UMovieSceneDialogueAudioSection, AudioKey) == 0x0000F8, "Member 'UMovieSceneDialogueAudioSection::AudioKey' has a wrong offset!");
+static_assert(offsetof(UMovieSceneDialogueAudioSection, AudioTransitionDuration) == 0x000108, "Member 'UMovieSceneDialogueAudioSection::AudioTransitionDuration' has a wrong offset!");
 
 // Class SequenceDialogue.MovieSceneDialogueAudioTrack
 // 0x0018 (0x0098 - 0x0080)
 class UMovieSceneDialogueAudioTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_22E0[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_232A[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             Sections;                                          // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
@@ -105,23 +105,23 @@ static_assert(sizeof(UMovieSceneDialogueAudioTrack) == 0x000098, "Wrong size on 
 static_assert(offsetof(UMovieSceneDialogueAudioTrack, Sections) == 0x000088, "Member 'UMovieSceneDialogueAudioTrack::Sections' has a wrong offset!");
 
 // Class SequenceDialogue.MovieSceneDialogueSection
-// 0x0088 (0x0178 - 0x00F0)
+// 0x0088 (0x0180 - 0x00F8)
 class UMovieSceneDialogueSection final : public UMovieSceneSection
 {
 public:
-	class FText                                   DialogueInfo;                                      // 0x00F0(0x0018)(Edit, NativeAccessSpecifierPrivate)
-	int32                                         Index_MovieSceneDialogueSection;                   // 0x0108(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_22E1[0x4];                                     // 0x010C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   SpeakerName;                                       // 0x0110(0x0018)(Edit, NativeAccessSpecifierPrivate)
-	int32                                         SpeakerID;                                         // 0x0128(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_22E2[0x4];                                     // 0x012C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   DialogueID;                                        // 0x0130(0x0018)(Edit, NativeAccessSpecifierPrivate)
-	TArray<class FText>                           DialogueInfos;                                     // 0x0148(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPrivate)
-	TArray<class FText>                           OptionInfos;                                       // 0x0158(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPrivate)
-	int32                                         GuardTime;                                         // 0x0168(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	int32                                         AudioDelay;                                        // 0x016C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	int32                                         AudioTransitionDuration;                           // 0x0170(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_22E3[0x4];                                     // 0x0174(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	class FText                                   DialogueInfo;                                      // 0x00F8(0x0018)(Edit, NativeAccessSpecifierPrivate)
+	int32                                         Index_MovieSceneDialogueSection;                   // 0x0110(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_232B[0x4];                                     // 0x0114(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   SpeakerName;                                       // 0x0118(0x0018)(Edit, NativeAccessSpecifierPrivate)
+	int32                                         SpeakerID;                                         // 0x0130(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_232C[0x4];                                     // 0x0134(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   DialogueID;                                        // 0x0138(0x0018)(Edit, NativeAccessSpecifierPrivate)
+	TArray<class FText>                           DialogueInfos;                                     // 0x0150(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPrivate)
+	TArray<class FText>                           OptionInfos;                                       // 0x0160(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPrivate)
+	int32                                         GuardTime;                                         // 0x0170(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	int32                                         AudioDelay;                                        // 0x0174(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	int32                                         AudioTransitionDuration;                           // 0x0178(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_232D[0x4];                                     // 0x017C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -134,25 +134,25 @@ public:
 	}
 };
 static_assert(alignof(UMovieSceneDialogueSection) == 0x000008, "Wrong alignment on UMovieSceneDialogueSection");
-static_assert(sizeof(UMovieSceneDialogueSection) == 0x000178, "Wrong size on UMovieSceneDialogueSection");
-static_assert(offsetof(UMovieSceneDialogueSection, DialogueInfo) == 0x0000F0, "Member 'UMovieSceneDialogueSection::DialogueInfo' has a wrong offset!");
-static_assert(offsetof(UMovieSceneDialogueSection, Index_MovieSceneDialogueSection) == 0x000108, "Member 'UMovieSceneDialogueSection::Index_MovieSceneDialogueSection' has a wrong offset!");
-static_assert(offsetof(UMovieSceneDialogueSection, SpeakerName) == 0x000110, "Member 'UMovieSceneDialogueSection::SpeakerName' has a wrong offset!");
-static_assert(offsetof(UMovieSceneDialogueSection, SpeakerID) == 0x000128, "Member 'UMovieSceneDialogueSection::SpeakerID' has a wrong offset!");
-static_assert(offsetof(UMovieSceneDialogueSection, DialogueID) == 0x000130, "Member 'UMovieSceneDialogueSection::DialogueID' has a wrong offset!");
-static_assert(offsetof(UMovieSceneDialogueSection, DialogueInfos) == 0x000148, "Member 'UMovieSceneDialogueSection::DialogueInfos' has a wrong offset!");
-static_assert(offsetof(UMovieSceneDialogueSection, OptionInfos) == 0x000158, "Member 'UMovieSceneDialogueSection::OptionInfos' has a wrong offset!");
-static_assert(offsetof(UMovieSceneDialogueSection, GuardTime) == 0x000168, "Member 'UMovieSceneDialogueSection::GuardTime' has a wrong offset!");
-static_assert(offsetof(UMovieSceneDialogueSection, AudioDelay) == 0x00016C, "Member 'UMovieSceneDialogueSection::AudioDelay' has a wrong offset!");
-static_assert(offsetof(UMovieSceneDialogueSection, AudioTransitionDuration) == 0x000170, "Member 'UMovieSceneDialogueSection::AudioTransitionDuration' has a wrong offset!");
+static_assert(sizeof(UMovieSceneDialogueSection) == 0x000180, "Wrong size on UMovieSceneDialogueSection");
+static_assert(offsetof(UMovieSceneDialogueSection, DialogueInfo) == 0x0000F8, "Member 'UMovieSceneDialogueSection::DialogueInfo' has a wrong offset!");
+static_assert(offsetof(UMovieSceneDialogueSection, Index_MovieSceneDialogueSection) == 0x000110, "Member 'UMovieSceneDialogueSection::Index_MovieSceneDialogueSection' has a wrong offset!");
+static_assert(offsetof(UMovieSceneDialogueSection, SpeakerName) == 0x000118, "Member 'UMovieSceneDialogueSection::SpeakerName' has a wrong offset!");
+static_assert(offsetof(UMovieSceneDialogueSection, SpeakerID) == 0x000130, "Member 'UMovieSceneDialogueSection::SpeakerID' has a wrong offset!");
+static_assert(offsetof(UMovieSceneDialogueSection, DialogueID) == 0x000138, "Member 'UMovieSceneDialogueSection::DialogueID' has a wrong offset!");
+static_assert(offsetof(UMovieSceneDialogueSection, DialogueInfos) == 0x000150, "Member 'UMovieSceneDialogueSection::DialogueInfos' has a wrong offset!");
+static_assert(offsetof(UMovieSceneDialogueSection, OptionInfos) == 0x000160, "Member 'UMovieSceneDialogueSection::OptionInfos' has a wrong offset!");
+static_assert(offsetof(UMovieSceneDialogueSection, GuardTime) == 0x000170, "Member 'UMovieSceneDialogueSection::GuardTime' has a wrong offset!");
+static_assert(offsetof(UMovieSceneDialogueSection, AudioDelay) == 0x000174, "Member 'UMovieSceneDialogueSection::AudioDelay' has a wrong offset!");
+static_assert(offsetof(UMovieSceneDialogueSection, AudioTransitionDuration) == 0x000178, "Member 'UMovieSceneDialogueSection::AudioTransitionDuration' has a wrong offset!");
 
 // Class SequenceDialogue.MovieSceneDialogueStateSection
-// 0x0008 (0x00F8 - 0x00F0)
+// 0x0008 (0x0100 - 0x00F8)
 class UMovieSceneDialogueStateSection final : public UMovieSceneSection
 {
 public:
-	struct FDialogueStateStruct                   SectionData;                                       // 0x00F0(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_22E4[0x7];                                     // 0x00F1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FDialogueStateStruct                   SectionData;                                       // 0x00F8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_232E[0x7];                                     // 0x00F9(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -165,15 +165,15 @@ public:
 	}
 };
 static_assert(alignof(UMovieSceneDialogueStateSection) == 0x000008, "Wrong alignment on UMovieSceneDialogueStateSection");
-static_assert(sizeof(UMovieSceneDialogueStateSection) == 0x0000F8, "Wrong size on UMovieSceneDialogueStateSection");
-static_assert(offsetof(UMovieSceneDialogueStateSection, SectionData) == 0x0000F0, "Member 'UMovieSceneDialogueStateSection::SectionData' has a wrong offset!");
+static_assert(sizeof(UMovieSceneDialogueStateSection) == 0x000100, "Wrong size on UMovieSceneDialogueStateSection");
+static_assert(offsetof(UMovieSceneDialogueStateSection, SectionData) == 0x0000F8, "Member 'UMovieSceneDialogueStateSection::SectionData' has a wrong offset!");
 
 // Class SequenceDialogue.MovieSceneDialogueStateTrack
 // 0x0018 (0x0098 - 0x0080)
 class UMovieSceneDialogueStateTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_22E5[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_232F[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             Sections;                                          // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
@@ -195,13 +195,13 @@ static_assert(offsetof(UMovieSceneDialogueStateTrack, Sections) == 0x000088, "Me
 class UMovieSceneDialogueSubsystem final : public UWorldSubsystem
 {
 public:
-	uint8                                         Pad_22E6[0x8];                                     // 0x0038(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2330[0x8];                                     // 0x0038(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	FMulticastInlineDelegateProperty_             OnShowDialogue;                                    // 0x0040(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
 	FMulticastInlineDelegateProperty_             OnShowDialogueAudio;                               // 0x0050(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	uint8                                         Pad_22E7[0x10];                                    // 0x0060(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2331[0x10];                                    // 0x0060(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 AutoTransformActor;                                // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	class UMovieScene3DTransformTrack*            AutoTransformDataTrack;                            // 0x0078(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_22E8[0x18];                                    // 0x0080(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2332[0x18];                                    // 0x0080(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void ShowDialogue(bool bShow, const class FText& DialogueID, const int32 GuardTime, const int32 AudioDelay, const int32 AudioTransitionDuration);
@@ -230,7 +230,7 @@ static_assert(offsetof(UMovieSceneDialogueSubsystem, AutoTransformDataTrack) == 
 class UMovieSceneDialogueTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_22EE[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2338[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             Sections;                                          // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
@@ -248,12 +248,12 @@ static_assert(sizeof(UMovieSceneDialogueTrack) == 0x000098, "Wrong size on UMovi
 static_assert(offsetof(UMovieSceneDialogueTrack, Sections) == 0x000088, "Member 'UMovieSceneDialogueTrack::Sections' has a wrong offset!");
 
 // Class SequenceDialogue.MovieSceneSeqAnimDataSection
-// 0x0020 (0x0110 - 0x00F0)
+// 0x0020 (0x0118 - 0x00F8)
 class UMovieSceneSeqAnimDataSection final : public UMovieSceneSection
 {
 public:
-	TArray<struct FFloatNameAndCurve>             FloatNamesAndCurves;                               // 0x00F0(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	TArray<struct FVectorNameAndCurve>            VectorNameAndCurves;                               // 0x0100(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<struct FFloatNameAndCurve>             FloatNamesAndCurves;                               // 0x00F8(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<struct FVectorNameAndCurve>            VectorNameAndCurves;                               // 0x0108(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 
 public:
 	void AddScalarParameterKey(class FName InParameterName, const struct FFrameNumber& InTime, float InValue);
@@ -275,16 +275,16 @@ public:
 	}
 };
 static_assert(alignof(UMovieSceneSeqAnimDataSection) == 0x000008, "Wrong alignment on UMovieSceneSeqAnimDataSection");
-static_assert(sizeof(UMovieSceneSeqAnimDataSection) == 0x000110, "Wrong size on UMovieSceneSeqAnimDataSection");
-static_assert(offsetof(UMovieSceneSeqAnimDataSection, FloatNamesAndCurves) == 0x0000F0, "Member 'UMovieSceneSeqAnimDataSection::FloatNamesAndCurves' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSeqAnimDataSection, VectorNameAndCurves) == 0x000100, "Member 'UMovieSceneSeqAnimDataSection::VectorNameAndCurves' has a wrong offset!");
+static_assert(sizeof(UMovieSceneSeqAnimDataSection) == 0x000118, "Wrong size on UMovieSceneSeqAnimDataSection");
+static_assert(offsetof(UMovieSceneSeqAnimDataSection, FloatNamesAndCurves) == 0x0000F8, "Member 'UMovieSceneSeqAnimDataSection::FloatNamesAndCurves' has a wrong offset!");
+static_assert(offsetof(UMovieSceneSeqAnimDataSection, VectorNameAndCurves) == 0x000108, "Member 'UMovieSceneSeqAnimDataSection::VectorNameAndCurves' has a wrong offset!");
 
 // Class SequenceDialogue.MovieSceneSeqAnimDataTrack
 // 0x0018 (0x0098 - 0x0080)
 class UMovieSceneSeqAnimDataTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_22F4[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_233E[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             Sections;                                          // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:

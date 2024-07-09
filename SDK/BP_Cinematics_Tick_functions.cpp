@@ -37,6 +37,26 @@ void ABP_Cinematics_Tick_C::ExecuteUbergraph_BP_Cinematics_Tick(int32 EntryPoint
 }
 
 
+// Function BP_Cinematics_Tick.BP_Cinematics_Tick_C.ReceiveTick
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_Cinematics_Tick_C::ReceiveTick(float DeltaSeconds)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_Cinematics_Tick_C", "ReceiveTick");
+
+	Params::BP_Cinematics_Tick_C_ReceiveTick Parms{};
+
+	Parms.DeltaSeconds = DeltaSeconds;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function BP_Cinematics_Tick.BP_Cinematics_Tick_C.ReceiveBeginPlay
 // (Event, Protected, BlueprintEvent)
 
@@ -78,26 +98,6 @@ void ABP_Cinematics_Tick_C::EditorTick(float DeltaSeconds)
 		Func = Class->GetFunction("BP_Cinematics_Tick_C", "EditorTick");
 
 	Params::BP_Cinematics_Tick_C_EditorTick Parms{};
-
-	Parms.DeltaSeconds = DeltaSeconds;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_Cinematics_Tick.BP_Cinematics_Tick_C.ReceiveTick
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_Cinematics_Tick_C::ReceiveTick(float DeltaSeconds)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_Cinematics_Tick_C", "ReceiveTick");
-
-	Params::BP_Cinematics_Tick_C_ReceiveTick Parms{};
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
@@ -234,6 +234,31 @@ void ABP_Cinematics_Tick_C::UpdateMeshAndEffectState(class AActor* InActor, bool
 	Parms.Param_IsHideEffect = Param_IsHideEffect;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_Cinematics_Tick.BP_Cinematics_Tick_C.EulerToForward
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// float                                   Pitch                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   Yaw                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+struct FVector ABP_Cinematics_Tick_C::EulerToForward(float Pitch, float Yaw)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_Cinematics_Tick_C", "EulerToForward");
+
+	Params::BP_Cinematics_Tick_C_EulerToForward Parms{};
+
+	Parms.Pitch = Pitch;
+	Parms.Yaw = Yaw;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 }

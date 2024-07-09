@@ -17,6 +17,119 @@
 namespace SDK
 {
 
+// Function LevelSequence.LevelSequenceMediaController.OnRep_ServerStartTimeSeconds
+// (Final, Native, Private)
+
+void ALevelSequenceMediaController::OnRep_ServerStartTimeSeconds()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LevelSequenceMediaController", "OnRep_ServerStartTimeSeconds");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LevelSequence.LevelSequenceMediaController.Play
+// (Final, Native, Public, BlueprintCallable)
+
+void ALevelSequenceMediaController::Play()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LevelSequenceMediaController", "Play");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LevelSequence.LevelSequenceMediaController.SynchronizeToServer
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// float                                   DesyncThresholdSeconds                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void ALevelSequenceMediaController::SynchronizeToServer(float DesyncThresholdSeconds)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LevelSequenceMediaController", "SynchronizeToServer");
+
+	Params::LevelSequenceMediaController_SynchronizeToServer Parms{};
+
+	Parms.DesyncThresholdSeconds = DesyncThresholdSeconds;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function LevelSequence.LevelSequenceMediaController.GetMediaComponent
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class UMediaComponent*                  ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UMediaComponent* ALevelSequenceMediaController::GetMediaComponent() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LevelSequenceMediaController", "GetMediaComponent");
+
+	Params::LevelSequenceMediaController_GetMediaComponent Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LevelSequence.LevelSequenceMediaController.GetSequence
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// class ALevelSequenceActor*              ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class ALevelSequenceActor* ALevelSequenceMediaController::GetSequence() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LevelSequenceMediaController", "GetSequence");
+
+	Params::LevelSequenceMediaController_GetSequence Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function LevelSequence.LevelSequenceActor.AddBinding
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
@@ -92,6 +205,36 @@ TArray<class UObject*> ALevelSequenceActor::GetBindingByTag(class FName BindingT
 		Func = Class->GetFunction("LevelSequenceActor", "GetBindingByTag");
 
 	Params::LevelSequenceActor_GetBindingByTag Parms{};
+
+	Parms.BindingTag = BindingTag;
+	Parms.IncludeSubSequence = IncludeSubSequence;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function LevelSequence.LevelSequenceActor.GetBindingByTagInTemplate
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// class FName                             BindingTag                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    IncludeSubSequence                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<class UObject*>                  ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
+
+TArray<class UObject*> ALevelSequenceActor::GetBindingByTagInTemplate(class FName BindingTag, bool IncludeSubSequence)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("LevelSequenceActor", "GetBindingByTagInTemplate");
+
+	Params::LevelSequenceActor_GetBindingByTagInTemplate Parms{};
 
 	Parms.BindingTag = BindingTag;
 	Parms.IncludeSubSequence = IncludeSubSequence;
@@ -555,95 +698,6 @@ class ULevelSequence* ALevelSequenceActor::LoadSequence() const
 }
 
 
-// Function LevelSequence.LevelSequencePlayer.CreateLevelSequencePlayer
-// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULevelSequence*                   LevelSequence                                          (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// struct FMovieSceneSequencePlaybackSettingsSettings                                               (Parm, NoDestructor, NativeAccessSpecifierPublic)
-// class ALevelSequenceActor*              OutActor                                               (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class ULevelSequencePlayer*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class ULevelSequencePlayer* ULevelSequencePlayer::CreateLevelSequencePlayer(class UObject* WorldContextObject, class ULevelSequence* LevelSequence, const struct FMovieSceneSequencePlaybackSettings& Settings, class ALevelSequenceActor** OutActor)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("LevelSequencePlayer", "CreateLevelSequencePlayer");
-
-	Params::LevelSequencePlayer_CreateLevelSequencePlayer Parms{};
-
-	Parms.WorldContextObject = WorldContextObject;
-	Parms.LevelSequence = LevelSequence;
-	Parms.Settings = std::move(Settings);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	if (OutActor != nullptr)
-		*OutActor = Parms.OutActor;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LevelSequence.LevelSequencePlayer.GetSpawnedActorByGuid
-// (Final, Native, Public, HasDefaults, BlueprintCallable)
-// Parameters:
-// struct FGuid                            Guid                                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// class AActor*                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class AActor* ULevelSequencePlayer::GetSpawnedActorByGuid(const struct FGuid& Guid)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LevelSequencePlayer", "GetSpawnedActorByGuid");
-
-	Params::LevelSequencePlayer_GetSpawnedActorByGuid Parms{};
-
-	Parms.Guid = std::move(Guid);
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function LevelSequence.LevelSequencePlayer.GetActiveCameraComponent
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// class UCameraComponent*                 ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UCameraComponent* ULevelSequencePlayer::GetActiveCameraComponent() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LevelSequencePlayer", "GetActiveCameraComponent");
-
-	Params::LevelSequencePlayer_GetActiveCameraComponent Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
 // Function LevelSequence.LevelSequence.CopyMetaData
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
@@ -862,82 +916,58 @@ void ULevelSequenceDirector::OnCreated()
 }
 
 
-// Function LevelSequence.LevelSequenceMediaController.OnRep_ServerStartTimeSeconds
-// (Final, Native, Private)
-
-void ALevelSequenceMediaController::OnRep_ServerStartTimeSeconds()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LevelSequenceMediaController", "OnRep_ServerStartTimeSeconds");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LevelSequence.LevelSequenceMediaController.Play
-// (Final, Native, Public, BlueprintCallable)
-
-void ALevelSequenceMediaController::Play()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LevelSequenceMediaController", "Play");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function LevelSequence.LevelSequenceMediaController.SynchronizeToServer
-// (Final, Native, Public, BlueprintCallable)
+// Function LevelSequence.LevelSequencePlayer.CreateLevelSequencePlayer
+// (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// float                                   DesyncThresholdSeconds                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULevelSequence*                   LevelSequence                                          (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FMovieSceneSequencePlaybackSettingsSettings                                               (Parm, NoDestructor, NativeAccessSpecifierPublic)
+// class ALevelSequenceActor*              OutActor                                               (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class ULevelSequencePlayer*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void ALevelSequenceMediaController::SynchronizeToServer(float DesyncThresholdSeconds)
+class ULevelSequencePlayer* ULevelSequencePlayer::CreateLevelSequencePlayer(class UObject* WorldContextObject, class ULevelSequence* LevelSequence, const struct FMovieSceneSequencePlaybackSettings& Settings, class ALevelSequenceActor** OutActor)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("LevelSequenceMediaController", "SynchronizeToServer");
+		Func = StaticClass()->GetFunction("LevelSequencePlayer", "CreateLevelSequencePlayer");
 
-	Params::LevelSequenceMediaController_SynchronizeToServer Parms{};
+	Params::LevelSequencePlayer_CreateLevelSequencePlayer Parms{};
 
-	Parms.DesyncThresholdSeconds = DesyncThresholdSeconds;
+	Parms.WorldContextObject = WorldContextObject;
+	Parms.LevelSequence = LevelSequence;
+	Parms.Settings = std::move(Settings);
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
 
 	Func->FunctionFlags = Flgs;
+
+	if (OutActor != nullptr)
+		*OutActor = Parms.OutActor;
+
+	return Parms.ReturnValue;
 }
 
 
-// Function LevelSequence.LevelSequenceMediaController.GetMediaComponent
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Function LevelSequence.LevelSequencePlayer.GetSpawnedActorByGuid
+// (Final, Native, Public, HasDefaults, BlueprintCallable)
 // Parameters:
-// class UMediaComponent*                  ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FGuid                            Guid                                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class AActor*                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-class UMediaComponent* ALevelSequenceMediaController::GetMediaComponent() const
+class AActor* ULevelSequencePlayer::GetSpawnedActorByGuid(const struct FGuid& Guid)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("LevelSequenceMediaController", "GetMediaComponent");
+		Func = Class->GetFunction("LevelSequencePlayer", "GetSpawnedActorByGuid");
 
-	Params::LevelSequenceMediaController_GetMediaComponent Parms{};
+	Params::LevelSequencePlayer_GetSpawnedActorByGuid Parms{};
+
+	Parms.Guid = std::move(Guid);
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -950,19 +980,19 @@ class UMediaComponent* ALevelSequenceMediaController::GetMediaComponent() const
 }
 
 
-// Function LevelSequence.LevelSequenceMediaController.GetSequence
+// Function LevelSequence.LevelSequencePlayer.GetActiveCameraComponent
 // (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// class ALevelSequenceActor*              ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class UCameraComponent*                 ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-class ALevelSequenceActor* ALevelSequenceMediaController::GetSequence() const
+class UCameraComponent* ULevelSequencePlayer::GetActiveCameraComponent() const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("LevelSequenceMediaController", "GetSequence");
+		Func = Class->GetFunction("LevelSequencePlayer", "GetActiveCameraComponent");
 
-	Params::LevelSequenceMediaController_GetSequence Parms{};
+	Params::LevelSequencePlayer_GetActiveCameraComponent Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;

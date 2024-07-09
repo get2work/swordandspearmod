@@ -28,7 +28,7 @@ void c_render::initialize()
 	draw_list_act = new ImDrawList(ImGui::GetDrawListSharedData());
 	draw_list_rendering = new ImDrawList(ImGui::GetDrawListSharedData());
 
-	//globals::print("getting imgui fonts..\n");
+	//g_globals.print("getting imgui fonts..\n");
 	//get_fonts();
 
 	g_menu.initialize();
@@ -75,7 +75,7 @@ void c_render::clear_draw_list() {
 }
 
 void c_render::begin_scene() {
-	globals::print("new scene\n");
+	g_globals.print("new scene\n");
 	//draw_list->_Clear();
 	draw_list->PushClipRectFullScreen();
 

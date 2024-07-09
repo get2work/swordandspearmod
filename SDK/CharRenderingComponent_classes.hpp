@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "ECharacterDitherType_structs.hpp"
+#include "ECharacterBodySpecifiedType_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "ECharacterControllerCaseType_structs.hpp"
+#include "ECharacterDitherType_structs.hpp"
 #include "ECharacterRenderingType_structs.hpp"
-#include "ECharacterBodySpecifiedType_structs.hpp"
 #include "ECharacterSlotSpecifiedType_structs.hpp"
 
 
@@ -23,12 +23,17 @@ namespace SDK
 {
 
 // TypeScriptGeneratedClass CharRenderingComponent.CharRenderingComponent_C
-// 0x0010 (0x00D0 - 0x00C0)
+// 0x0028 (0x00E8 - 0x00C0)
 class UCharRenderingComponent_C final : public UActorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class UPDA_InteractionPlayerConfig_C*         InteractionConfig;                                 // 0x00C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 LogicOwner;                                        // 0x00D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UPDA_DecalShadowConfig_C*               DecalShadowConfig;                                 // 0x00D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          IsLogicOwnerTsEffectActor;                         // 0x00E0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_34B7[0x3];                                     // 0x00E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         IsUiUpdate;                                        // 0x00E4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_CharRenderingComponent(int32 EntryPoint);
@@ -60,7 +65,6 @@ public:
 	bool GetInWater();
 	void SetEffectProgress(float Progress, int32 HandleId);
 	void RemoveComponentByCase(ECharacterControllerCaseType CaseType);
-	void RegisterBodyEffect(float Handle);
 	void SetBodyEffectOpacity(float Opacity);
 	float QuickInitAndAddDataGroupWithMeshComponent(class UObject* Data, class UMeshComponent* MeshComponent);
 	void SetDecalShadowEnabled(bool Enable);
@@ -68,6 +72,11 @@ public:
 	void AddComponentForDecalShadow(const class FString& Param_Name, class UPrimitiveComponent* Comp);
 	void RemoveComponentFromDecalShadow(const class FString& Param_Name);
 	void ReceiveSeqTick(float DeltaSeconds);
+	void SetLogicOwner(class AActor* Owner);
+	float GetTimeDilation();
+	void SetRealtimeShadowEnabled(bool Enable);
+	void SetDecalShadowOpacity(float Opacity);
+	void SetRealtimeShadowOpacity(float Opacity);
 
 public:
 	static class UClass* StaticClass()
@@ -80,9 +89,13 @@ public:
 	}
 };
 static_assert(alignof(UCharRenderingComponent_C) == 0x000008, "Wrong alignment on UCharRenderingComponent_C");
-static_assert(sizeof(UCharRenderingComponent_C) == 0x0000D0, "Wrong size on UCharRenderingComponent_C");
+static_assert(sizeof(UCharRenderingComponent_C) == 0x0000E8, "Wrong size on UCharRenderingComponent_C");
 static_assert(offsetof(UCharRenderingComponent_C, UberGraphFrame) == 0x0000C0, "Member 'UCharRenderingComponent_C::UberGraphFrame' has a wrong offset!");
 static_assert(offsetof(UCharRenderingComponent_C, InteractionConfig) == 0x0000C8, "Member 'UCharRenderingComponent_C::InteractionConfig' has a wrong offset!");
+static_assert(offsetof(UCharRenderingComponent_C, LogicOwner) == 0x0000D0, "Member 'UCharRenderingComponent_C::LogicOwner' has a wrong offset!");
+static_assert(offsetof(UCharRenderingComponent_C, DecalShadowConfig) == 0x0000D8, "Member 'UCharRenderingComponent_C::DecalShadowConfig' has a wrong offset!");
+static_assert(offsetof(UCharRenderingComponent_C, IsLogicOwnerTsEffectActor) == 0x0000E0, "Member 'UCharRenderingComponent_C::IsLogicOwnerTsEffectActor' has a wrong offset!");
+static_assert(offsetof(UCharRenderingComponent_C, IsUiUpdate) == 0x0000E4, "Member 'UCharRenderingComponent_C::IsUiUpdate' has a wrong offset!");
 
 }
 

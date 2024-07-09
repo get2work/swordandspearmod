@@ -41,10 +41,10 @@ public:
 		return GetDefaultObjImpl<UAsyncLoadState>();
 	}
 };
-//static_assert(alignof(UAsyncLoadState) == 0x000008, "Wrong alignment on UAsyncLoadState");
-//static_assert(sizeof(UAsyncLoadState) == 0x000050, "Wrong size on UAsyncLoadState");
-//static_assert(offsetof(UAsyncLoadState, ClassLoadedDelegate) == 0x000030, "Member 'UAsyncLoadState::ClassLoadedDelegate' has a wrong offset!");
-//static_assert(offsetof(UAsyncLoadState, ObjectLoadedDelegate) == 0x000040, "Member 'UAsyncLoadState::ObjectLoadedDelegate' has a wrong offset!");
+static_assert(alignof(UAsyncLoadState) == 0x000008, "Wrong alignment on UAsyncLoadState");
+static_assert(sizeof(UAsyncLoadState) == 0x000050, "Wrong size on UAsyncLoadState");
+static_assert(offsetof(UAsyncLoadState, ClassLoadedDelegate) == 0x000030, "Member 'UAsyncLoadState::ClassLoadedDelegate' has a wrong offset!");
+static_assert(offsetof(UAsyncLoadState, ObjectLoadedDelegate) == 0x000040, "Member 'UAsyncLoadState::ObjectLoadedDelegate' has a wrong offset!");
 
 // Class KuroUtility.HoldPreloadObject
 // 0x0060 (0x0090 - 0x0030)
@@ -74,10 +74,10 @@ public:
 		return GetDefaultObjImpl<UHoldPreloadObject>();
 	}
 };
-//static_assert(alignof(UHoldPreloadObject) == 0x000008, "Wrong alignment on UHoldPreloadObject");
-//static_assert(sizeof(UHoldPreloadObject) == 0x000090, "Wrong size on UHoldPreloadObject");
-//static_assert(offsetof(UHoldPreloadObject, CommonAssets) == 0x000030, "Member 'UHoldPreloadObject::CommonAssets' has a wrong offset!");
-//static_assert(offsetof(UHoldPreloadObject, EntityAssetMap) == 0x000040, "Member 'UHoldPreloadObject::EntityAssetMap' has a wrong offset!");
+static_assert(alignof(UHoldPreloadObject) == 0x000008, "Wrong alignment on UHoldPreloadObject");
+static_assert(sizeof(UHoldPreloadObject) == 0x000090, "Wrong size on UHoldPreloadObject");
+static_assert(offsetof(UHoldPreloadObject, CommonAssets) == 0x000030, "Member 'UHoldPreloadObject::CommonAssets' has a wrong offset!");
+static_assert(offsetof(UHoldPreloadObject, EntityAssetMap) == 0x000040, "Member 'UHoldPreloadObject::EntityAssetMap' has a wrong offset!");
 
 // Class KuroUtility.KuroActor
 // 0x0000 (0x02A8 - 0x02A8)
@@ -97,8 +97,8 @@ public:
 		return GetDefaultObjImpl<AKuroActor>();
 	}
 };
-//static_assert(alignof(AKuroActor) == 0x000008, "Wrong alignment on AKuroActor");
-//static_assert(sizeof(AKuroActor) == 0x0002A8, "Wrong size on AKuroActor");
+static_assert(alignof(AKuroActor) == 0x000008, "Wrong alignment on AKuroActor");
+static_assert(sizeof(AKuroActor) == 0x0002A8, "Wrong size on AKuroActor");
 
 // Class KuroUtility.KuroActorComponent
 // 0x0000 (0x00C0 - 0x00C0)
@@ -117,8 +117,8 @@ public:
 		return GetDefaultObjImpl<UKuroActorComponent>();
 	}
 };
-//static_assert(alignof(UKuroActorComponent) == 0x000008, "Wrong alignment on UKuroActorComponent");
-//static_assert(sizeof(UKuroActorComponent) == 0x0000C0, "Wrong size on UKuroActorComponent");
+static_assert(alignof(UKuroActorComponent) == 0x000008, "Wrong alignment on UKuroActorComponent");
+static_assert(sizeof(UKuroActorComponent) == 0x0000C0, "Wrong size on UKuroActorComponent");
 
 // Class KuroUtility.KuroActorEventBinder
 // 0x0010 (0x0040 - 0x0030)
@@ -137,9 +137,9 @@ public:
 		return GetDefaultObjImpl<UKuroActorEventBinder>();
 	}
 };
-//static_assert(alignof(UKuroActorEventBinder) == 0x000008, "Wrong alignment on UKuroActorEventBinder");
-//static_assert(sizeof(UKuroActorEventBinder) == 0x000040, "Wrong size on UKuroActorEventBinder");
-//static_assert(offsetof(UKuroActorEventBinder, Callback) == 0x000030, "Member 'UKuroActorEventBinder::Callback' has a wrong offset!");
+static_assert(alignof(UKuroActorEventBinder) == 0x000008, "Wrong alignment on UKuroActorEventBinder");
+static_assert(sizeof(UKuroActorEventBinder) == 0x000040, "Wrong size on UKuroActorEventBinder");
+static_assert(offsetof(UKuroActorEventBinder, Callback) == 0x000030, "Member 'UKuroActorEventBinder::Callback' has a wrong offset!");
 
 // Class KuroUtility.KuroActorManager
 // 0x0000 (0x0030 - 0x0030)
@@ -149,6 +149,7 @@ public:
 	static bool ClearAcquiredComponents(class AActor* Actor);
 	static void DestroyActor(class AActor* Actor);
 	static TArray<class FString> GetAllAcquiredComponents(class AActor* Actor);
+	static class ULevelSequence* GetDummySequence();
 	static int32 GetResourceSizeBytes(class AActor* Actor, bool IsExclusive);
 	static void InitActorManager();
 	static bool IsActorPoolEnable();
@@ -171,8 +172,8 @@ public:
 		return GetDefaultObjImpl<UKuroActorManager>();
 	}
 };
-//static_assert(alignof(UKuroActorManager) == 0x000008, "Wrong alignment on UKuroActorManager");
-//static_assert(sizeof(UKuroActorManager) == 0x000030, "Wrong size on UKuroActorManager");
+static_assert(alignof(UKuroActorManager) == 0x000008, "Wrong alignment on UKuroActorManager");
+static_assert(sizeof(UKuroActorManager) == 0x000030, "Wrong size on UKuroActorManager");
 
 // Class KuroUtility.KuroApplicationLibrary
 // 0x0000 (0x0030 - 0x0030)
@@ -194,8 +195,8 @@ public:
 		return GetDefaultObjImpl<UKuroApplicationLibrary>();
 	}
 };
-//static_assert(alignof(UKuroApplicationLibrary) == 0x000008, "Wrong alignment on UKuroApplicationLibrary");
-//static_assert(sizeof(UKuroApplicationLibrary) == 0x000030, "Wrong size on UKuroApplicationLibrary");
+static_assert(alignof(UKuroApplicationLibrary) == 0x000008, "Wrong alignment on UKuroApplicationLibrary");
+static_assert(sizeof(UKuroApplicationLibrary) == 0x000030, "Wrong size on UKuroApplicationLibrary");
 
 // Class KuroUtility.KuroBlockingVolume
 // 0x0010 (0x02F0 - 0x02E0)
@@ -203,7 +204,7 @@ class AKuroBlockingVolume final : public AVolume
 {
 public:
 	class FName                                   VolumeId;                                          // 0x02E0(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1A03[0x4];                                     // 0x02EC(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1A4D[0x4];                                     // 0x02EC(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -215,9 +216,9 @@ public:
 		return GetDefaultObjImpl<AKuroBlockingVolume>();
 	}
 };
-//static_assert(alignof(AKuroBlockingVolume) == 0x000008, "Wrong alignment on AKuroBlockingVolume");
-//static_assert(sizeof(AKuroBlockingVolume) == 0x0002F0, "Wrong size on AKuroBlockingVolume");
-//static_assert(offsetof(AKuroBlockingVolume, VolumeId) == 0x0002E0, "Member 'AKuroBlockingVolume::VolumeId' has a wrong offset!");
+static_assert(alignof(AKuroBlockingVolume) == 0x000008, "Wrong alignment on AKuroBlockingVolume");
+static_assert(sizeof(AKuroBlockingVolume) == 0x0002F0, "Wrong size on AKuroBlockingVolume");
+static_assert(offsetof(AKuroBlockingVolume, VolumeId) == 0x0002E0, "Member 'AKuroBlockingVolume::VolumeId' has a wrong offset!");
 
 // Class KuroUtility.KuroBooleanEventBinder
 // 0x0010 (0x0040 - 0x0030)
@@ -236,9 +237,9 @@ public:
 		return GetDefaultObjImpl<UKuroBooleanEventBinder>();
 	}
 };
-//static_assert(alignof(UKuroBooleanEventBinder) == 0x000008, "Wrong alignment on UKuroBooleanEventBinder");
-//static_assert(sizeof(UKuroBooleanEventBinder) == 0x000040, "Wrong size on UKuroBooleanEventBinder");
-//static_assert(offsetof(UKuroBooleanEventBinder, Callback) == 0x000030, "Member 'UKuroBooleanEventBinder::Callback' has a wrong offset!");
+static_assert(alignof(UKuroBooleanEventBinder) == 0x000008, "Wrong alignment on UKuroBooleanEventBinder");
+static_assert(sizeof(UKuroBooleanEventBinder) == 0x000040, "Wrong size on UKuroBooleanEventBinder");
+static_assert(offsetof(UKuroBooleanEventBinder, Callback) == 0x000030, "Member 'UKuroBooleanEventBinder::Callback' has a wrong offset!");
 
 // Class KuroUtility.KuroBpDataAsset
 // 0x0000 (0x0038 - 0x0038)
@@ -254,8 +255,8 @@ public:
 		return GetDefaultObjImpl<UKuroBpDataAsset>();
 	}
 };
-//static_assert(alignof(UKuroBpDataAsset) == 0x000008, "Wrong alignment on UKuroBpDataAsset");
-//static_assert(sizeof(UKuroBpDataAsset) == 0x000038, "Wrong size on UKuroBpDataAsset");
+static_assert(alignof(UKuroBpDataAsset) == 0x000008, "Wrong alignment on UKuroBpDataAsset");
+static_assert(sizeof(UKuroBpDataAsset) == 0x000038, "Wrong size on UKuroBpDataAsset");
 
 // Class KuroUtility.KuroBpDataAssetGroup
 // 0x0010 (0x0048 - 0x0038)
@@ -274,9 +275,9 @@ public:
 		return GetDefaultObjImpl<UKuroBpDataAssetGroup>();
 	}
 };
-//static_assert(alignof(UKuroBpDataAssetGroup) == 0x000008, "Wrong alignment on UKuroBpDataAssetGroup");
-//static_assert(sizeof(UKuroBpDataAssetGroup) == 0x000048, "Wrong size on UKuroBpDataAssetGroup");
-//static_assert(offsetof(UKuroBpDataAssetGroup, Data) == 0x000038, "Member 'UKuroBpDataAssetGroup::Data' has a wrong offset!");
+static_assert(alignof(UKuroBpDataAssetGroup) == 0x000008, "Wrong alignment on UKuroBpDataAssetGroup");
+static_assert(sizeof(UKuroBpDataAssetGroup) == 0x000048, "Wrong size on UKuroBpDataAssetGroup");
+static_assert(offsetof(UKuroBpDataAssetGroup, Data) == 0x000038, "Member 'UKuroBpDataAssetGroup::Data' has a wrong offset!");
 
 // Class KuroUtility.KuroStateMachineBase
 // 0x0070 (0x00A8 - 0x0038)
@@ -297,11 +298,11 @@ public:
 		return GetDefaultObjImpl<UKuroStateMachineBase>();
 	}
 };
-//static_assert(alignof(UKuroStateMachineBase) == 0x000008, "Wrong alignment on UKuroStateMachineBase");
-//static_assert(sizeof(UKuroStateMachineBase) == 0x0000A8, "Wrong size on UKuroStateMachineBase");
-//static_assert(offsetof(UKuroStateMachineBase, Name_KuroStateMachineBase) == 0x000038, "Member 'UKuroStateMachineBase::Name_KuroStateMachineBase' has a wrong offset!");
-//static_assert(offsetof(UKuroStateMachineBase, Transitions) == 0x000048, "Member 'UKuroStateMachineBase::Transitions' has a wrong offset!");
-//static_assert(offsetof(UKuroStateMachineBase, Children) == 0x000098, "Member 'UKuroStateMachineBase::Children' has a wrong offset!");
+static_assert(alignof(UKuroStateMachineBase) == 0x000008, "Wrong alignment on UKuroStateMachineBase");
+static_assert(sizeof(UKuroStateMachineBase) == 0x0000A8, "Wrong size on UKuroStateMachineBase");
+static_assert(offsetof(UKuroStateMachineBase, Name_KuroStateMachineBase) == 0x000038, "Member 'UKuroStateMachineBase::Name_KuroStateMachineBase' has a wrong offset!");
+static_assert(offsetof(UKuroStateMachineBase, Transitions) == 0x000048, "Member 'UKuroStateMachineBase::Transitions' has a wrong offset!");
+static_assert(offsetof(UKuroStateMachineBase, Children) == 0x000098, "Member 'UKuroStateMachineBase::Children' has a wrong offset!");
 
 // Class KuroUtility.KuroStateMachineGroup
 // 0x0010 (0x0048 - 0x0038)
@@ -320,9 +321,9 @@ public:
 		return GetDefaultObjImpl<UKuroStateMachineGroup>();
 	}
 };
-//static_assert(alignof(UKuroStateMachineGroup) == 0x000008, "Wrong alignment on UKuroStateMachineGroup");
-//static_assert(sizeof(UKuroStateMachineGroup) == 0x000048, "Wrong size on UKuroStateMachineGroup");
-//static_assert(offsetof(UKuroStateMachineGroup, StateMachineList) == 0x000038, "Member 'UKuroStateMachineGroup::StateMachineList' has a wrong offset!");
+static_assert(alignof(UKuroStateMachineGroup) == 0x000008, "Wrong alignment on UKuroStateMachineGroup");
+static_assert(sizeof(UKuroStateMachineGroup) == 0x000048, "Wrong size on UKuroStateMachineGroup");
+static_assert(offsetof(UKuroStateMachineGroup, StateMachineList) == 0x000038, "Member 'UKuroStateMachineGroup::StateMachineList' has a wrong offset!");
 
 // Class KuroUtility.KuroStateMachineConditionBase
 // 0x0000 (0x0038 - 0x0038)
@@ -338,8 +339,8 @@ public:
 		return GetDefaultObjImpl<UKuroStateMachineConditionBase>();
 	}
 };
-//static_assert(alignof(UKuroStateMachineConditionBase) == 0x000008, "Wrong alignment on UKuroStateMachineConditionBase");
-//static_assert(sizeof(UKuroStateMachineConditionBase) == 0x000038, "Wrong size on UKuroStateMachineConditionBase");
+static_assert(alignof(UKuroStateMachineConditionBase) == 0x000008, "Wrong alignment on UKuroStateMachineConditionBase");
+static_assert(sizeof(UKuroStateMachineConditionBase) == 0x000038, "Wrong size on UKuroStateMachineConditionBase");
 
 // Class KuroUtility.KuroStateMachineConditionAnd
 // 0x0010 (0x0048 - 0x0038)
@@ -358,9 +359,9 @@ public:
 		return GetDefaultObjImpl<UKuroStateMachineConditionAnd>();
 	}
 };
-//static_assert(alignof(UKuroStateMachineConditionAnd) == 0x000008, "Wrong alignment on UKuroStateMachineConditionAnd");
-//static_assert(sizeof(UKuroStateMachineConditionAnd) == 0x000048, "Wrong size on UKuroStateMachineConditionAnd");
-//static_assert(offsetof(UKuroStateMachineConditionAnd, Conditions) == 0x000038, "Member 'UKuroStateMachineConditionAnd::Conditions' has a wrong offset!");
+static_assert(alignof(UKuroStateMachineConditionAnd) == 0x000008, "Wrong alignment on UKuroStateMachineConditionAnd");
+static_assert(sizeof(UKuroStateMachineConditionAnd) == 0x000048, "Wrong size on UKuroStateMachineConditionAnd");
+static_assert(offsetof(UKuroStateMachineConditionAnd, Conditions) == 0x000038, "Member 'UKuroStateMachineConditionAnd::Conditions' has a wrong offset!");
 
 // Class KuroUtility.KuroStateMachineConditionOr
 // 0x0010 (0x0048 - 0x0038)
@@ -379,9 +380,9 @@ public:
 		return GetDefaultObjImpl<UKuroStateMachineConditionOr>();
 	}
 };
-//static_assert(alignof(UKuroStateMachineConditionOr) == 0x000008, "Wrong alignment on UKuroStateMachineConditionOr");
-//static_assert(sizeof(UKuroStateMachineConditionOr) == 0x000048, "Wrong size on UKuroStateMachineConditionOr");
-//static_assert(offsetof(UKuroStateMachineConditionOr, Conditions) == 0x000038, "Member 'UKuroStateMachineConditionOr::Conditions' has a wrong offset!");
+static_assert(alignof(UKuroStateMachineConditionOr) == 0x000008, "Wrong alignment on UKuroStateMachineConditionOr");
+static_assert(sizeof(UKuroStateMachineConditionOr) == 0x000048, "Wrong size on UKuroStateMachineConditionOr");
+static_assert(offsetof(UKuroStateMachineConditionOr, Conditions) == 0x000038, "Member 'UKuroStateMachineConditionOr::Conditions' has a wrong offset!");
 
 // Class KuroUtility.KuroCollectActorComponent
 // 0x0008 (0x00C8 - 0x00C0)
@@ -389,7 +390,7 @@ class UKuroCollectActorComponent final : public UActorComponent
 {
 public:
 	ECollectActorType                             CollectActorType;                                  // 0x00C0(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A04[0x7];                                     // 0x00C1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1A4E[0x7];                                     // 0x00C1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class AActor* GetActorWithTag(class FName Tag, ECollectActorType Type);
@@ -404,9 +405,9 @@ public:
 		return GetDefaultObjImpl<UKuroCollectActorComponent>();
 	}
 };
-//static_assert(alignof(UKuroCollectActorComponent) == 0x000008, "Wrong alignment on UKuroCollectActorComponent");
-//static_assert(sizeof(UKuroCollectActorComponent) == 0x0000C8, "Wrong size on UKuroCollectActorComponent");
-//static_assert(offsetof(UKuroCollectActorComponent, CollectActorType) == 0x0000C0, "Member 'UKuroCollectActorComponent::CollectActorType' has a wrong offset!");
+static_assert(alignof(UKuroCollectActorComponent) == 0x000008, "Wrong alignment on UKuroCollectActorComponent");
+static_assert(sizeof(UKuroCollectActorComponent) == 0x0000C8, "Wrong size on UKuroCollectActorComponent");
+static_assert(offsetof(UKuroCollectActorComponent, CollectActorType) == 0x0000C0, "Member 'UKuroCollectActorComponent::CollectActorType' has a wrong offset!");
 
 // Class KuroUtility.KuroCompressLibrary
 // 0x0000 (0x0030 - 0x0030)
@@ -426,8 +427,8 @@ public:
 		return GetDefaultObjImpl<UKuroCompressLibrary>();
 	}
 };
-//static_assert(alignof(UKuroCompressLibrary) == 0x000008, "Wrong alignment on UKuroCompressLibrary");
-//static_assert(sizeof(UKuroCompressLibrary) == 0x000030, "Wrong size on UKuroCompressLibrary");
+static_assert(alignof(UKuroCompressLibrary) == 0x000008, "Wrong alignment on UKuroCompressLibrary");
+static_assert(sizeof(UKuroCompressLibrary) == 0x000030, "Wrong size on UKuroCompressLibrary");
 
 // Class KuroUtility.KuroEntityActor
 // 0x0008 (0x02B0 - 0x02A8)
@@ -435,7 +436,7 @@ class AKuroEntityActor final : public AKuroActor
 {
 public:
 	int32                                         EntityId;                                          // 0x02A8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1A08[0x4];                                     // 0x02AC(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1A51[0x4];                                     // 0x02AC(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -447,9 +448,9 @@ public:
 		return GetDefaultObjImpl<AKuroEntityActor>();
 	}
 };
-//static_assert(alignof(AKuroEntityActor) == 0x000008, "Wrong alignment on AKuroEntityActor");
-//static_assert(sizeof(AKuroEntityActor) == 0x0002B0, "Wrong size on AKuroEntityActor");
-//static_assert(offsetof(AKuroEntityActor, EntityId) == 0x0002A8, "Member 'AKuroEntityActor::EntityId' has a wrong offset!");
+static_assert(alignof(AKuroEntityActor) == 0x000008, "Wrong alignment on AKuroEntityActor");
+static_assert(sizeof(AKuroEntityActor) == 0x0002B0, "Wrong size on AKuroEntityActor");
+static_assert(offsetof(AKuroEntityActor, EntityId) == 0x0002A8, "Member 'AKuroEntityActor::EntityId' has a wrong offset!");
 
 // Class KuroUtility.KuroIntEventBinder
 // 0x0010 (0x0040 - 0x0030)
@@ -468,9 +469,9 @@ public:
 		return GetDefaultObjImpl<UKuroIntEventBinder>();
 	}
 };
-//static_assert(alignof(UKuroIntEventBinder) == 0x000008, "Wrong alignment on UKuroIntEventBinder");
-//static_assert(sizeof(UKuroIntEventBinder) == 0x000040, "Wrong size on UKuroIntEventBinder");
-//static_assert(offsetof(UKuroIntEventBinder, Callback) == 0x000030, "Member 'UKuroIntEventBinder::Callback' has a wrong offset!");
+static_assert(alignof(UKuroIntEventBinder) == 0x000008, "Wrong alignment on UKuroIntEventBinder");
+static_assert(sizeof(UKuroIntEventBinder) == 0x000040, "Wrong size on UKuroIntEventBinder");
+static_assert(offsetof(UKuroIntEventBinder, Callback) == 0x000030, "Member 'UKuroIntEventBinder::Callback' has a wrong offset!");
 
 // Class KuroUtility.KuroJsStatsLibrary
 // 0x0000 (0x0030 - 0x0030)
@@ -486,8 +487,8 @@ public:
 		return GetDefaultObjImpl<UKuroJsStatsLibrary>();
 	}
 };
-//static_assert(alignof(UKuroJsStatsLibrary) == 0x000008, "Wrong alignment on UKuroJsStatsLibrary");
-//static_assert(sizeof(UKuroJsStatsLibrary) == 0x000030, "Wrong size on UKuroJsStatsLibrary");
+static_assert(alignof(UKuroJsStatsLibrary) == 0x000008, "Wrong alignment on UKuroJsStatsLibrary");
+static_assert(sizeof(UKuroJsStatsLibrary) == 0x000030, "Wrong size on UKuroJsStatsLibrary");
 
 // Class KuroUtility.KuroMathLibrary
 // 0x0000 (0x0030 - 0x0030)
@@ -518,17 +519,27 @@ public:
 		return GetDefaultObjImpl<UKuroMathLibrary>();
 	}
 };
-//static_assert(alignof(UKuroMathLibrary) == 0x000008, "Wrong alignment on UKuroMathLibrary");
-//static_assert(sizeof(UKuroMathLibrary) == 0x000030, "Wrong size on UKuroMathLibrary");
+static_assert(alignof(UKuroMathLibrary) == 0x000008, "Wrong alignment on UKuroMathLibrary");
+static_assert(sizeof(UKuroMathLibrary) == 0x000030, "Wrong size on UKuroMathLibrary");
 
 // Class KuroUtility.KuroMeshTextureFunctionLibrary
 // 0x0000 (0x0030 - 0x0030)
 class UKuroMeshTextureFunctionLibrary final : public UBlueprintFunctionLibrary
 {
 public:
+	static bool AddMeshesBundleStreamedAllMipsDelegate(const TDelegate<void(TArray<class USkeletalMesh*>& SkeletalMeshes, TArray<class UStaticMesh*>& StaticMeshes)>& InDelegate);
+	static bool AddSkeletalStreamedAllMipsDelegate(const TDelegate<void(class USkeletalMesh* SkeletalMesh)>& InDelegate);
+	static bool AddStaticMeshStreamedAllMipsDelegate(const TDelegate<void(class UStaticMesh* StaticMesh)>& InDelegate);
+	static int32 ForceMeshesBundleStreamingInAllMips(const TArray<class USkeletalMesh*>& MeshBundleSkeletalMeshes, const TArray<class UStaticMesh*>& MeshBundleStaticMeshes, const TDelegate<void(TArray<class USkeletalMesh*>& SkeletalMeshes, TArray<class UStaticMesh*>& StaticMeshes)>& InDelegate);
+	static void HandleMeshesComponentsBundleStreaming(const TArray<class USkeletalMesh*>& MeshBundleSkeletalMeshes, const TArray<class UStaticMesh*>& MeshBundleStaticMeshes, const bool bStartForceStreamIn);
 	static void HandleSkeletalMeshComponentStreaming(class USkeletalMesh* SkeletalMesh, const bool bStartForceStreamIn);
+	static void HandleStaticMeshComponentStreaming(class UStaticMesh* StaticMesh, const bool bStartForceStreamIn);
 	static bool IsSkeletalMeshComponentStreamingComplete(class USkeletalMesh* SkeletalMesh);
 	static bool IsStaticMeshComponentStreamingComplete(class UStaticMesh* StaticMesh);
+	static bool StopMeshesBundleStreamingInAllMips(const int32 UniqueInstanceID);
+	static bool UnbindMeshesBundleStreamedAllMipsDelegate();
+	static bool UnbindSkeletalStreamedAllMipsDelegate();
+	static bool UnbindStaticMeshStreamedAllMipsDelegate();
 
 public:
 	static class UClass* StaticClass()
@@ -540,8 +551,8 @@ public:
 		return GetDefaultObjImpl<UKuroMeshTextureFunctionLibrary>();
 	}
 };
-//static_assert(alignof(UKuroMeshTextureFunctionLibrary) == 0x000008, "Wrong alignment on UKuroMeshTextureFunctionLibrary");
-//static_assert(sizeof(UKuroMeshTextureFunctionLibrary) == 0x000030, "Wrong size on UKuroMeshTextureFunctionLibrary");
+static_assert(alignof(UKuroMeshTextureFunctionLibrary) == 0x000008, "Wrong alignment on UKuroMeshTextureFunctionLibrary");
+static_assert(sizeof(UKuroMeshTextureFunctionLibrary) == 0x000030, "Wrong size on UKuroMeshTextureFunctionLibrary");
 
 // Class KuroUtility.KuroPerceptionEventBinder
 // 0x0010 (0x0040 - 0x0030)
@@ -560,9 +571,9 @@ public:
 		return GetDefaultObjImpl<UKuroPerceptionEventBinder>();
 	}
 };
-//static_assert(alignof(UKuroPerceptionEventBinder) == 0x000008, "Wrong alignment on UKuroPerceptionEventBinder");
-//static_assert(sizeof(UKuroPerceptionEventBinder) == 0x000040, "Wrong size on UKuroPerceptionEventBinder");
-//static_assert(offsetof(UKuroPerceptionEventBinder, Callback) == 0x000030, "Member 'UKuroPerceptionEventBinder::Callback' has a wrong offset!");
+static_assert(alignof(UKuroPerceptionEventBinder) == 0x000008, "Wrong alignment on UKuroPerceptionEventBinder");
+static_assert(sizeof(UKuroPerceptionEventBinder) == 0x000040, "Wrong size on UKuroPerceptionEventBinder");
+static_assert(offsetof(UKuroPerceptionEventBinder, Callback) == 0x000030, "Member 'UKuroPerceptionEventBinder::Callback' has a wrong offset!");
 
 // Class KuroUtility.KuroPhysicsLibrary
 // 0x0000 (0x0030 - 0x0030)
@@ -582,15 +593,15 @@ public:
 		return GetDefaultObjImpl<UKuroPhysicsLibrary>();
 	}
 };
-//static_assert(alignof(UKuroPhysicsLibrary) == 0x000008, "Wrong alignment on UKuroPhysicsLibrary");
-//static_assert(sizeof(UKuroPhysicsLibrary) == 0x000030, "Wrong size on UKuroPhysicsLibrary");
+static_assert(alignof(UKuroPhysicsLibrary) == 0x000008, "Wrong alignment on UKuroPhysicsLibrary");
+static_assert(sizeof(UKuroPhysicsLibrary) == 0x000030, "Wrong size on UKuroPhysicsLibrary");
 
 // Class KuroUtility.KuroSilenceGameMode
 // 0x0008 (0x03A0 - 0x0398)
 class AKuroSilenceGameMode : public AGameMode
 {
 public:
-	uint8                                         Pad_1A11[0x8];                                     // 0x0398(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1A61[0x8];                                     // 0x0398(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void GameInitialized();
@@ -605,8 +616,8 @@ public:
 		return GetDefaultObjImpl<AKuroSilenceGameMode>();
 	}
 };
-//static_assert(alignof(AKuroSilenceGameMode) == 0x000008, "Wrong alignment on AKuroSilenceGameMode");
-//static_assert(sizeof(AKuroSilenceGameMode) == 0x0003A0, "Wrong size on AKuroSilenceGameMode");
+static_assert(alignof(AKuroSilenceGameMode) == 0x000008, "Wrong alignment on AKuroSilenceGameMode");
+static_assert(sizeof(AKuroSilenceGameMode) == 0x0003A0, "Wrong size on AKuroSilenceGameMode");
 
 // Class KuroUtility.KuroStaticAndroidLibrary
 // 0x0000 (0x0030 - 0x0030)
@@ -617,6 +628,7 @@ public:
 	static void ClearAndroidScreenChangeDelegate();
 	static bool GetDeviceIsEmulator();
 	static bool GetDeviceIsRooted();
+	static void OpenAppWithUrl(const class FString& Schema, const class FString& FailSchema);
 
 public:
 	static class UClass* StaticClass()
@@ -628,8 +640,8 @@ public:
 		return GetDefaultObjImpl<UKuroStaticAndroidLibrary>();
 	}
 };
-//static_assert(alignof(UKuroStaticAndroidLibrary) == 0x000008, "Wrong alignment on UKuroStaticAndroidLibrary");
-//static_assert(sizeof(UKuroStaticAndroidLibrary) == 0x000030, "Wrong size on UKuroStaticAndroidLibrary");
+static_assert(alignof(UKuroStaticAndroidLibrary) == 0x000008, "Wrong alignment on UKuroStaticAndroidLibrary");
+static_assert(sizeof(UKuroStaticAndroidLibrary) == 0x000030, "Wrong size on UKuroStaticAndroidLibrary");
 
 // Class KuroUtility.KuroStaticiOSLibrary
 // 0x0000 (0x0030 - 0x0030)
@@ -637,6 +649,7 @@ class UKuroStaticiOSLibrary final : public UBlueprintFunctionLibrary
 {
 public:
 	static bool GetDeviceJailbroken();
+	static void OpenAppWithUrl(const class FString& Url, const class FString& FailUrl);
 
 public:
 	static class UClass* StaticClass()
@@ -648,8 +661,8 @@ public:
 		return GetDefaultObjImpl<UKuroStaticiOSLibrary>();
 	}
 };
-//static_assert(alignof(UKuroStaticiOSLibrary) == 0x000008, "Wrong alignment on UKuroStaticiOSLibrary");
-//static_assert(sizeof(UKuroStaticiOSLibrary) == 0x000030, "Wrong size on UKuroStaticiOSLibrary");
+static_assert(alignof(UKuroStaticiOSLibrary) == 0x000008, "Wrong alignment on UKuroStaticiOSLibrary");
+static_assert(sizeof(UKuroStaticiOSLibrary) == 0x000030, "Wrong size on UKuroStaticiOSLibrary");
 
 // Class KuroUtility.KuroStaticLibrary
 // 0x0000 (0x0030 - 0x0030)
@@ -658,6 +671,8 @@ class UKuroStaticLibrary final : public UBlueprintFunctionLibrary
 public:
 	static void AddToRoot(class UObject* InObject);
 	static void ApplyChangeToBlueprint(class AActor* Actor);
+	static void BindCustomGetTimeBetweenGarbageCollectionPassesDelegate(const TDelegate<void(float MBFree, float ExtraDevelopmentMemorySize, int32 NumObjects)>& Delegate);
+	static void ClearCustomGetTimeBetweenGarbageCollectionPassesDelegate();
 	static void ClearPlayerInputCache(class APlayerController** PC);
 	static EObjectTypeQuery ConvertToObjectType(const ECollisionChannel InCollisionChannel);
 	static ETraceTypeQuery ConvertToTraceType(const ECollisionChannel InCollisionChannel);
@@ -668,6 +683,7 @@ public:
 	static bool DeleteFolder(const class FString& Path, const bool bRequireExists, const bool bTree);
 	static void DestroyObject(class UObject* Object);
 	static bool DirectoryExists(const class FString& Path);
+	static void DoGameViewPortMouseEnter(class UGameViewportClient* InViewport, int32 X, int32 Y);
 	static bool EncompassesPoint(class AVolume* Volume, const struct FVector& Point, float SphereRadius);
 	static bool ExecProcess(const class FString& URL, const class FString& Params_0, int32* ReturnCode, class FString* OutStd, class FString* OutErr);
 	static bool ExecuteFunctionByName(class UObject* Object, const class FString& FunctionName, class FString* Result);
@@ -698,12 +714,14 @@ public:
 	static TArray<class FString> GetFilesRecursive(const class FString& Path, const class FString& Filter, bool Files, bool Directories);
 	static struct FVector GetFirstLocationFromSeqTrack(class UMovieScene3DTransformTrack* TransformTrack);
 	static struct FVector GetFrameInfo();
+	static class UGameViewportClient* GetGameViewPort();
 	static float GetGPUFrameTime();
 	static class FString GetGPUInfo();
 	static class FString GetLevelPath(const class UObject* WorldContextObject);
 	static class AActor* GetLevelPrefabShowActor(class AActor* Actor);
 	static class FString GetLLMInfo();
 	static void GetLocalHostAddresses(TArray<class FString>* OutAddresses, const bool bAppendPort);
+	static class FString GetMacAddress();
 	static TArray<struct FVector> GetNavPointData(class UObject* WorldContextObject, int32 XNumber, int32 YNumber, int32 Dis, class ANavigationData* NavData, const struct FVector& Point, const struct FVector& QueryExtent, TSubclassOf<class UNavigationQueryFilter> FilterClass);
 	static float GetPeakUsedPhysicalGB();
 	static float GetPeakUsedVirtualGB();
@@ -714,6 +732,7 @@ public:
 	static float GetRawRenderThreadTime();
 	static float GetRawRHITTime();
 	static TArray<class UMovieSceneTrack*> GetSequenceTracksForObjectBindingID(const class ALevelSequenceActor* Actor, class FName TagName);
+	static struct FVector2D GetSlateApplicationCursorPos();
 	static void GetSlotNamesByAnimMontage(const class UAnimMontage* AnimMontage, TArray<class FName>* OutSlotNames);
 	static struct FRotator GetSplineRotationAtSplinePoint(class USplineComponent* Spline, int32 PointIndex, ESplineCoordinateSpace CoordinateSpace);
 	static class FString GetStatUnitInfo();
@@ -723,16 +742,21 @@ public:
 	static float GetUsedPhysicalGB();
 	static float GetUsedVirtualGB();
 	static float GetUseMemoryProportion();
+	static struct FVector2D GetViewPortMousePosition();
 	static class FString HashStringWithSHA1(const class FString& InString);
 	static void IcmpPing(const class FString& IpAddress, float Timeout, const TDelegate<void(const class FString& Address, float Time, int32 ResponseState)>& InDelegate);
 	static bool IsAsyncLoadingThreadEnabled();
 	static bool IsBuildShipping();
 	static bool IsBuildTest();
 	static bool IsEditor(const class UObject* WorldContextObject);
+	static bool IsForegroundWindow();
 	static bool IsImplementInterface(class UClass* InClass, class UClass* InInterfaceClass);
 	static bool IsModuleLoaded(const class FString& ModelName);
 	static bool IsObjectClassByName(class UObject* Object, class FName ClassName);
+	static bool IsViewportFocus();
+	static bool IsWithEditor();
 	static bool IsWorldTearingDown(const class UWorld* World);
+	static bool KuroEnableCustomAffinity();
 	static class FString KuroFormatText(const class FString& Format, const TArray<class FString>& Parameters);
 	static TArray<class FString> LoadFilesRecursive(const class FString& Path, const class FString& Filter, bool Files, bool Directories);
 	static bool LoadFileToString(class FString* Result, const class FString& Filename);
@@ -745,11 +769,20 @@ public:
 	static void SetActorModify(class AActor* Actor);
 	static void SetActorPermanent(class AActor* Actor, const bool bIsPermanent, const bool bWithAllChildren);
 	static void SetBaseAndSaveBaseLocation(class UCharacterMovementComponent* CharacterMovementComp, class UPrimitiveComponent* NewBase);
+	static void SetCursorVisibility(bool Visible);
 	static void SetEditorWidgetSkipTick(bool bSkipTick);
 	static void SetGameThreadAffinity(bool bIsInFighting);
+	static void SetHttpThreadActiveMinimumSleepTimeInSeconds(float InHttpThreadActiveMinimumSleepTimeInSeconds);
+	static void SetHttpThreadIdleMinimumSleepTimeInSeconds(float InHttpThreadIdleMinimumSleepTimeInSeconds);
 	static void SetMontageANIndex(const class UAnimMontage* AnimMontage);
 	static void SetSplinePointsWithType(class USplineComponent* Spline, const TArray<struct FVector>& Points, ESplineCoordinateSpace CoordinateSpace, ESplinePointType Type, bool bUpdateSpline);
 	static void SetStaticMeshVelocity(const TArray<class AActor*>& Actors, const struct FVector& NewVelocity);
+	static void SetThreadAffinity(const class FString& ThreadName, int32 AffinityHigh, int32 AffinityLow);
+	static void SetThreadPolicy(const class FString& ThreadName, int32 Policy);
+	static void SetThreadPriority(const class FString& ThreadName, int32 Priority);
+	static void SetThreadPriorityAndPolicy(const class FString& ThreadName, int32 Priority, int32 Policy);
+	static void SetThreadPriorityAndPolicyAndAffinity(const class FString& ThreadName, int32 Priority, int32 Policy, int32 AffinityHigh, int32 AffinityLow);
+	static void ShowSoftwareCursor(bool Visible);
 	static class AActor* SpawnActorFromAnother(class AActor* Actor, class AActor* Parent);
 	static void StopAllMontagesBySlotName(class UAnimInstance* UAnimInstance, const class FName InSlotName, const float InBlendOutTime);
 	static bool ToggleSequenceNodeActiveByTag(const class ALevelSequenceActor* Actor, class FName TagName, bool bActive);
@@ -766,8 +799,8 @@ public:
 		return GetDefaultObjImpl<UKuroStaticLibrary>();
 	}
 };
-//static_assert(alignof(UKuroStaticLibrary) == 0x000008, "Wrong alignment on UKuroStaticLibrary");
-//static_assert(sizeof(UKuroStaticLibrary) == 0x000030, "Wrong size on UKuroStaticLibrary");
+static_assert(alignof(UKuroStaticLibrary) == 0x000008, "Wrong alignment on UKuroStaticLibrary");
+static_assert(sizeof(UKuroStaticLibrary) == 0x000030, "Wrong size on UKuroStaticLibrary");
 
 // Class KuroUtility.KuroTencentCOSLibrary
 // 0x0000 (0x0030 - 0x0030)
@@ -800,15 +833,15 @@ public:
 		return GetDefaultObjImpl<UKuroTencentCOSLibrary>();
 	}
 };
-//static_assert(alignof(UKuroTencentCOSLibrary) == 0x000008, "Wrong alignment on UKuroTencentCOSLibrary");
-//static_assert(sizeof(UKuroTencentCOSLibrary) == 0x000030, "Wrong size on UKuroTencentCOSLibrary");
+static_assert(alignof(UKuroTencentCOSLibrary) == 0x000008, "Wrong alignment on UKuroTencentCOSLibrary");
+static_assert(sizeof(UKuroTencentCOSLibrary) == 0x000030, "Wrong size on UKuroTencentCOSLibrary");
 
 // Class KuroUtility.KuroTickableManager
 // 0x0018 (0x0048 - 0x0030)
 class UKuroTickableManager final : public UObject
 {
 public:
-	uint8                                         Pad_1A34[0x18];                                    // 0x0030(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1A86[0x18];                                    // 0x0030(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void CreateTickableFunc(class UObject* InOwner, TDelegate<void(float DeltaSeconds)> TickableHandler);
@@ -824,8 +857,8 @@ public:
 		return GetDefaultObjImpl<UKuroTickableManager>();
 	}
 };
-//static_assert(alignof(UKuroTickableManager) == 0x000008, "Wrong alignment on UKuroTickableManager");
-//static_assert(sizeof(UKuroTickableManager) == 0x000048, "Wrong size on UKuroTickableManager");
+static_assert(alignof(UKuroTickableManager) == 0x000008, "Wrong alignment on UKuroTickableManager");
+static_assert(sizeof(UKuroTickableManager) == 0x000048, "Wrong size on UKuroTickableManager");
 
 // Class KuroUtility.KuroTriggerVolume
 // 0x0010 (0x02F0 - 0x02E0)
@@ -833,7 +866,7 @@ class AKuroTriggerVolume final : public AVolume
 {
 public:
 	class FName                                   VolumeId;                                          // 0x02E0(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1A36[0x4];                                     // 0x02EC(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1A87[0x4];                                     // 0x02EC(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -845,9 +878,9 @@ public:
 		return GetDefaultObjImpl<AKuroTriggerVolume>();
 	}
 };
-//static_assert(alignof(AKuroTriggerVolume) == 0x000008, "Wrong alignment on AKuroTriggerVolume");
-//static_assert(sizeof(AKuroTriggerVolume) == 0x0002F0, "Wrong size on AKuroTriggerVolume");
-//static_assert(offsetof(AKuroTriggerVolume, VolumeId) == 0x0002E0, "Member 'AKuroTriggerVolume::VolumeId' has a wrong offset!");
+static_assert(alignof(AKuroTriggerVolume) == 0x000008, "Wrong alignment on AKuroTriggerVolume");
+static_assert(sizeof(AKuroTriggerVolume) == 0x0002F0, "Wrong size on AKuroTriggerVolume");
+static_assert(offsetof(AKuroTriggerVolume, VolumeId) == 0x0002E0, "Member 'AKuroTriggerVolume::VolumeId' has a wrong offset!");
 
 // Class KuroUtility.KuroTriggerVolumeManager
 // 0x0070 (0x00A8 - 0x0038)
@@ -871,11 +904,11 @@ public:
 		return GetDefaultObjImpl<UKuroTriggerVolumeManager>();
 	}
 };
-//static_assert(alignof(UKuroTriggerVolumeManager) == 0x000008, "Wrong alignment on UKuroTriggerVolumeManager");
-//static_assert(sizeof(UKuroTriggerVolumeManager) == 0x0000A8, "Wrong size on UKuroTriggerVolumeManager");
-//static_assert(offsetof(UKuroTriggerVolumeManager, OnTriggerVolumeAddToSubsystem) == 0x000038, "Member 'UKuroTriggerVolumeManager::OnTriggerVolumeAddToSubsystem' has a wrong offset!");
-//static_assert(offsetof(UKuroTriggerVolumeManager, OnTriggerVolumeRemoveFromSubsystem) == 0x000048, "Member 'UKuroTriggerVolumeManager::OnTriggerVolumeRemoveFromSubsystem' has a wrong offset!");
-//static_assert(offsetof(UKuroTriggerVolumeManager, KuroTriggerVolumeMap) == 0x000058, "Member 'UKuroTriggerVolumeManager::KuroTriggerVolumeMap' has a wrong offset!");
+static_assert(alignof(UKuroTriggerVolumeManager) == 0x000008, "Wrong alignment on UKuroTriggerVolumeManager");
+static_assert(sizeof(UKuroTriggerVolumeManager) == 0x0000A8, "Wrong size on UKuroTriggerVolumeManager");
+static_assert(offsetof(UKuroTriggerVolumeManager, OnTriggerVolumeAddToSubsystem) == 0x000038, "Member 'UKuroTriggerVolumeManager::OnTriggerVolumeAddToSubsystem' has a wrong offset!");
+static_assert(offsetof(UKuroTriggerVolumeManager, OnTriggerVolumeRemoveFromSubsystem) == 0x000048, "Member 'UKuroTriggerVolumeManager::OnTriggerVolumeRemoveFromSubsystem' has a wrong offset!");
+static_assert(offsetof(UKuroTriggerVolumeManager, KuroTriggerVolumeMap) == 0x000058, "Member 'UKuroTriggerVolumeManager::KuroTriggerVolumeMap' has a wrong offset!");
 
 // Class KuroUtility.KuroWaterVolume
 // 0x0000 (0x02E0 - 0x02E0)
@@ -891,15 +924,15 @@ public:
 		return GetDefaultObjImpl<AKuroWaterVolume>();
 	}
 };
-//static_assert(alignof(AKuroWaterVolume) == 0x000008, "Wrong alignment on AKuroWaterVolume");
-//static_assert(sizeof(AKuroWaterVolume) == 0x0002E0, "Wrong size on AKuroWaterVolume");
+static_assert(alignof(AKuroWaterVolume) == 0x000008, "Wrong alignment on AKuroWaterVolume");
+static_assert(sizeof(AKuroWaterVolume) == 0x0002E0, "Wrong size on AKuroWaterVolume");
 
 // Class KuroUtility.LoadMapNotify
-// 0x00E0 (0x0110 - 0x0030)
+// 0x0158 (0x0188 - 0x0030)
 class ULoadMapNotify final : public UObject
 {
 public:
-	uint8                                         Pad_1A38[0xE0];                                    // 0x0030(0x00E0)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1A89[0x158];                                   // 0x0030(0x0158)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void BindBeginLoadMap(TDelegate<void(const class FString& MapName)> BeginLoadMapHandler);
@@ -924,15 +957,15 @@ public:
 		return GetDefaultObjImpl<ULoadMapNotify>();
 	}
 };
-//static_assert(alignof(ULoadMapNotify) == 0x000008, "Wrong alignment on ULoadMapNotify");
-//static_assert(sizeof(ULoadMapNotify) == 0x000110, "Wrong size on ULoadMapNotify");
+static_assert(alignof(ULoadMapNotify) == 0x000008, "Wrong alignment on ULoadMapNotify");
+static_assert(sizeof(ULoadMapNotify) == 0x000188, "Wrong size on ULoadMapNotify");
 
 // Class KuroUtility.KuroTickManager
 // 0x0048 (0x0078 - 0x0030)
 class UKuroTickManager final : public UObject
 {
 public:
-	uint8                                         Pad_1A3B[0x48];                                    // 0x0030(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1A8C[0x48];                                    // 0x0030(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void AddPrerequisiteActorComponent(const ETickingGroup TickingGroup, class UActorComponent* ActorComp);
@@ -953,8 +986,8 @@ public:
 		return GetDefaultObjImpl<UKuroTickManager>();
 	}
 };
-//static_assert(alignof(UKuroTickManager) == 0x000008, "Wrong alignment on UKuroTickManager");
-//static_assert(sizeof(UKuroTickManager) == 0x000078, "Wrong size on UKuroTickManager");
+static_assert(alignof(UKuroTickManager) == 0x000008, "Wrong alignment on UKuroTickManager");
+static_assert(sizeof(UKuroTickManager) == 0x000078, "Wrong size on UKuroTickManager");
 
 }
 

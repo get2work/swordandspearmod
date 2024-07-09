@@ -24,7 +24,7 @@ class UGameScreenshotTask final : public UObject
 public:
 	FMulticastInlineDelegateProperty_             OnTakeScreenshotCapturedDelegate;                  // 0x0030(0x0010)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, InstancedReference, NativeAccessSpecifierPublic)
 	FMulticastInlineDelegateProperty_             OnIOSPhotoLibraryAuthorizationCompletedDelegate;   // 0x0040(0x0010)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, InstancedReference, NativeAccessSpecifierPublic)
-	uint8                                         Pad_17B6[0x28];                                    // 0x0050(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17D7[0x28];                                    // 0x0050(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void OnIOSPhotoLibraryAuthorizationCompleted(bool IsGranted);

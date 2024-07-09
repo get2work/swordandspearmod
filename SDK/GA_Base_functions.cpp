@@ -385,8 +385,9 @@ void UGA_Base_C::__Tag_d__Buff(const struct FGameplayTag& Tag)
 // Parameters:
 // class ATsBaseCharacter_C*               Buff_a                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int64                                   BuffId                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   BuffBp                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UGA_Base_C::___ID__a__Buff(class ATsBaseCharacter_C* Buff_a, int64 BuffId)
+void UGA_Base_C::___ID__a__Buff(class ATsBaseCharacter_C* Buff_a, int64 BuffId, int32 BuffBp)
 {
 	static class UFunction* Func = nullptr;
 
@@ -397,6 +398,7 @@ void UGA_Base_C::___ID__a__Buff(class ATsBaseCharacter_C* Buff_a, int64 BuffId)
 
 	Parms.Buff_a = Buff_a;
 	Parms.BuffId = BuffId;
+	Parms.BuffBp = BuffBp;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -2120,19 +2122,19 @@ void UGA_Base_C::AddTag(const struct FGameplayTag& Tag)
 }
 
 
-// Function GA_Base.GA_Base_C.ApplyBuffWithLevel
+// Function GA_Base.GA_Base_C.Apply Buff with Level
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int64                                   buffId                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UGA_Base_C::ApplyBuffWithLevel(int64 buffId)
+void UGA_Base_C::Apply_Buff_with_Level(int64 buffId)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Base_C", "ApplyBuffWithLevel");
+		Func = Class->GetFunction("GA_Base_C", "Apply Buff with Level");
 
-	Params::GA_Base_C_ApplyBuffWithLevel Parms{};
+	Params::GA_Base_C_Apply_Buff_with_Level Parms{};
 
 	Parms.buffId = buffId;
 

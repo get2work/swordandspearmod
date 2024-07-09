@@ -46,12 +46,12 @@ static_assert(sizeof(FSingleEvent) == 0x000010, "Wrong size on FSingleEvent");
 static_assert(offsetof(FSingleEvent, Utf8StringCode) == 0x000000, "Member 'FSingleEvent::Utf8StringCode' has a wrong offset!");
 
 // ScriptStruct TASdkPlugin.CreateInstanceParam
-// 0x0078 (0x0078 - 0x0000)
+// 0x0090 (0x0090 - 0x0000)
 struct FCreateInstanceParam final
 {
 public:
 	int32                                         Index;                                             // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CA5[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CE4[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 ServerUrl;                                         // 0x0008(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 AppId;                                             // 0x0018(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 DistinctId;                                        // 0x0028(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -61,16 +61,24 @@ public:
 	int32                                         MaxNumInBatch;                                     // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ETAMode                                       Mode;                                              // 0x006C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ESaveMode                                     SaveMode;                                          // 0x006D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CA6[0x2];                                     // 0x006E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CE5[0x2];                                     // 0x006E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         FlushTimeInterval;                                 // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         bUseUtf8 : 1;                                      // 0x0074(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bLogInitEnable : 1;                                // 0x0074(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bImmediateSave : 1;                                // 0x0074(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bRuntimeInstance : 1;                              // 0x0074(0x0001)(BitIndex: 0x03, PropSize: 0x0001 (NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1CA7[0x3];                                     // 0x0075(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CE6[0x3];                                     // 0x0075(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         ExitWaitTime;                                      // 0x0078(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         MaxPendingLog;                                     // 0x007C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SendHttpTimeout;                                   // 0x0080(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bExitFlush : 1;                                    // 0x0084(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_1CE7[0x3];                                     // 0x0085(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CalibrateIntervalTime;                             // 0x0088(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bCalibratedStopTimer : 1;                          // 0x008C(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_1CE8[0x3];                                     // 0x008D(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FCreateInstanceParam) == 0x000008, "Wrong alignment on FCreateInstanceParam");
-static_assert(sizeof(FCreateInstanceParam) == 0x000078, "Wrong size on FCreateInstanceParam");
+static_assert(sizeof(FCreateInstanceParam) == 0x000090, "Wrong size on FCreateInstanceParam");
 static_assert(offsetof(FCreateInstanceParam, Index) == 0x000000, "Member 'FCreateInstanceParam::Index' has a wrong offset!");
 static_assert(offsetof(FCreateInstanceParam, ServerUrl) == 0x000008, "Member 'FCreateInstanceParam::ServerUrl' has a wrong offset!");
 static_assert(offsetof(FCreateInstanceParam, AppId) == 0x000018, "Member 'FCreateInstanceParam::AppId' has a wrong offset!");
@@ -82,6 +90,10 @@ static_assert(offsetof(FCreateInstanceParam, MaxNumInBatch) == 0x000068, "Member
 static_assert(offsetof(FCreateInstanceParam, Mode) == 0x00006C, "Member 'FCreateInstanceParam::Mode' has a wrong offset!");
 static_assert(offsetof(FCreateInstanceParam, SaveMode) == 0x00006D, "Member 'FCreateInstanceParam::SaveMode' has a wrong offset!");
 static_assert(offsetof(FCreateInstanceParam, FlushTimeInterval) == 0x000070, "Member 'FCreateInstanceParam::FlushTimeInterval' has a wrong offset!");
+static_assert(offsetof(FCreateInstanceParam, ExitWaitTime) == 0x000078, "Member 'FCreateInstanceParam::ExitWaitTime' has a wrong offset!");
+static_assert(offsetof(FCreateInstanceParam, MaxPendingLog) == 0x00007C, "Member 'FCreateInstanceParam::MaxPendingLog' has a wrong offset!");
+static_assert(offsetof(FCreateInstanceParam, SendHttpTimeout) == 0x000080, "Member 'FCreateInstanceParam::SendHttpTimeout' has a wrong offset!");
+static_assert(offsetof(FCreateInstanceParam, CalibrateIntervalTime) == 0x000088, "Member 'FCreateInstanceParam::CalibrateIntervalTime' has a wrong offset!");
 
 }
 

@@ -18,86 +18,86 @@ namespace SDK::Params
 {
 
 // Function GA_Role_Move_B_Net.GA_Role_Move_B_Net_C.ExecuteUbergraph_GA_Role_Move_B_Net
-// 0x0150 (0x0150 - 0x0000)
+// 0x01D0 (0x01D0 - 0x0000)
 struct GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate;              // 0x0004(0x0014)(ZeroConstructor, NoDestructor)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_1;            // 0x0018(0x0014)(ZeroConstructor, NoDestructor)
-	uint8                                         Pad_2D14[0x4];                                     // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc__________;                                // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________1;                              // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc______________;                            // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D15[0x7];                                     // 0x0041(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 CallFunc_GetOwningActorFromActorInfo_ReturnValue;  // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     K2Node_DynamicCast_AsTs_Base_Character;            // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D16[0x3];                                     // 0x0059(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_2;            // 0x005C(0x0014)(ZeroConstructor, NoDestructor)
-	float                                         CallFunc_Conv_IntToFloat_ReturnValue;              // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D17[0x4];                                     // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAnimMontage*                           CallFunc___________2;                              // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0080(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_3;            // 0x0090(0x0014)(ZeroConstructor, NoDestructor)
-	uint8                                         Pad_2D18[0x4];                                     // 0x00A4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UClass*                                 CallFunc_GetObjectClass_ReturnValue;               // 0x00A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ClassClass_ReturnValue;        // 0x00B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D19[0x3];                                     // 0x00B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_4;            // 0x00B4(0x0014)(ZeroConstructor, NoDestructor)
-	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue;           // 0x00C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_____GA______________;                     // 0x00D0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x00E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D1A[0x3];                                     // 0x00E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayTag                           ___struct_Variable;                                // 0x00E4(0x000C)(NoDestructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x00F0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class UAnimMontage*                           CallFunc___________3;                              // 0x0100(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FGameplayTag                           K2Node_CustomEvent_Tag;                            // 0x0108(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0114(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D1B[0x3];                                     // 0x0115(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc__________SpeedRatio;                      // 0x0118(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_5;            // 0x011C(0x0014)(ZeroConstructor, NoDestructor)
-	class UAbilityTask_PlayMontageAndWait*        CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue; // 0x0130(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x0138(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D1C[0x7];                                     // 0x0139(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________4;                              // 0x0140(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_______________1;                          // 0x0148(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          K2Node_Event_bWasCancelled;                        // 0x0149(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2D32[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate;              // 0x0008(0x0028)(ZeroConstructor)
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_1;            // 0x0030(0x0028)(ZeroConstructor)
+	class ATsBaseCharacter_C*                     CallFunc__________;                                // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc___________1;                              // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc______________;                            // 0x0068(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2D33[0x7];                                     // 0x0069(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 CallFunc_GetOwningActorFromActorInfo_ReturnValue;  // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     K2Node_DynamicCast_AsTs_Base_Character;            // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2D34[0x7];                                     // 0x0081(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_2;            // 0x0088(0x0028)(ZeroConstructor)
+	float                                         CallFunc_Conv_IntToFloat_ReturnValue;              // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2D35[0x4];                                     // 0x00B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAnimMontage*                           CallFunc___________2;                              // 0x00B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x00C0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_3;            // 0x00D0(0x0028)(ZeroConstructor)
+	class UClass*                                 CallFunc_GetObjectClass_ReturnValue;               // 0x00F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ClassClass_ReturnValue;        // 0x0100(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2D36[0x7];                                     // 0x0101(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_4;            // 0x0108(0x0028)(ZeroConstructor)
+	class UAbilityTask_WaitGameplayTagAdded*      CallFunc_WaitGameplayTagAdd_ReturnValue;           // 0x0130(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_____GA______________;                     // 0x0138(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0148(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2D37[0x3];                                     // 0x0149(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FGameplayTag                           ___struct_Variable;                                // 0x014C(0x000C)(NoDestructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0158(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class UAnimMontage*                           CallFunc___________3;                              // 0x0168(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FGameplayTag                           K2Node_CustomEvent_Tag;                            // 0x0170(0x000C)(ConstParm, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x017C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2D38[0x3];                                     // 0x017D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc__________SpeedRatio;                      // 0x0180(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2D39[0x4];                                     // 0x0184(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(struct FGameplayTag& Tag)>     K2Node_CreateDelegate_OutputDelegate_5;            // 0x0188(0x0028)(ZeroConstructor)
+	class UAbilityTask_PlayMontageAndWait*        CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue; // 0x01B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x01B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2D3A[0x7];                                     // 0x01B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     CallFunc___________4;                              // 0x01C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_______________1;                          // 0x01C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          K2Node_Event_bWasCancelled;                        // 0x01C9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net) == 0x000008, "Wrong alignment on GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net");
-static_assert(sizeof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net) == 0x000150, "Wrong size on GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net");
+static_assert(sizeof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net) == 0x0001D0, "Wrong size on GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net");
 static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, EntryPoint) == 0x000000, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::EntryPoint' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate) == 0x000004, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate_1) == 0x000018, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate_1' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc__________) == 0x000030, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc__________' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc___________1) == 0x000038, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc___________1' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc______________) == 0x000040, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc______________' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_GetOwningActorFromActorInfo_ReturnValue) == 0x000048, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_GetOwningActorFromActorInfo_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_DynamicCast_AsTs_Base_Character) == 0x000050, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_DynamicCast_AsTs_Base_Character' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_DynamicCast_bSuccess) == 0x000058, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_DynamicCast_bSuccess' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate_2) == 0x00005C, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate_2' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_Conv_IntToFloat_ReturnValue) == 0x000070, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_Conv_IntToFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc___________2) == 0x000078, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc___________2' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_GetDisplayName_ReturnValue) == 0x000080, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_GetDisplayName_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate_3) == 0x000090, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate_3' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_GetObjectClass_ReturnValue) == 0x0000A8, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_GetObjectClass_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_EqualEqual_ClassClass_ReturnValue) == 0x0000B0, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_EqualEqual_ClassClass_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate_4) == 0x0000B4, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate_4' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_WaitGameplayTagAdd_ReturnValue) == 0x0000C8, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_WaitGameplayTagAdd_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_____GA______________) == 0x0000D0, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_____GA______________' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_IsValid_ReturnValue) == 0x0000E0, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, ___struct_Variable) == 0x0000E4, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::___struct_Variable' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_Conv_NameToString_ReturnValue) == 0x0000F0, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_Conv_NameToString_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc___________3) == 0x000100, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc___________3' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CustomEvent_Tag) == 0x000108, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CustomEvent_Tag' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_IsValid_ReturnValue_1) == 0x000114, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc__________SpeedRatio) == 0x000118, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc__________SpeedRatio' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate_5) == 0x00011C, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate_5' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue) == 0x000130, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_IsValid_ReturnValue_2) == 0x000138, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_IsValid_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc___________4) == 0x000140, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc___________4' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_______________1) == 0x000148, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_______________1' has a wrong offset!");
-static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_Event_bWasCancelled) == 0x000149, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_Event_bWasCancelled' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate) == 0x000008, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate_1) == 0x000030, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate_1' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc__________) == 0x000058, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc__________' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc___________1) == 0x000060, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc___________1' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc______________) == 0x000068, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc______________' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_GetOwningActorFromActorInfo_ReturnValue) == 0x000070, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_GetOwningActorFromActorInfo_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_DynamicCast_AsTs_Base_Character) == 0x000078, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_DynamicCast_AsTs_Base_Character' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_DynamicCast_bSuccess) == 0x000080, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_DynamicCast_bSuccess' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate_2) == 0x000088, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate_2' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_Conv_IntToFloat_ReturnValue) == 0x0000B0, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_Conv_IntToFloat_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc___________2) == 0x0000B8, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc___________2' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_GetDisplayName_ReturnValue) == 0x0000C0, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_GetDisplayName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate_3) == 0x0000D0, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate_3' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_GetObjectClass_ReturnValue) == 0x0000F8, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_GetObjectClass_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_EqualEqual_ClassClass_ReturnValue) == 0x000100, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_EqualEqual_ClassClass_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate_4) == 0x000108, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate_4' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_WaitGameplayTagAdd_ReturnValue) == 0x000130, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_WaitGameplayTagAdd_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_____GA______________) == 0x000138, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_____GA______________' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_IsValid_ReturnValue) == 0x000148, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_IsValid_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, ___struct_Variable) == 0x00014C, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::___struct_Variable' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_Conv_NameToString_ReturnValue) == 0x000158, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_Conv_NameToString_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc___________3) == 0x000168, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc___________3' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CustomEvent_Tag) == 0x000170, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CustomEvent_Tag' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_IsValid_ReturnValue_1) == 0x00017C, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc__________SpeedRatio) == 0x000180, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc__________SpeedRatio' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_CreateDelegate_OutputDelegate_5) == 0x000188, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_CreateDelegate_OutputDelegate_5' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue) == 0x0001B0, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_IsValid_ReturnValue_2) == 0x0001B8, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_IsValid_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc___________4) == 0x0001C0, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc___________4' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, CallFunc_______________1) == 0x0001C8, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::CallFunc_______________1' has a wrong offset!");
+static_assert(offsetof(GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net, K2Node_Event_bWasCancelled) == 0x0001C9, "Member 'GA_Role_Move_B_Net_C_ExecuteUbergraph_GA_Role_Move_B_Net::K2Node_Event_bWasCancelled' has a wrong offset!");
 
 // Function GA_Role_Move_B_Net.GA_Role_Move_B_Net_C.K2_OnEndAbility
 // 0x0001 (0x0001 - 0x0000)
@@ -129,10 +129,10 @@ public:
 	struct FGameplayAbilityActorInfo              ActorInfo;                                         // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, ContainsInstancedReference)
 	struct FGameplayTagContainer                  RelevantTags;                                      // 0x0050(0x0020)(Parm, OutParm)
 	bool                                          ReturnValue;                                       // 0x0070(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D1D[0x7];                                     // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2D3B[0x7];                                     // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FGameplayTagContainer                  CallFunc_K2_CanActivateAbility_RelevantTags;       // 0x0078(0x0020)()
 	bool                                          CallFunc_K2_CanActivateAbility_ReturnValue;        // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2D1E[0x7];                                     // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2D3C[0x7];                                     // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue;    // 0x00A0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_GetTagCount_ReturnValue;                  // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x00AC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

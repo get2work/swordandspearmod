@@ -2085,18 +2085,18 @@ static_assert(offsetof(AbilitySystemComponent_SetActiveGameplayEffectLevel, Acti
 static_assert(offsetof(AbilitySystemComponent_SetActiveGameplayEffectLevel, NewLevel) == 0x000008, "Member 'AbilitySystemComponent_SetActiveGameplayEffectLevel::NewLevel' has a wrong offset!");
 
 // Function GameplayAbilities.AbilitySystemComponent.SetActiveGameplayEffectLevelUsingQuery
-// 0x0160 (0x0160 - 0x0000)
+// 0x0170 (0x0170 - 0x0000)
 struct AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery final
 {
 public:
-	struct FGameplayEffectQuery                   Query;                                             // 0x0000(0x0158)(Parm, ContainsInstancedReference, NativeAccessSpecifierPublic)
-	int32                                         NewLevel;                                          // 0x0158(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_F9F[0x4];                                      // 0x015C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FGameplayEffectQuery                   Query;                                             // 0x0000(0x0168)(Parm, ContainsInstancedReference, NativeAccessSpecifierPublic)
+	int32                                         NewLevel;                                          // 0x0168(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_F9F[0x4];                                      // 0x016C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery) == 0x000008, "Wrong alignment on AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery");
-static_assert(sizeof(AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery) == 0x000160, "Wrong size on AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery");
+static_assert(sizeof(AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery) == 0x000170, "Wrong size on AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery");
 static_assert(offsetof(AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery, Query) == 0x000000, "Member 'AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery::Query' has a wrong offset!");
-static_assert(offsetof(AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery, NewLevel) == 0x000158, "Member 'AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery::NewLevel' has a wrong offset!");
+static_assert(offsetof(AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery, NewLevel) == 0x000168, "Member 'AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery::NewLevel' has a wrong offset!");
 
 // Function GameplayAbilities.AbilitySystemComponent.SetRemoteGameplayEffectInhibition
 // 0x0008 (0x0008 - 0x0000)
@@ -2185,17 +2185,17 @@ static_assert(offsetof(AbilitySystemComponent_UpdateTagMap, BaseTag) == 0x000000
 static_assert(offsetof(AbilitySystemComponent_UpdateTagMap, CountDelta) == 0x00000C, "Member 'AbilitySystemComponent_UpdateTagMap::CountDelta' has a wrong offset!");
 
 // Function GameplayAbilities.AbilitySystemComponent.GetActiveEffects
-// 0x0168 (0x0168 - 0x0000)
+// 0x0178 (0x0178 - 0x0000)
 struct AbilitySystemComponent_GetActiveEffects final
 {
 public:
-	struct FGameplayEffectQuery                   Query;                                             // 0x0000(0x0158)(ConstParm, Parm, OutParm, ReferenceParm, ContainsInstancedReference, NativeAccessSpecifierPublic)
-	TArray<struct FActiveGameplayEffectHandle>    ReturnValue;                                       // 0x0158(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
+	struct FGameplayEffectQuery                   Query;                                             // 0x0000(0x0168)(ConstParm, Parm, OutParm, ReferenceParm, ContainsInstancedReference, NativeAccessSpecifierPublic)
+	TArray<struct FActiveGameplayEffectHandle>    ReturnValue;                                       // 0x0168(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(AbilitySystemComponent_GetActiveEffects) == 0x000008, "Wrong alignment on AbilitySystemComponent_GetActiveEffects");
-static_assert(sizeof(AbilitySystemComponent_GetActiveEffects) == 0x000168, "Wrong size on AbilitySystemComponent_GetActiveEffects");
+static_assert(sizeof(AbilitySystemComponent_GetActiveEffects) == 0x000178, "Wrong size on AbilitySystemComponent_GetActiveEffects");
 static_assert(offsetof(AbilitySystemComponent_GetActiveEffects, Query) == 0x000000, "Member 'AbilitySystemComponent_GetActiveEffects::Query' has a wrong offset!");
-static_assert(offsetof(AbilitySystemComponent_GetActiveEffects, ReturnValue) == 0x000158, "Member 'AbilitySystemComponent_GetActiveEffects::ReturnValue' has a wrong offset!");
+static_assert(offsetof(AbilitySystemComponent_GetActiveEffects, ReturnValue) == 0x000168, "Member 'AbilitySystemComponent_GetActiveEffects::ReturnValue' has a wrong offset!");
 
 // Function GameplayAbilities.AbilitySystemComponent.GetActiveEffectsWithAllTags
 // 0x0030 (0x0030 - 0x0000)

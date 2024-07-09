@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "TsBaseCharacter_classes.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "TsBaseCharacter_classes.hpp"
 
 
 namespace SDK
@@ -23,21 +23,20 @@ namespace SDK
 class ABP_BaseNPC_C final : public ATsBaseCharacter_C
 {
 public:
-	uint8                                         Pad_33C2[0x7];                                     // 0x0771(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_34BD[0x7];                                     // 0x0771(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame_BP_BaseNPC_C;                       // 0x0778(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class UBoxComponent*                          HitCollision;                                      // 0x0780(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UBP_Lipsync_AL_C*                       BP_Lipsync_AL;                                     // 0x0788(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UNavigationInvokerComponent*            NavigationInvoker_0;                               // 0x0790(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	bool                                          IsBeingImpacted;                                   // 0x0798(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_33C3[0x3];                                     // 0x0799(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         Direction;                                         // 0x079C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Strength;                                          // 0x07A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          IsBeingAttacked;                                   // 0x07A4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          CanPlayerImpact;                                   // 0x07A5(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
-	bool                                          CanPlayerAttack;                                   // 0x07A6(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
-	bool                                          CanLookAtPlayer;                                   // 0x07A7(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
-	struct FSoftObjectPath                        BornEffect;                                        // 0x07A8(0x0020)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, HasGetValueTypeHash)
-	class USkeletalMeshComponent*                 CombineFaceMesh;                                   // 0x07C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UNavigationInvokerComponent*            NavigationInvoker_0;                               // 0x0788(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	bool                                          IsBeingImpacted;                                   // 0x0790(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_34BE[0x3];                                     // 0x0791(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         Direction;                                         // 0x0794(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Strength;                                          // 0x0798(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          IsBeingAttacked;                                   // 0x079C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          CanPlayerImpact;                                   // 0x079D(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
+	bool                                          CanPlayerAttack;                                   // 0x079E(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
+	bool                                          CanLookAtPlayer;                                   // 0x079F(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
+	struct FSoftObjectPath                        BornEffect;                                        // 0x07A0(0x0020)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, HasGetValueTypeHash)
+	class USkeletalMeshComponent*                 CombineFaceMesh;                                   // 0x07C0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_BP_BaseNPC(int32 EntryPoint);
@@ -67,17 +66,16 @@ static_assert(alignof(ABP_BaseNPC_C) == 0x000010, "Wrong alignment on ABP_BaseNP
 static_assert(sizeof(ABP_BaseNPC_C) == 0x0007D0, "Wrong size on ABP_BaseNPC_C");
 static_assert(offsetof(ABP_BaseNPC_C, UberGraphFrame_BP_BaseNPC_C) == 0x000778, "Member 'ABP_BaseNPC_C::UberGraphFrame_BP_BaseNPC_C' has a wrong offset!");
 static_assert(offsetof(ABP_BaseNPC_C, HitCollision) == 0x000780, "Member 'ABP_BaseNPC_C::HitCollision' has a wrong offset!");
-static_assert(offsetof(ABP_BaseNPC_C, BP_Lipsync_AL) == 0x000788, "Member 'ABP_BaseNPC_C::BP_Lipsync_AL' has a wrong offset!");
-static_assert(offsetof(ABP_BaseNPC_C, NavigationInvoker_0) == 0x000790, "Member 'ABP_BaseNPC_C::NavigationInvoker_0' has a wrong offset!");
-static_assert(offsetof(ABP_BaseNPC_C, IsBeingImpacted) == 0x000798, "Member 'ABP_BaseNPC_C::IsBeingImpacted' has a wrong offset!");
-static_assert(offsetof(ABP_BaseNPC_C, Direction) == 0x00079C, "Member 'ABP_BaseNPC_C::Direction' has a wrong offset!");
-static_assert(offsetof(ABP_BaseNPC_C, Strength) == 0x0007A0, "Member 'ABP_BaseNPC_C::Strength' has a wrong offset!");
-static_assert(offsetof(ABP_BaseNPC_C, IsBeingAttacked) == 0x0007A4, "Member 'ABP_BaseNPC_C::IsBeingAttacked' has a wrong offset!");
-static_assert(offsetof(ABP_BaseNPC_C, CanPlayerImpact) == 0x0007A5, "Member 'ABP_BaseNPC_C::CanPlayerImpact' has a wrong offset!");
-static_assert(offsetof(ABP_BaseNPC_C, CanPlayerAttack) == 0x0007A6, "Member 'ABP_BaseNPC_C::CanPlayerAttack' has a wrong offset!");
-static_assert(offsetof(ABP_BaseNPC_C, CanLookAtPlayer) == 0x0007A7, "Member 'ABP_BaseNPC_C::CanLookAtPlayer' has a wrong offset!");
-static_assert(offsetof(ABP_BaseNPC_C, BornEffect) == 0x0007A8, "Member 'ABP_BaseNPC_C::BornEffect' has a wrong offset!");
-static_assert(offsetof(ABP_BaseNPC_C, CombineFaceMesh) == 0x0007C8, "Member 'ABP_BaseNPC_C::CombineFaceMesh' has a wrong offset!");
+static_assert(offsetof(ABP_BaseNPC_C, NavigationInvoker_0) == 0x000788, "Member 'ABP_BaseNPC_C::NavigationInvoker_0' has a wrong offset!");
+static_assert(offsetof(ABP_BaseNPC_C, IsBeingImpacted) == 0x000790, "Member 'ABP_BaseNPC_C::IsBeingImpacted' has a wrong offset!");
+static_assert(offsetof(ABP_BaseNPC_C, Direction) == 0x000794, "Member 'ABP_BaseNPC_C::Direction' has a wrong offset!");
+static_assert(offsetof(ABP_BaseNPC_C, Strength) == 0x000798, "Member 'ABP_BaseNPC_C::Strength' has a wrong offset!");
+static_assert(offsetof(ABP_BaseNPC_C, IsBeingAttacked) == 0x00079C, "Member 'ABP_BaseNPC_C::IsBeingAttacked' has a wrong offset!");
+static_assert(offsetof(ABP_BaseNPC_C, CanPlayerImpact) == 0x00079D, "Member 'ABP_BaseNPC_C::CanPlayerImpact' has a wrong offset!");
+static_assert(offsetof(ABP_BaseNPC_C, CanPlayerAttack) == 0x00079E, "Member 'ABP_BaseNPC_C::CanPlayerAttack' has a wrong offset!");
+static_assert(offsetof(ABP_BaseNPC_C, CanLookAtPlayer) == 0x00079F, "Member 'ABP_BaseNPC_C::CanLookAtPlayer' has a wrong offset!");
+static_assert(offsetof(ABP_BaseNPC_C, BornEffect) == 0x0007A0, "Member 'ABP_BaseNPC_C::BornEffect' has a wrong offset!");
+static_assert(offsetof(ABP_BaseNPC_C, CombineFaceMesh) == 0x0007C0, "Member 'ABP_BaseNPC_C::CombineFaceMesh' has a wrong offset!");
 
 }
 

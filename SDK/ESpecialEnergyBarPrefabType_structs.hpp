@@ -15,7 +15,7 @@ namespace SDK
 {
 
 // UserDefinedEnum ESpecialEnergyBarPrefabType.ESpecialEnergyBarPrefabType
-// NumValues: 0x000B
+// NumValues: 0x000C
 enum class ESpecialEnergyBarPrefabType : uint8
 {
 	NewEnumerator0                           = 0,
@@ -28,7 +28,8 @@ enum class ESpecialEnergyBarPrefabType : uint8
 	NewEnumerator6                           = 7,
 	NewEnumerator12                          = 8,
 	NewEnumerator13                          = 9,
-	ESpecialEnergyBarPrefabType_MAX          = 10,
+	NewEnumerator15                          = 10,
+	ESpecialEnergyBarPrefabType_MAX          = 11,
 };
 
 }

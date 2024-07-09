@@ -24,7 +24,7 @@ struct BasePlayerController_SetKuroForceFeedbackConfig final
 {
 public:
 	EGlobalKuroForceFeedbackType                  FeedbackConfig;                                    // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1808[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_182B[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         GlobalFeedbackCoef;                                // 0x0004(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(BasePlayerController_SetKuroForceFeedbackConfig) == 0x000004, "Wrong alignment on BasePlayerController_SetKuroForceFeedbackConfig");
@@ -39,10 +39,10 @@ struct BasePlayerController_AddActionBinding final
 public:
 	class FName                                   ActionName;                                        // 0x0000(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EInputEvent                                   KeyEvent;                                          // 0x000C(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1809[0x3];                                     // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_182C[0x3];                                     // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                Object;                                            // 0x0010(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FName                                   FuncName;                                          // 0x0018(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_180A[0x4];                                     // 0x0024(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_182D[0x4];                                     // 0x0024(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(BasePlayerController_AddActionBinding) == 0x000008, "Wrong alignment on BasePlayerController_AddActionBinding");
 static_assert(sizeof(BasePlayerController_AddActionBinding) == 0x000028, "Wrong size on BasePlayerController_AddActionBinding");
@@ -57,10 +57,10 @@ struct BasePlayerController_AddAxisBinding final
 {
 public:
 	class FName                                   AxisName;                                          // 0x0000(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_180B[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_182E[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                Object;                                            // 0x0010(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FName                                   FuncName;                                          // 0x0018(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_180C[0x4];                                     // 0x0024(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_182F[0x4];                                     // 0x0024(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(BasePlayerController_AddAxisBinding) == 0x000008, "Wrong alignment on BasePlayerController_AddAxisBinding");
 static_assert(sizeof(BasePlayerController_AddAxisBinding) == 0x000028, "Wrong size on BasePlayerController_AddAxisBinding");
@@ -75,10 +75,10 @@ struct BasePlayerController_AddKeyBinding final
 public:
 	struct FInputChord                            Chord;                                             // 0x0000(0x0028)(ConstParm, Parm, OutParm, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EInputEvent                                   KeyEvent;                                          // 0x0028(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_180D[0x7];                                     // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1830[0x7];                                     // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                Object;                                            // 0x0030(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FName                                   FuncName;                                          // 0x0038(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_180E[0x4];                                     // 0x0044(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1831[0x4];                                     // 0x0044(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(BasePlayerController_AddKeyBinding) == 0x000008, "Wrong alignment on BasePlayerController_AddKeyBinding");
 static_assert(sizeof(BasePlayerController_AddKeyBinding) == 0x000048, "Wrong size on BasePlayerController_AddKeyBinding");
@@ -93,10 +93,10 @@ struct BasePlayerController_AddTouchBinding final
 {
 public:
 	EInputEvent                                   KeyEvent;                                          // 0x0000(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_180F[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1832[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                Object;                                            // 0x0008(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FName                                   FuncName;                                          // 0x0010(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1810[0x4];                                     // 0x001C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1833[0x4];                                     // 0x001C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(BasePlayerController_AddTouchBinding) == 0x000008, "Wrong alignment on BasePlayerController_AddTouchBinding");
 static_assert(sizeof(BasePlayerController_AddTouchBinding) == 0x000020, "Wrong size on BasePlayerController_AddTouchBinding");
@@ -114,7 +114,7 @@ public:
 	bool                                          bLooping;                                          // 0x0014(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIgnoreTimeDilation;                               // 0x0015(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bPlayWhilePaused;                                  // 0x0016(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1811[0x1];                                     // 0x0017(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1834[0x1];                                     // 0x0017(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(BasePlayerController_PlayKuroForceFeedback) == 0x000008, "Wrong alignment on BasePlayerController_PlayKuroForceFeedback");
 static_assert(sizeof(BasePlayerController_PlayKuroForceFeedback) == 0x000018, "Wrong size on BasePlayerController_PlayKuroForceFeedback");
@@ -131,7 +131,7 @@ struct BasePlayerController_ReceivePostProcessInput final
 public:
 	float                                         DeltaTime;                                         // 0x0000(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bGamePaused;                                       // 0x0004(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1812[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1835[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(BasePlayerController_ReceivePostProcessInput) == 0x000004, "Wrong alignment on BasePlayerController_ReceivePostProcessInput");
 static_assert(sizeof(BasePlayerController_ReceivePostProcessInput) == 0x000008, "Wrong size on BasePlayerController_ReceivePostProcessInput");
@@ -145,7 +145,7 @@ struct BasePlayerController_ReceivePreProcessInput final
 public:
 	float                                         DeltaTime;                                         // 0x0000(0x0004)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bGamePaused;                                       // 0x0004(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1813[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1836[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(BasePlayerController_ReceivePreProcessInput) == 0x000004, "Wrong alignment on BasePlayerController_ReceivePreProcessInput");
 static_assert(sizeof(BasePlayerController_ReceivePreProcessInput) == 0x000008, "Wrong size on BasePlayerController_ReceivePreProcessInput");
@@ -159,12 +159,114 @@ struct BasePlayerController_StopKuroForceFeedback final
 public:
 	class UKuroForceFeedbackEffect*               ForceFeedbackEffect;                               // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FName                                   Tag;                                               // 0x0008(0x000C)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1814[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1837[0x4];                                     // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(BasePlayerController_StopKuroForceFeedback) == 0x000008, "Wrong alignment on BasePlayerController_StopKuroForceFeedback");
 static_assert(sizeof(BasePlayerController_StopKuroForceFeedback) == 0x000018, "Wrong size on BasePlayerController_StopKuroForceFeedback");
 static_assert(offsetof(BasePlayerController_StopKuroForceFeedback, ForceFeedbackEffect) == 0x000000, "Member 'BasePlayerController_StopKuroForceFeedback::ForceFeedbackEffect' has a wrong offset!");
 static_assert(offsetof(BasePlayerController_StopKuroForceFeedback, Tag) == 0x000008, "Member 'BasePlayerController_StopKuroForceFeedback::Tag' has a wrong offset!");
+
+// Function KuroInput.KuroInputFunctionLibrary.ApplyInputMode
+// 0x0008 (0x0008 - 0x0000)
+struct KuroInputFunctionLibrary_ApplyInputMode final
+{
+public:
+	class APlayerController*                      InPlayerController;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroInputFunctionLibrary_ApplyInputMode) == 0x000008, "Wrong alignment on KuroInputFunctionLibrary_ApplyInputMode");
+static_assert(sizeof(KuroInputFunctionLibrary_ApplyInputMode) == 0x000008, "Wrong size on KuroInputFunctionLibrary_ApplyInputMode");
+static_assert(offsetof(KuroInputFunctionLibrary_ApplyInputMode, InPlayerController) == 0x000000, "Member 'KuroInputFunctionLibrary_ApplyInputMode::InPlayerController' has a wrong offset!");
+
+// Function KuroInput.KuroInputFunctionLibrary.HasInputModeReply
+// 0x0028 (0x0028 - 0x0000)
+struct KuroInputFunctionLibrary_HasInputModeReply final
+{
+public:
+	struct FInputModeReply                        InputModeReply;                                    // 0x0000(0x0020)(Parm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          ReturnValue;                                       // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_183A[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(KuroInputFunctionLibrary_HasInputModeReply) == 0x000008, "Wrong alignment on KuroInputFunctionLibrary_HasInputModeReply");
+static_assert(sizeof(KuroInputFunctionLibrary_HasInputModeReply) == 0x000028, "Wrong size on KuroInputFunctionLibrary_HasInputModeReply");
+static_assert(offsetof(KuroInputFunctionLibrary_HasInputModeReply, InputModeReply) == 0x000000, "Member 'KuroInputFunctionLibrary_HasInputModeReply::InputModeReply' has a wrong offset!");
+static_assert(offsetof(KuroInputFunctionLibrary_HasInputModeReply, ReturnValue) == 0x000020, "Member 'KuroInputFunctionLibrary_HasInputModeReply::ReturnValue' has a wrong offset!");
+
+// Function KuroInput.KuroInputFunctionLibrary.ReplyInputMode
+// 0x0028 (0x0028 - 0x0000)
+struct KuroInputFunctionLibrary_ReplyInputMode final
+{
+public:
+	class APlayerController*                      InPlayerController;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FInputModeReply                        InputModeReply;                                    // 0x0008(0x0020)(Parm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroInputFunctionLibrary_ReplyInputMode) == 0x000008, "Wrong alignment on KuroInputFunctionLibrary_ReplyInputMode");
+static_assert(sizeof(KuroInputFunctionLibrary_ReplyInputMode) == 0x000028, "Wrong size on KuroInputFunctionLibrary_ReplyInputMode");
+static_assert(offsetof(KuroInputFunctionLibrary_ReplyInputMode, InPlayerController) == 0x000000, "Member 'KuroInputFunctionLibrary_ReplyInputMode::InPlayerController' has a wrong offset!");
+static_assert(offsetof(KuroInputFunctionLibrary_ReplyInputMode, InputModeReply) == 0x000008, "Member 'KuroInputFunctionLibrary_ReplyInputMode::InputModeReply' has a wrong offset!");
+
+// Function KuroInput.KuroInputFunctionLibrary.ResetInputMode
+// 0x0008 (0x0008 - 0x0000)
+struct KuroInputFunctionLibrary_ResetInputMode final
+{
+public:
+	class APlayerController*                      InPlayerController;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroInputFunctionLibrary_ResetInputMode) == 0x000008, "Wrong alignment on KuroInputFunctionLibrary_ResetInputMode");
+static_assert(sizeof(KuroInputFunctionLibrary_ResetInputMode) == 0x000008, "Wrong size on KuroInputFunctionLibrary_ResetInputMode");
+static_assert(offsetof(KuroInputFunctionLibrary_ResetInputMode, InPlayerController) == 0x000000, "Member 'KuroInputFunctionLibrary_ResetInputMode::InPlayerController' has a wrong offset!");
+
+// Function KuroInput.KuroInputFunctionLibrary.SetGameAndUIInputMode
+// 0x0040 (0x0040 - 0x0000)
+struct KuroInputFunctionLibrary_SetGameAndUIInputMode final
+{
+public:
+	class APlayerController*                      InPlayerController;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 Reason;                                            // 0x0008(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bLockMouseToViewport;                              // 0x0018(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bHideCursorDuringCapture;                          // 0x0019(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_183B[0x6];                                     // 0x001A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FInputModeReply                        ReturnValue;                                       // 0x0020(0x0020)(Parm, OutParm, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroInputFunctionLibrary_SetGameAndUIInputMode) == 0x000008, "Wrong alignment on KuroInputFunctionLibrary_SetGameAndUIInputMode");
+static_assert(sizeof(KuroInputFunctionLibrary_SetGameAndUIInputMode) == 0x000040, "Wrong size on KuroInputFunctionLibrary_SetGameAndUIInputMode");
+static_assert(offsetof(KuroInputFunctionLibrary_SetGameAndUIInputMode, InPlayerController) == 0x000000, "Member 'KuroInputFunctionLibrary_SetGameAndUIInputMode::InPlayerController' has a wrong offset!");
+static_assert(offsetof(KuroInputFunctionLibrary_SetGameAndUIInputMode, Reason) == 0x000008, "Member 'KuroInputFunctionLibrary_SetGameAndUIInputMode::Reason' has a wrong offset!");
+static_assert(offsetof(KuroInputFunctionLibrary_SetGameAndUIInputMode, bLockMouseToViewport) == 0x000018, "Member 'KuroInputFunctionLibrary_SetGameAndUIInputMode::bLockMouseToViewport' has a wrong offset!");
+static_assert(offsetof(KuroInputFunctionLibrary_SetGameAndUIInputMode, bHideCursorDuringCapture) == 0x000019, "Member 'KuroInputFunctionLibrary_SetGameAndUIInputMode::bHideCursorDuringCapture' has a wrong offset!");
+static_assert(offsetof(KuroInputFunctionLibrary_SetGameAndUIInputMode, ReturnValue) == 0x000020, "Member 'KuroInputFunctionLibrary_SetGameAndUIInputMode::ReturnValue' has a wrong offset!");
+
+// Function KuroInput.KuroInputFunctionLibrary.SetGameOnlyInputMode
+// 0x0038 (0x0038 - 0x0000)
+struct KuroInputFunctionLibrary_SetGameOnlyInputMode final
+{
+public:
+	class APlayerController*                      InPlayerController;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 Reason;                                            // 0x0008(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FInputModeReply                        ReturnValue;                                       // 0x0018(0x0020)(Parm, OutParm, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroInputFunctionLibrary_SetGameOnlyInputMode) == 0x000008, "Wrong alignment on KuroInputFunctionLibrary_SetGameOnlyInputMode");
+static_assert(sizeof(KuroInputFunctionLibrary_SetGameOnlyInputMode) == 0x000038, "Wrong size on KuroInputFunctionLibrary_SetGameOnlyInputMode");
+static_assert(offsetof(KuroInputFunctionLibrary_SetGameOnlyInputMode, InPlayerController) == 0x000000, "Member 'KuroInputFunctionLibrary_SetGameOnlyInputMode::InPlayerController' has a wrong offset!");
+static_assert(offsetof(KuroInputFunctionLibrary_SetGameOnlyInputMode, Reason) == 0x000008, "Member 'KuroInputFunctionLibrary_SetGameOnlyInputMode::Reason' has a wrong offset!");
+static_assert(offsetof(KuroInputFunctionLibrary_SetGameOnlyInputMode, ReturnValue) == 0x000018, "Member 'KuroInputFunctionLibrary_SetGameOnlyInputMode::ReturnValue' has a wrong offset!");
+
+// Function KuroInput.KuroInputFunctionLibrary.SetUIOnlyInputMode
+// 0x0040 (0x0040 - 0x0000)
+struct KuroInputFunctionLibrary_SetUIOnlyInputMode final
+{
+public:
+	class APlayerController*                      InPlayerController;                                // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 Reason;                                            // 0x0008(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bLockMouseToViewport;                              // 0x0018(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_183C[0x7];                                     // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FInputModeReply                        ReturnValue;                                       // 0x0020(0x0020)(Parm, OutParm, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(KuroInputFunctionLibrary_SetUIOnlyInputMode) == 0x000008, "Wrong alignment on KuroInputFunctionLibrary_SetUIOnlyInputMode");
+static_assert(sizeof(KuroInputFunctionLibrary_SetUIOnlyInputMode) == 0x000040, "Wrong size on KuroInputFunctionLibrary_SetUIOnlyInputMode");
+static_assert(offsetof(KuroInputFunctionLibrary_SetUIOnlyInputMode, InPlayerController) == 0x000000, "Member 'KuroInputFunctionLibrary_SetUIOnlyInputMode::InPlayerController' has a wrong offset!");
+static_assert(offsetof(KuroInputFunctionLibrary_SetUIOnlyInputMode, Reason) == 0x000008, "Member 'KuroInputFunctionLibrary_SetUIOnlyInputMode::Reason' has a wrong offset!");
+static_assert(offsetof(KuroInputFunctionLibrary_SetUIOnlyInputMode, bLockMouseToViewport) == 0x000018, "Member 'KuroInputFunctionLibrary_SetUIOnlyInputMode::bLockMouseToViewport' has a wrong offset!");
+static_assert(offsetof(KuroInputFunctionLibrary_SetUIOnlyInputMode, ReturnValue) == 0x000020, "Member 'KuroInputFunctionLibrary_SetUIOnlyInputMode::ReturnValue' has a wrong offset!");
 
 }
 

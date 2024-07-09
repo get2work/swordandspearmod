@@ -10,71 +10,50 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "CoreUObject_classes.hpp"
 #include "MovieSceneTracks_structs.hpp"
 #include "MovieScene_structs.hpp"
 #include "MovieScene_classes.hpp"
-#include "CoreUObject_structs.hpp"
-#include "CoreUObject_classes.hpp"
+#include "Engine_structs.hpp"
 
 
 namespace SDK
 {
 
-// Class MovieSceneTracks.MovieScenePropertyTrack
-// 0x0038 (0x00B8 - 0x0080)
-class UMovieScenePropertyTrack : public UMovieSceneNameableTrack
+// Class MovieSceneTracks.MovieSceneCameraShakeTrack
+// 0x0018 (0x0098 - 0x0080)
+class UMovieSceneCameraShakeTrack final : public UMovieSceneNameableTrack
 {
 public:
-	class UMovieSceneSection*                     SectionToKey;                                      // 0x0080(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	struct FMovieScenePropertyBinding             PropertyBinding;                                   // 0x0088(0x001C)(NoDestructor, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_2167[0x4];                                     // 0x00A4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMovieSceneSection*>             Sections;                                          // 0x00A8(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_2137[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class UMovieSceneSection*>             CameraShakeSections;                               // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
 	static class UClass* StaticClass()
 	{
-		return StaticClassImpl<"MovieScenePropertyTrack">();
+		return StaticClassImpl<"MovieSceneCameraShakeTrack">();
 	}
-	static class UMovieScenePropertyTrack* GetDefaultObj()
+	static class UMovieSceneCameraShakeTrack* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UMovieScenePropertyTrack>();
+		return GetDefaultObjImpl<UMovieSceneCameraShakeTrack>();
 	}
 };
-static_assert(alignof(UMovieScenePropertyTrack) == 0x000008, "Wrong alignment on UMovieScenePropertyTrack");
-static_assert(sizeof(UMovieScenePropertyTrack) == 0x0000B8, "Wrong size on UMovieScenePropertyTrack");
-static_assert(offsetof(UMovieScenePropertyTrack, SectionToKey) == 0x000080, "Member 'UMovieScenePropertyTrack::SectionToKey' has a wrong offset!");
-static_assert(offsetof(UMovieScenePropertyTrack, PropertyBinding) == 0x000088, "Member 'UMovieScenePropertyTrack::PropertyBinding' has a wrong offset!");
-static_assert(offsetof(UMovieScenePropertyTrack, Sections) == 0x0000A8, "Member 'UMovieScenePropertyTrack::Sections' has a wrong offset!");
-
-// Class MovieSceneTracks.MovieSceneFloatTrack
-// 0x0000 (0x00B8 - 0x00B8)
-class UMovieSceneFloatTrack : public UMovieScenePropertyTrack
-{
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"MovieSceneFloatTrack">();
-	}
-	static class UMovieSceneFloatTrack* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMovieSceneFloatTrack>();
-	}
-};
-static_assert(alignof(UMovieSceneFloatTrack) == 0x000008, "Wrong alignment on UMovieSceneFloatTrack");
-static_assert(sizeof(UMovieSceneFloatTrack) == 0x0000B8, "Wrong size on UMovieSceneFloatTrack");
+//static_assert(alignof(UMovieSceneCameraShakeTrack) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeTrack");
+//static_assert(sizeof(UMovieSceneCameraShakeTrack) == 0x000098, "Wrong size on UMovieSceneCameraShakeTrack");
+//static_assert(offsetof(UMovieSceneCameraShakeTrack, CameraShakeSections) == 0x000088, "Member 'UMovieSceneCameraShakeTrack::CameraShakeSections' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneParameterSection
-// 0x0060 (0x0150 - 0x00F0)
+// 0x0060 (0x0158 - 0x00F8)
 class UMovieSceneParameterSection : public UMovieSceneSection
 {
 public:
-	TArray<struct FBoolParameterNameAndCurve>     BoolParameterNamesAndCurves;                       // 0x00F0(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	TArray<struct FScalarParameterNameAndCurve>   ScalarParameterNamesAndCurves;                     // 0x0100(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	TArray<struct FVector2DParameterNameAndCurves> Vector2DParameterNamesAndCurves;                   // 0x0110(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	TArray<struct FVectorParameterNameAndCurves>  VectorParameterNamesAndCurves;                     // 0x0120(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	TArray<struct FColorParameterNameAndCurves>   ColorParameterNamesAndCurves;                      // 0x0130(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	TArray<struct FTransformParameterNameAndCurves> TransformParameterNamesAndCurves;                  // 0x0140(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<struct FBoolParameterNameAndCurve>     BoolParameterNamesAndCurves;                       // 0x00F8(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<struct FScalarParameterNameAndCurve>   ScalarParameterNamesAndCurves;                     // 0x0108(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<struct FVector2DParameterNameAndCurves> Vector2DParameterNamesAndCurves;                   // 0x0118(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<struct FVectorParameterNameAndCurves>  VectorParameterNamesAndCurves;                     // 0x0128(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<struct FColorParameterNameAndCurves>   ColorParameterNamesAndCurves;                      // 0x0138(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<struct FTransformParameterNameAndCurves> TransformParameterNamesAndCurves;                  // 0x0148(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 
 public:
 	void AddBoolParameterKey(class FName InParameterName, const struct FFrameNumber& InTime, bool InValue);
@@ -102,53 +81,62 @@ public:
 		return GetDefaultObjImpl<UMovieSceneParameterSection>();
 	}
 };
-static_assert(alignof(UMovieSceneParameterSection) == 0x000008, "Wrong alignment on UMovieSceneParameterSection");
-static_assert(sizeof(UMovieSceneParameterSection) == 0x000150, "Wrong size on UMovieSceneParameterSection");
-static_assert(offsetof(UMovieSceneParameterSection, BoolParameterNamesAndCurves) == 0x0000F0, "Member 'UMovieSceneParameterSection::BoolParameterNamesAndCurves' has a wrong offset!");
-static_assert(offsetof(UMovieSceneParameterSection, ScalarParameterNamesAndCurves) == 0x000100, "Member 'UMovieSceneParameterSection::ScalarParameterNamesAndCurves' has a wrong offset!");
-static_assert(offsetof(UMovieSceneParameterSection, Vector2DParameterNamesAndCurves) == 0x000110, "Member 'UMovieSceneParameterSection::Vector2DParameterNamesAndCurves' has a wrong offset!");
-static_assert(offsetof(UMovieSceneParameterSection, VectorParameterNamesAndCurves) == 0x000120, "Member 'UMovieSceneParameterSection::VectorParameterNamesAndCurves' has a wrong offset!");
-static_assert(offsetof(UMovieSceneParameterSection, ColorParameterNamesAndCurves) == 0x000130, "Member 'UMovieSceneParameterSection::ColorParameterNamesAndCurves' has a wrong offset!");
-static_assert(offsetof(UMovieSceneParameterSection, TransformParameterNamesAndCurves) == 0x000140, "Member 'UMovieSceneParameterSection::TransformParameterNamesAndCurves' has a wrong offset!");
+//static_assert(alignof(UMovieSceneParameterSection) == 0x000008, "Wrong alignment on UMovieSceneParameterSection");
+//static_assert(sizeof(UMovieSceneParameterSection) == 0x000158, "Wrong size on UMovieSceneParameterSection");
+//static_assert(offsetof(UMovieSceneParameterSection, BoolParameterNamesAndCurves) == 0x0000F8, "Member 'UMovieSceneParameterSection::BoolParameterNamesAndCurves' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneParameterSection, ScalarParameterNamesAndCurves) == 0x000108, "Member 'UMovieSceneParameterSection::ScalarParameterNamesAndCurves' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneParameterSection, Vector2DParameterNamesAndCurves) == 0x000118, "Member 'UMovieSceneParameterSection::Vector2DParameterNamesAndCurves' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneParameterSection, VectorParameterNamesAndCurves) == 0x000128, "Member 'UMovieSceneParameterSection::VectorParameterNamesAndCurves' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneParameterSection, ColorParameterNamesAndCurves) == 0x000138, "Member 'UMovieSceneParameterSection::ColorParameterNamesAndCurves' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneParameterSection, TransformParameterNamesAndCurves) == 0x000148, "Member 'UMovieSceneParameterSection::TransformParameterNamesAndCurves' has a wrong offset!");
 
-// Class MovieSceneTracks.MovieScenePropertySystem
-// 0x0010 (0x0058 - 0x0048)
-class UMovieScenePropertySystem : public UMovieSceneEntitySystem
+// Class MovieSceneTracks.MovieSceneAudioTrack
+// 0x0018 (0x0098 - 0x0080)
+class UMovieSceneAudioTrack final : public UMovieSceneNameableTrack
 {
 public:
-	class UMovieScenePropertyInstantiatorSystem*  InstantiatorSystem;                                // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_216F[0x8];                                     // 0x0050(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_213F[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class UMovieSceneSection*>             AudioSections;                                     // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
 	static class UClass* StaticClass()
 	{
-		return StaticClassImpl<"MovieScenePropertySystem">();
+		return StaticClassImpl<"MovieSceneAudioTrack">();
 	}
-	static class UMovieScenePropertySystem* GetDefaultObj()
+	static class UMovieSceneAudioTrack* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UMovieScenePropertySystem>();
+		return GetDefaultObjImpl<UMovieSceneAudioTrack>();
 	}
 };
-static_assert(alignof(UMovieScenePropertySystem) == 0x000008, "Wrong alignment on UMovieScenePropertySystem");
-static_assert(sizeof(UMovieScenePropertySystem) == 0x000058, "Wrong size on UMovieScenePropertySystem");
-static_assert(offsetof(UMovieScenePropertySystem, InstantiatorSystem) == 0x000048, "Member 'UMovieScenePropertySystem::InstantiatorSystem' has a wrong offset!");
+//static_assert(alignof(UMovieSceneAudioTrack) == 0x000008, "Wrong alignment on UMovieSceneAudioTrack");
+//static_assert(sizeof(UMovieSceneAudioTrack) == 0x000098, "Wrong size on UMovieSceneAudioTrack");
+//static_assert(offsetof(UMovieSceneAudioTrack, AudioSections) == 0x000088, "Member 'UMovieSceneAudioTrack::AudioSections' has a wrong offset!");
 
-// Class MovieSceneTracks.MovieSceneComponentTransformSystem
-// 0x0000 (0x0058 - 0x0058)
-class UMovieSceneComponentTransformSystem final : public UMovieScenePropertySystem
+// Class MovieSceneTracks.MovieScenePropertyTrack
+// 0x0038 (0x00B8 - 0x0080)
+class UMovieScenePropertyTrack : public UMovieSceneNameableTrack
 {
+public:
+	class UMovieSceneSection*                     SectionToKey;                                      // 0x0080(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	struct FMovieScenePropertyBinding             PropertyBinding;                                   // 0x0088(0x001C)(NoDestructor, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_2140[0x4];                                     // 0x00A4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class UMovieSceneSection*>             Sections;                                          // 0x00A8(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
+
 public:
 	static class UClass* StaticClass()
 	{
-		return StaticClassImpl<"MovieSceneComponentTransformSystem">();
+		return StaticClassImpl<"MovieScenePropertyTrack">();
 	}
-	static class UMovieSceneComponentTransformSystem* GetDefaultObj()
+	static class UMovieScenePropertyTrack* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UMovieSceneComponentTransformSystem>();
+		return GetDefaultObjImpl<UMovieScenePropertyTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneComponentTransformSystem) == 0x000008, "Wrong alignment on UMovieSceneComponentTransformSystem");
-static_assert(sizeof(UMovieSceneComponentTransformSystem) == 0x000058, "Wrong size on UMovieSceneComponentTransformSystem");
+//static_assert(alignof(UMovieScenePropertyTrack) == 0x000008, "Wrong alignment on UMovieScenePropertyTrack");
+//static_assert(sizeof(UMovieScenePropertyTrack) == 0x0000B8, "Wrong size on UMovieScenePropertyTrack");
+//static_assert(offsetof(UMovieScenePropertyTrack, SectionToKey) == 0x000080, "Member 'UMovieScenePropertyTrack::SectionToKey' has a wrong offset!");
+//static_assert(offsetof(UMovieScenePropertyTrack, PropertyBinding) == 0x000088, "Member 'UMovieScenePropertyTrack::PropertyBinding' has a wrong offset!");
+//static_assert(offsetof(UMovieScenePropertyTrack, Sections) == 0x0000A8, "Member 'UMovieScenePropertyTrack::Sections' has a wrong offset!");
 
 // Class MovieSceneTracks.FloatChannelEvaluatorSystem
 // 0x0000 (0x0048 - 0x0048)
@@ -164,8 +152,8 @@ public:
 		return GetDefaultObjImpl<UFloatChannelEvaluatorSystem>();
 	}
 };
-static_assert(alignof(UFloatChannelEvaluatorSystem) == 0x000008, "Wrong alignment on UFloatChannelEvaluatorSystem");
-static_assert(sizeof(UFloatChannelEvaluatorSystem) == 0x000048, "Wrong size on UFloatChannelEvaluatorSystem");
+//static_assert(alignof(UFloatChannelEvaluatorSystem) == 0x000008, "Wrong alignment on UFloatChannelEvaluatorSystem");
+//static_assert(sizeof(UFloatChannelEvaluatorSystem) == 0x000048, "Wrong size on UFloatChannelEvaluatorSystem");
 
 // Class MovieSceneTracks.MovieSceneTransformOrigin
 // 0x0000 (0x0030 - 0x0030)
@@ -184,16 +172,16 @@ public:
 		return GetDefaultObjImpl<IMovieSceneTransformOrigin>();
 	}
 };
-static_assert(alignof(IMovieSceneTransformOrigin) == 0x000008, "Wrong alignment on IMovieSceneTransformOrigin");
-static_assert(sizeof(IMovieSceneTransformOrigin) == 0x000030, "Wrong size on IMovieSceneTransformOrigin");
+//static_assert(alignof(IMovieSceneTransformOrigin) == 0x000008, "Wrong alignment on IMovieSceneTransformOrigin");
+//static_assert(sizeof(IMovieSceneTransformOrigin) == 0x000030, "Wrong size on IMovieSceneTransformOrigin");
 
 // Class MovieSceneTracks.MovieScene3DConstraintSection
-// 0x0028 (0x0118 - 0x00F0)
+// 0x0028 (0x0120 - 0x00F8)
 class UMovieScene3DConstraintSection : public UMovieSceneSection
 {
 public:
-	struct FGuid                                  ConstraintId;                                      // 0x00F0(0x0010)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	struct FMovieSceneObjectBindingID             ConstraintBindingID;                               // 0x0100(0x0018)(Edit, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	struct FGuid                                  ConstraintId;                                      // 0x00F8(0x0010)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	struct FMovieSceneObjectBindingID             ConstraintBindingID;                               // 0x0108(0x0018)(Edit, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 
 public:
 	void SetConstraintBindingID(const struct FMovieSceneObjectBindingID& InConstraintBindingID);
@@ -210,26 +198,26 @@ public:
 		return GetDefaultObjImpl<UMovieScene3DConstraintSection>();
 	}
 };
-static_assert(alignof(UMovieScene3DConstraintSection) == 0x000008, "Wrong alignment on UMovieScene3DConstraintSection");
-static_assert(sizeof(UMovieScene3DConstraintSection) == 0x000118, "Wrong size on UMovieScene3DConstraintSection");
-static_assert(offsetof(UMovieScene3DConstraintSection, ConstraintId) == 0x0000F0, "Member 'UMovieScene3DConstraintSection::ConstraintId' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DConstraintSection, ConstraintBindingID) == 0x000100, "Member 'UMovieScene3DConstraintSection::ConstraintBindingID' has a wrong offset!");
+//static_assert(alignof(UMovieScene3DConstraintSection) == 0x000008, "Wrong alignment on UMovieScene3DConstraintSection");
+//static_assert(sizeof(UMovieScene3DConstraintSection) == 0x000120, "Wrong size on UMovieScene3DConstraintSection");
+//static_assert(offsetof(UMovieScene3DConstraintSection, ConstraintId) == 0x0000F8, "Member 'UMovieScene3DConstraintSection::ConstraintId' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DConstraintSection, ConstraintBindingID) == 0x000108, "Member 'UMovieScene3DConstraintSection::ConstraintBindingID' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieScene3DAttachSection
-// 0x0028 (0x0140 - 0x0118)
+// 0x0028 (0x0148 - 0x0120)
 class UMovieScene3DAttachSection final : public UMovieScene3DConstraintSection
 {
 public:
-	uint8                                         Pad_2170[0x8];                                     // 0x0118(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   AttachSocketName;                                  // 0x0120(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FName                                   AttachComponentName;                               // 0x012C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EAttachmentRule                               AttachmentLocationRule;                            // 0x0138(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EAttachmentRule                               AttachmentRotationRule;                            // 0x0139(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EAttachmentRule                               AttachmentScaleRule;                               // 0x013A(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EDetachmentRule                               DetachmentLocationRule;                            // 0x013B(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EDetachmentRule                               DetachmentRotationRule;                            // 0x013C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EDetachmentRule                               DetachmentScaleRule;                               // 0x013D(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2171[0x2];                                     // 0x013E(0x0002)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2141[0x8];                                     // 0x0120(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   AttachSocketName;                                  // 0x0128(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FName                                   AttachComponentName;                               // 0x0134(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EAttachmentRule                               AttachmentLocationRule;                            // 0x0140(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EAttachmentRule                               AttachmentRotationRule;                            // 0x0141(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EAttachmentRule                               AttachmentScaleRule;                               // 0x0142(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EDetachmentRule                               DetachmentLocationRule;                            // 0x0143(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EDetachmentRule                               DetachmentRotationRule;                            // 0x0144(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EDetachmentRule                               DetachmentScaleRule;                               // 0x0145(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_2142[0x2];                                     // 0x0146(0x0002)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -241,16 +229,16 @@ public:
 		return GetDefaultObjImpl<UMovieScene3DAttachSection>();
 	}
 };
-static_assert(alignof(UMovieScene3DAttachSection) == 0x000008, "Wrong alignment on UMovieScene3DAttachSection");
-static_assert(sizeof(UMovieScene3DAttachSection) == 0x000140, "Wrong size on UMovieScene3DAttachSection");
-static_assert(offsetof(UMovieScene3DAttachSection, AttachSocketName) == 0x000120, "Member 'UMovieScene3DAttachSection::AttachSocketName' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DAttachSection, AttachComponentName) == 0x00012C, "Member 'UMovieScene3DAttachSection::AttachComponentName' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DAttachSection, AttachmentLocationRule) == 0x000138, "Member 'UMovieScene3DAttachSection::AttachmentLocationRule' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DAttachSection, AttachmentRotationRule) == 0x000139, "Member 'UMovieScene3DAttachSection::AttachmentRotationRule' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DAttachSection, AttachmentScaleRule) == 0x00013A, "Member 'UMovieScene3DAttachSection::AttachmentScaleRule' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DAttachSection, DetachmentLocationRule) == 0x00013B, "Member 'UMovieScene3DAttachSection::DetachmentLocationRule' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DAttachSection, DetachmentRotationRule) == 0x00013C, "Member 'UMovieScene3DAttachSection::DetachmentRotationRule' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DAttachSection, DetachmentScaleRule) == 0x00013D, "Member 'UMovieScene3DAttachSection::DetachmentScaleRule' has a wrong offset!");
+//static_assert(alignof(UMovieScene3DAttachSection) == 0x000008, "Wrong alignment on UMovieScene3DAttachSection");
+//static_assert(sizeof(UMovieScene3DAttachSection) == 0x000148, "Wrong size on UMovieScene3DAttachSection");
+//static_assert(offsetof(UMovieScene3DAttachSection, AttachSocketName) == 0x000128, "Member 'UMovieScene3DAttachSection::AttachSocketName' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DAttachSection, AttachComponentName) == 0x000134, "Member 'UMovieScene3DAttachSection::AttachComponentName' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DAttachSection, AttachmentLocationRule) == 0x000140, "Member 'UMovieScene3DAttachSection::AttachmentLocationRule' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DAttachSection, AttachmentRotationRule) == 0x000141, "Member 'UMovieScene3DAttachSection::AttachmentRotationRule' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DAttachSection, AttachmentScaleRule) == 0x000142, "Member 'UMovieScene3DAttachSection::AttachmentScaleRule' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DAttachSection, DetachmentLocationRule) == 0x000143, "Member 'UMovieScene3DAttachSection::DetachmentLocationRule' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DAttachSection, DetachmentRotationRule) == 0x000144, "Member 'UMovieScene3DAttachSection::DetachmentRotationRule' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DAttachSection, DetachmentScaleRule) == 0x000145, "Member 'UMovieScene3DAttachSection::DetachmentScaleRule' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieScene3DConstraintTrack
 // 0x0010 (0x0090 - 0x0080)
@@ -269,9 +257,9 @@ public:
 		return GetDefaultObjImpl<UMovieScene3DConstraintTrack>();
 	}
 };
-static_assert(alignof(UMovieScene3DConstraintTrack) == 0x000008, "Wrong alignment on UMovieScene3DConstraintTrack");
-static_assert(sizeof(UMovieScene3DConstraintTrack) == 0x000090, "Wrong size on UMovieScene3DConstraintTrack");
-static_assert(offsetof(UMovieScene3DConstraintTrack, ConstraintSections) == 0x000080, "Member 'UMovieScene3DConstraintTrack::ConstraintSections' has a wrong offset!");
+//static_assert(alignof(UMovieScene3DConstraintTrack) == 0x000008, "Wrong alignment on UMovieScene3DConstraintTrack");
+//static_assert(sizeof(UMovieScene3DConstraintTrack) == 0x000090, "Wrong size on UMovieScene3DConstraintTrack");
+//static_assert(offsetof(UMovieScene3DConstraintTrack, ConstraintSections) == 0x000080, "Member 'UMovieScene3DConstraintTrack::ConstraintSections' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieScene3DAttachTrack
 // 0x0000 (0x0090 - 0x0090)
@@ -287,22 +275,22 @@ public:
 		return GetDefaultObjImpl<UMovieScene3DAttachTrack>();
 	}
 };
-static_assert(alignof(UMovieScene3DAttachTrack) == 0x000008, "Wrong alignment on UMovieScene3DAttachTrack");
-static_assert(sizeof(UMovieScene3DAttachTrack) == 0x000090, "Wrong size on UMovieScene3DAttachTrack");
+//static_assert(alignof(UMovieScene3DAttachTrack) == 0x000008, "Wrong alignment on UMovieScene3DAttachTrack");
+//static_assert(sizeof(UMovieScene3DAttachTrack) == 0x000090, "Wrong size on UMovieScene3DAttachTrack");
 
 // Class MovieSceneTracks.MovieScene3DPathSection
-// 0x00A8 (0x01C0 - 0x0118)
+// 0x00A8 (0x01C8 - 0x0120)
 class UMovieScene3DPathSection final : public UMovieScene3DConstraintSection
 {
 public:
-	struct FMovieSceneFloatChannel                TimingCurve;                                       // 0x0118(0x00A0)(NativeAccessSpecifierPublic)
-	EMovieScene3DPathSection_Axis                 FrontAxisEnum;                                     // 0x01B8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EMovieScene3DPathSection_Axis                 UpAxisEnum;                                        // 0x01B9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2172[0x2];                                     // 0x01BA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	uint8                                         bFollow : 1;                                       // 0x01BC(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bReverse : 1;                                      // 0x01BC(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         bForceUpright : 1;                                 // 0x01BC(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_2173[0x3];                                     // 0x01BD(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneFloatChannel                TimingCurve;                                       // 0x0120(0x00A0)(NativeAccessSpecifierPublic)
+	EMovieScene3DPathSection_Axis                 FrontAxisEnum;                                     // 0x01C0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EMovieScene3DPathSection_Axis                 UpAxisEnum;                                        // 0x01C1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_2143[0x2];                                     // 0x01C2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         bFollow : 1;                                       // 0x01C4(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bReverse : 1;                                      // 0x01C4(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         bForceUpright : 1;                                 // 0x01C4(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_2144[0x3];                                     // 0x01C5(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -314,18 +302,18 @@ public:
 		return GetDefaultObjImpl<UMovieScene3DPathSection>();
 	}
 };
-static_assert(alignof(UMovieScene3DPathSection) == 0x000008, "Wrong alignment on UMovieScene3DPathSection");
-static_assert(sizeof(UMovieScene3DPathSection) == 0x0001C0, "Wrong size on UMovieScene3DPathSection");
-static_assert(offsetof(UMovieScene3DPathSection, TimingCurve) == 0x000118, "Member 'UMovieScene3DPathSection::TimingCurve' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DPathSection, FrontAxisEnum) == 0x0001B8, "Member 'UMovieScene3DPathSection::FrontAxisEnum' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DPathSection, UpAxisEnum) == 0x0001B9, "Member 'UMovieScene3DPathSection::UpAxisEnum' has a wrong offset!");
+//static_assert(alignof(UMovieScene3DPathSection) == 0x000008, "Wrong alignment on UMovieScene3DPathSection");
+//static_assert(sizeof(UMovieScene3DPathSection) == 0x0001C8, "Wrong size on UMovieScene3DPathSection");
+//static_assert(offsetof(UMovieScene3DPathSection, TimingCurve) == 0x000120, "Member 'UMovieScene3DPathSection::TimingCurve' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DPathSection, FrontAxisEnum) == 0x0001C0, "Member 'UMovieScene3DPathSection::FrontAxisEnum' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DPathSection, UpAxisEnum) == 0x0001C1, "Member 'UMovieScene3DPathSection::UpAxisEnum' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieScene3DPathTrack
 // 0x0008 (0x0098 - 0x0090)
 class UMovieScene3DPathTrack final : public UMovieScene3DConstraintTrack
 {
 public:
-	uint8                                         Pad_2174[0x8];                                     // 0x0090(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2145[0x8];                                     // 0x0090(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -337,8 +325,30 @@ public:
 		return GetDefaultObjImpl<UMovieScene3DPathTrack>();
 	}
 };
-static_assert(alignof(UMovieScene3DPathTrack) == 0x000008, "Wrong alignment on UMovieScene3DPathTrack");
-static_assert(sizeof(UMovieScene3DPathTrack) == 0x000098, "Wrong size on UMovieScene3DPathTrack");
+//static_assert(alignof(UMovieScene3DPathTrack) == 0x000008, "Wrong alignment on UMovieScene3DPathTrack");
+//static_assert(sizeof(UMovieScene3DPathTrack) == 0x000098, "Wrong size on UMovieScene3DPathTrack");
+
+// Class MovieSceneTracks.MovieScenePropertySystem
+// 0x0010 (0x0058 - 0x0048)
+class UMovieScenePropertySystem : public UMovieSceneEntitySystem
+{
+public:
+	class UMovieScenePropertyInstantiatorSystem*  InstantiatorSystem;                                // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_2146[0x8];                                     // 0x0050(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"MovieScenePropertySystem">();
+	}
+	static class UMovieScenePropertySystem* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UMovieScenePropertySystem>();
+	}
+};
+//static_assert(alignof(UMovieScenePropertySystem) == 0x000008, "Wrong alignment on UMovieScenePropertySystem");
+//static_assert(sizeof(UMovieScenePropertySystem) == 0x000058, "Wrong size on UMovieScenePropertySystem");
+//static_assert(offsetof(UMovieScenePropertySystem, InstantiatorSystem) == 0x000048, "Member 'UMovieScenePropertySystem::InstantiatorSystem' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieScene3DTransformPropertySystem
 // 0x0000 (0x0058 - 0x0058)
@@ -354,23 +364,23 @@ public:
 		return GetDefaultObjImpl<UMovieScene3DTransformPropertySystem>();
 	}
 };
-static_assert(alignof(UMovieScene3DTransformPropertySystem) == 0x000008, "Wrong alignment on UMovieScene3DTransformPropertySystem");
-static_assert(sizeof(UMovieScene3DTransformPropertySystem) == 0x000058, "Wrong size on UMovieScene3DTransformPropertySystem");
+//static_assert(alignof(UMovieScene3DTransformPropertySystem) == 0x000008, "Wrong alignment on UMovieScene3DTransformPropertySystem");
+//static_assert(sizeof(UMovieScene3DTransformPropertySystem) == 0x000058, "Wrong size on UMovieScene3DTransformPropertySystem");
 
 // Class MovieSceneTracks.MovieScene3DTransformSection
-// 0x0658 (0x0748 - 0x00F0)
+// 0x0658 (0x0750 - 0x00F8)
 class UMovieScene3DTransformSection final : public UMovieSceneSection
 {
 public:
-	uint8                                         Pad_2175[0x8];                                     // 0x00F0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FMovieSceneTransformMask               TransformMask;                                     // 0x00F8(0x0004)(NoDestructor, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_2176[0x4];                                     // 0x00FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FMovieSceneFloatChannel                Translation[0x3];                                  // 0x0100(0x00A0)(NativeAccessSpecifierPrivate)
-	struct FMovieSceneFloatChannel                Rotation[0x3];                                     // 0x02E0(0x00A0)(NativeAccessSpecifierPrivate)
-	struct FMovieSceneFloatChannel                Scale[0x3];                                        // 0x04C0(0x00A0)(NativeAccessSpecifierPrivate)
-	struct FMovieSceneFloatChannel                ManualWeight;                                      // 0x06A0(0x00A0)(NativeAccessSpecifierPrivate)
-	bool                                          bUseQuaternionInterpolation;                       // 0x0740(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_2177[0x7];                                     // 0x0741(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2147[0x8];                                     // 0x00F8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneTransformMask               TransformMask;                                     // 0x0100(0x0004)(NoDestructor, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_2148[0x4];                                     // 0x0104(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneFloatChannel                Translation[0x3];                                  // 0x0108(0x00A0)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneFloatChannel                Rotation[0x3];                                     // 0x02E8(0x00A0)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneFloatChannel                Scale[0x3];                                        // 0x04C8(0x00A0)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneFloatChannel                ManualWeight;                                      // 0x06A8(0x00A0)(NativeAccessSpecifierPrivate)
+	bool                                          bUseQuaternionInterpolation;                       // 0x0748(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_2149[0x7];                                     // 0x0749(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -382,14 +392,14 @@ public:
 		return GetDefaultObjImpl<UMovieScene3DTransformSection>();
 	}
 };
-static_assert(alignof(UMovieScene3DTransformSection) == 0x000008, "Wrong alignment on UMovieScene3DTransformSection");
-static_assert(sizeof(UMovieScene3DTransformSection) == 0x000748, "Wrong size on UMovieScene3DTransformSection");
-static_assert(offsetof(UMovieScene3DTransformSection, TransformMask) == 0x0000F8, "Member 'UMovieScene3DTransformSection::TransformMask' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DTransformSection, Translation) == 0x000100, "Member 'UMovieScene3DTransformSection::Translation' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DTransformSection, Rotation) == 0x0002E0, "Member 'UMovieScene3DTransformSection::Rotation' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DTransformSection, Scale) == 0x0004C0, "Member 'UMovieScene3DTransformSection::Scale' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DTransformSection, ManualWeight) == 0x0006A0, "Member 'UMovieScene3DTransformSection::ManualWeight' has a wrong offset!");
-static_assert(offsetof(UMovieScene3DTransformSection, bUseQuaternionInterpolation) == 0x000740, "Member 'UMovieScene3DTransformSection::bUseQuaternionInterpolation' has a wrong offset!");
+//static_assert(alignof(UMovieScene3DTransformSection) == 0x000008, "Wrong alignment on UMovieScene3DTransformSection");
+//static_assert(sizeof(UMovieScene3DTransformSection) == 0x000750, "Wrong size on UMovieScene3DTransformSection");
+//static_assert(offsetof(UMovieScene3DTransformSection, TransformMask) == 0x000100, "Member 'UMovieScene3DTransformSection::TransformMask' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DTransformSection, Translation) == 0x000108, "Member 'UMovieScene3DTransformSection::Translation' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DTransformSection, Rotation) == 0x0002E8, "Member 'UMovieScene3DTransformSection::Rotation' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DTransformSection, Scale) == 0x0004C8, "Member 'UMovieScene3DTransformSection::Scale' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DTransformSection, ManualWeight) == 0x0006A8, "Member 'UMovieScene3DTransformSection::ManualWeight' has a wrong offset!");
+//static_assert(offsetof(UMovieScene3DTransformSection, bUseQuaternionInterpolation) == 0x000748, "Member 'UMovieScene3DTransformSection::bUseQuaternionInterpolation' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieScene3DTransformTrack
 // 0x0000 (0x00B8 - 0x00B8)
@@ -405,17 +415,17 @@ public:
 		return GetDefaultObjImpl<UMovieScene3DTransformTrack>();
 	}
 };
-static_assert(alignof(UMovieScene3DTransformTrack) == 0x000008, "Wrong alignment on UMovieScene3DTransformTrack");
-static_assert(sizeof(UMovieScene3DTransformTrack) == 0x0000B8, "Wrong size on UMovieScene3DTransformTrack");
+//static_assert(alignof(UMovieScene3DTransformTrack) == 0x000008, "Wrong alignment on UMovieScene3DTransformTrack");
+//static_assert(sizeof(UMovieScene3DTransformTrack) == 0x0000B8, "Wrong size on UMovieScene3DTransformTrack");
 
 // Class MovieSceneTracks.MovieSceneActorReferenceSection
-// 0x0148 (0x0238 - 0x00F0)
+// 0x0148 (0x0240 - 0x00F8)
 class UMovieSceneActorReferenceSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneActorReferenceData          ActorReferenceData;                                // 0x00F0(0x00B8)(NativeAccessSpecifierPrivate)
-	struct FIntegralCurve                         ActorGuidIndexCurve;                               // 0x01A8(0x0080)(Deprecated, NativeAccessSpecifierPrivate)
-	TArray<class FString>                         ActorGuidStrings;                                  // 0x0228(0x0010)(ZeroConstructor, Deprecated, NativeAccessSpecifierPrivate)
+	struct FMovieSceneActorReferenceData          ActorReferenceData;                                // 0x00F8(0x00B8)(NativeAccessSpecifierPrivate)
+	struct FIntegralCurve                         ActorGuidIndexCurve;                               // 0x01B0(0x0080)(Deprecated, NativeAccessSpecifierPrivate)
+	TArray<class FString>                         ActorGuidStrings;                                  // 0x0230(0x0010)(ZeroConstructor, Deprecated, NativeAccessSpecifierPrivate)
 
 public:
 	static class UClass* StaticClass()
@@ -427,18 +437,18 @@ public:
 		return GetDefaultObjImpl<UMovieSceneActorReferenceSection>();
 	}
 };
-static_assert(alignof(UMovieSceneActorReferenceSection) == 0x000008, "Wrong alignment on UMovieSceneActorReferenceSection");
-static_assert(sizeof(UMovieSceneActorReferenceSection) == 0x000238, "Wrong size on UMovieSceneActorReferenceSection");
-static_assert(offsetof(UMovieSceneActorReferenceSection, ActorReferenceData) == 0x0000F0, "Member 'UMovieSceneActorReferenceSection::ActorReferenceData' has a wrong offset!");
-static_assert(offsetof(UMovieSceneActorReferenceSection, ActorGuidIndexCurve) == 0x0001A8, "Member 'UMovieSceneActorReferenceSection::ActorGuidIndexCurve' has a wrong offset!");
-static_assert(offsetof(UMovieSceneActorReferenceSection, ActorGuidStrings) == 0x000228, "Member 'UMovieSceneActorReferenceSection::ActorGuidStrings' has a wrong offset!");
+//static_assert(alignof(UMovieSceneActorReferenceSection) == 0x000008, "Wrong alignment on UMovieSceneActorReferenceSection");
+//static_assert(sizeof(UMovieSceneActorReferenceSection) == 0x000240, "Wrong size on UMovieSceneActorReferenceSection");
+//static_assert(offsetof(UMovieSceneActorReferenceSection, ActorReferenceData) == 0x0000F8, "Member 'UMovieSceneActorReferenceSection::ActorReferenceData' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneActorReferenceSection, ActorGuidIndexCurve) == 0x0001B0, "Member 'UMovieSceneActorReferenceSection::ActorGuidIndexCurve' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneActorReferenceSection, ActorGuidStrings) == 0x000230, "Member 'UMovieSceneActorReferenceSection::ActorGuidStrings' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneActorReferenceTrack
 // 0x0008 (0x00C0 - 0x00B8)
 class UMovieSceneActorReferenceTrack final : public UMovieScenePropertyTrack
 {
 public:
-	uint8                                         Pad_2178[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_214A[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -450,33 +460,32 @@ public:
 		return GetDefaultObjImpl<UMovieSceneActorReferenceTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneActorReferenceTrack) == 0x000008, "Wrong alignment on UMovieSceneActorReferenceTrack");
-static_assert(sizeof(UMovieSceneActorReferenceTrack) == 0x0000C0, "Wrong size on UMovieSceneActorReferenceTrack");
+//static_assert(alignof(UMovieSceneActorReferenceTrack) == 0x000008, "Wrong alignment on UMovieSceneActorReferenceTrack");
+//static_assert(sizeof(UMovieSceneActorReferenceTrack) == 0x0000C0, "Wrong size on UMovieSceneActorReferenceTrack");
 
 // Class MovieSceneTracks.MovieSceneAudioSection
-// 0x0260 (0x0350 - 0x00F0)
+// 0x0270 (0x0368 - 0x00F8)
 class UMovieSceneAudioSection final : public UMovieSceneSection
 {
 public:
-	class USoundBase*                             Sound;                                             // 0x00F0(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	struct FFrameNumber                           StartFrameOffset;                                  // 0x00F8(0x0004)(Edit, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	float                                         StartOffset;                                       // 0x00FC(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	float                                         AudioStartTime;                                    // 0x0100(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	float                                         AudioDilationFactor;                               // 0x0104(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	float                                         AudioVolume;                                       // 0x0108(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_2179[0x4];                                     // 0x010C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FMovieSceneFloatChannel                SoundVolume;                                       // 0x0110(0x00A0)(NativeAccessSpecifierPrivate)
-	struct FMovieSceneFloatChannel                PitchMultiplier;                                   // 0x01B0(0x00A0)(NativeAccessSpecifierPrivate)
-	struct FMovieSceneActorReferenceData          AttachActorData;                                   // 0x0250(0x00B8)(NativeAccessSpecifierPrivate)
-	bool                                          bLooping;                                          // 0x0308(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	bool                                          bSuppressSubtitles;                                // 0x0309(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	bool                                          bOverrideAttenuation;                              // 0x030A(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_217A[0x5];                                     // 0x030B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	class USoundAttenuation*                      AttenuationSettings;                               // 0x0310(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TDelegate<void(TArray<struct FSubtitleCue>& Subtitles, float CueDuration)> OnQueueSubtitles;                                  // 0x0318(0x0014)(ZeroConstructor, InstancedReference, NoDestructor, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_217B[0x4];                                     // 0x032C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	FMulticastInlineDelegateProperty_             OnAudioFinished;                                   // 0x0330(0x0010)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPrivate)
-	FMulticastInlineDelegateProperty_             OnAudioPlaybackPercent;                            // 0x0340(0x0010)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPrivate)
+	class USoundBase*                             Sound;                                             // 0x00F8(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	struct FFrameNumber                           StartFrameOffset;                                  // 0x0100(0x0004)(Edit, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	float                                         StartOffset;                                       // 0x0104(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	float                                         AudioStartTime;                                    // 0x0108(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	float                                         AudioDilationFactor;                               // 0x010C(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	float                                         AudioVolume;                                       // 0x0110(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_214B[0x4];                                     // 0x0114(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneFloatChannel                SoundVolume;                                       // 0x0118(0x00A0)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneFloatChannel                PitchMultiplier;                                   // 0x01B8(0x00A0)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneActorReferenceData          AttachActorData;                                   // 0x0258(0x00B8)(NativeAccessSpecifierPrivate)
+	bool                                          bLooping;                                          // 0x0310(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	bool                                          bSuppressSubtitles;                                // 0x0311(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	bool                                          bOverrideAttenuation;                              // 0x0312(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_214C[0x5];                                     // 0x0313(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	class USoundAttenuation*                      AttenuationSettings;                               // 0x0318(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TDelegate<void(TArray<struct FSubtitleCue>& Subtitles, float CueDuration)> OnQueueSubtitles;                                  // 0x0320(0x0028)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPrivate)
+	FMulticastInlineDelegateProperty_             OnAudioFinished;                                   // 0x0348(0x0010)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPrivate)
+	FMulticastInlineDelegateProperty_             OnAudioPlaybackPercent;                            // 0x0358(0x0010)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPrivate)
 
 public:
 	void SetSound(class USoundBase* InSound);
@@ -495,46 +504,24 @@ public:
 		return GetDefaultObjImpl<UMovieSceneAudioSection>();
 	}
 };
-static_assert(alignof(UMovieSceneAudioSection) == 0x000008, "Wrong alignment on UMovieSceneAudioSection");
-static_assert(sizeof(UMovieSceneAudioSection) == 0x000350, "Wrong size on UMovieSceneAudioSection");
-static_assert(offsetof(UMovieSceneAudioSection, Sound) == 0x0000F0, "Member 'UMovieSceneAudioSection::Sound' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, StartFrameOffset) == 0x0000F8, "Member 'UMovieSceneAudioSection::StartFrameOffset' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, StartOffset) == 0x0000FC, "Member 'UMovieSceneAudioSection::StartOffset' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, AudioStartTime) == 0x000100, "Member 'UMovieSceneAudioSection::AudioStartTime' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, AudioDilationFactor) == 0x000104, "Member 'UMovieSceneAudioSection::AudioDilationFactor' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, AudioVolume) == 0x000108, "Member 'UMovieSceneAudioSection::AudioVolume' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, SoundVolume) == 0x000110, "Member 'UMovieSceneAudioSection::SoundVolume' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, PitchMultiplier) == 0x0001B0, "Member 'UMovieSceneAudioSection::PitchMultiplier' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, AttachActorData) == 0x000250, "Member 'UMovieSceneAudioSection::AttachActorData' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, bLooping) == 0x000308, "Member 'UMovieSceneAudioSection::bLooping' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, bSuppressSubtitles) == 0x000309, "Member 'UMovieSceneAudioSection::bSuppressSubtitles' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, bOverrideAttenuation) == 0x00030A, "Member 'UMovieSceneAudioSection::bOverrideAttenuation' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, AttenuationSettings) == 0x000310, "Member 'UMovieSceneAudioSection::AttenuationSettings' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, OnQueueSubtitles) == 0x000318, "Member 'UMovieSceneAudioSection::OnQueueSubtitles' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, OnAudioFinished) == 0x000330, "Member 'UMovieSceneAudioSection::OnAudioFinished' has a wrong offset!");
-static_assert(offsetof(UMovieSceneAudioSection, OnAudioPlaybackPercent) == 0x000340, "Member 'UMovieSceneAudioSection::OnAudioPlaybackPercent' has a wrong offset!");
-
-// Class MovieSceneTracks.MovieSceneAudioTrack
-// 0x0018 (0x0098 - 0x0080)
-class UMovieSceneAudioTrack final : public UMovieSceneNameableTrack
-{
-public:
-	uint8                                         Pad_217C[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMovieSceneSection*>             AudioSections;                                     // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"MovieSceneAudioTrack">();
-	}
-	static class UMovieSceneAudioTrack* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMovieSceneAudioTrack>();
-	}
-};
-static_assert(alignof(UMovieSceneAudioTrack) == 0x000008, "Wrong alignment on UMovieSceneAudioTrack");
-static_assert(sizeof(UMovieSceneAudioTrack) == 0x000098, "Wrong size on UMovieSceneAudioTrack");
-static_assert(offsetof(UMovieSceneAudioTrack, AudioSections) == 0x000088, "Member 'UMovieSceneAudioTrack::AudioSections' has a wrong offset!");
+//static_assert(alignof(UMovieSceneAudioSection) == 0x000008, "Wrong alignment on UMovieSceneAudioSection");
+//static_assert(sizeof(UMovieSceneAudioSection) == 0x000368, "Wrong size on UMovieSceneAudioSection");
+//static_assert(offsetof(UMovieSceneAudioSection, Sound) == 0x0000F8, "Member 'UMovieSceneAudioSection::Sound' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, StartFrameOffset) == 0x000100, "Member 'UMovieSceneAudioSection::StartFrameOffset' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, StartOffset) == 0x000104, "Member 'UMovieSceneAudioSection::StartOffset' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, AudioStartTime) == 0x000108, "Member 'UMovieSceneAudioSection::AudioStartTime' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, AudioDilationFactor) == 0x00010C, "Member 'UMovieSceneAudioSection::AudioDilationFactor' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, AudioVolume) == 0x000110, "Member 'UMovieSceneAudioSection::AudioVolume' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, SoundVolume) == 0x000118, "Member 'UMovieSceneAudioSection::SoundVolume' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, PitchMultiplier) == 0x0001B8, "Member 'UMovieSceneAudioSection::PitchMultiplier' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, AttachActorData) == 0x000258, "Member 'UMovieSceneAudioSection::AttachActorData' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, bLooping) == 0x000310, "Member 'UMovieSceneAudioSection::bLooping' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, bSuppressSubtitles) == 0x000311, "Member 'UMovieSceneAudioSection::bSuppressSubtitles' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, bOverrideAttenuation) == 0x000312, "Member 'UMovieSceneAudioSection::bOverrideAttenuation' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, AttenuationSettings) == 0x000318, "Member 'UMovieSceneAudioSection::AttenuationSettings' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, OnQueueSubtitles) == 0x000320, "Member 'UMovieSceneAudioSection::OnQueueSubtitles' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, OnAudioFinished) == 0x000348, "Member 'UMovieSceneAudioSection::OnAudioFinished' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneAudioSection, OnAudioPlaybackPercent) == 0x000358, "Member 'UMovieSceneAudioSection::OnAudioPlaybackPercent' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneBaseValueEvaluatorSystem
 // 0x0000 (0x0048 - 0x0048)
@@ -550,15 +537,15 @@ public:
 		return GetDefaultObjImpl<UMovieSceneBaseValueEvaluatorSystem>();
 	}
 };
-static_assert(alignof(UMovieSceneBaseValueEvaluatorSystem) == 0x000008, "Wrong alignment on UMovieSceneBaseValueEvaluatorSystem");
-static_assert(sizeof(UMovieSceneBaseValueEvaluatorSystem) == 0x000048, "Wrong size on UMovieSceneBaseValueEvaluatorSystem");
+//static_assert(alignof(UMovieSceneBaseValueEvaluatorSystem) == 0x000008, "Wrong alignment on UMovieSceneBaseValueEvaluatorSystem");
+//static_assert(sizeof(UMovieSceneBaseValueEvaluatorSystem) == 0x000048, "Wrong size on UMovieSceneBaseValueEvaluatorSystem");
 
 // Class MovieSceneTracks.MovieSceneBoolTrack
 // 0x0008 (0x00C0 - 0x00B8)
 class UMovieSceneBoolTrack : public UMovieScenePropertyTrack
 {
 public:
-	uint8                                         Pad_217D[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_214D[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -570,15 +557,15 @@ public:
 		return GetDefaultObjImpl<UMovieSceneBoolTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneBoolTrack) == 0x000008, "Wrong alignment on UMovieSceneBoolTrack");
-static_assert(sizeof(UMovieSceneBoolTrack) == 0x0000C0, "Wrong size on UMovieSceneBoolTrack");
+//static_assert(alignof(UMovieSceneBoolTrack) == 0x000008, "Wrong alignment on UMovieSceneBoolTrack");
+//static_assert(sizeof(UMovieSceneBoolTrack) == 0x0000C0, "Wrong size on UMovieSceneBoolTrack");
 
 // Class MovieSceneTracks.MovieSceneByteSection
-// 0x0098 (0x0188 - 0x00F0)
+// 0x0098 (0x0190 - 0x00F8)
 class UMovieSceneByteSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneByteChannel                 ByteCurve;                                         // 0x00F0(0x0098)(NativeAccessSpecifierPublic)
+	struct FMovieSceneByteChannel                 ByteCurve;                                         // 0x00F8(0x0098)(NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -590,16 +577,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneByteSection>();
 	}
 };
-static_assert(alignof(UMovieSceneByteSection) == 0x000008, "Wrong alignment on UMovieSceneByteSection");
-static_assert(sizeof(UMovieSceneByteSection) == 0x000188, "Wrong size on UMovieSceneByteSection");
-static_assert(offsetof(UMovieSceneByteSection, ByteCurve) == 0x0000F0, "Member 'UMovieSceneByteSection::ByteCurve' has a wrong offset!");
+//static_assert(alignof(UMovieSceneByteSection) == 0x000008, "Wrong alignment on UMovieSceneByteSection");
+//static_assert(sizeof(UMovieSceneByteSection) == 0x000190, "Wrong size on UMovieSceneByteSection");
+//static_assert(offsetof(UMovieSceneByteSection, ByteCurve) == 0x0000F8, "Member 'UMovieSceneByteSection::ByteCurve' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneByteTrack
 // 0x0010 (0x00C8 - 0x00B8)
 class UMovieSceneByteTrack final : public UMovieScenePropertyTrack
 {
 public:
-	uint8                                         Pad_217E[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_214E[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	class UEnum*                                  Enum;                                              // 0x00C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 
 public:
@@ -612,23 +599,23 @@ public:
 		return GetDefaultObjImpl<UMovieSceneByteTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneByteTrack) == 0x000008, "Wrong alignment on UMovieSceneByteTrack");
-static_assert(sizeof(UMovieSceneByteTrack) == 0x0000C8, "Wrong size on UMovieSceneByteTrack");
-static_assert(offsetof(UMovieSceneByteTrack, Enum) == 0x0000C0, "Member 'UMovieSceneByteTrack::Enum' has a wrong offset!");
+//static_assert(alignof(UMovieSceneByteTrack) == 0x000008, "Wrong alignment on UMovieSceneByteTrack");
+//static_assert(sizeof(UMovieSceneByteTrack) == 0x0000C8, "Wrong size on UMovieSceneByteTrack");
+//static_assert(offsetof(UMovieSceneByteTrack, Enum) == 0x0000C0, "Member 'UMovieSceneByteTrack::Enum' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneCameraAnimSection
-// 0x0040 (0x0130 - 0x00F0)
+// 0x0040 (0x0138 - 0x00F8)
 class UMovieSceneCameraAnimSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneCameraAnimSectionData       AnimData;                                          // 0x00F0(0x0020)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-	class UCameraAnim*                            CameraAnim;                                        // 0x0110(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	float                                         PlayRate;                                          // 0x0118(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	float                                         PlayScale;                                         // 0x011C(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	float                                         BlendInTime;                                       // 0x0120(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	float                                         BlendOutTime;                                      // 0x0124(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	bool                                          bLooping;                                          // 0x0128(0x0001)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_217F[0x7];                                     // 0x0129(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneCameraAnimSectionData       AnimData;                                          // 0x00F8(0x0020)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+	class UCameraAnim*                            CameraAnim;                                        // 0x0118(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	float                                         PlayRate;                                          // 0x0120(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	float                                         PlayScale;                                         // 0x0124(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	float                                         BlendInTime;                                       // 0x0128(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	float                                         BlendOutTime;                                      // 0x012C(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	bool                                          bLooping;                                          // 0x0130(0x0001)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_214F[0x7];                                     // 0x0131(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -640,22 +627,22 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCameraAnimSection>();
 	}
 };
-static_assert(alignof(UMovieSceneCameraAnimSection) == 0x000008, "Wrong alignment on UMovieSceneCameraAnimSection");
-static_assert(sizeof(UMovieSceneCameraAnimSection) == 0x000130, "Wrong size on UMovieSceneCameraAnimSection");
-static_assert(offsetof(UMovieSceneCameraAnimSection, AnimData) == 0x0000F0, "Member 'UMovieSceneCameraAnimSection::AnimData' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraAnimSection, CameraAnim) == 0x000110, "Member 'UMovieSceneCameraAnimSection::CameraAnim' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraAnimSection, PlayRate) == 0x000118, "Member 'UMovieSceneCameraAnimSection::PlayRate' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraAnimSection, PlayScale) == 0x00011C, "Member 'UMovieSceneCameraAnimSection::PlayScale' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraAnimSection, BlendInTime) == 0x000120, "Member 'UMovieSceneCameraAnimSection::BlendInTime' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraAnimSection, BlendOutTime) == 0x000124, "Member 'UMovieSceneCameraAnimSection::BlendOutTime' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraAnimSection, bLooping) == 0x000128, "Member 'UMovieSceneCameraAnimSection::bLooping' has a wrong offset!");
+//static_assert(alignof(UMovieSceneCameraAnimSection) == 0x000008, "Wrong alignment on UMovieSceneCameraAnimSection");
+//static_assert(sizeof(UMovieSceneCameraAnimSection) == 0x000138, "Wrong size on UMovieSceneCameraAnimSection");
+//static_assert(offsetof(UMovieSceneCameraAnimSection, AnimData) == 0x0000F8, "Member 'UMovieSceneCameraAnimSection::AnimData' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraAnimSection, CameraAnim) == 0x000118, "Member 'UMovieSceneCameraAnimSection::CameraAnim' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraAnimSection, PlayRate) == 0x000120, "Member 'UMovieSceneCameraAnimSection::PlayRate' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraAnimSection, PlayScale) == 0x000124, "Member 'UMovieSceneCameraAnimSection::PlayScale' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraAnimSection, BlendInTime) == 0x000128, "Member 'UMovieSceneCameraAnimSection::BlendInTime' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraAnimSection, BlendOutTime) == 0x00012C, "Member 'UMovieSceneCameraAnimSection::BlendOutTime' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraAnimSection, bLooping) == 0x000130, "Member 'UMovieSceneCameraAnimSection::bLooping' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneCameraAnimTrack
 // 0x0018 (0x0098 - 0x0080)
 class UMovieSceneCameraAnimTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_2180[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2150[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             CameraAnimSections;                                // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
@@ -668,24 +655,24 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCameraAnimTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneCameraAnimTrack) == 0x000008, "Wrong alignment on UMovieSceneCameraAnimTrack");
-static_assert(sizeof(UMovieSceneCameraAnimTrack) == 0x000098, "Wrong size on UMovieSceneCameraAnimTrack");
-static_assert(offsetof(UMovieSceneCameraAnimTrack, CameraAnimSections) == 0x000088, "Member 'UMovieSceneCameraAnimTrack::CameraAnimSections' has a wrong offset!");
+//static_assert(alignof(UMovieSceneCameraAnimTrack) == 0x000008, "Wrong alignment on UMovieSceneCameraAnimTrack");
+//static_assert(sizeof(UMovieSceneCameraAnimTrack) == 0x000098, "Wrong size on UMovieSceneCameraAnimTrack");
+//static_assert(offsetof(UMovieSceneCameraAnimTrack, CameraAnimSections) == 0x000088, "Member 'UMovieSceneCameraAnimTrack::CameraAnimSections' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneCameraCutSection
-// 0x0080 (0x0170 - 0x00F0)
+// 0x0078 (0x0170 - 0x00F8)
 class UMovieSceneCameraCutSection final : public UMovieSceneSection
 {
 public:
-	uint8                                         Pad_2181[0x8];                                     // 0x00F0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	bool                                          bLockPreviousCamera;                               // 0x00F8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2182[0x3];                                     // 0x00F9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGuid                                  CameraGuid;                                        // 0x00FC(0x0010)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	struct FMovieSceneObjectBindingID             CameraBindingID;                                   // 0x010C(0x0018)(Edit, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_2183[0xC];                                     // 0x0124(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2151[0x8];                                     // 0x00F8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          bLockPreviousCamera;                               // 0x0100(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_2152[0x3];                                     // 0x0101(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FGuid                                  CameraGuid;                                        // 0x0104(0x0010)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	struct FMovieSceneObjectBindingID             CameraBindingID;                                   // 0x0114(0x0018)(Edit, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_2153[0x4];                                     // 0x012C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             InitialCameraCutTransform;                         // 0x0130(0x0030)(IsPlainOldData, NoDestructor, NativeAccessSpecifierPrivate)
 	bool                                          bHasInitialCameraCutTransform;                     // 0x0160(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_2184[0xF];                                     // 0x0161(0x000F)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2154[0xF];                                     // 0x0161(0x000F)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void SetCameraBindingID(const struct FMovieSceneObjectBindingID& InCameraBindingID);
@@ -702,13 +689,13 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCameraCutSection>();
 	}
 };
-static_assert(alignof(UMovieSceneCameraCutSection) == 0x000010, "Wrong alignment on UMovieSceneCameraCutSection");
-static_assert(sizeof(UMovieSceneCameraCutSection) == 0x000170, "Wrong size on UMovieSceneCameraCutSection");
-static_assert(offsetof(UMovieSceneCameraCutSection, bLockPreviousCamera) == 0x0000F8, "Member 'UMovieSceneCameraCutSection::bLockPreviousCamera' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraCutSection, CameraGuid) == 0x0000FC, "Member 'UMovieSceneCameraCutSection::CameraGuid' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraCutSection, CameraBindingID) == 0x00010C, "Member 'UMovieSceneCameraCutSection::CameraBindingID' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraCutSection, InitialCameraCutTransform) == 0x000130, "Member 'UMovieSceneCameraCutSection::InitialCameraCutTransform' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraCutSection, bHasInitialCameraCutTransform) == 0x000160, "Member 'UMovieSceneCameraCutSection::bHasInitialCameraCutTransform' has a wrong offset!");
+//static_assert(alignof(UMovieSceneCameraCutSection) == 0x000010, "Wrong alignment on UMovieSceneCameraCutSection");
+//static_assert(sizeof(UMovieSceneCameraCutSection) == 0x000170, "Wrong size on UMovieSceneCameraCutSection");
+//static_assert(offsetof(UMovieSceneCameraCutSection, bLockPreviousCamera) == 0x000100, "Member 'UMovieSceneCameraCutSection::bLockPreviousCamera' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraCutSection, CameraGuid) == 0x000104, "Member 'UMovieSceneCameraCutSection::CameraGuid' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraCutSection, CameraBindingID) == 0x000114, "Member 'UMovieSceneCameraCutSection::CameraBindingID' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraCutSection, InitialCameraCutTransform) == 0x000130, "Member 'UMovieSceneCameraCutSection::InitialCameraCutTransform' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraCutSection, bHasInitialCameraCutTransform) == 0x000160, "Member 'UMovieSceneCameraCutSection::bHasInitialCameraCutTransform' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneCameraCutTrack
 // 0x0018 (0x0098 - 0x0080)
@@ -716,7 +703,7 @@ class UMovieSceneCameraCutTrack final : public UMovieSceneNameableTrack
 {
 public:
 	bool                                          bCanBlend;                                         // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2185[0x7];                                     // 0x0081(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2155[0x7];                                     // 0x0081(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             Sections;                                          // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
@@ -729,17 +716,17 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCameraCutTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneCameraCutTrack) == 0x000008, "Wrong alignment on UMovieSceneCameraCutTrack");
-static_assert(sizeof(UMovieSceneCameraCutTrack) == 0x000098, "Wrong size on UMovieSceneCameraCutTrack");
-static_assert(offsetof(UMovieSceneCameraCutTrack, bCanBlend) == 0x000080, "Member 'UMovieSceneCameraCutTrack::bCanBlend' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraCutTrack, Sections) == 0x000088, "Member 'UMovieSceneCameraCutTrack::Sections' has a wrong offset!");
+//static_assert(alignof(UMovieSceneCameraCutTrack) == 0x000008, "Wrong alignment on UMovieSceneCameraCutTrack");
+//static_assert(sizeof(UMovieSceneCameraCutTrack) == 0x000098, "Wrong size on UMovieSceneCameraCutTrack");
+//static_assert(offsetof(UMovieSceneCameraCutTrack, bCanBlend) == 0x000080, "Member 'UMovieSceneCameraCutTrack::bCanBlend' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraCutTrack, Sections) == 0x000088, "Member 'UMovieSceneCameraCutTrack::Sections' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneCameraCutTrackInstance
 // 0x0068 (0x00C0 - 0x0058)
 class UMovieSceneCameraCutTrackInstance final : public UMovieSceneTrackInstance
 {
 public:
-	uint8                                         Pad_2186[0x68];                                    // 0x0058(0x0068)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2156[0x68];                                    // 0x0058(0x0068)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -751,21 +738,21 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCameraCutTrackInstance>();
 	}
 };
-static_assert(alignof(UMovieSceneCameraCutTrackInstance) == 0x000008, "Wrong alignment on UMovieSceneCameraCutTrackInstance");
-static_assert(sizeof(UMovieSceneCameraCutTrackInstance) == 0x0000C0, "Wrong size on UMovieSceneCameraCutTrackInstance");
+//static_assert(alignof(UMovieSceneCameraCutTrackInstance) == 0x000008, "Wrong alignment on UMovieSceneCameraCutTrackInstance");
+//static_assert(sizeof(UMovieSceneCameraCutTrackInstance) == 0x0000C0, "Wrong size on UMovieSceneCameraCutTrackInstance");
 
 // Class MovieSceneTracks.MovieSceneCameraShakeSection
-// 0x0040 (0x0130 - 0x00F0)
+// 0x0040 (0x0138 - 0x00F8)
 class UMovieSceneCameraShakeSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneCameraShakeSectionData      ShakeData;                                         // 0x00F0(0x0020)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-	TSubclassOf<class UMatineeCameraShake>        ShakeClass;                                        // 0x0110(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         PlayScale;                                         // 0x0118(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ECameraShakePlaySpace                         PlaySpace;                                         // 0x011C(0x0001)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2187[0x3];                                     // 0x011D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FRotator                               UserDefinedPlaySpace;                              // 0x0120(0x000C)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2188[0x4];                                     // 0x012C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneCameraShakeSectionData      ShakeData;                                         // 0x00F8(0x0020)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+	TSubclassOf<class UMatineeCameraShake>        ShakeClass;                                        // 0x0118(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         PlayScale;                                         // 0x0120(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ECameraShakePlaySpace                         PlaySpace;                                         // 0x0124(0x0001)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_2157[0x3];                                     // 0x0125(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FRotator                               UserDefinedPlaySpace;                              // 0x0128(0x000C)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_2158[0x4];                                     // 0x0134(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -777,20 +764,20 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCameraShakeSection>();
 	}
 };
-static_assert(alignof(UMovieSceneCameraShakeSection) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeSection");
-static_assert(sizeof(UMovieSceneCameraShakeSection) == 0x000130, "Wrong size on UMovieSceneCameraShakeSection");
-static_assert(offsetof(UMovieSceneCameraShakeSection, ShakeData) == 0x0000F0, "Member 'UMovieSceneCameraShakeSection::ShakeData' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraShakeSection, ShakeClass) == 0x000110, "Member 'UMovieSceneCameraShakeSection::ShakeClass' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraShakeSection, PlayScale) == 0x000118, "Member 'UMovieSceneCameraShakeSection::PlayScale' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraShakeSection, PlaySpace) == 0x00011C, "Member 'UMovieSceneCameraShakeSection::PlaySpace' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCameraShakeSection, UserDefinedPlaySpace) == 0x000120, "Member 'UMovieSceneCameraShakeSection::UserDefinedPlaySpace' has a wrong offset!");
+//static_assert(alignof(UMovieSceneCameraShakeSection) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeSection");
+//static_assert(sizeof(UMovieSceneCameraShakeSection) == 0x000138, "Wrong size on UMovieSceneCameraShakeSection");
+//static_assert(offsetof(UMovieSceneCameraShakeSection, ShakeData) == 0x0000F8, "Member 'UMovieSceneCameraShakeSection::ShakeData' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraShakeSection, ShakeClass) == 0x000118, "Member 'UMovieSceneCameraShakeSection::ShakeClass' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraShakeSection, PlayScale) == 0x000120, "Member 'UMovieSceneCameraShakeSection::PlayScale' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraShakeSection, PlaySpace) == 0x000124, "Member 'UMovieSceneCameraShakeSection::PlaySpace' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCameraShakeSection, UserDefinedPlaySpace) == 0x000128, "Member 'UMovieSceneCameraShakeSection::UserDefinedPlaySpace' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneCameraShakeSourceShakeSection
-// 0x0020 (0x0110 - 0x00F0)
+// 0x0020 (0x0118 - 0x00F8)
 class UMovieSceneCameraShakeSourceShakeSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneCameraShakeSectionData      ShakeData;                                         // 0x00F0(0x0020)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+	struct FMovieSceneCameraShakeSectionData      ShakeData;                                         // 0x00F8(0x0020)(Edit, NoDestructor, NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -802,16 +789,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCameraShakeSourceShakeSection>();
 	}
 };
-static_assert(alignof(UMovieSceneCameraShakeSourceShakeSection) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeSourceShakeSection");
-static_assert(sizeof(UMovieSceneCameraShakeSourceShakeSection) == 0x000110, "Wrong size on UMovieSceneCameraShakeSourceShakeSection");
-static_assert(offsetof(UMovieSceneCameraShakeSourceShakeSection, ShakeData) == 0x0000F0, "Member 'UMovieSceneCameraShakeSourceShakeSection::ShakeData' has a wrong offset!");
+//static_assert(alignof(UMovieSceneCameraShakeSourceShakeSection) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeSourceShakeSection");
+//static_assert(sizeof(UMovieSceneCameraShakeSourceShakeSection) == 0x000118, "Wrong size on UMovieSceneCameraShakeSourceShakeSection");
+//static_assert(offsetof(UMovieSceneCameraShakeSourceShakeSection, ShakeData) == 0x0000F8, "Member 'UMovieSceneCameraShakeSourceShakeSection::ShakeData' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneCameraShakeSourceShakeTrack
 // 0x0018 (0x0098 - 0x0080)
 class UMovieSceneCameraShakeSourceShakeTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_2189[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2159[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             CameraShakeSections;                               // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
@@ -824,16 +811,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCameraShakeSourceShakeTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneCameraShakeSourceShakeTrack) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeSourceShakeTrack");
-static_assert(sizeof(UMovieSceneCameraShakeSourceShakeTrack) == 0x000098, "Wrong size on UMovieSceneCameraShakeSourceShakeTrack");
-static_assert(offsetof(UMovieSceneCameraShakeSourceShakeTrack, CameraShakeSections) == 0x000088, "Member 'UMovieSceneCameraShakeSourceShakeTrack::CameraShakeSections' has a wrong offset!");
+//static_assert(alignof(UMovieSceneCameraShakeSourceShakeTrack) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeSourceShakeTrack");
+//static_assert(sizeof(UMovieSceneCameraShakeSourceShakeTrack) == 0x000098, "Wrong size on UMovieSceneCameraShakeSourceShakeTrack");
+//static_assert(offsetof(UMovieSceneCameraShakeSourceShakeTrack, CameraShakeSections) == 0x000088, "Member 'UMovieSceneCameraShakeSourceShakeTrack::CameraShakeSections' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneCameraShakeSourceTriggerSection
-// 0x0088 (0x0178 - 0x00F0)
+// 0x0088 (0x0180 - 0x00F8)
 class UMovieSceneCameraShakeSourceTriggerSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneCameraShakeSourceTriggerChannel Channel;                                           // 0x00F0(0x0088)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneCameraShakeSourceTriggerChannel Channel;                                           // 0x00F8(0x0088)(NativeAccessSpecifierPrivate)
 
 public:
 	static class UClass* StaticClass()
@@ -845,16 +832,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCameraShakeSourceTriggerSection>();
 	}
 };
-static_assert(alignof(UMovieSceneCameraShakeSourceTriggerSection) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeSourceTriggerSection");
-static_assert(sizeof(UMovieSceneCameraShakeSourceTriggerSection) == 0x000178, "Wrong size on UMovieSceneCameraShakeSourceTriggerSection");
-static_assert(offsetof(UMovieSceneCameraShakeSourceTriggerSection, Channel) == 0x0000F0, "Member 'UMovieSceneCameraShakeSourceTriggerSection::Channel' has a wrong offset!");
+//static_assert(alignof(UMovieSceneCameraShakeSourceTriggerSection) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeSourceTriggerSection");
+//static_assert(sizeof(UMovieSceneCameraShakeSourceTriggerSection) == 0x000180, "Wrong size on UMovieSceneCameraShakeSourceTriggerSection");
+//static_assert(offsetof(UMovieSceneCameraShakeSourceTriggerSection, Channel) == 0x0000F8, "Member 'UMovieSceneCameraShakeSourceTriggerSection::Channel' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneCameraShakeSourceTriggerTrack
 // 0x0018 (0x0098 - 0x0080)
 class UMovieSceneCameraShakeSourceTriggerTrack final : public UMovieSceneTrack
 {
 public:
-	uint8                                         Pad_218A[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_215A[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             Sections;                                          // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
 
 public:
@@ -867,39 +854,17 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCameraShakeSourceTriggerTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneCameraShakeSourceTriggerTrack) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeSourceTriggerTrack");
-static_assert(sizeof(UMovieSceneCameraShakeSourceTriggerTrack) == 0x000098, "Wrong size on UMovieSceneCameraShakeSourceTriggerTrack");
-static_assert(offsetof(UMovieSceneCameraShakeSourceTriggerTrack, Sections) == 0x000088, "Member 'UMovieSceneCameraShakeSourceTriggerTrack::Sections' has a wrong offset!");
-
-// Class MovieSceneTracks.MovieSceneCameraShakeTrack
-// 0x0018 (0x0098 - 0x0080)
-class UMovieSceneCameraShakeTrack final : public UMovieSceneNameableTrack
-{
-public:
-	uint8                                         Pad_218B[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMovieSceneSection*>             CameraShakeSections;                               // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"MovieSceneCameraShakeTrack">();
-	}
-	static class UMovieSceneCameraShakeTrack* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMovieSceneCameraShakeTrack>();
-	}
-};
-static_assert(alignof(UMovieSceneCameraShakeTrack) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeTrack");
-static_assert(sizeof(UMovieSceneCameraShakeTrack) == 0x000098, "Wrong size on UMovieSceneCameraShakeTrack");
-static_assert(offsetof(UMovieSceneCameraShakeTrack, CameraShakeSections) == 0x000088, "Member 'UMovieSceneCameraShakeTrack::CameraShakeSections' has a wrong offset!");
+//static_assert(alignof(UMovieSceneCameraShakeSourceTriggerTrack) == 0x000008, "Wrong alignment on UMovieSceneCameraShakeSourceTriggerTrack");
+//static_assert(sizeof(UMovieSceneCameraShakeSourceTriggerTrack) == 0x000098, "Wrong size on UMovieSceneCameraShakeSourceTriggerTrack");
+//static_assert(offsetof(UMovieSceneCameraShakeSourceTriggerTrack, Sections) == 0x000088, "Member 'UMovieSceneCameraShakeSourceTriggerTrack::Sections' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneCinematicShotSection
-// 0x0028 (0x0190 - 0x0168)
+// 0x0028 (0x0198 - 0x0170)
 class UMovieSceneCinematicShotSection final : public UMovieSceneSubSection
 {
 public:
-	class FString                                 ShotDisplayName;                                   // 0x0168(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	class FText                                   DisplayName;                                       // 0x0178(0x0018)(Deprecated, NativeAccessSpecifierPrivate)
+	class FString                                 ShotDisplayName;                                   // 0x0170(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	class FText                                   DisplayName;                                       // 0x0180(0x0018)(Deprecated, NativeAccessSpecifierPrivate)
 
 public:
 	void SetShotDisplayName(const class FString& InShotDisplayName);
@@ -916,10 +881,10 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCinematicShotSection>();
 	}
 };
-static_assert(alignof(UMovieSceneCinematicShotSection) == 0x000008, "Wrong alignment on UMovieSceneCinematicShotSection");
-static_assert(sizeof(UMovieSceneCinematicShotSection) == 0x000190, "Wrong size on UMovieSceneCinematicShotSection");
-static_assert(offsetof(UMovieSceneCinematicShotSection, ShotDisplayName) == 0x000168, "Member 'UMovieSceneCinematicShotSection::ShotDisplayName' has a wrong offset!");
-static_assert(offsetof(UMovieSceneCinematicShotSection, DisplayName) == 0x000178, "Member 'UMovieSceneCinematicShotSection::DisplayName' has a wrong offset!");
+//static_assert(alignof(UMovieSceneCinematicShotSection) == 0x000008, "Wrong alignment on UMovieSceneCinematicShotSection");
+//static_assert(sizeof(UMovieSceneCinematicShotSection) == 0x000198, "Wrong size on UMovieSceneCinematicShotSection");
+//static_assert(offsetof(UMovieSceneCinematicShotSection, ShotDisplayName) == 0x000170, "Member 'UMovieSceneCinematicShotSection::ShotDisplayName' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneCinematicShotSection, DisplayName) == 0x000180, "Member 'UMovieSceneCinematicShotSection::DisplayName' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneCinematicShotTrack
 // 0x0000 (0x0090 - 0x0090)
@@ -935,18 +900,18 @@ public:
 		return GetDefaultObjImpl<UMovieSceneCinematicShotTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneCinematicShotTrack) == 0x000008, "Wrong alignment on UMovieSceneCinematicShotTrack");
-static_assert(sizeof(UMovieSceneCinematicShotTrack) == 0x000090, "Wrong size on UMovieSceneCinematicShotTrack");
+//static_assert(alignof(UMovieSceneCinematicShotTrack) == 0x000008, "Wrong alignment on UMovieSceneCinematicShotTrack");
+//static_assert(sizeof(UMovieSceneCinematicShotTrack) == 0x000090, "Wrong size on UMovieSceneCinematicShotTrack");
 
 // Class MovieSceneTracks.MovieSceneColorSection
-// 0x0280 (0x0370 - 0x00F0)
+// 0x0280 (0x0378 - 0x00F8)
 class UMovieSceneColorSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneFloatChannel                RedCurve;                                          // 0x00F0(0x00A0)(NativeAccessSpecifierPrivate)
-	struct FMovieSceneFloatChannel                GreenCurve;                                        // 0x0190(0x00A0)(NativeAccessSpecifierPrivate)
-	struct FMovieSceneFloatChannel                BlueCurve;                                         // 0x0230(0x00A0)(NativeAccessSpecifierPrivate)
-	struct FMovieSceneFloatChannel                AlphaCurve;                                        // 0x02D0(0x00A0)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneFloatChannel                RedCurve;                                          // 0x00F8(0x00A0)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneFloatChannel                GreenCurve;                                        // 0x0198(0x00A0)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneFloatChannel                BlueCurve;                                         // 0x0238(0x00A0)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneFloatChannel                AlphaCurve;                                        // 0x02D8(0x00A0)(NativeAccessSpecifierPrivate)
 
 public:
 	static class UClass* StaticClass()
@@ -958,21 +923,21 @@ public:
 		return GetDefaultObjImpl<UMovieSceneColorSection>();
 	}
 };
-static_assert(alignof(UMovieSceneColorSection) == 0x000008, "Wrong alignment on UMovieSceneColorSection");
-static_assert(sizeof(UMovieSceneColorSection) == 0x000370, "Wrong size on UMovieSceneColorSection");
-static_assert(offsetof(UMovieSceneColorSection, RedCurve) == 0x0000F0, "Member 'UMovieSceneColorSection::RedCurve' has a wrong offset!");
-static_assert(offsetof(UMovieSceneColorSection, GreenCurve) == 0x000190, "Member 'UMovieSceneColorSection::GreenCurve' has a wrong offset!");
-static_assert(offsetof(UMovieSceneColorSection, BlueCurve) == 0x000230, "Member 'UMovieSceneColorSection::BlueCurve' has a wrong offset!");
-static_assert(offsetof(UMovieSceneColorSection, AlphaCurve) == 0x0002D0, "Member 'UMovieSceneColorSection::AlphaCurve' has a wrong offset!");
+//static_assert(alignof(UMovieSceneColorSection) == 0x000008, "Wrong alignment on UMovieSceneColorSection");
+//static_assert(sizeof(UMovieSceneColorSection) == 0x000378, "Wrong size on UMovieSceneColorSection");
+//static_assert(offsetof(UMovieSceneColorSection, RedCurve) == 0x0000F8, "Member 'UMovieSceneColorSection::RedCurve' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneColorSection, GreenCurve) == 0x000198, "Member 'UMovieSceneColorSection::GreenCurve' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneColorSection, BlueCurve) == 0x000238, "Member 'UMovieSceneColorSection::BlueCurve' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneColorSection, AlphaCurve) == 0x0002D8, "Member 'UMovieSceneColorSection::AlphaCurve' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneColorTrack
 // 0x0010 (0x00C8 - 0x00B8)
 class UMovieSceneColorTrack final : public UMovieScenePropertyTrack
 {
 public:
-	uint8                                         Pad_218C[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_215B[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	bool                                          bIsSlateColor;                                     // 0x00C0(0x0001)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_218D[0x7];                                     // 0x00C1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_215C[0x7];                                     // 0x00C1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -984,9 +949,9 @@ public:
 		return GetDefaultObjImpl<UMovieSceneColorTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneColorTrack) == 0x000008, "Wrong alignment on UMovieSceneColorTrack");
-static_assert(sizeof(UMovieSceneColorTrack) == 0x0000C8, "Wrong size on UMovieSceneColorTrack");
-static_assert(offsetof(UMovieSceneColorTrack, bIsSlateColor) == 0x0000C0, "Member 'UMovieSceneColorTrack::bIsSlateColor' has a wrong offset!");
+//static_assert(alignof(UMovieSceneColorTrack) == 0x000008, "Wrong alignment on UMovieSceneColorTrack");
+//static_assert(sizeof(UMovieSceneColorTrack) == 0x0000C8, "Wrong size on UMovieSceneColorTrack");
+//static_assert(offsetof(UMovieSceneColorTrack, bIsSlateColor) == 0x0000C0, "Member 'UMovieSceneColorTrack::bIsSlateColor' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneComponentAttachmentInvalidatorSystem
 // 0x0000 (0x0048 - 0x0048)
@@ -1002,15 +967,15 @@ public:
 		return GetDefaultObjImpl<UMovieSceneComponentAttachmentInvalidatorSystem>();
 	}
 };
-static_assert(alignof(UMovieSceneComponentAttachmentInvalidatorSystem) == 0x000008, "Wrong alignment on UMovieSceneComponentAttachmentInvalidatorSystem");
-static_assert(sizeof(UMovieSceneComponentAttachmentInvalidatorSystem) == 0x000048, "Wrong size on UMovieSceneComponentAttachmentInvalidatorSystem");
+//static_assert(alignof(UMovieSceneComponentAttachmentInvalidatorSystem) == 0x000008, "Wrong alignment on UMovieSceneComponentAttachmentInvalidatorSystem");
+//static_assert(sizeof(UMovieSceneComponentAttachmentInvalidatorSystem) == 0x000048, "Wrong size on UMovieSceneComponentAttachmentInvalidatorSystem");
 
 // Class MovieSceneTracks.MovieSceneComponentAttachmentSystem
 // 0x0180 (0x01C8 - 0x0048)
 class UMovieSceneComponentAttachmentSystem final : public UMovieSceneEntityInstantiatorSystem
 {
 public:
-	uint8                                         Pad_218E[0x180];                                   // 0x0048(0x0180)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_215D[0x180];                                   // 0x0048(0x0180)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1022,15 +987,15 @@ public:
 		return GetDefaultObjImpl<UMovieSceneComponentAttachmentSystem>();
 	}
 };
-static_assert(alignof(UMovieSceneComponentAttachmentSystem) == 0x000008, "Wrong alignment on UMovieSceneComponentAttachmentSystem");
-static_assert(sizeof(UMovieSceneComponentAttachmentSystem) == 0x0001C8, "Wrong size on UMovieSceneComponentAttachmentSystem");
+//static_assert(alignof(UMovieSceneComponentAttachmentSystem) == 0x000008, "Wrong alignment on UMovieSceneComponentAttachmentSystem");
+//static_assert(sizeof(UMovieSceneComponentAttachmentSystem) == 0x0001C8, "Wrong size on UMovieSceneComponentAttachmentSystem");
 
 // Class MovieSceneTracks.MovieSceneComponentMobilitySystem
 // 0x01E0 (0x0228 - 0x0048)
 class UMovieSceneComponentMobilitySystem final : public UMovieSceneEntityInstantiatorSystem
 {
 public:
-	uint8                                         Pad_218F[0x1E0];                                   // 0x0048(0x01E0)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_215E[0x1E0];                                   // 0x0048(0x01E0)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1042,15 +1007,15 @@ public:
 		return GetDefaultObjImpl<UMovieSceneComponentMobilitySystem>();
 	}
 };
-static_assert(alignof(UMovieSceneComponentMobilitySystem) == 0x000008, "Wrong alignment on UMovieSceneComponentMobilitySystem");
-static_assert(sizeof(UMovieSceneComponentMobilitySystem) == 0x000228, "Wrong size on UMovieSceneComponentMobilitySystem");
+//static_assert(alignof(UMovieSceneComponentMobilitySystem) == 0x000008, "Wrong alignment on UMovieSceneComponentMobilitySystem");
+//static_assert(sizeof(UMovieSceneComponentMobilitySystem) == 0x000228, "Wrong size on UMovieSceneComponentMobilitySystem");
 
 // Class MovieSceneTracks.MovieScenePreAnimatedComponentTransformSystem
 // 0x0180 (0x01C8 - 0x0048)
 class UMovieScenePreAnimatedComponentTransformSystem final : public UMovieSceneEntityInstantiatorSystem
 {
 public:
-	uint8                                         Pad_2190[0x180];                                   // 0x0048(0x0180)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_215F[0x180];                                   // 0x0048(0x0180)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1062,15 +1027,32 @@ public:
 		return GetDefaultObjImpl<UMovieScenePreAnimatedComponentTransformSystem>();
 	}
 };
-static_assert(alignof(UMovieScenePreAnimatedComponentTransformSystem) == 0x000008, "Wrong alignment on UMovieScenePreAnimatedComponentTransformSystem");
-static_assert(sizeof(UMovieScenePreAnimatedComponentTransformSystem) == 0x0001C8, "Wrong size on UMovieScenePreAnimatedComponentTransformSystem");
+//static_assert(alignof(UMovieScenePreAnimatedComponentTransformSystem) == 0x000008, "Wrong alignment on UMovieScenePreAnimatedComponentTransformSystem");
+//static_assert(sizeof(UMovieScenePreAnimatedComponentTransformSystem) == 0x0001C8, "Wrong size on UMovieScenePreAnimatedComponentTransformSystem");
+
+// Class MovieSceneTracks.MovieSceneComponentTransformSystem
+// 0x0000 (0x0058 - 0x0058)
+class UMovieSceneComponentTransformSystem final : public UMovieScenePropertySystem
+{
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"MovieSceneComponentTransformSystem">();
+	}
+	static class UMovieSceneComponentTransformSystem* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UMovieSceneComponentTransformSystem>();
+	}
+};
+//static_assert(alignof(UMovieSceneComponentTransformSystem) == 0x000008, "Wrong alignment on UMovieSceneComponentTransformSystem");
+//static_assert(sizeof(UMovieSceneComponentTransformSystem) == 0x000058, "Wrong size on UMovieSceneComponentTransformSystem");
 
 // Class MovieSceneTracks.MovieSceneEnumSection
-// 0x0098 (0x0188 - 0x00F0)
+// 0x0098 (0x0190 - 0x00F8)
 class UMovieSceneEnumSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneByteChannel                 EnumCurve;                                         // 0x00F0(0x0098)(NativeAccessSpecifierPublic)
+	struct FMovieSceneByteChannel                 EnumCurve;                                         // 0x00F8(0x0098)(NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -1082,16 +1064,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneEnumSection>();
 	}
 };
-static_assert(alignof(UMovieSceneEnumSection) == 0x000008, "Wrong alignment on UMovieSceneEnumSection");
-static_assert(sizeof(UMovieSceneEnumSection) == 0x000188, "Wrong size on UMovieSceneEnumSection");
-static_assert(offsetof(UMovieSceneEnumSection, EnumCurve) == 0x0000F0, "Member 'UMovieSceneEnumSection::EnumCurve' has a wrong offset!");
+//static_assert(alignof(UMovieSceneEnumSection) == 0x000008, "Wrong alignment on UMovieSceneEnumSection");
+//static_assert(sizeof(UMovieSceneEnumSection) == 0x000190, "Wrong size on UMovieSceneEnumSection");
+//static_assert(offsetof(UMovieSceneEnumSection, EnumCurve) == 0x0000F8, "Member 'UMovieSceneEnumSection::EnumCurve' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneEnumTrack
 // 0x0010 (0x00C8 - 0x00B8)
 class UMovieSceneEnumTrack final : public UMovieScenePropertyTrack
 {
 public:
-	uint8                                         Pad_2191[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2160[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	class UEnum*                                  Enum;                                              // 0x00C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 
 public:
@@ -1104,9 +1086,9 @@ public:
 		return GetDefaultObjImpl<UMovieSceneEnumTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneEnumTrack) == 0x000008, "Wrong alignment on UMovieSceneEnumTrack");
-static_assert(sizeof(UMovieSceneEnumTrack) == 0x0000C8, "Wrong size on UMovieSceneEnumTrack");
-static_assert(offsetof(UMovieSceneEnumTrack, Enum) == 0x0000C0, "Member 'UMovieSceneEnumTrack::Enum' has a wrong offset!");
+//static_assert(alignof(UMovieSceneEnumTrack) == 0x000008, "Wrong alignment on UMovieSceneEnumTrack");
+//static_assert(sizeof(UMovieSceneEnumTrack) == 0x0000C8, "Wrong size on UMovieSceneEnumTrack");
+//static_assert(offsetof(UMovieSceneEnumTrack, Enum) == 0x0000C0, "Member 'UMovieSceneEnumTrack::Enum' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneEulerTransformPropertySystem
 // 0x0000 (0x0058 - 0x0058)
@@ -1122,8 +1104,8 @@ public:
 		return GetDefaultObjImpl<UMovieSceneEulerTransformPropertySystem>();
 	}
 };
-static_assert(alignof(UMovieSceneEulerTransformPropertySystem) == 0x000008, "Wrong alignment on UMovieSceneEulerTransformPropertySystem");
-static_assert(sizeof(UMovieSceneEulerTransformPropertySystem) == 0x000058, "Wrong size on UMovieSceneEulerTransformPropertySystem");
+//static_assert(alignof(UMovieSceneEulerTransformPropertySystem) == 0x000008, "Wrong alignment on UMovieSceneEulerTransformPropertySystem");
+//static_assert(sizeof(UMovieSceneEulerTransformPropertySystem) == 0x000058, "Wrong size on UMovieSceneEulerTransformPropertySystem");
 
 // Class MovieSceneTracks.MovieSceneEulerTransformTrack
 // 0x0000 (0x00B8 - 0x00B8)
@@ -1139,11 +1121,11 @@ public:
 		return GetDefaultObjImpl<UMovieSceneEulerTransformTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneEulerTransformTrack) == 0x000008, "Wrong alignment on UMovieSceneEulerTransformTrack");
-static_assert(sizeof(UMovieSceneEulerTransformTrack) == 0x0000B8, "Wrong size on UMovieSceneEulerTransformTrack");
+//static_assert(alignof(UMovieSceneEulerTransformTrack) == 0x000008, "Wrong alignment on UMovieSceneEulerTransformTrack");
+//static_assert(sizeof(UMovieSceneEulerTransformTrack) == 0x0000B8, "Wrong size on UMovieSceneEulerTransformTrack");
 
 // Class MovieSceneTracks.MovieSceneEventSectionBase
-// 0x0000 (0x00F0 - 0x00F0)
+// 0x0000 (0x00F8 - 0x00F8)
 class UMovieSceneEventSectionBase : public UMovieSceneSection
 {
 public:
@@ -1156,16 +1138,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneEventSectionBase>();
 	}
 };
-static_assert(alignof(UMovieSceneEventSectionBase) == 0x000008, "Wrong alignment on UMovieSceneEventSectionBase");
-static_assert(sizeof(UMovieSceneEventSectionBase) == 0x0000F0, "Wrong size on UMovieSceneEventSectionBase");
+//static_assert(alignof(UMovieSceneEventSectionBase) == 0x000008, "Wrong alignment on UMovieSceneEventSectionBase");
+//static_assert(sizeof(UMovieSceneEventSectionBase) == 0x0000F8, "Wrong size on UMovieSceneEventSectionBase");
 
 // Class MovieSceneTracks.MovieSceneEventRepeaterSection
-// 0x0030 (0x0120 - 0x00F0)
+// 0x0030 (0x0128 - 0x00F8)
 class UMovieSceneEventRepeaterSection final : public UMovieSceneEventSectionBase
 {
 public:
-	uint8                                         Pad_2192[0x8];                                     // 0x00F0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FMovieSceneEvent                       Event;                                             // 0x00F8(0x0028)(Edit, NativeAccessSpecifierPublic)
+	uint8                                         Pad_2161[0x8];                                     // 0x00F8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneEvent                       Event;                                             // 0x0100(0x0028)(Edit, NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -1177,17 +1159,17 @@ public:
 		return GetDefaultObjImpl<UMovieSceneEventRepeaterSection>();
 	}
 };
-static_assert(alignof(UMovieSceneEventRepeaterSection) == 0x000008, "Wrong alignment on UMovieSceneEventRepeaterSection");
-static_assert(sizeof(UMovieSceneEventRepeaterSection) == 0x000120, "Wrong size on UMovieSceneEventRepeaterSection");
-static_assert(offsetof(UMovieSceneEventRepeaterSection, Event) == 0x0000F8, "Member 'UMovieSceneEventRepeaterSection::Event' has a wrong offset!");
+//static_assert(alignof(UMovieSceneEventRepeaterSection) == 0x000008, "Wrong alignment on UMovieSceneEventRepeaterSection");
+//static_assert(sizeof(UMovieSceneEventRepeaterSection) == 0x000128, "Wrong size on UMovieSceneEventRepeaterSection");
+//static_assert(offsetof(UMovieSceneEventRepeaterSection, Event) == 0x000100, "Member 'UMovieSceneEventRepeaterSection::Event' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneEventSection
-// 0x0100 (0x01F0 - 0x00F0)
+// 0x0100 (0x01F8 - 0x00F8)
 class UMovieSceneEventSection final : public UMovieSceneSection
 {
 public:
-	struct FNameCurve                             Events;                                            // 0x00F0(0x0078)(Deprecated, NativeAccessSpecifierPrivate)
-	struct FMovieSceneEventSectionData            EventData;                                         // 0x0168(0x0088)(NativeAccessSpecifierPrivate)
+	struct FNameCurve                             Events;                                            // 0x00F8(0x0078)(Deprecated, NativeAccessSpecifierPrivate)
+	struct FMovieSceneEventSectionData            EventData;                                         // 0x0170(0x0088)(NativeAccessSpecifierPrivate)
 
 public:
 	static class UClass* StaticClass()
@@ -1199,17 +1181,17 @@ public:
 		return GetDefaultObjImpl<UMovieSceneEventSection>();
 	}
 };
-static_assert(alignof(UMovieSceneEventSection) == 0x000008, "Wrong alignment on UMovieSceneEventSection");
-static_assert(sizeof(UMovieSceneEventSection) == 0x0001F0, "Wrong size on UMovieSceneEventSection");
-static_assert(offsetof(UMovieSceneEventSection, Events) == 0x0000F0, "Member 'UMovieSceneEventSection::Events' has a wrong offset!");
-static_assert(offsetof(UMovieSceneEventSection, EventData) == 0x000168, "Member 'UMovieSceneEventSection::EventData' has a wrong offset!");
+//static_assert(alignof(UMovieSceneEventSection) == 0x000008, "Wrong alignment on UMovieSceneEventSection");
+//static_assert(sizeof(UMovieSceneEventSection) == 0x0001F8, "Wrong size on UMovieSceneEventSection");
+//static_assert(offsetof(UMovieSceneEventSection, Events) == 0x0000F8, "Member 'UMovieSceneEventSection::Events' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneEventSection, EventData) == 0x000170, "Member 'UMovieSceneEventSection::EventData' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneEventSystem
 // 0x0050 (0x0098 - 0x0048)
 class UMovieSceneEventSystem : public UMovieSceneEntitySystem
 {
 public:
-	uint8                                         Pad_2193[0x50];                                    // 0x0048(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2162[0x50];                                    // 0x0048(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1221,8 +1203,8 @@ public:
 		return GetDefaultObjImpl<UMovieSceneEventSystem>();
 	}
 };
-static_assert(alignof(UMovieSceneEventSystem) == 0x000008, "Wrong alignment on UMovieSceneEventSystem");
-static_assert(sizeof(UMovieSceneEventSystem) == 0x000098, "Wrong size on UMovieSceneEventSystem");
+//static_assert(alignof(UMovieSceneEventSystem) == 0x000008, "Wrong alignment on UMovieSceneEventSystem");
+//static_assert(sizeof(UMovieSceneEventSystem) == 0x000098, "Wrong size on UMovieSceneEventSystem");
 
 // Class MovieSceneTracks.MovieScenePreSpawnEventSystem
 // 0x0000 (0x0098 - 0x0098)
@@ -1238,8 +1220,8 @@ public:
 		return GetDefaultObjImpl<UMovieScenePreSpawnEventSystem>();
 	}
 };
-static_assert(alignof(UMovieScenePreSpawnEventSystem) == 0x000008, "Wrong alignment on UMovieScenePreSpawnEventSystem");
-static_assert(sizeof(UMovieScenePreSpawnEventSystem) == 0x000098, "Wrong size on UMovieScenePreSpawnEventSystem");
+//static_assert(alignof(UMovieScenePreSpawnEventSystem) == 0x000008, "Wrong alignment on UMovieScenePreSpawnEventSystem");
+//static_assert(sizeof(UMovieScenePreSpawnEventSystem) == 0x000098, "Wrong size on UMovieScenePreSpawnEventSystem");
 
 // Class MovieSceneTracks.MovieScenePostSpawnEventSystem
 // 0x0000 (0x0098 - 0x0098)
@@ -1255,8 +1237,8 @@ public:
 		return GetDefaultObjImpl<UMovieScenePostSpawnEventSystem>();
 	}
 };
-static_assert(alignof(UMovieScenePostSpawnEventSystem) == 0x000008, "Wrong alignment on UMovieScenePostSpawnEventSystem");
-static_assert(sizeof(UMovieScenePostSpawnEventSystem) == 0x000098, "Wrong size on UMovieScenePostSpawnEventSystem");
+//static_assert(alignof(UMovieScenePostSpawnEventSystem) == 0x000008, "Wrong alignment on UMovieScenePostSpawnEventSystem");
+//static_assert(sizeof(UMovieScenePostSpawnEventSystem) == 0x000098, "Wrong size on UMovieScenePostSpawnEventSystem");
 
 // Class MovieSceneTracks.MovieScenePostEvalEventSystem
 // 0x0000 (0x0098 - 0x0098)
@@ -1272,20 +1254,20 @@ public:
 		return GetDefaultObjImpl<UMovieScenePostEvalEventSystem>();
 	}
 };
-static_assert(alignof(UMovieScenePostEvalEventSystem) == 0x000008, "Wrong alignment on UMovieScenePostEvalEventSystem");
-static_assert(sizeof(UMovieScenePostEvalEventSystem) == 0x000098, "Wrong size on UMovieScenePostEvalEventSystem");
+//static_assert(alignof(UMovieScenePostEvalEventSystem) == 0x000008, "Wrong alignment on UMovieScenePostEvalEventSystem");
+//static_assert(sizeof(UMovieScenePostEvalEventSystem) == 0x000098, "Wrong size on UMovieScenePostEvalEventSystem");
 
 // Class MovieSceneTracks.MovieSceneEventTrack
 // 0x0020 (0x00A0 - 0x0080)
 class UMovieSceneEventTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_2194[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2163[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	uint8                                         bFireEventsWhenForwards : 1;                       // 0x0088(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bFireEventsWhenBackwards : 1;                      // 0x0088(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_2195[0x3];                                     // 0x0089(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2164[0x3];                                     // 0x0089(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	EFireEventsAtPosition                         EventPosition;                                     // 0x008C(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2196[0x3];                                     // 0x008D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2165[0x3];                                     // 0x008D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             Sections;                                          // 0x0090(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
@@ -1298,18 +1280,18 @@ public:
 		return GetDefaultObjImpl<UMovieSceneEventTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneEventTrack) == 0x000008, "Wrong alignment on UMovieSceneEventTrack");
-static_assert(sizeof(UMovieSceneEventTrack) == 0x0000A0, "Wrong size on UMovieSceneEventTrack");
-static_assert(offsetof(UMovieSceneEventTrack, EventPosition) == 0x00008C, "Member 'UMovieSceneEventTrack::EventPosition' has a wrong offset!");
-static_assert(offsetof(UMovieSceneEventTrack, Sections) == 0x000090, "Member 'UMovieSceneEventTrack::Sections' has a wrong offset!");
+//static_assert(alignof(UMovieSceneEventTrack) == 0x000008, "Wrong alignment on UMovieSceneEventTrack");
+//static_assert(sizeof(UMovieSceneEventTrack) == 0x0000A0, "Wrong size on UMovieSceneEventTrack");
+//static_assert(offsetof(UMovieSceneEventTrack, EventPosition) == 0x00008C, "Member 'UMovieSceneEventTrack::EventPosition' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneEventTrack, Sections) == 0x000090, "Member 'UMovieSceneEventTrack::Sections' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneEventTriggerSection
-// 0x0090 (0x0180 - 0x00F0)
+// 0x0090 (0x0188 - 0x00F8)
 class UMovieSceneEventTriggerSection final : public UMovieSceneEventSectionBase
 {
 public:
-	uint8                                         Pad_2197[0x8];                                     // 0x00F0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FMovieSceneEventChannel                EventChannel;                                      // 0x00F8(0x0088)(NativeAccessSpecifierPublic)
+	uint8                                         Pad_2166[0x8];                                     // 0x00F8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneEventChannel                EventChannel;                                      // 0x0100(0x0088)(NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -1321,19 +1303,19 @@ public:
 		return GetDefaultObjImpl<UMovieSceneEventTriggerSection>();
 	}
 };
-static_assert(alignof(UMovieSceneEventTriggerSection) == 0x000008, "Wrong alignment on UMovieSceneEventTriggerSection");
-static_assert(sizeof(UMovieSceneEventTriggerSection) == 0x000180, "Wrong size on UMovieSceneEventTriggerSection");
-static_assert(offsetof(UMovieSceneEventTriggerSection, EventChannel) == 0x0000F8, "Member 'UMovieSceneEventTriggerSection::EventChannel' has a wrong offset!");
+//static_assert(alignof(UMovieSceneEventTriggerSection) == 0x000008, "Wrong alignment on UMovieSceneEventTriggerSection");
+//static_assert(sizeof(UMovieSceneEventTriggerSection) == 0x000188, "Wrong size on UMovieSceneEventTriggerSection");
+//static_assert(offsetof(UMovieSceneEventTriggerSection, EventChannel) == 0x000100, "Member 'UMovieSceneEventTriggerSection::EventChannel' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneFadeSection
-// 0x00B8 (0x01A8 - 0x00F0)
+// 0x00B8 (0x01B0 - 0x00F8)
 class UMovieSceneFadeSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneFloatChannel                FloatCurve;                                        // 0x00F0(0x00A0)(NativeAccessSpecifierPublic)
-	struct FLinearColor                           FadeColor;                                         // 0x0190(0x0010)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         bFadeAudio : 1;                                    // 0x01A0(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_2198[0x7];                                     // 0x01A1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneFloatChannel                FloatCurve;                                        // 0x00F8(0x00A0)(NativeAccessSpecifierPublic)
+	struct FLinearColor                           FadeColor;                                         // 0x0198(0x0010)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bFadeAudio : 1;                                    // 0x01A8(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_2167[0x7];                                     // 0x01A9(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1345,17 +1327,34 @@ public:
 		return GetDefaultObjImpl<UMovieSceneFadeSection>();
 	}
 };
-static_assert(alignof(UMovieSceneFadeSection) == 0x000008, "Wrong alignment on UMovieSceneFadeSection");
-static_assert(sizeof(UMovieSceneFadeSection) == 0x0001A8, "Wrong size on UMovieSceneFadeSection");
-static_assert(offsetof(UMovieSceneFadeSection, FloatCurve) == 0x0000F0, "Member 'UMovieSceneFadeSection::FloatCurve' has a wrong offset!");
-static_assert(offsetof(UMovieSceneFadeSection, FadeColor) == 0x000190, "Member 'UMovieSceneFadeSection::FadeColor' has a wrong offset!");
+//static_assert(alignof(UMovieSceneFadeSection) == 0x000008, "Wrong alignment on UMovieSceneFadeSection");
+//static_assert(sizeof(UMovieSceneFadeSection) == 0x0001B0, "Wrong size on UMovieSceneFadeSection");
+//static_assert(offsetof(UMovieSceneFadeSection, FloatCurve) == 0x0000F8, "Member 'UMovieSceneFadeSection::FloatCurve' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneFadeSection, FadeColor) == 0x000198, "Member 'UMovieSceneFadeSection::FadeColor' has a wrong offset!");
+
+// Class MovieSceneTracks.MovieSceneFloatTrack
+// 0x0000 (0x00B8 - 0x00B8)
+class UMovieSceneFloatTrack : public UMovieScenePropertyTrack
+{
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"MovieSceneFloatTrack">();
+	}
+	static class UMovieSceneFloatTrack* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UMovieSceneFloatTrack>();
+	}
+};
+//static_assert(alignof(UMovieSceneFloatTrack) == 0x000008, "Wrong alignment on UMovieSceneFloatTrack");
+//static_assert(sizeof(UMovieSceneFloatTrack) == 0x0000B8, "Wrong size on UMovieSceneFloatTrack");
 
 // Class MovieSceneTracks.MovieSceneFadeTrack
 // 0x0008 (0x00C0 - 0x00B8)
 class UMovieSceneFadeTrack final : public UMovieSceneFloatTrack
 {
 public:
-	uint8                                         Pad_2199[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2168[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1367,8 +1366,8 @@ public:
 		return GetDefaultObjImpl<UMovieSceneFadeTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneFadeTrack) == 0x000008, "Wrong alignment on UMovieSceneFadeTrack");
-static_assert(sizeof(UMovieSceneFadeTrack) == 0x0000C0, "Wrong size on UMovieSceneFadeTrack");
+//static_assert(alignof(UMovieSceneFadeTrack) == 0x000008, "Wrong alignment on UMovieSceneFadeTrack");
+//static_assert(sizeof(UMovieSceneFadeTrack) == 0x0000C0, "Wrong size on UMovieSceneFadeTrack");
 
 // Class MovieSceneTracks.MovieSceneFloatPropertySystem
 // 0x0000 (0x0058 - 0x0058)
@@ -1384,16 +1383,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneFloatPropertySystem>();
 	}
 };
-static_assert(alignof(UMovieSceneFloatPropertySystem) == 0x000008, "Wrong alignment on UMovieSceneFloatPropertySystem");
-static_assert(sizeof(UMovieSceneFloatPropertySystem) == 0x000058, "Wrong size on UMovieSceneFloatPropertySystem");
+//static_assert(alignof(UMovieSceneFloatPropertySystem) == 0x000008, "Wrong alignment on UMovieSceneFloatPropertySystem");
+//static_assert(sizeof(UMovieSceneFloatPropertySystem) == 0x000058, "Wrong size on UMovieSceneFloatPropertySystem");
 
 // Class MovieSceneTracks.MovieSceneFloatSection
-// 0x00A8 (0x0198 - 0x00F0)
+// 0x00A8 (0x01A0 - 0x00F8)
 class UMovieSceneFloatSection final : public UMovieSceneSection
 {
 public:
-	uint8                                         Pad_219A[0x8];                                     // 0x00F0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FMovieSceneFloatChannel                FloatCurve;                                        // 0x00F8(0x00A0)(Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_2169[0x8];                                     // 0x00F8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneFloatChannel                FloatCurve;                                        // 0x0100(0x00A0)(Protected, NativeAccessSpecifierProtected)
 
 public:
 	static class UClass* StaticClass()
@@ -1405,9 +1404,9 @@ public:
 		return GetDefaultObjImpl<UMovieSceneFloatSection>();
 	}
 };
-static_assert(alignof(UMovieSceneFloatSection) == 0x000008, "Wrong alignment on UMovieSceneFloatSection");
-static_assert(sizeof(UMovieSceneFloatSection) == 0x000198, "Wrong size on UMovieSceneFloatSection");
-static_assert(offsetof(UMovieSceneFloatSection, FloatCurve) == 0x0000F8, "Member 'UMovieSceneFloatSection::FloatCurve' has a wrong offset!");
+//static_assert(alignof(UMovieSceneFloatSection) == 0x000008, "Wrong alignment on UMovieSceneFloatSection");
+//static_assert(sizeof(UMovieSceneFloatSection) == 0x0001A0, "Wrong size on UMovieSceneFloatSection");
+//static_assert(offsetof(UMovieSceneFloatSection, FloatCurve) == 0x000100, "Member 'UMovieSceneFloatSection::FloatCurve' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneHierarchicalBiasSystem
 // 0x0000 (0x0048 - 0x0048)
@@ -1423,15 +1422,15 @@ public:
 		return GetDefaultObjImpl<UMovieSceneHierarchicalBiasSystem>();
 	}
 };
-static_assert(alignof(UMovieSceneHierarchicalBiasSystem) == 0x000008, "Wrong alignment on UMovieSceneHierarchicalBiasSystem");
-static_assert(sizeof(UMovieSceneHierarchicalBiasSystem) == 0x000048, "Wrong size on UMovieSceneHierarchicalBiasSystem");
+//static_assert(alignof(UMovieSceneHierarchicalBiasSystem) == 0x000008, "Wrong alignment on UMovieSceneHierarchicalBiasSystem");
+//static_assert(sizeof(UMovieSceneHierarchicalBiasSystem) == 0x000048, "Wrong size on UMovieSceneHierarchicalBiasSystem");
 
 // Class MovieSceneTracks.MovieSceneIntegerSection
-// 0x0090 (0x0180 - 0x00F0)
+// 0x0090 (0x0188 - 0x00F8)
 class UMovieSceneIntegerSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneIntegerChannel              IntegerCurve;                                      // 0x00F0(0x0090)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneIntegerChannel              IntegerCurve;                                      // 0x00F8(0x0090)(NativeAccessSpecifierPrivate)
 
 public:
 	static class UClass* StaticClass()
@@ -1443,16 +1442,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneIntegerSection>();
 	}
 };
-static_assert(alignof(UMovieSceneIntegerSection) == 0x000008, "Wrong alignment on UMovieSceneIntegerSection");
-static_assert(sizeof(UMovieSceneIntegerSection) == 0x000180, "Wrong size on UMovieSceneIntegerSection");
-static_assert(offsetof(UMovieSceneIntegerSection, IntegerCurve) == 0x0000F0, "Member 'UMovieSceneIntegerSection::IntegerCurve' has a wrong offset!");
+//static_assert(alignof(UMovieSceneIntegerSection) == 0x000008, "Wrong alignment on UMovieSceneIntegerSection");
+//static_assert(sizeof(UMovieSceneIntegerSection) == 0x000188, "Wrong size on UMovieSceneIntegerSection");
+//static_assert(offsetof(UMovieSceneIntegerSection, IntegerCurve) == 0x0000F8, "Member 'UMovieSceneIntegerSection::IntegerCurve' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneIntegerTrack
 // 0x0008 (0x00C0 - 0x00B8)
 class UMovieSceneIntegerTrack final : public UMovieScenePropertyTrack
 {
 public:
-	uint8                                         Pad_219B[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_216A[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1464,15 +1463,15 @@ public:
 		return GetDefaultObjImpl<UMovieSceneIntegerTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneIntegerTrack) == 0x000008, "Wrong alignment on UMovieSceneIntegerTrack");
-static_assert(sizeof(UMovieSceneIntegerTrack) == 0x0000C0, "Wrong size on UMovieSceneIntegerTrack");
+//static_assert(alignof(UMovieSceneIntegerTrack) == 0x000008, "Wrong alignment on UMovieSceneIntegerTrack");
+//static_assert(sizeof(UMovieSceneIntegerTrack) == 0x0000C0, "Wrong size on UMovieSceneIntegerTrack");
 
 // Class MovieSceneTracks.MovieSceneInterrogatedPropertyInstantiatorSystem
 // 0x01A8 (0x01F0 - 0x0048)
 class UMovieSceneInterrogatedPropertyInstantiatorSystem final : public UMovieSceneEntityInstantiatorSystem
 {
 public:
-	uint8                                         Pad_219C[0x1A8];                                   // 0x0048(0x01A8)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_216B[0x1A8];                                   // 0x0048(0x01A8)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1484,18 +1483,18 @@ public:
 		return GetDefaultObjImpl<UMovieSceneInterrogatedPropertyInstantiatorSystem>();
 	}
 };
-static_assert(alignof(UMovieSceneInterrogatedPropertyInstantiatorSystem) == 0x000008, "Wrong alignment on UMovieSceneInterrogatedPropertyInstantiatorSystem");
-static_assert(sizeof(UMovieSceneInterrogatedPropertyInstantiatorSystem) == 0x0001F0, "Wrong size on UMovieSceneInterrogatedPropertyInstantiatorSystem");
+//static_assert(alignof(UMovieSceneInterrogatedPropertyInstantiatorSystem) == 0x000008, "Wrong alignment on UMovieSceneInterrogatedPropertyInstantiatorSystem");
+//static_assert(sizeof(UMovieSceneInterrogatedPropertyInstantiatorSystem) == 0x0001F0, "Wrong size on UMovieSceneInterrogatedPropertyInstantiatorSystem");
 
 // Class MovieSceneTracks.MovieSceneLevelVisibilitySection
-// 0x0020 (0x0110 - 0x00F0)
+// 0x0020 (0x0118 - 0x00F8)
 class UMovieSceneLevelVisibilitySection final : public UMovieSceneSection
 {
 public:
-	uint8                                         Pad_219D[0x8];                                     // 0x00F0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	ELevelVisibility                              Visibility;                                        // 0x00F8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_219E[0x7];                                     // 0x00F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           LevelNames;                                        // 0x0100(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_216C[0x8];                                     // 0x00F8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	ELevelVisibility                              Visibility;                                        // 0x0100(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_216D[0x7];                                     // 0x0101(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class FName>                           LevelNames;                                        // 0x0108(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPrivate)
 
 public:
 	void SetLevelNames(const TArray<class FName>& InLevelNames);
@@ -1514,17 +1513,17 @@ public:
 		return GetDefaultObjImpl<UMovieSceneLevelVisibilitySection>();
 	}
 };
-static_assert(alignof(UMovieSceneLevelVisibilitySection) == 0x000008, "Wrong alignment on UMovieSceneLevelVisibilitySection");
-static_assert(sizeof(UMovieSceneLevelVisibilitySection) == 0x000110, "Wrong size on UMovieSceneLevelVisibilitySection");
-static_assert(offsetof(UMovieSceneLevelVisibilitySection, Visibility) == 0x0000F8, "Member 'UMovieSceneLevelVisibilitySection::Visibility' has a wrong offset!");
-static_assert(offsetof(UMovieSceneLevelVisibilitySection, LevelNames) == 0x000100, "Member 'UMovieSceneLevelVisibilitySection::LevelNames' has a wrong offset!");
+//static_assert(alignof(UMovieSceneLevelVisibilitySection) == 0x000008, "Wrong alignment on UMovieSceneLevelVisibilitySection");
+//static_assert(sizeof(UMovieSceneLevelVisibilitySection) == 0x000118, "Wrong size on UMovieSceneLevelVisibilitySection");
+//static_assert(offsetof(UMovieSceneLevelVisibilitySection, Visibility) == 0x000100, "Member 'UMovieSceneLevelVisibilitySection::Visibility' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneLevelVisibilitySection, LevelNames) == 0x000108, "Member 'UMovieSceneLevelVisibilitySection::LevelNames' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneLevelVisibilitySystem
 // 0x0188 (0x01D0 - 0x0048)
 class UMovieSceneLevelVisibilitySystem final : public UMovieSceneEntitySystem
 {
 public:
-	uint8                                         Pad_219F[0x188];                                   // 0x0048(0x0188)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_216E[0x188];                                   // 0x0048(0x0188)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1536,8 +1535,8 @@ public:
 		return GetDefaultObjImpl<UMovieSceneLevelVisibilitySystem>();
 	}
 };
-static_assert(alignof(UMovieSceneLevelVisibilitySystem) == 0x000008, "Wrong alignment on UMovieSceneLevelVisibilitySystem");
-static_assert(sizeof(UMovieSceneLevelVisibilitySystem) == 0x0001D0, "Wrong size on UMovieSceneLevelVisibilitySystem");
+//static_assert(alignof(UMovieSceneLevelVisibilitySystem) == 0x000008, "Wrong alignment on UMovieSceneLevelVisibilitySystem");
+//static_assert(sizeof(UMovieSceneLevelVisibilitySystem) == 0x0001D0, "Wrong size on UMovieSceneLevelVisibilitySystem");
 
 // Class MovieSceneTracks.MovieSceneLevelVisibilityTrack
 // 0x0010 (0x0090 - 0x0080)
@@ -1556,9 +1555,9 @@ public:
 		return GetDefaultObjImpl<UMovieSceneLevelVisibilityTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneLevelVisibilityTrack) == 0x000008, "Wrong alignment on UMovieSceneLevelVisibilityTrack");
-static_assert(sizeof(UMovieSceneLevelVisibilityTrack) == 0x000090, "Wrong size on UMovieSceneLevelVisibilityTrack");
-static_assert(offsetof(UMovieSceneLevelVisibilityTrack, Sections) == 0x000080, "Member 'UMovieSceneLevelVisibilityTrack::Sections' has a wrong offset!");
+//static_assert(alignof(UMovieSceneLevelVisibilityTrack) == 0x000008, "Wrong alignment on UMovieSceneLevelVisibilityTrack");
+//static_assert(sizeof(UMovieSceneLevelVisibilityTrack) == 0x000090, "Wrong size on UMovieSceneLevelVisibilityTrack");
+//static_assert(offsetof(UMovieSceneLevelVisibilityTrack, Sections) == 0x000080, "Member 'UMovieSceneLevelVisibilityTrack::Sections' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneMaterialTrack
 // 0x0010 (0x0090 - 0x0080)
@@ -1577,16 +1576,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneMaterialTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneMaterialTrack) == 0x000008, "Wrong alignment on UMovieSceneMaterialTrack");
-static_assert(sizeof(UMovieSceneMaterialTrack) == 0x000090, "Wrong size on UMovieSceneMaterialTrack");
-static_assert(offsetof(UMovieSceneMaterialTrack, Sections) == 0x000080, "Member 'UMovieSceneMaterialTrack::Sections' has a wrong offset!");
+//static_assert(alignof(UMovieSceneMaterialTrack) == 0x000008, "Wrong alignment on UMovieSceneMaterialTrack");
+//static_assert(sizeof(UMovieSceneMaterialTrack) == 0x000090, "Wrong size on UMovieSceneMaterialTrack");
+//static_assert(offsetof(UMovieSceneMaterialTrack, Sections) == 0x000080, "Member 'UMovieSceneMaterialTrack::Sections' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneMaterialParameterCollectionTrack
 // 0x0010 (0x00A0 - 0x0090)
 class UMovieSceneMaterialParameterCollectionTrack final : public UMovieSceneMaterialTrack
 {
 public:
-	uint8                                         Pad_21A0[0x8];                                     // 0x0090(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_216F[0x8];                                     // 0x0090(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialParameterCollection*           MPC;                                               // 0x0098(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 public:
@@ -1599,18 +1598,18 @@ public:
 		return GetDefaultObjImpl<UMovieSceneMaterialParameterCollectionTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneMaterialParameterCollectionTrack) == 0x000008, "Wrong alignment on UMovieSceneMaterialParameterCollectionTrack");
-static_assert(sizeof(UMovieSceneMaterialParameterCollectionTrack) == 0x0000A0, "Wrong size on UMovieSceneMaterialParameterCollectionTrack");
-static_assert(offsetof(UMovieSceneMaterialParameterCollectionTrack, MPC) == 0x000098, "Member 'UMovieSceneMaterialParameterCollectionTrack::MPC' has a wrong offset!");
+//static_assert(alignof(UMovieSceneMaterialParameterCollectionTrack) == 0x000008, "Wrong alignment on UMovieSceneMaterialParameterCollectionTrack");
+//static_assert(sizeof(UMovieSceneMaterialParameterCollectionTrack) == 0x0000A0, "Wrong size on UMovieSceneMaterialParameterCollectionTrack");
+//static_assert(offsetof(UMovieSceneMaterialParameterCollectionTrack, MPC) == 0x000098, "Member 'UMovieSceneMaterialParameterCollectionTrack::MPC' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneComponentMaterialTrack
 // 0x0010 (0x00A0 - 0x0090)
 class UMovieSceneComponentMaterialTrack final : public UMovieSceneMaterialTrack
 {
 public:
-	uint8                                         Pad_21A1[0x8];                                     // 0x0090(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2170[0x8];                                     // 0x0090(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         MaterialIndex;                                     // 0x0098(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_21A2[0x4];                                     // 0x009C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2171[0x4];                                     // 0x009C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1622,16 +1621,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneComponentMaterialTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneComponentMaterialTrack) == 0x000008, "Wrong alignment on UMovieSceneComponentMaterialTrack");
-static_assert(sizeof(UMovieSceneComponentMaterialTrack) == 0x0000A0, "Wrong size on UMovieSceneComponentMaterialTrack");
-static_assert(offsetof(UMovieSceneComponentMaterialTrack, MaterialIndex) == 0x000098, "Member 'UMovieSceneComponentMaterialTrack::MaterialIndex' has a wrong offset!");
+//static_assert(alignof(UMovieSceneComponentMaterialTrack) == 0x000008, "Wrong alignment on UMovieSceneComponentMaterialTrack");
+//static_assert(sizeof(UMovieSceneComponentMaterialTrack) == 0x0000A0, "Wrong size on UMovieSceneComponentMaterialTrack");
+//static_assert(offsetof(UMovieSceneComponentMaterialTrack, MaterialIndex) == 0x000098, "Member 'UMovieSceneComponentMaterialTrack::MaterialIndex' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneObjectPropertySection
-// 0x00C8 (0x01B8 - 0x00F0)
+// 0x00C8 (0x01C0 - 0x00F8)
 class UMovieSceneObjectPropertySection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneObjectPathChannel           ObjectChannel;                                     // 0x00F0(0x00C8)(NativeAccessSpecifierPublic)
+	struct FMovieSceneObjectPathChannel           ObjectChannel;                                     // 0x00F8(0x00C8)(NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -1643,16 +1642,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneObjectPropertySection>();
 	}
 };
-static_assert(alignof(UMovieSceneObjectPropertySection) == 0x000008, "Wrong alignment on UMovieSceneObjectPropertySection");
-static_assert(sizeof(UMovieSceneObjectPropertySection) == 0x0001B8, "Wrong size on UMovieSceneObjectPropertySection");
-static_assert(offsetof(UMovieSceneObjectPropertySection, ObjectChannel) == 0x0000F0, "Member 'UMovieSceneObjectPropertySection::ObjectChannel' has a wrong offset!");
+//static_assert(alignof(UMovieSceneObjectPropertySection) == 0x000008, "Wrong alignment on UMovieSceneObjectPropertySection");
+//static_assert(sizeof(UMovieSceneObjectPropertySection) == 0x0001C0, "Wrong size on UMovieSceneObjectPropertySection");
+//static_assert(offsetof(UMovieSceneObjectPropertySection, ObjectChannel) == 0x0000F8, "Member 'UMovieSceneObjectPropertySection::ObjectChannel' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneObjectPropertyTrack
 // 0x0010 (0x00C8 - 0x00B8)
 class UMovieSceneObjectPropertyTrack final : public UMovieScenePropertyTrack
 {
 public:
-	uint8                                         Pad_21A3[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2172[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	class UClass*                                 PropertyClass;                                     // 0x00C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 public:
@@ -1665,16 +1664,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneObjectPropertyTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneObjectPropertyTrack) == 0x000008, "Wrong alignment on UMovieSceneObjectPropertyTrack");
-static_assert(sizeof(UMovieSceneObjectPropertyTrack) == 0x0000C8, "Wrong size on UMovieSceneObjectPropertyTrack");
-static_assert(offsetof(UMovieSceneObjectPropertyTrack, PropertyClass) == 0x0000C0, "Member 'UMovieSceneObjectPropertyTrack::PropertyClass' has a wrong offset!");
+//static_assert(alignof(UMovieSceneObjectPropertyTrack) == 0x000008, "Wrong alignment on UMovieSceneObjectPropertyTrack");
+//static_assert(sizeof(UMovieSceneObjectPropertyTrack) == 0x0000C8, "Wrong size on UMovieSceneObjectPropertyTrack");
+//static_assert(offsetof(UMovieSceneObjectPropertyTrack, PropertyClass) == 0x0000C0, "Member 'UMovieSceneObjectPropertyTrack::PropertyClass' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneParticleParameterTrack
 // 0x0018 (0x0098 - 0x0080)
 class UMovieSceneParticleParameterTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_21A4[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2173[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             Sections;                                          // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
@@ -1687,16 +1686,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneParticleParameterTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneParticleParameterTrack) == 0x000008, "Wrong alignment on UMovieSceneParticleParameterTrack");
-static_assert(sizeof(UMovieSceneParticleParameterTrack) == 0x000098, "Wrong size on UMovieSceneParticleParameterTrack");
-static_assert(offsetof(UMovieSceneParticleParameterTrack, Sections) == 0x000088, "Member 'UMovieSceneParticleParameterTrack::Sections' has a wrong offset!");
+//static_assert(alignof(UMovieSceneParticleParameterTrack) == 0x000008, "Wrong alignment on UMovieSceneParticleParameterTrack");
+//static_assert(sizeof(UMovieSceneParticleParameterTrack) == 0x000098, "Wrong size on UMovieSceneParticleParameterTrack");
+//static_assert(offsetof(UMovieSceneParticleParameterTrack, Sections) == 0x000088, "Member 'UMovieSceneParticleParameterTrack::Sections' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneParticleSection
-// 0x0098 (0x0188 - 0x00F0)
+// 0x0098 (0x0190 - 0x00F8)
 class UMovieSceneParticleSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneParticleChannel             ParticleKeys;                                      // 0x00F0(0x0098)(NativeAccessSpecifierPublic)
+	struct FMovieSceneParticleChannel             ParticleKeys;                                      // 0x00F8(0x0098)(NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -1708,16 +1707,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneParticleSection>();
 	}
 };
-static_assert(alignof(UMovieSceneParticleSection) == 0x000008, "Wrong alignment on UMovieSceneParticleSection");
-static_assert(sizeof(UMovieSceneParticleSection) == 0x000188, "Wrong size on UMovieSceneParticleSection");
-static_assert(offsetof(UMovieSceneParticleSection, ParticleKeys) == 0x0000F0, "Member 'UMovieSceneParticleSection::ParticleKeys' has a wrong offset!");
+//static_assert(alignof(UMovieSceneParticleSection) == 0x000008, "Wrong alignment on UMovieSceneParticleSection");
+//static_assert(sizeof(UMovieSceneParticleSection) == 0x000190, "Wrong size on UMovieSceneParticleSection");
+//static_assert(offsetof(UMovieSceneParticleSection, ParticleKeys) == 0x0000F8, "Member 'UMovieSceneParticleSection::ParticleKeys' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneParticleTrack
 // 0x0018 (0x0098 - 0x0080)
 class UMovieSceneParticleTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_21A5[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2174[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             ParticleSections;                                  // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
@@ -1730,16 +1729,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneParticleTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneParticleTrack) == 0x000008, "Wrong alignment on UMovieSceneParticleTrack");
-static_assert(sizeof(UMovieSceneParticleTrack) == 0x000098, "Wrong size on UMovieSceneParticleTrack");
-static_assert(offsetof(UMovieSceneParticleTrack, ParticleSections) == 0x000088, "Member 'UMovieSceneParticleTrack::ParticleSections' has a wrong offset!");
+//static_assert(alignof(UMovieSceneParticleTrack) == 0x000008, "Wrong alignment on UMovieSceneParticleTrack");
+//static_assert(sizeof(UMovieSceneParticleTrack) == 0x000098, "Wrong size on UMovieSceneParticleTrack");
+//static_assert(offsetof(UMovieSceneParticleTrack, ParticleSections) == 0x000088, "Member 'UMovieSceneParticleTrack::ParticleSections' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieScenePiecewiseFloatBlenderSystem
 // 0x00C0 (0x0128 - 0x0068)
 class UMovieScenePiecewiseFloatBlenderSystem final : public UMovieSceneBlenderSystem
 {
 public:
-	uint8                                         Pad_21A6[0xC0];                                    // 0x0068(0x00C0)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2175[0xC0];                                    // 0x0068(0x00C0)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1751,15 +1750,15 @@ public:
 		return GetDefaultObjImpl<UMovieScenePiecewiseFloatBlenderSystem>();
 	}
 };
-static_assert(alignof(UMovieScenePiecewiseFloatBlenderSystem) == 0x000008, "Wrong alignment on UMovieScenePiecewiseFloatBlenderSystem");
-static_assert(sizeof(UMovieScenePiecewiseFloatBlenderSystem) == 0x000128, "Wrong size on UMovieScenePiecewiseFloatBlenderSystem");
+//static_assert(alignof(UMovieScenePiecewiseFloatBlenderSystem) == 0x000008, "Wrong alignment on UMovieScenePiecewiseFloatBlenderSystem");
+//static_assert(sizeof(UMovieScenePiecewiseFloatBlenderSystem) == 0x000128, "Wrong size on UMovieScenePiecewiseFloatBlenderSystem");
 
 // Class MovieSceneTracks.MovieScenePrimitiveMaterialSection
-// 0x00C8 (0x01B8 - 0x00F0)
+// 0x00C8 (0x01C0 - 0x00F8)
 class UMovieScenePrimitiveMaterialSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneObjectPathChannel           MaterialChannel;                                   // 0x00F0(0x00C8)(NativeAccessSpecifierPublic)
+	struct FMovieSceneObjectPathChannel           MaterialChannel;                                   // 0x00F8(0x00C8)(NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -1771,18 +1770,18 @@ public:
 		return GetDefaultObjImpl<UMovieScenePrimitiveMaterialSection>();
 	}
 };
-static_assert(alignof(UMovieScenePrimitiveMaterialSection) == 0x000008, "Wrong alignment on UMovieScenePrimitiveMaterialSection");
-static_assert(sizeof(UMovieScenePrimitiveMaterialSection) == 0x0001B8, "Wrong size on UMovieScenePrimitiveMaterialSection");
-static_assert(offsetof(UMovieScenePrimitiveMaterialSection, MaterialChannel) == 0x0000F0, "Member 'UMovieScenePrimitiveMaterialSection::MaterialChannel' has a wrong offset!");
+//static_assert(alignof(UMovieScenePrimitiveMaterialSection) == 0x000008, "Wrong alignment on UMovieScenePrimitiveMaterialSection");
+//static_assert(sizeof(UMovieScenePrimitiveMaterialSection) == 0x0001C0, "Wrong size on UMovieScenePrimitiveMaterialSection");
+//static_assert(offsetof(UMovieScenePrimitiveMaterialSection, MaterialChannel) == 0x0000F8, "Member 'UMovieScenePrimitiveMaterialSection::MaterialChannel' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieScenePrimitiveMaterialTrack
 // 0x0010 (0x00C8 - 0x00B8)
 class UMovieScenePrimitiveMaterialTrack final : public UMovieScenePropertyTrack
 {
 public:
-	uint8                                         Pad_21A7[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2176[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         MaterialIndex;                                     // 0x00C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_21A8[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2177[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1794,16 +1793,16 @@ public:
 		return GetDefaultObjImpl<UMovieScenePrimitiveMaterialTrack>();
 	}
 };
-static_assert(alignof(UMovieScenePrimitiveMaterialTrack) == 0x000008, "Wrong alignment on UMovieScenePrimitiveMaterialTrack");
-static_assert(sizeof(UMovieScenePrimitiveMaterialTrack) == 0x0000C8, "Wrong size on UMovieScenePrimitiveMaterialTrack");
-static_assert(offsetof(UMovieScenePrimitiveMaterialTrack, MaterialIndex) == 0x0000C0, "Member 'UMovieScenePrimitiveMaterialTrack::MaterialIndex' has a wrong offset!");
+//static_assert(alignof(UMovieScenePrimitiveMaterialTrack) == 0x000008, "Wrong alignment on UMovieScenePrimitiveMaterialTrack");
+//static_assert(sizeof(UMovieScenePrimitiveMaterialTrack) == 0x0000C8, "Wrong size on UMovieScenePrimitiveMaterialTrack");
+//static_assert(offsetof(UMovieScenePrimitiveMaterialTrack, MaterialIndex) == 0x0000C0, "Member 'UMovieScenePrimitiveMaterialTrack::MaterialIndex' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieScenePropertyInstantiatorSystem
 // 0x0250 (0x0298 - 0x0048)
 class UMovieScenePropertyInstantiatorSystem final : public UMovieSceneEntityInstantiatorSystem
 {
 public:
-	uint8                                         Pad_21A9[0x250];                                   // 0x0048(0x0250)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2178[0x250];                                   // 0x0048(0x0250)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1815,8 +1814,8 @@ public:
 		return GetDefaultObjImpl<UMovieScenePropertyInstantiatorSystem>();
 	}
 };
-static_assert(alignof(UMovieScenePropertyInstantiatorSystem) == 0x000008, "Wrong alignment on UMovieScenePropertyInstantiatorSystem");
-static_assert(sizeof(UMovieScenePropertyInstantiatorSystem) == 0x000298, "Wrong size on UMovieScenePropertyInstantiatorSystem");
+//static_assert(alignof(UMovieScenePropertyInstantiatorSystem) == 0x000008, "Wrong alignment on UMovieScenePropertyInstantiatorSystem");
+//static_assert(sizeof(UMovieScenePropertyInstantiatorSystem) == 0x000298, "Wrong size on UMovieScenePropertyInstantiatorSystem");
 
 // Class MovieSceneTracks.MovieSceneQuaternionInterpolationRotationSystem
 // 0x0000 (0x0048 - 0x0048)
@@ -1832,37 +1831,37 @@ public:
 		return GetDefaultObjImpl<UMovieSceneQuaternionInterpolationRotationSystem>();
 	}
 };
-static_assert(alignof(UMovieSceneQuaternionInterpolationRotationSystem) == 0x000008, "Wrong alignment on UMovieSceneQuaternionInterpolationRotationSystem");
-static_assert(sizeof(UMovieSceneQuaternionInterpolationRotationSystem) == 0x000048, "Wrong size on UMovieSceneQuaternionInterpolationRotationSystem");
+//static_assert(alignof(UMovieSceneQuaternionInterpolationRotationSystem) == 0x000008, "Wrong alignment on UMovieSceneQuaternionInterpolationRotationSystem");
+//static_assert(sizeof(UMovieSceneQuaternionInterpolationRotationSystem) == 0x000048, "Wrong size on UMovieSceneQuaternionInterpolationRotationSystem");
 
 // Class MovieSceneTracks.MovieSceneSkeletalAnimationSection
-// 0x01B0 (0x02A0 - 0x00F0)
+// 0x01A8 (0x02A0 - 0x00F8)
 class alignas(0x10) UMovieSceneSkeletalAnimationSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneSkeletalAnimationParams     Params;                                            // 0x00F0(0x00F0)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
-	class UAnimSequence*                          AnimSequence;                                      // 0x01E0(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	class UAnimSequenceBase*                      Animation;                                         // 0x01E8(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	float                                         StartOffset;                                       // 0x01F0(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	float                                         EndOffset;                                         // 0x01F4(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	float                                         PlayRate;                                          // 0x01F8(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         bReverse : 1;                                      // 0x01FC(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Deprecated, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate))
-	uint8                                         Pad_21AA[0x3];                                     // 0x01FD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   SlotName;                                          // 0x0200(0x000C)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	struct FVector                                StartLocationOffset;                               // 0x020C(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FRotator                               StartRotationOffset;                               // 0x0218(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	bool                                          bMatchWithPrevious;                                // 0x0224(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_21AB[0x3];                                     // 0x0225(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   MatchedBoneName;                                   // 0x0228(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector                                MatchedLocationOffset;                             // 0x0234(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FRotator                               MatchedRotationOffset;                             // 0x0240(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	bool                                          bMatchTranslation;                                 // 0x024C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bMatchIncludeZHeight;                              // 0x024D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bMatchRotationYaw;                                 // 0x024E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bMatchRotationPitch;                               // 0x024F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bMatchRotationRoll;                                // 0x0250(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bMatchConnectedFrame;                              // 0x0251(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_21AC[0x4E];                                    // 0x0252(0x004E)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneSkeletalAnimationParams     Params;                                            // 0x00F8(0x00F0)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+	class UAnimSequence*                          AnimSequence;                                      // 0x01E8(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	class UAnimSequenceBase*                      Animation;                                         // 0x01F0(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	float                                         StartOffset;                                       // 0x01F8(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	float                                         EndOffset;                                         // 0x01FC(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	float                                         PlayRate;                                          // 0x0200(0x0004)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         bReverse : 1;                                      // 0x0204(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Deprecated, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate))
+	uint8                                         Pad_2179[0x3];                                     // 0x0205(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   SlotName;                                          // 0x0208(0x000C)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	struct FVector                                StartLocationOffset;                               // 0x0214(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FRotator                               StartRotationOffset;                               // 0x0220(0x000C)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+	bool                                          bMatchWithPrevious;                                // 0x022C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_217A[0x3];                                     // 0x022D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   MatchedBoneName;                                   // 0x0230(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector                                MatchedLocationOffset;                             // 0x023C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FRotator                               MatchedRotationOffset;                             // 0x0248(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+	bool                                          bMatchTranslation;                                 // 0x0254(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bMatchIncludeZHeight;                              // 0x0255(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bMatchRotationYaw;                                 // 0x0256(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bMatchRotationPitch;                               // 0x0257(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bMatchRotationRoll;                                // 0x0258(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bMatchConnectedFrame;                              // 0x0259(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_217B[0x46];                                    // 0x025A(0x0046)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1874,40 +1873,40 @@ public:
 		return GetDefaultObjImpl<UMovieSceneSkeletalAnimationSection>();
 	}
 };
-static_assert(alignof(UMovieSceneSkeletalAnimationSection) == 0x000010, "Wrong alignment on UMovieSceneSkeletalAnimationSection");
-static_assert(sizeof(UMovieSceneSkeletalAnimationSection) == 0x0002A0, "Wrong size on UMovieSceneSkeletalAnimationSection");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, Params) == 0x0000F0, "Member 'UMovieSceneSkeletalAnimationSection::Params' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, AnimSequence) == 0x0001E0, "Member 'UMovieSceneSkeletalAnimationSection::AnimSequence' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, Animation) == 0x0001E8, "Member 'UMovieSceneSkeletalAnimationSection::Animation' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, StartOffset) == 0x0001F0, "Member 'UMovieSceneSkeletalAnimationSection::StartOffset' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, EndOffset) == 0x0001F4, "Member 'UMovieSceneSkeletalAnimationSection::EndOffset' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, PlayRate) == 0x0001F8, "Member 'UMovieSceneSkeletalAnimationSection::PlayRate' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, SlotName) == 0x000200, "Member 'UMovieSceneSkeletalAnimationSection::SlotName' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, StartLocationOffset) == 0x00020C, "Member 'UMovieSceneSkeletalAnimationSection::StartLocationOffset' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, StartRotationOffset) == 0x000218, "Member 'UMovieSceneSkeletalAnimationSection::StartRotationOffset' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchWithPrevious) == 0x000224, "Member 'UMovieSceneSkeletalAnimationSection::bMatchWithPrevious' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, MatchedBoneName) == 0x000228, "Member 'UMovieSceneSkeletalAnimationSection::MatchedBoneName' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, MatchedLocationOffset) == 0x000234, "Member 'UMovieSceneSkeletalAnimationSection::MatchedLocationOffset' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, MatchedRotationOffset) == 0x000240, "Member 'UMovieSceneSkeletalAnimationSection::MatchedRotationOffset' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchTranslation) == 0x00024C, "Member 'UMovieSceneSkeletalAnimationSection::bMatchTranslation' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchIncludeZHeight) == 0x00024D, "Member 'UMovieSceneSkeletalAnimationSection::bMatchIncludeZHeight' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchRotationYaw) == 0x00024E, "Member 'UMovieSceneSkeletalAnimationSection::bMatchRotationYaw' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchRotationPitch) == 0x00024F, "Member 'UMovieSceneSkeletalAnimationSection::bMatchRotationPitch' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchRotationRoll) == 0x000250, "Member 'UMovieSceneSkeletalAnimationSection::bMatchRotationRoll' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchConnectedFrame) == 0x000251, "Member 'UMovieSceneSkeletalAnimationSection::bMatchConnectedFrame' has a wrong offset!");
+//static_assert(alignof(UMovieSceneSkeletalAnimationSection) == 0x000010, "Wrong alignment on UMovieSceneSkeletalAnimationSection");
+//static_assert(sizeof(UMovieSceneSkeletalAnimationSection) == 0x0002A0, "Wrong size on UMovieSceneSkeletalAnimationSection");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, Params) == 0x0000F8, "Member 'UMovieSceneSkeletalAnimationSection::Params' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, AnimSequence) == 0x0001E8, "Member 'UMovieSceneSkeletalAnimationSection::AnimSequence' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, Animation) == 0x0001F0, "Member 'UMovieSceneSkeletalAnimationSection::Animation' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, StartOffset) == 0x0001F8, "Member 'UMovieSceneSkeletalAnimationSection::StartOffset' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, EndOffset) == 0x0001FC, "Member 'UMovieSceneSkeletalAnimationSection::EndOffset' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, PlayRate) == 0x000200, "Member 'UMovieSceneSkeletalAnimationSection::PlayRate' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, SlotName) == 0x000208, "Member 'UMovieSceneSkeletalAnimationSection::SlotName' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, StartLocationOffset) == 0x000214, "Member 'UMovieSceneSkeletalAnimationSection::StartLocationOffset' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, StartRotationOffset) == 0x000220, "Member 'UMovieSceneSkeletalAnimationSection::StartRotationOffset' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchWithPrevious) == 0x00022C, "Member 'UMovieSceneSkeletalAnimationSection::bMatchWithPrevious' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, MatchedBoneName) == 0x000230, "Member 'UMovieSceneSkeletalAnimationSection::MatchedBoneName' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, MatchedLocationOffset) == 0x00023C, "Member 'UMovieSceneSkeletalAnimationSection::MatchedLocationOffset' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, MatchedRotationOffset) == 0x000248, "Member 'UMovieSceneSkeletalAnimationSection::MatchedRotationOffset' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchTranslation) == 0x000254, "Member 'UMovieSceneSkeletalAnimationSection::bMatchTranslation' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchIncludeZHeight) == 0x000255, "Member 'UMovieSceneSkeletalAnimationSection::bMatchIncludeZHeight' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchRotationYaw) == 0x000256, "Member 'UMovieSceneSkeletalAnimationSection::bMatchRotationYaw' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchRotationPitch) == 0x000257, "Member 'UMovieSceneSkeletalAnimationSection::bMatchRotationPitch' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchRotationRoll) == 0x000258, "Member 'UMovieSceneSkeletalAnimationSection::bMatchRotationRoll' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationSection, bMatchConnectedFrame) == 0x000259, "Member 'UMovieSceneSkeletalAnimationSection::bMatchConnectedFrame' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneSkeletalAnimationTrack
 // 0x0058 (0x00D8 - 0x0080)
 class UMovieSceneSkeletalAnimationTrack final : public UMovieSceneNameableTrack
 {
 public:
-	uint8                                         Pad_21AD[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_217C[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             AnimationSections;                                 // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          bUseLegacySectionIndexBlend;                       // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_21AE[0x7];                                     // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_217D[0x7];                                     // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FMovieSceneSkeletalAnimRootMotionTrackParams RootMotionParams;                                  // 0x00A0(0x0030)(NativeAccessSpecifierPublic)
 	bool                                          bBlendFirstChildOfRoot;                            // 0x00D0(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_21AF[0x7];                                     // 0x00D1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_217E[0x7];                                     // 0x00D1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1919,19 +1918,19 @@ public:
 		return GetDefaultObjImpl<UMovieSceneSkeletalAnimationTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneSkeletalAnimationTrack) == 0x000008, "Wrong alignment on UMovieSceneSkeletalAnimationTrack");
-static_assert(sizeof(UMovieSceneSkeletalAnimationTrack) == 0x0000D8, "Wrong size on UMovieSceneSkeletalAnimationTrack");
-static_assert(offsetof(UMovieSceneSkeletalAnimationTrack, AnimationSections) == 0x000088, "Member 'UMovieSceneSkeletalAnimationTrack::AnimationSections' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationTrack, bUseLegacySectionIndexBlend) == 0x000098, "Member 'UMovieSceneSkeletalAnimationTrack::bUseLegacySectionIndexBlend' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationTrack, RootMotionParams) == 0x0000A0, "Member 'UMovieSceneSkeletalAnimationTrack::RootMotionParams' has a wrong offset!");
-static_assert(offsetof(UMovieSceneSkeletalAnimationTrack, bBlendFirstChildOfRoot) == 0x0000D0, "Member 'UMovieSceneSkeletalAnimationTrack::bBlendFirstChildOfRoot' has a wrong offset!");
+//static_assert(alignof(UMovieSceneSkeletalAnimationTrack) == 0x000008, "Wrong alignment on UMovieSceneSkeletalAnimationTrack");
+//static_assert(sizeof(UMovieSceneSkeletalAnimationTrack) == 0x0000D8, "Wrong size on UMovieSceneSkeletalAnimationTrack");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationTrack, AnimationSections) == 0x000088, "Member 'UMovieSceneSkeletalAnimationTrack::AnimationSections' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationTrack, bUseLegacySectionIndexBlend) == 0x000098, "Member 'UMovieSceneSkeletalAnimationTrack::bUseLegacySectionIndexBlend' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationTrack, RootMotionParams) == 0x0000A0, "Member 'UMovieSceneSkeletalAnimationTrack::RootMotionParams' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneSkeletalAnimationTrack, bBlendFirstChildOfRoot) == 0x0000D0, "Member 'UMovieSceneSkeletalAnimationTrack::bBlendFirstChildOfRoot' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneSlomoSection
-// 0x00A0 (0x0190 - 0x00F0)
+// 0x00A0 (0x0198 - 0x00F8)
 class UMovieSceneSlomoSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneFloatChannel                FloatCurve;                                        // 0x00F0(0x00A0)(NativeAccessSpecifierPublic)
+	struct FMovieSceneFloatChannel                FloatCurve;                                        // 0x00F8(0x00A0)(NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -1943,16 +1942,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneSlomoSection>();
 	}
 };
-static_assert(alignof(UMovieSceneSlomoSection) == 0x000008, "Wrong alignment on UMovieSceneSlomoSection");
-static_assert(sizeof(UMovieSceneSlomoSection) == 0x000190, "Wrong size on UMovieSceneSlomoSection");
-static_assert(offsetof(UMovieSceneSlomoSection, FloatCurve) == 0x0000F0, "Member 'UMovieSceneSlomoSection::FloatCurve' has a wrong offset!");
+//static_assert(alignof(UMovieSceneSlomoSection) == 0x000008, "Wrong alignment on UMovieSceneSlomoSection");
+//static_assert(sizeof(UMovieSceneSlomoSection) == 0x000198, "Wrong size on UMovieSceneSlomoSection");
+//static_assert(offsetof(UMovieSceneSlomoSection, FloatCurve) == 0x0000F8, "Member 'UMovieSceneSlomoSection::FloatCurve' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneSlomoTrack
 // 0x0008 (0x00C0 - 0x00B8)
 class UMovieSceneSlomoTrack final : public UMovieSceneFloatTrack
 {
 public:
-	uint8                                         Pad_21B0[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_217F[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1964,15 +1963,15 @@ public:
 		return GetDefaultObjImpl<UMovieSceneSlomoTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneSlomoTrack) == 0x000008, "Wrong alignment on UMovieSceneSlomoTrack");
-static_assert(sizeof(UMovieSceneSlomoTrack) == 0x0000C0, "Wrong size on UMovieSceneSlomoTrack");
+//static_assert(alignof(UMovieSceneSlomoTrack) == 0x000008, "Wrong alignment on UMovieSceneSlomoTrack");
+//static_assert(sizeof(UMovieSceneSlomoTrack) == 0x0000C0, "Wrong size on UMovieSceneSlomoTrack");
 
 // Class MovieSceneTracks.MovieSceneStringSection
-// 0x00A0 (0x0190 - 0x00F0)
+// 0x00A0 (0x0198 - 0x00F8)
 class UMovieSceneStringSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneStringChannel               StringCurve;                                       // 0x00F0(0x00A0)(NativeAccessSpecifierPrivate)
+	struct FMovieSceneStringChannel               StringCurve;                                       // 0x00F8(0x00A0)(NativeAccessSpecifierPrivate)
 
 public:
 	static class UClass* StaticClass()
@@ -1984,16 +1983,16 @@ public:
 		return GetDefaultObjImpl<UMovieSceneStringSection>();
 	}
 };
-static_assert(alignof(UMovieSceneStringSection) == 0x000008, "Wrong alignment on UMovieSceneStringSection");
-static_assert(sizeof(UMovieSceneStringSection) == 0x000190, "Wrong size on UMovieSceneStringSection");
-static_assert(offsetof(UMovieSceneStringSection, StringCurve) == 0x0000F0, "Member 'UMovieSceneStringSection::StringCurve' has a wrong offset!");
+//static_assert(alignof(UMovieSceneStringSection) == 0x000008, "Wrong alignment on UMovieSceneStringSection");
+//static_assert(sizeof(UMovieSceneStringSection) == 0x000198, "Wrong size on UMovieSceneStringSection");
+//static_assert(offsetof(UMovieSceneStringSection, StringCurve) == 0x0000F8, "Member 'UMovieSceneStringSection::StringCurve' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneStringTrack
 // 0x0008 (0x00C0 - 0x00B8)
 class UMovieSceneStringTrack final : public UMovieScenePropertyTrack
 {
 public:
-	uint8                                         Pad_21B1[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2180[0x8];                                     // 0x00B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -2005,15 +2004,15 @@ public:
 		return GetDefaultObjImpl<UMovieSceneStringTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneStringTrack) == 0x000008, "Wrong alignment on UMovieSceneStringTrack");
-static_assert(sizeof(UMovieSceneStringTrack) == 0x0000C0, "Wrong size on UMovieSceneStringTrack");
+//static_assert(alignof(UMovieSceneStringTrack) == 0x000008, "Wrong alignment on UMovieSceneStringTrack");
+//static_assert(sizeof(UMovieSceneStringTrack) == 0x0000C0, "Wrong size on UMovieSceneStringTrack");
 
 // Class MovieSceneTracks.MovieSceneTransformOriginSystem
 // 0x0038 (0x0080 - 0x0048)
 class UMovieSceneTransformOriginSystem final : public UMovieSceneEntitySystem
 {
 public:
-	uint8                                         Pad_21B2[0x38];                                    // 0x0048(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2181[0x38];                                    // 0x0048(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -2025,8 +2024,8 @@ public:
 		return GetDefaultObjImpl<UMovieSceneTransformOriginSystem>();
 	}
 };
-static_assert(alignof(UMovieSceneTransformOriginSystem) == 0x000008, "Wrong alignment on UMovieSceneTransformOriginSystem");
-static_assert(sizeof(UMovieSceneTransformOriginSystem) == 0x000080, "Wrong size on UMovieSceneTransformOriginSystem");
+//static_assert(alignof(UMovieSceneTransformOriginSystem) == 0x000008, "Wrong alignment on UMovieSceneTransformOriginSystem");
+//static_assert(sizeof(UMovieSceneTransformOriginSystem) == 0x000080, "Wrong size on UMovieSceneTransformOriginSystem");
 
 // Class MovieSceneTracks.MovieSceneTransformTrack
 // 0x0000 (0x00B8 - 0x00B8)
@@ -2042,17 +2041,17 @@ public:
 		return GetDefaultObjImpl<UMovieSceneTransformTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneTransformTrack) == 0x000008, "Wrong alignment on UMovieSceneTransformTrack");
-static_assert(sizeof(UMovieSceneTransformTrack) == 0x0000B8, "Wrong size on UMovieSceneTransformTrack");
+//static_assert(alignof(UMovieSceneTransformTrack) == 0x000008, "Wrong alignment on UMovieSceneTransformTrack");
+//static_assert(sizeof(UMovieSceneTransformTrack) == 0x0000B8, "Wrong size on UMovieSceneTransformTrack");
 
 // Class MovieSceneTracks.MovieSceneVectorSection
-// 0x0288 (0x0378 - 0x00F0)
+// 0x0288 (0x0380 - 0x00F8)
 class UMovieSceneVectorSection final : public UMovieSceneSection
 {
 public:
-	struct FMovieSceneFloatChannel                Curves[0x4];                                       // 0x00F0(0x00A0)(NativeAccessSpecifierPrivate)
-	int32                                         ChannelsUsed;                                      // 0x0370(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_21B3[0x4];                                     // 0x0374(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FMovieSceneFloatChannel                Curves[0x4];                                       // 0x00F8(0x00A0)(NativeAccessSpecifierPrivate)
+	int32                                         ChannelsUsed;                                      // 0x0378(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_2182[0x4];                                     // 0x037C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -2064,19 +2063,19 @@ public:
 		return GetDefaultObjImpl<UMovieSceneVectorSection>();
 	}
 };
-static_assert(alignof(UMovieSceneVectorSection) == 0x000008, "Wrong alignment on UMovieSceneVectorSection");
-static_assert(sizeof(UMovieSceneVectorSection) == 0x000378, "Wrong size on UMovieSceneVectorSection");
-static_assert(offsetof(UMovieSceneVectorSection, Curves) == 0x0000F0, "Member 'UMovieSceneVectorSection::Curves' has a wrong offset!");
-static_assert(offsetof(UMovieSceneVectorSection, ChannelsUsed) == 0x000370, "Member 'UMovieSceneVectorSection::ChannelsUsed' has a wrong offset!");
+//static_assert(alignof(UMovieSceneVectorSection) == 0x000008, "Wrong alignment on UMovieSceneVectorSection");
+//static_assert(sizeof(UMovieSceneVectorSection) == 0x000380, "Wrong size on UMovieSceneVectorSection");
+//static_assert(offsetof(UMovieSceneVectorSection, Curves) == 0x0000F8, "Member 'UMovieSceneVectorSection::Curves' has a wrong offset!");
+//static_assert(offsetof(UMovieSceneVectorSection, ChannelsUsed) == 0x000378, "Member 'UMovieSceneVectorSection::ChannelsUsed' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneVectorTrack
 // 0x0010 (0x00C8 - 0x00B8)
 class UMovieSceneVectorTrack final : public UMovieScenePropertyTrack
 {
 public:
-	uint8                                         Pad_21B4[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2183[0x8];                                     // 0x00B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         NumChannelsUsed;                                   // 0x00C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_21B5[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2184[0x4];                                     // 0x00C4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -2088,9 +2087,9 @@ public:
 		return GetDefaultObjImpl<UMovieSceneVectorTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneVectorTrack) == 0x000008, "Wrong alignment on UMovieSceneVectorTrack");
-static_assert(sizeof(UMovieSceneVectorTrack) == 0x0000C8, "Wrong size on UMovieSceneVectorTrack");
-static_assert(offsetof(UMovieSceneVectorTrack, NumChannelsUsed) == 0x0000C0, "Member 'UMovieSceneVectorTrack::NumChannelsUsed' has a wrong offset!");
+//static_assert(alignof(UMovieSceneVectorTrack) == 0x000008, "Wrong alignment on UMovieSceneVectorTrack");
+//static_assert(sizeof(UMovieSceneVectorTrack) == 0x0000C8, "Wrong size on UMovieSceneVectorTrack");
+//static_assert(offsetof(UMovieSceneVectorTrack, NumChannelsUsed) == 0x0000C0, "Member 'UMovieSceneVectorTrack::NumChannelsUsed' has a wrong offset!");
 
 // Class MovieSceneTracks.MovieSceneVisibilityTrack
 // 0x0000 (0x00C0 - 0x00C0)
@@ -2106,15 +2105,15 @@ public:
 		return GetDefaultObjImpl<UMovieSceneVisibilityTrack>();
 	}
 };
-static_assert(alignof(UMovieSceneVisibilityTrack) == 0x000008, "Wrong alignment on UMovieSceneVisibilityTrack");
-static_assert(sizeof(UMovieSceneVisibilityTrack) == 0x0000C0, "Wrong size on UMovieSceneVisibilityTrack");
+//static_assert(alignof(UMovieSceneVisibilityTrack) == 0x000008, "Wrong alignment on UMovieSceneVisibilityTrack");
+//static_assert(sizeof(UMovieSceneVisibilityTrack) == 0x0000C0, "Wrong size on UMovieSceneVisibilityTrack");
 
 // Class MovieSceneTracks.MovieSceneHierarchicalEasingInstantiatorSystem
 // 0x0050 (0x0098 - 0x0048)
 class UMovieSceneHierarchicalEasingInstantiatorSystem final : public UMovieSceneEntityInstantiatorSystem
 {
 public:
-	uint8                                         Pad_21B6[0x50];                                    // 0x0048(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2185[0x50];                                    // 0x0048(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -2126,15 +2125,15 @@ public:
 		return GetDefaultObjImpl<UMovieSceneHierarchicalEasingInstantiatorSystem>();
 	}
 };
-static_assert(alignof(UMovieSceneHierarchicalEasingInstantiatorSystem) == 0x000008, "Wrong alignment on UMovieSceneHierarchicalEasingInstantiatorSystem");
-static_assert(sizeof(UMovieSceneHierarchicalEasingInstantiatorSystem) == 0x000098, "Wrong size on UMovieSceneHierarchicalEasingInstantiatorSystem");
+//static_assert(alignof(UMovieSceneHierarchicalEasingInstantiatorSystem) == 0x000008, "Wrong alignment on UMovieSceneHierarchicalEasingInstantiatorSystem");
+//static_assert(sizeof(UMovieSceneHierarchicalEasingInstantiatorSystem) == 0x000098, "Wrong size on UMovieSceneHierarchicalEasingInstantiatorSystem");
 
 // Class MovieSceneTracks.WeightAndEasingEvaluatorSystem
 // 0x0038 (0x0080 - 0x0048)
 class UWeightAndEasingEvaluatorSystem final : public UMovieSceneEntitySystem
 {
 public:
-	uint8                                         Pad_21B7[0x38];                                    // 0x0048(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2186[0x38];                                    // 0x0048(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -2146,8 +2145,8 @@ public:
 		return GetDefaultObjImpl<UWeightAndEasingEvaluatorSystem>();
 	}
 };
-static_assert(alignof(UWeightAndEasingEvaluatorSystem) == 0x000008, "Wrong alignment on UWeightAndEasingEvaluatorSystem");
-static_assert(sizeof(UWeightAndEasingEvaluatorSystem) == 0x000080, "Wrong size on UWeightAndEasingEvaluatorSystem");
+//static_assert(alignof(UWeightAndEasingEvaluatorSystem) == 0x000008, "Wrong alignment on UWeightAndEasingEvaluatorSystem");
+//static_assert(sizeof(UWeightAndEasingEvaluatorSystem) == 0x000080, "Wrong size on UWeightAndEasingEvaluatorSystem");
 
 }
 

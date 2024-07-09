@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
+#include "SpinePlugin_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
-#include "Engine_classes.hpp"
 #include "UMG_classes.hpp"
-#include "SpinePlugin_structs.hpp"
-#include "ProceduralMeshComponent_classes.hpp"
+#include "Engine_classes.hpp"
 #include "SlateCore_structs.hpp"
+#include "ProceduralMeshComponent_classes.hpp"
 
 
 namespace SDK
@@ -28,10 +28,10 @@ class USpineAtlasAsset final : public UObject
 {
 public:
 	TArray<class UTexture2D*>                     AtlasPages;                                        // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_232C[0x8];                                     // 0x0040(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23A9[0x8];                                     // 0x0040(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 RawData;                                           // 0x0048(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	class FName                                   AtlasFileName;                                     // 0x0058(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_232D[0x4];                                     // 0x0064(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23AA[0x4];                                     // 0x0064(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -60,7 +60,7 @@ public:
 	bool                                          UsePosition;                                       // 0x0231(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          UseRotation;                                       // 0x0232(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          UseScale;                                          // 0x0233(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_232E[0xC];                                     // 0x0234(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23AB[0xC];                                     // 0x0234(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void BeforeUpdateWorldTransform(class USpineSkeletonComponent* Skeleton);
@@ -95,7 +95,7 @@ public:
 	bool                                          UsePosition;                                       // 0x0231(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          UseRotation;                                       // 0x0232(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          UseScale;                                          // 0x0233(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_232F[0xC];                                     // 0x0234(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23AC[0xC];                                     // 0x0234(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -127,7 +127,7 @@ public:
 	FMulticastInlineDelegateProperty_             AnimationComplete;                                 // 0x0060(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
 	FMulticastInlineDelegateProperty_             AnimationEnd;                                      // 0x0070(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
 	FMulticastInlineDelegateProperty_             AnimationDispose;                                  // 0x0080(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2330[0x8];                                     // 0x0090(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23AD[0x8];                                     // 0x0090(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	float GetAlpha();
@@ -191,7 +191,7 @@ public:
 	class USpineSkeletonDataAsset*                SkeletonData;                                      // 0x00C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	FMulticastInlineDelegateProperty_             BeforeUpdateWorldTransform;                        // 0x00D0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
 	FMulticastInlineDelegateProperty_             AfterUpdateWorldTransform;                         // 0x00E0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2331[0x28];                                    // 0x00F0(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23AE[0x28];                                    // 0x00F0(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	float GetAnimationDuration(const class FString& AnimationName);
@@ -248,10 +248,10 @@ public:
 	FMulticastInlineDelegateProperty_             AnimationDispose;                                  // 0x0168(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
 	class FString                                 PreviewAnimation;                                  // 0x0178(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 PreviewSkin;                                       // 0x0188(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_233C[0x8];                                     // 0x0198(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23B9[0x8];                                     // 0x0198(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TSet<class UTrackEntry*>                      TrackEntries;                                      // 0x01A0(0x0050)(Protected, NativeAccessSpecifierProtected)
 	bool                                          bAutoPlaying;                                      // 0x01F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_233D[0x27];                                    // 0x01F1(0x0027)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23BA[0x27];                                    // 0x01F1(0x0027)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UTrackEntry* AddAnimation(int32 TrackIndex, const class FString& AnimationName, bool Loop, float Delay);
@@ -295,7 +295,7 @@ class USpineSkeletonDataAsset final : public UObject
 {
 public:
 	float                                         DefaultMix;                                        // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2345[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23C2[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FSpineAnimationStateMixData>    MixData;                                           // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 	TArray<class FString>                         Bones;                                             // 0x0048(0x0010)(Edit, ZeroConstructor, Transient, EditConst, NativeAccessSpecifierPublic)
 	TArray<class FString>                         Slots;                                             // 0x0058(0x0010)(Edit, ZeroConstructor, Transient, EditConst, NativeAccessSpecifierPublic)
@@ -304,7 +304,7 @@ public:
 	TArray<class FString>                         Events;                                            // 0x0088(0x0010)(Edit, ZeroConstructor, Transient, EditConst, NativeAccessSpecifierPublic)
 	TArray<uint8>                                 RawData;                                           // 0x0098(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	class FName                                   SkeletonDataFileName;                              // 0x00A8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_2346[0x54];                                    // 0x00B4(0x0054)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23C3[0x54];                                    // 0x00B4(0x0054)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -345,13 +345,13 @@ public:
 	class FName                                   TextureParameterName;                              // 0x05D4(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FLinearColor                           Color;                                             // 0x05E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bCreateCollision;                                  // 0x05F0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2347[0x1F7];                                   // 0x05F1(0x01F7)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23C4[0x1F7];                                   // 0x05F1(0x01F7)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FVector>                        Vertices;                                          // 0x07E8(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	TArray<int32>                                 Indices;                                           // 0x07F8(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	TArray<struct FVector>                        Normals;                                           // 0x0808(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	TArray<struct FVector2D>                      Uvs;                                               // 0x0818(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	TArray<struct FColor>                         Colors;                                            // 0x0828(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_2348[0x8];                                     // 0x0838(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_23C5[0x8];                                     // 0x0838(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -384,41 +384,41 @@ static_assert(offsetof(USpineSkeletonRendererComponent, Uvs) == 0x000818, "Membe
 static_assert(offsetof(USpineSkeletonRendererComponent, Colors) == 0x000828, "Member 'USpineSkeletonRendererComponent::Colors' has a wrong offset!");
 
 // Class SpinePlugin.SpineWidget
-// 0x0578 (0x06A0 - 0x0128)
+// 0x0578 (0x06E8 - 0x0170)
 class USpineWidget final : public UWidget
 {
 public:
-	class FString                                 InitialSkin;                                       // 0x0128(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class USpineAtlasAsset*                       Atlas;                                             // 0x0138(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class USpineSkeletonDataAsset*                SkeletonData;                                      // 0x0140(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UMaterialInterface*                     NormalBlendMaterial;                               // 0x0148(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UMaterialInterface*                     AdditiveBlendMaterial;                             // 0x0150(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UMaterialInterface*                     MultiplyBlendMaterial;                             // 0x0158(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UMaterialInterface*                     ScreenBlendMaterial;                               // 0x0160(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FName                                   TextureParameterName;                              // 0x0168(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         DepthOffset;                                       // 0x0174(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FLinearColor                           Color;                                             // 0x0178(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FSlateBrush                            Brush;                                             // 0x0188(0x0090)(Edit, BlueprintVisible, BlueprintReadOnly, NativeAccessSpecifierPublic)
-	FMulticastInlineDelegateProperty_             BeforeUpdateWorldTransform;                        // 0x0218(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	FMulticastInlineDelegateProperty_             AfterUpdateWorldTransform;                         // 0x0228(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	FMulticastInlineDelegateProperty_             AnimationStart;                                    // 0x0238(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	FMulticastInlineDelegateProperty_             AnimationInterrupt;                                // 0x0248(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	FMulticastInlineDelegateProperty_             AnimationEvent;                                    // 0x0258(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	FMulticastInlineDelegateProperty_             AnimationComplete;                                 // 0x0268(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	FMulticastInlineDelegateProperty_             AnimationEnd;                                      // 0x0278(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	FMulticastInlineDelegateProperty_             AnimationDispose;                                  // 0x0288(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2349[0x40];                                    // 0x0298(0x0040)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInstanceDynamic*>       AtlasNormalBlendMaterials;                         // 0x02D8(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_234A[0x50];                                    // 0x02E8(0x0050)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInstanceDynamic*>       AtlasAdditiveBlendMaterials;                       // 0x0338(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_234B[0x50];                                    // 0x0348(0x0050)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInstanceDynamic*>       AtlasMultiplyBlendMaterials;                       // 0x0398(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_234C[0x50];                                    // 0x03A8(0x0050)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInstanceDynamic*>       AtlasScreenBlendMaterials;                         // 0x03F8(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_234D[0x240];                                   // 0x0408(0x0240)(Fixing Size After Last Property [ Dumper-7 ])
-	TSet<class UTrackEntry*>                      TrackEntries;                                      // 0x0648(0x0050)(Protected, NativeAccessSpecifierProtected)
-	bool                                          bAutoPlaying;                                      // 0x0698(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_234E[0x7];                                     // 0x0699(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	class FString                                 InitialSkin;                                       // 0x0170(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class USpineAtlasAsset*                       Atlas;                                             // 0x0180(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class USpineSkeletonDataAsset*                SkeletonData;                                      // 0x0188(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UMaterialInterface*                     NormalBlendMaterial;                               // 0x0190(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UMaterialInterface*                     AdditiveBlendMaterial;                             // 0x0198(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UMaterialInterface*                     MultiplyBlendMaterial;                             // 0x01A0(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UMaterialInterface*                     ScreenBlendMaterial;                               // 0x01A8(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FName                                   TextureParameterName;                              // 0x01B0(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         DepthOffset;                                       // 0x01BC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FLinearColor                           Color;                                             // 0x01C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FSlateBrush                            Brush;                                             // 0x01D0(0x0090)(Edit, BlueprintVisible, BlueprintReadOnly, NativeAccessSpecifierPublic)
+	FMulticastInlineDelegateProperty_             BeforeUpdateWorldTransform;                        // 0x0260(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	FMulticastInlineDelegateProperty_             AfterUpdateWorldTransform;                         // 0x0270(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	FMulticastInlineDelegateProperty_             AnimationStart;                                    // 0x0280(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	FMulticastInlineDelegateProperty_             AnimationInterrupt;                                // 0x0290(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	FMulticastInlineDelegateProperty_             AnimationEvent;                                    // 0x02A0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	FMulticastInlineDelegateProperty_             AnimationComplete;                                 // 0x02B0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	FMulticastInlineDelegateProperty_             AnimationEnd;                                      // 0x02C0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	FMulticastInlineDelegateProperty_             AnimationDispose;                                  // 0x02D0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	uint8                                         Pad_23C6[0x40];                                    // 0x02E0(0x0040)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class UMaterialInstanceDynamic*>       AtlasNormalBlendMaterials;                         // 0x0320(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_23C7[0x50];                                    // 0x0330(0x0050)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class UMaterialInstanceDynamic*>       AtlasAdditiveBlendMaterials;                       // 0x0380(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_23C8[0x50];                                    // 0x0390(0x0050)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class UMaterialInstanceDynamic*>       AtlasMultiplyBlendMaterials;                       // 0x03E0(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_23C9[0x50];                                    // 0x03F0(0x0050)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class UMaterialInstanceDynamic*>       AtlasScreenBlendMaterials;                         // 0x0440(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_23CA[0x240];                                   // 0x0450(0x0240)(Fixing Size After Last Property [ Dumper-7 ])
+	TSet<class UTrackEntry*>                      TrackEntries;                                      // 0x0690(0x0050)(Protected, NativeAccessSpecifierProtected)
+	bool                                          bAutoPlaying;                                      // 0x06E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_23CB[0x7];                                     // 0x06E1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UTrackEntry* AddAnimation(int32 TrackIndex, const class FString& AnimationName, bool Loop, float Delay);
@@ -466,32 +466,32 @@ public:
 	}
 };
 static_assert(alignof(USpineWidget) == 0x000008, "Wrong alignment on USpineWidget");
-static_assert(sizeof(USpineWidget) == 0x0006A0, "Wrong size on USpineWidget");
-static_assert(offsetof(USpineWidget, InitialSkin) == 0x000128, "Member 'USpineWidget::InitialSkin' has a wrong offset!");
-static_assert(offsetof(USpineWidget, Atlas) == 0x000138, "Member 'USpineWidget::Atlas' has a wrong offset!");
-static_assert(offsetof(USpineWidget, SkeletonData) == 0x000140, "Member 'USpineWidget::SkeletonData' has a wrong offset!");
-static_assert(offsetof(USpineWidget, NormalBlendMaterial) == 0x000148, "Member 'USpineWidget::NormalBlendMaterial' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AdditiveBlendMaterial) == 0x000150, "Member 'USpineWidget::AdditiveBlendMaterial' has a wrong offset!");
-static_assert(offsetof(USpineWidget, MultiplyBlendMaterial) == 0x000158, "Member 'USpineWidget::MultiplyBlendMaterial' has a wrong offset!");
-static_assert(offsetof(USpineWidget, ScreenBlendMaterial) == 0x000160, "Member 'USpineWidget::ScreenBlendMaterial' has a wrong offset!");
-static_assert(offsetof(USpineWidget, TextureParameterName) == 0x000168, "Member 'USpineWidget::TextureParameterName' has a wrong offset!");
-static_assert(offsetof(USpineWidget, DepthOffset) == 0x000174, "Member 'USpineWidget::DepthOffset' has a wrong offset!");
-static_assert(offsetof(USpineWidget, Color) == 0x000178, "Member 'USpineWidget::Color' has a wrong offset!");
-static_assert(offsetof(USpineWidget, Brush) == 0x000188, "Member 'USpineWidget::Brush' has a wrong offset!");
-static_assert(offsetof(USpineWidget, BeforeUpdateWorldTransform) == 0x000218, "Member 'USpineWidget::BeforeUpdateWorldTransform' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AfterUpdateWorldTransform) == 0x000228, "Member 'USpineWidget::AfterUpdateWorldTransform' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AnimationStart) == 0x000238, "Member 'USpineWidget::AnimationStart' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AnimationInterrupt) == 0x000248, "Member 'USpineWidget::AnimationInterrupt' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AnimationEvent) == 0x000258, "Member 'USpineWidget::AnimationEvent' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AnimationComplete) == 0x000268, "Member 'USpineWidget::AnimationComplete' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AnimationEnd) == 0x000278, "Member 'USpineWidget::AnimationEnd' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AnimationDispose) == 0x000288, "Member 'USpineWidget::AnimationDispose' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AtlasNormalBlendMaterials) == 0x0002D8, "Member 'USpineWidget::AtlasNormalBlendMaterials' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AtlasAdditiveBlendMaterials) == 0x000338, "Member 'USpineWidget::AtlasAdditiveBlendMaterials' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AtlasMultiplyBlendMaterials) == 0x000398, "Member 'USpineWidget::AtlasMultiplyBlendMaterials' has a wrong offset!");
-static_assert(offsetof(USpineWidget, AtlasScreenBlendMaterials) == 0x0003F8, "Member 'USpineWidget::AtlasScreenBlendMaterials' has a wrong offset!");
-static_assert(offsetof(USpineWidget, TrackEntries) == 0x000648, "Member 'USpineWidget::TrackEntries' has a wrong offset!");
-static_assert(offsetof(USpineWidget, bAutoPlaying) == 0x000698, "Member 'USpineWidget::bAutoPlaying' has a wrong offset!");
+static_assert(sizeof(USpineWidget) == 0x0006E8, "Wrong size on USpineWidget");
+static_assert(offsetof(USpineWidget, InitialSkin) == 0x000170, "Member 'USpineWidget::InitialSkin' has a wrong offset!");
+static_assert(offsetof(USpineWidget, Atlas) == 0x000180, "Member 'USpineWidget::Atlas' has a wrong offset!");
+static_assert(offsetof(USpineWidget, SkeletonData) == 0x000188, "Member 'USpineWidget::SkeletonData' has a wrong offset!");
+static_assert(offsetof(USpineWidget, NormalBlendMaterial) == 0x000190, "Member 'USpineWidget::NormalBlendMaterial' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AdditiveBlendMaterial) == 0x000198, "Member 'USpineWidget::AdditiveBlendMaterial' has a wrong offset!");
+static_assert(offsetof(USpineWidget, MultiplyBlendMaterial) == 0x0001A0, "Member 'USpineWidget::MultiplyBlendMaterial' has a wrong offset!");
+static_assert(offsetof(USpineWidget, ScreenBlendMaterial) == 0x0001A8, "Member 'USpineWidget::ScreenBlendMaterial' has a wrong offset!");
+static_assert(offsetof(USpineWidget, TextureParameterName) == 0x0001B0, "Member 'USpineWidget::TextureParameterName' has a wrong offset!");
+static_assert(offsetof(USpineWidget, DepthOffset) == 0x0001BC, "Member 'USpineWidget::DepthOffset' has a wrong offset!");
+static_assert(offsetof(USpineWidget, Color) == 0x0001C0, "Member 'USpineWidget::Color' has a wrong offset!");
+static_assert(offsetof(USpineWidget, Brush) == 0x0001D0, "Member 'USpineWidget::Brush' has a wrong offset!");
+static_assert(offsetof(USpineWidget, BeforeUpdateWorldTransform) == 0x000260, "Member 'USpineWidget::BeforeUpdateWorldTransform' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AfterUpdateWorldTransform) == 0x000270, "Member 'USpineWidget::AfterUpdateWorldTransform' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AnimationStart) == 0x000280, "Member 'USpineWidget::AnimationStart' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AnimationInterrupt) == 0x000290, "Member 'USpineWidget::AnimationInterrupt' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AnimationEvent) == 0x0002A0, "Member 'USpineWidget::AnimationEvent' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AnimationComplete) == 0x0002B0, "Member 'USpineWidget::AnimationComplete' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AnimationEnd) == 0x0002C0, "Member 'USpineWidget::AnimationEnd' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AnimationDispose) == 0x0002D0, "Member 'USpineWidget::AnimationDispose' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AtlasNormalBlendMaterials) == 0x000320, "Member 'USpineWidget::AtlasNormalBlendMaterials' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AtlasAdditiveBlendMaterials) == 0x000380, "Member 'USpineWidget::AtlasAdditiveBlendMaterials' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AtlasMultiplyBlendMaterials) == 0x0003E0, "Member 'USpineWidget::AtlasMultiplyBlendMaterials' has a wrong offset!");
+static_assert(offsetof(USpineWidget, AtlasScreenBlendMaterials) == 0x000440, "Member 'USpineWidget::AtlasScreenBlendMaterials' has a wrong offset!");
+static_assert(offsetof(USpineWidget, TrackEntries) == 0x000690, "Member 'USpineWidget::TrackEntries' has a wrong offset!");
+static_assert(offsetof(USpineWidget, bAutoPlaying) == 0x0006E0, "Member 'USpineWidget::bAutoPlaying' has a wrong offset!");
 
 }
 

@@ -274,35 +274,6 @@ void UCharacterBlueprintFunctionLibrary_C::ResetPartCollisionSwitch(class ATsBas
 }
 
 
-// Function CharacterBlueprintFunctionLibrary.CharacterBlueprintFunctionLibrary_C.TestEnterSplineMove
-// (Native, Static, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ATsBaseCharacter_C*               Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class USplineComponent*                 Spline                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UCharacterBlueprintFunctionLibrary_C::TestEnterSplineMove(class ATsBaseCharacter_C* Actor, class USplineComponent* Spline, class UObject* __WorldContext)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("CharacterBlueprintFunctionLibrary_C", "TestEnterSplineMove");
-
-	Params::CharacterBlueprintFunctionLibrary_C_TestEnterSplineMove Parms{};
-
-	Parms.Actor = Actor;
-	Parms.Spline = Spline;
-	Parms.__WorldContext = __WorldContext;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
 // Function CharacterBlueprintFunctionLibrary.CharacterBlueprintFunctionLibrary_C.TestLeaveSplineMove
 // (Native, Static, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -658,6 +629,35 @@ struct FTransform UCharacterBlueprintFunctionLibrary_C::GetBaseCharacterTransfor
 	Func->FunctionFlags = Flgs;
 
 	return Parms.ReturnValue;
+}
+
+
+// Function CharacterBlueprintFunctionLibrary.CharacterBlueprintFunctionLibrary_C.SetActorExtraSkeletalMeshComponent
+// (Native, Static, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   EntityId                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class USkeletalMeshComponent*           SkeletalMeshComponent                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UCharacterBlueprintFunctionLibrary_C::SetActorExtraSkeletalMeshComponent(int32 EntityId, class USkeletalMeshComponent* SkeletalMeshComponent, class UObject* __WorldContext)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("CharacterBlueprintFunctionLibrary_C", "SetActorExtraSkeletalMeshComponent");
+
+	Params::CharacterBlueprintFunctionLibrary_C_SetActorExtraSkeletalMeshComponent Parms{};
+
+	Parms.EntityId = EntityId;
+	Parms.SkeletalMeshComponent = SkeletalMeshComponent;
+	Parms.__WorldContext = __WorldContext;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
 }
 
 }

@@ -18,7 +18,7 @@ namespace SDK
 {
 
 // Function GA_VisionCoordination.GA_VisionCoordination_C.ExecuteUbergraph_GA_VisionCoordination
-// (Final, UbergraphFunction)
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

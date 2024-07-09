@@ -11,12 +11,12 @@
 #include "Basic.hpp"
 
 #include "ECharacterControllerCaseType_structs.hpp"
-#include "Engine_structs.hpp"
 #include "ECharacterDitherType_structs.hpp"
-#include "ECharacterRenderingType_structs.hpp"
-#include "CoreUObject_structs.hpp"
+#include "Engine_structs.hpp"
 #include "ECharacterBodySpecifiedType_structs.hpp"
+#include "ECharacterRenderingType_structs.hpp"
 #include "ECharacterSlotSpecifiedType_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 namespace SDK::Params
@@ -207,10 +207,10 @@ struct CharRenderingComponent_C_SetMaterialPropertyFloat final
 {
 public:
 	ECharacterBodySpecifiedType                   bodyType;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_2CDA[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_34B8[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         SectionIndex;                                      // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 	ECharacterSlotSpecifiedType                   SlotType;                                          // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_2CDB[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_34B9[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 PropertyName;                                      // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, UObjectWrapper, HasGetValueTypeHash)
 	float                                         Value;                                             // 0x0020(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 };
@@ -228,10 +228,10 @@ struct CharRenderingComponent_C_SetMaterialPropertyColor final
 {
 public:
 	ECharacterBodySpecifiedType                   bodyType;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_2CDC[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_34BA[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         SectionIndex;                                      // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 	ECharacterSlotSpecifiedType                   SlotType;                                          // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_2CDD[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_34BB[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 PropertyName;                                      // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, UObjectWrapper, HasGetValueTypeHash)
 	struct FLinearColor                           Value;                                             // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 };
@@ -299,7 +299,7 @@ struct CharRenderingComponent_C_AddComponentByCase final
 {
 public:
 	ECharacterControllerCaseType                  CaseType;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2CDE[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_34BC[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMeshComponent*                         SkeletalComp;                                      // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(CharRenderingComponent_C_AddComponentByCase) == 0x000008, "Wrong alignment on CharRenderingComponent_C_AddComponentByCase");
@@ -356,17 +356,6 @@ public:
 static_assert(alignof(CharRenderingComponent_C_RemoveComponentByCase) == 0x000001, "Wrong alignment on CharRenderingComponent_C_RemoveComponentByCase");
 static_assert(sizeof(CharRenderingComponent_C_RemoveComponentByCase) == 0x000001, "Wrong size on CharRenderingComponent_C_RemoveComponentByCase");
 static_assert(offsetof(CharRenderingComponent_C_RemoveComponentByCase, CaseType) == 0x000000, "Member 'CharRenderingComponent_C_RemoveComponentByCase::CaseType' has a wrong offset!");
-
-// Function CharRenderingComponent.CharRenderingComponent_C.RegisterBodyEffect
-// 0x0004 (0x0004 - 0x0000)
-struct CharRenderingComponent_C_RegisterBodyEffect final
-{
-public:
-	float                                         Handle;                                            // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-static_assert(alignof(CharRenderingComponent_C_RegisterBodyEffect) == 0x000004, "Wrong alignment on CharRenderingComponent_C_RegisterBodyEffect");
-static_assert(sizeof(CharRenderingComponent_C_RegisterBodyEffect) == 0x000004, "Wrong size on CharRenderingComponent_C_RegisterBodyEffect");
-static_assert(offsetof(CharRenderingComponent_C_RegisterBodyEffect, Handle) == 0x000000, "Member 'CharRenderingComponent_C_RegisterBodyEffect::Handle' has a wrong offset!");
 
 // Function CharRenderingComponent.CharRenderingComponent_C.SetBodyEffectOpacity
 // 0x0004 (0x0004 - 0x0000)
@@ -439,6 +428,61 @@ public:
 static_assert(alignof(CharRenderingComponent_C_ReceiveSeqTick) == 0x000004, "Wrong alignment on CharRenderingComponent_C_ReceiveSeqTick");
 static_assert(sizeof(CharRenderingComponent_C_ReceiveSeqTick) == 0x000004, "Wrong size on CharRenderingComponent_C_ReceiveSeqTick");
 static_assert(offsetof(CharRenderingComponent_C_ReceiveSeqTick, DeltaSeconds) == 0x000000, "Member 'CharRenderingComponent_C_ReceiveSeqTick::DeltaSeconds' has a wrong offset!");
+
+// Function CharRenderingComponent.CharRenderingComponent_C.SetLogicOwner
+// 0x0008 (0x0008 - 0x0000)
+struct CharRenderingComponent_C_SetLogicOwner final
+{
+public:
+	class AActor*                                 Owner;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(CharRenderingComponent_C_SetLogicOwner) == 0x000008, "Wrong alignment on CharRenderingComponent_C_SetLogicOwner");
+static_assert(sizeof(CharRenderingComponent_C_SetLogicOwner) == 0x000008, "Wrong size on CharRenderingComponent_C_SetLogicOwner");
+static_assert(offsetof(CharRenderingComponent_C_SetLogicOwner, Owner) == 0x000000, "Member 'CharRenderingComponent_C_SetLogicOwner::Owner' has a wrong offset!");
+
+// Function CharRenderingComponent.CharRenderingComponent_C.GetTimeDilation
+// 0x0004 (0x0004 - 0x0000)
+struct CharRenderingComponent_C_GetTimeDilation final
+{
+public:
+	float                                         ReturnValue;                                       // 0x0000(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(CharRenderingComponent_C_GetTimeDilation) == 0x000004, "Wrong alignment on CharRenderingComponent_C_GetTimeDilation");
+static_assert(sizeof(CharRenderingComponent_C_GetTimeDilation) == 0x000004, "Wrong size on CharRenderingComponent_C_GetTimeDilation");
+static_assert(offsetof(CharRenderingComponent_C_GetTimeDilation, ReturnValue) == 0x000000, "Member 'CharRenderingComponent_C_GetTimeDilation::ReturnValue' has a wrong offset!");
+
+// Function CharRenderingComponent.CharRenderingComponent_C.SetRealtimeShadowEnabled
+// 0x0001 (0x0001 - 0x0000)
+struct CharRenderingComponent_C_SetRealtimeShadowEnabled final
+{
+public:
+	bool                                          Enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+};
+static_assert(alignof(CharRenderingComponent_C_SetRealtimeShadowEnabled) == 0x000001, "Wrong alignment on CharRenderingComponent_C_SetRealtimeShadowEnabled");
+static_assert(sizeof(CharRenderingComponent_C_SetRealtimeShadowEnabled) == 0x000001, "Wrong size on CharRenderingComponent_C_SetRealtimeShadowEnabled");
+static_assert(offsetof(CharRenderingComponent_C_SetRealtimeShadowEnabled, Enable) == 0x000000, "Member 'CharRenderingComponent_C_SetRealtimeShadowEnabled::Enable' has a wrong offset!");
+
+// Function CharRenderingComponent.CharRenderingComponent_C.SetDecalShadowOpacity
+// 0x0004 (0x0004 - 0x0000)
+struct CharRenderingComponent_C_SetDecalShadowOpacity final
+{
+public:
+	float                                         Opacity;                                           // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(CharRenderingComponent_C_SetDecalShadowOpacity) == 0x000004, "Wrong alignment on CharRenderingComponent_C_SetDecalShadowOpacity");
+static_assert(sizeof(CharRenderingComponent_C_SetDecalShadowOpacity) == 0x000004, "Wrong size on CharRenderingComponent_C_SetDecalShadowOpacity");
+static_assert(offsetof(CharRenderingComponent_C_SetDecalShadowOpacity, Opacity) == 0x000000, "Member 'CharRenderingComponent_C_SetDecalShadowOpacity::Opacity' has a wrong offset!");
+
+// Function CharRenderingComponent.CharRenderingComponent_C.SetRealtimeShadowOpacity
+// 0x0004 (0x0004 - 0x0000)
+struct CharRenderingComponent_C_SetRealtimeShadowOpacity final
+{
+public:
+	float                                         Opacity;                                           // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(CharRenderingComponent_C_SetRealtimeShadowOpacity) == 0x000004, "Wrong alignment on CharRenderingComponent_C_SetRealtimeShadowOpacity");
+static_assert(sizeof(CharRenderingComponent_C_SetRealtimeShadowOpacity) == 0x000004, "Wrong size on CharRenderingComponent_C_SetRealtimeShadowOpacity");
+static_assert(offsetof(CharRenderingComponent_C_SetRealtimeShadowOpacity, Opacity) == 0x000000, "Member 'CharRenderingComponent_C_SetRealtimeShadowOpacity::Opacity' has a wrong offset!");
 
 }
 

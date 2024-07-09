@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "SNpcSetupPartInfo_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "EBodyPartName_structs.hpp"
 #include "SNpcHookPart_structs.hpp"
+#include "EBodyPartName_structs.hpp"
+#include "SNpcSetupPartInfo_structs.hpp"
 
 
 namespace SDK::Params
@@ -27,7 +27,7 @@ public:
 	class UPD_NpcSetupData_C*                     Data;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bIgnoreSockets;                                    // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          IsSuc;                                             // 0x0009(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32C0[0x6];                                     // 0x000A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30BF[0x6];                                     // 0x000A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class USkeletalMeshComponent*>         SkleMain;                                          // 0x0010(0x0010)(Parm, OutParm, ContainsInstancedReference)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0021(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -52,7 +52,7 @@ public:
 	int32                                         ___int_Loop_Counter_Variable;                      // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Subtract_IntInt_ReturnValue;              // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x000C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32C1[0x3];                                     // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30C0[0x3];                                     // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class USceneComponent*>                CallFunc_GetChildrenComponents_Children;           // 0x0010(0x0010)(ReferenceParm, ContainsInstancedReference)
 	class USceneComponent*                        CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -72,48 +72,59 @@ static_assert(offsetof(BP_NpcCombinedMesh_C_ResetNpcMesh, CallFunc_Subtract_IntI
 static_assert(offsetof(BP_NpcCombinedMesh_C_ResetNpcMesh, CallFunc_Max_ReturnValue) == 0x000030, "Member 'BP_NpcCombinedMesh_C_ResetNpcMesh::CallFunc_Max_ReturnValue' has a wrong offset!");
 
 // Function BP_NpcCombinedMesh.BP_NpcCombinedMesh_C.SetupSkeletalMeshComponents
-// 0x0058 (0x0058 - 0x0000)
+// 0x0068 (0x0068 - 0x0000)
 struct BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents final
 {
 public:
 	bool                                          Suc;                                               // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_SetupSkeletalMeshComponent_Suc;           // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32C2[0x6];                                     // 0x0002(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30C1[0x6];                                     // 0x0002(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_SetupSkeletalMeshComponent_SkeletalComp;  // 0x0008(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_1;        // 0x0011(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_SetupSkeletalMeshComponent_Suc_1;         // 0x0012(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32C3[0x5];                                     // 0x0013(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	class USkeletalMeshComponent*                 CallFunc_SetupSkeletalMeshComponent_SkeletalComp_1; // 0x0018(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetupSkeletalMeshComponent_Suc_2;         // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32C4[0x7];                                     // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USkeletalMeshComponent*                 CallFunc_SetupSkeletalMeshComponent_SkeletalComp_2; // 0x0028(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetupSkeletalMeshComponent_Suc_3;         // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32C5[0x7];                                     // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USkeletalMeshComponent*                 CallFunc_SetupSkeletalMeshComponent_SkeletalComp_3; // 0x0038(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_SetupSkeletalMeshComponent_Suc_4;         // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32C6[0x7];                                     // 0x0041(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class USkeletalMeshComponent*                 CallFunc_SetupSkeletalMeshComponent_SkeletalComp_4; // 0x0048(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0051(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_30C2[0x3];                                     // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_1;        // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_SetupSkeletalMeshComponent_Suc_1;         // 0x0019(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_30C3[0x6];                                     // 0x001A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class USkeletalMeshComponent*                 CallFunc_SetupSkeletalMeshComponent_SkeletalComp_1; // 0x0020(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Add_ReturnValue_1;                  // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetupSkeletalMeshComponent_Suc_2;         // 0x002C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_30C4[0x3];                                     // 0x002D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class USkeletalMeshComponent*                 CallFunc_SetupSkeletalMeshComponent_SkeletalComp_2; // 0x0030(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Add_ReturnValue_2;                  // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetupSkeletalMeshComponent_Suc_3;         // 0x003C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_30C5[0x3];                                     // 0x003D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class USkeletalMeshComponent*                 CallFunc_SetupSkeletalMeshComponent_SkeletalComp_3; // 0x0040(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_SetupSkeletalMeshComponent_Suc_4;         // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_30C6[0x7];                                     // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class USkeletalMeshComponent*                 CallFunc_SetupSkeletalMeshComponent_SkeletalComp_4; // 0x0050(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Add_ReturnValue_3;                  // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Add_ReturnValue_4;                  // 0x005C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0061(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents) == 0x000008, "Wrong alignment on BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents");
-static_assert(sizeof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents) == 0x000058, "Wrong size on BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents");
+static_assert(sizeof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents) == 0x000068, "Wrong size on BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents");
 static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, Suc) == 0x000000, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::Suc' has a wrong offset!");
 static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_Suc) == 0x000001, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_Suc' has a wrong offset!");
 static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_SkeletalComp) == 0x000008, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_SkeletalComp' has a wrong offset!");
 static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_EqualEqual_ByteByte_ReturnValue) == 0x000010, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_EqualEqual_ByteByte_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_EqualEqual_ByteByte_ReturnValue_1) == 0x000011, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_EqualEqual_ByteByte_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_Suc_1) == 0x000012, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_Suc_1' has a wrong offset!");
-static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_SkeletalComp_1) == 0x000018, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_SkeletalComp_1' has a wrong offset!");
-static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_Suc_2) == 0x000020, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_Suc_2' has a wrong offset!");
-static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_SkeletalComp_2) == 0x000028, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_SkeletalComp_2' has a wrong offset!");
-static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_Suc_3) == 0x000030, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_Suc_3' has a wrong offset!");
-static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_SkeletalComp_3) == 0x000038, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_SkeletalComp_3' has a wrong offset!");
-static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_Suc_4) == 0x000040, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_Suc_4' has a wrong offset!");
-static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_SkeletalComp_4) == 0x000048, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_SkeletalComp_4' has a wrong offset!");
-static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_Not_PreBool_ReturnValue) == 0x000050, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_Not_PreBool_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_IsValid_ReturnValue) == 0x000051, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_IsValid_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_Array_Add_ReturnValue) == 0x000014, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_Array_Add_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_EqualEqual_ByteByte_ReturnValue_1) == 0x000018, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_EqualEqual_ByteByte_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_Suc_1) == 0x000019, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_Suc_1' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_SkeletalComp_1) == 0x000020, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_SkeletalComp_1' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_Array_Add_ReturnValue_1) == 0x000028, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_Array_Add_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_Suc_2) == 0x00002C, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_Suc_2' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_SkeletalComp_2) == 0x000030, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_SkeletalComp_2' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_Array_Add_ReturnValue_2) == 0x000038, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_Array_Add_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_Suc_3) == 0x00003C, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_Suc_3' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_SkeletalComp_3) == 0x000040, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_SkeletalComp_3' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_Suc_4) == 0x000048, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_Suc_4' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_SetupSkeletalMeshComponent_SkeletalComp_4) == 0x000050, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_SetupSkeletalMeshComponent_SkeletalComp_4' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_Array_Add_ReturnValue_3) == 0x000058, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_Array_Add_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_Array_Add_ReturnValue_4) == 0x00005C, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_Array_Add_ReturnValue_4' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_Not_PreBool_ReturnValue) == 0x000060, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_Not_PreBool_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents, CallFunc_IsValid_ReturnValue) == 0x000061, "Member 'BP_NpcCombinedMesh_C_SetupSkeletalMeshComponents::CallFunc_IsValid_ReturnValue' has a wrong offset!");
 
 // Function BP_NpcCombinedMesh.BP_NpcCombinedMesh_C.SetupSockets
 // 0x0380 (0x0380 - 0x0000)
@@ -135,52 +146,52 @@ public:
 	int32                                         ___int_Loop_Counter_Variable_4;                    // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_4;                 // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Array_Index_Variable_4;                     // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32C7[0x4];                                     // 0x003C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30C7[0x4];                                     // 0x003C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSNpcHookPart                          CallFunc_Array_Get_Item;                           // 0x0040(0x0040)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FTransform                             CallFunc_GetHeadTransform_OutTransform;            // 0x0080(0x0030)(IsPlainOldData, NoDestructor)
 	struct FSNpcHookPart                          CallFunc_Array_Get_Item_1;                         // 0x00B0(0x0040)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_SetupSocket_Suc;                          // 0x00F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32C8[0x7];                                     // 0x00F1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30C8[0x7];                                     // 0x00F1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_SetupSocket_SkeletalComp;                 // 0x00F8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FTransform                             CallFunc_GetLegTransform_OutTransform;             // 0x0100(0x0030)(IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_SetupSocket_Suc_1;                        // 0x0130(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32C9[0x7];                                     // 0x0131(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30C9[0x7];                                     // 0x0131(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_SetupSocket_SkeletalComp_1;               // 0x0138(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0140(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0144(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32CA[0x3];                                     // 0x0145(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30CA[0x3];                                     // 0x0145(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0148(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Loop_Counter_Variable_5;                    // 0x014C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x0150(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32CB[0x3];                                     // 0x0151(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30CB[0x3];                                     // 0x0151(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_5;                 // 0x0154(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Array_Index_Variable_5;                     // 0x0158(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32CC[0x4];                                     // 0x015C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30CC[0x4];                                     // 0x015C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSNpcHookPart                          CallFunc_Array_Get_Item_2;                         // 0x0160(0x0040)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FTransform                             CallFunc_GetWeaponTransform_OutTransform;          // 0x01A0(0x0030)(IsPlainOldData, NoDestructor)
 	struct FSNpcHookPart                          CallFunc_Array_Get_Item_3;                         // 0x01D0(0x0040)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_SetupSocket_Suc_2;                        // 0x0210(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32CD[0x7];                                     // 0x0211(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30CD[0x7];                                     // 0x0211(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_SetupSocket_SkeletalComp_2;               // 0x0218(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FTransform                             CallFunc_GetBackTransform_OutTransform;            // 0x0220(0x0030)(IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_SetupSocket_Suc_3;                        // 0x0250(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32CE[0x7];                                     // 0x0251(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30CE[0x7];                                     // 0x0251(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_SetupSocket_SkeletalComp_3;               // 0x0258(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x0260(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_2;                // 0x0264(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32CF[0x3];                                     // 0x0265(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30CF[0x3];                                     // 0x0265(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue_3;               // 0x0268(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_3;                // 0x026C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32D0[0x3];                                     // 0x026D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30D0[0x3];                                     // 0x026D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSNpcHookPart                          CallFunc_Array_Get_Item_4;                         // 0x0270(0x0040)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSNpcHookPart                          CallFunc_Array_Get_Item_5;                         // 0x02B0(0x0040)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FTransform                             CallFunc_GetArmTransform_OutTransform;             // 0x02F0(0x0030)(IsPlainOldData, NoDestructor)
 	struct FTransform                             CallFunc_GetWaistTransform_OutTransform;           // 0x0320(0x0030)(IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_SetupSocket_Suc_4;                        // 0x0350(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32D1[0x7];                                     // 0x0351(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30D1[0x7];                                     // 0x0351(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_SetupSocket_SkeletalComp_4;               // 0x0358(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_SetupSocket_Suc_5;                        // 0x0360(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32D2[0x7];                                     // 0x0361(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30D2[0x7];                                     // 0x0361(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_SetupSocket_SkeletalComp_5;               // 0x0368(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_4;               // 0x0370(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_5;               // 0x0374(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -250,22 +261,22 @@ struct BP_NpcCombinedMesh_C_SetupSocket final
 {
 public:
 	class FName                                   SocketName;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32D3[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30D3[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             Transform;                                         // 0x0010(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 	class USkeletalMesh*                          SkeletalMesh;                                      // 0x0040(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Suc;                                               // 0x0048(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32D4[0x7];                                     // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30D4[0x7];                                     // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 SkeletalComp;                                      // 0x0050(0x0008)(Parm, OutParm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class USkeletalMeshComponent*                 SocketSkelComp;                                    // 0x0058(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0061(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x0062(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32D5[0x5];                                     // 0x0063(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30D5[0x5];                                     // 0x0063(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_AddComponentByClass_ReturnValue;          // 0x0068(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0070(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0080(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_K2_AttachToComponent_ReturnValue;         // 0x0090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32D6[0x7];                                     // 0x0091(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30D6[0x7];                                     // 0x0091(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Conv_NameToString_ReturnValue_1;          // 0x0098(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_NameToString_ReturnValue_2;          // 0x00A8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x00B8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -306,7 +317,7 @@ struct BP_NpcCombinedMesh_C_GetArmTransform final
 public:
 	struct FTransform                             InTransform;                                       // 0x0000(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 	int32                                         Param_Index;                                       // 0x0030(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32D7[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30D7[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             OutTransform;                                      // 0x0040(0x0030)(Parm, OutParm, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_NpcCombinedMesh_C_GetArmTransform) == 0x000010, "Wrong alignment on BP_NpcCombinedMesh_C_GetArmTransform");
@@ -322,7 +333,7 @@ struct BP_NpcCombinedMesh_C_GetWeaponTransform final
 public:
 	struct FTransform                             InTransform;                                       // 0x0000(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 	int32                                         Param_Index;                                       // 0x0030(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32D8[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30D8[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             OutTransform;                                      // 0x0040(0x0030)(Parm, OutParm, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_NpcCombinedMesh_C_GetWeaponTransform) == 0x000010, "Wrong alignment on BP_NpcCombinedMesh_C_GetWeaponTransform");
@@ -338,7 +349,7 @@ struct BP_NpcCombinedMesh_C_GetLegTransform final
 public:
 	struct FTransform                             InTransform;                                       // 0x0000(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 	int32                                         Param_Index;                                       // 0x0030(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32D9[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30D9[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             OutTransform;                                      // 0x0040(0x0030)(Parm, OutParm, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_NpcCombinedMesh_C_GetLegTransform) == 0x000010, "Wrong alignment on BP_NpcCombinedMesh_C_GetLegTransform");
@@ -354,7 +365,7 @@ struct BP_NpcCombinedMesh_C_GetBackTransform final
 public:
 	struct FTransform                             InTransform;                                       // 0x0000(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 	int32                                         Param_Index;                                       // 0x0030(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32DA[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30DA[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             OutTransform;                                      // 0x0040(0x0030)(Parm, OutParm, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_NpcCombinedMesh_C_GetBackTransform) == 0x000010, "Wrong alignment on BP_NpcCombinedMesh_C_GetBackTransform");
@@ -370,7 +381,7 @@ struct BP_NpcCombinedMesh_C_GetWaistTransform final
 public:
 	struct FTransform                             InTransform;                                       // 0x0000(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 	int32                                         Param_Index;                                       // 0x0030(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32DB[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30DB[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             OutTransform;                                      // 0x0040(0x0030)(Parm, OutParm, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_NpcCombinedMesh_C_GetWaistTransform) == 0x000010, "Wrong alignment on BP_NpcCombinedMesh_C_GetWaistTransform");
@@ -387,18 +398,18 @@ public:
 	class USkeletalMesh*                          InSkeletalMesh;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EBodyPartName                                 BodyType;                                          // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Suc;                                               // 0x0009(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32DC[0x6];                                     // 0x000A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30DC[0x6];                                     // 0x000A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 SkeletalComp;                                      // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FLinearColor                           NewLocalVar_0;                                     // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0029(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32DD[0x2];                                     // 0x002A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30DD[0x2];                                     // 0x002A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FLinearColor                           CallFunc_Conv_ColorToLinearColor_ReturnValue;      // 0x002C(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FLinearColor                           CallFunc_Conv_ColorToLinearColor_ReturnValue_1;    // 0x003C(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FLinearColor                           CallFunc_Conv_ColorToLinearColor_ReturnValue_2;    // 0x004C(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FLinearColor                           CallFunc_Conv_ColorToLinearColor_ReturnValue_3;    // 0x005C(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FLinearColor                           CallFunc_Conv_ColorToLinearColor_ReturnValue_4;    // 0x006C(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32DE[0x4];                                     // 0x007C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30DE[0x4];                                     // 0x007C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x0080(0x0030)(IsPlainOldData, NoDestructor)
 	class USkeletalMeshComponent*                 CallFunc_AddComponentByClass_ReturnValue;          // 0x00B0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_K2_AttachToComponent_ReturnValue;         // 0x00B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -427,15 +438,15 @@ struct BP_NpcCombinedMesh_C_AddSkeletalComponent final
 {
 public:
 	class FName                                   Param_Name;                                        // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32DF[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30DF[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 SkeletalComp;                                      // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSNpcSetupPartInfo                     ___struct_Variable;                                // 0x0018(0x0010)(ConstParm, ContainsInstancedReference, HasGetValueTypeHash)
 	struct FSNpcSetupPartInfo                     CallFunc_Map_Find_Value;                           // 0x0028(0x0010)(ContainsInstancedReference, HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32E0[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30E0[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSNpcSetupPartInfo                     CallFunc_Map_Find_Value_1;                         // 0x0040(0x0010)(ContainsInstancedReference, HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue_1;                   // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32E1[0x3];                                     // 0x0051(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30E1[0x3];                                     // 0x0051(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0054(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_NpcCombinedMesh_C_AddSkeletalComponent) == 0x000008, "Wrong alignment on BP_NpcCombinedMesh_C_AddSkeletalComponent");
@@ -466,7 +477,7 @@ struct BP_NpcCombinedMesh_C_GetPartMeshComponent final
 {
 public:
 	class FName                                   Key;                                               // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32E2[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30E2[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class USkeletalMeshComponent*>         Comps;                                             // 0x0010(0x0010)(Parm, OutParm, ContainsInstancedReference)
 	struct FSNpcSetupPartInfo                     CallFunc_Map_Find_Value;                           // 0x0020(0x0010)(ContainsInstancedReference, HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -487,10 +498,10 @@ public:
 	class FName                                   ParamName01;                                       // 0x0008(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   ParamName02;                                       // 0x0014(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EBodyPartName                                 BodyType;                                          // 0x0020(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32E3[0x3];                                     // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30E3[0x3];                                     // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   SkinColorName;                                     // 0x0024(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   NewLocalVar_1;                                     // 0x0030(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32E4[0x4];                                     // 0x003C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30E4[0x4];                                     // 0x003C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x0040(0x0010)(ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Array_Index_Variable;                       // 0x0054(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -498,7 +509,7 @@ public:
 	class UMaterialInstanceDynamic*               CallFunc_CreateDynamicMaterialInstance_ReturnValue; // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___int_Loop_Counter_Variable;                      // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x006C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32E5[0x3];                                     // 0x006D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30E5[0x3];                                     // 0x006D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_NpcCombinedMesh_C_SetSkeletonMeshDI) == 0x000008, "Wrong alignment on BP_NpcCombinedMesh_C_SetSkeletonMeshDI");
@@ -525,7 +536,7 @@ struct BP_NpcCombinedMesh_C_GetHeadTransform final
 public:
 	struct FTransform                             InTransform;                                       // 0x0000(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 	int32                                         Param_Index;                                       // 0x0030(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32E6[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30E6[0xC];                                     // 0x0034(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             OutTransform;                                      // 0x0040(0x0030)(Parm, OutParm, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_NpcCombinedMesh_C_GetHeadTransform) == 0x000010, "Wrong alignment on BP_NpcCombinedMesh_C_GetHeadTransform");

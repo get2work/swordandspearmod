@@ -90,12 +90,12 @@ static_assert(alignof(UKuroSqliteLibrary) == 0x000008, "Wrong alignment on UKuro
 static_assert(sizeof(UKuroSqliteLibrary) == 0x000030, "Wrong size on UKuroSqliteLibrary");
 
 // Class KuroSqliteBpLib.KuroSqliteResultSet
-// 0x0038 (0x0068 - 0x0030)
+// 0x0048 (0x0078 - 0x0030)
 class UKuroSqliteResultSet final : public UObject
 {
 public:
-	TDelegate<void(bool Success)>                 QueriedCallback;                                   // 0x0030(0x0014)(ZeroConstructor, InstancedReference, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_185C[0x24];                                    // 0x0044(0x0024)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	TDelegate<void(bool Success)>                 QueriedCallback;                                   // 0x0030(0x0028)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1892[0x20];                                    // 0x0058(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void Release();
@@ -120,7 +120,7 @@ public:
 	}
 };
 static_assert(alignof(UKuroSqliteResultSet) == 0x000008, "Wrong alignment on UKuroSqliteResultSet");
-static_assert(sizeof(UKuroSqliteResultSet) == 0x000068, "Wrong size on UKuroSqliteResultSet");
+static_assert(sizeof(UKuroSqliteResultSet) == 0x000078, "Wrong size on UKuroSqliteResultSet");
 static_assert(offsetof(UKuroSqliteResultSet, QueriedCallback) == 0x000030, "Member 'UKuroSqliteResultSet::QueriedCallback' has a wrong offset!");
 
 }

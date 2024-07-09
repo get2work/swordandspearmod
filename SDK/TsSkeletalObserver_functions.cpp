@@ -17,31 +17,6 @@
 namespace SDK
 {
 
-// Function TsSkeletalObserver.TsSkeletalObserver_C.ExecuteUbergraph_TsSkeletalObserver
-// (Final, Native, UbergraphFunction, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ATsSkeletalObserver_C::ExecuteUbergraph_TsSkeletalObserver(int32 EntryPoint)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("TsSkeletalObserver_C", "ExecuteUbergraph_TsSkeletalObserver");
-
-	Params::TsSkeletalObserver_C_ExecuteUbergraph_TsSkeletalObserver Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
 // Function TsSkeletalObserver.TsSkeletalObserver_C.ReceiveTick
 // (Native, Event, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -67,98 +42,21 @@ void ATsSkeletalObserver_C::ReceiveTick(float DeltaSeconds)
 }
 
 
-// Function TsSkeletalObserver.TsSkeletalObserver_C.GetSkeletalMeshComponent
-// (Native, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function TsSkeletalObserver.TsSkeletalObserver_C.ExecuteUbergraph_TsSkeletalObserver
+// (Final, Native, UbergraphFunction, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class USkeletalMeshComponent*           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-class USkeletalMeshComponent* ATsSkeletalObserver_C::GetSkeletalMeshComponent()
+void ATsSkeletalObserver_C::ExecuteUbergraph_TsSkeletalObserver(int32 EntryPoint)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("TsSkeletalObserver_C", "GetSkeletalMeshComponent");
+		Func = Class->GetFunction("TsSkeletalObserver_C", "ExecuteUbergraph_TsSkeletalObserver");
 
-	Params::TsSkeletalObserver_C_GetSkeletalMeshComponent Parms{};
+	Params::TsSkeletalObserver_C_ExecuteUbergraph_TsSkeletalObserver Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function TsSkeletalObserver.TsSkeletalObserver_C.SetVisible
-// (Native, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bVisible                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-
-void ATsSkeletalObserver_C::SetVisible(bool bVisible)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("TsSkeletalObserver_C", "SetVisible");
-
-	Params::TsSkeletalObserver_C_SetVisible Parms{};
-
-	Parms.bVisible = bVisible;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function TsSkeletalObserver.TsSkeletalObserver_C.SetDitherEffect
-// (Native, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// float                                   DitherRate                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// ECharacterDitherType                    DitherType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ATsSkeletalObserver_C::SetDitherEffect(float DitherRate, ECharacterDitherType DitherType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("TsSkeletalObserver_C", "SetDitherEffect");
-
-	Params::TsSkeletalObserver_C_SetDitherEffect Parms{};
-
-	Parms.DitherRate = DitherRate;
-	Parms.DitherType = DitherType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function TsSkeletalObserver.TsSkeletalObserver_C.SetRotateAxisRotate
-// (Native, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FRotator                         Rotate                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-
-void ATsSkeletalObserver_C::SetRotateAxisRotate(const struct FRotator& Rotate)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("TsSkeletalObserver_C", "SetRotateAxisRotate");
-
-	Params::TsSkeletalObserver_C_SetRotateAxisRotate Parms{};
-
-	Parms.Rotate = std::move(Rotate);
+	Parms.EntryPoint = EntryPoint;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;

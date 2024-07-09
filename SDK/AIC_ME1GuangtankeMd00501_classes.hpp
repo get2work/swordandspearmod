@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "AIC_AICommon_classes.hpp"
 #include "SAiConditions_structs.hpp"
+#include "AIC_AICommon_classes.hpp"
 
 
 namespace SDK
@@ -31,28 +31,28 @@ public:
 	class ATsBaseCharacter_C*                     IfK;                                               // 0x0A68(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 	struct FSAiConditions                         Two_Tag_K;                                         // 0x0A70(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	bool                                          _____;                                             // 0x0B28(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3E11[0x7];                                     // 0x0B29(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_361B[0x7];                                     // 0x0B29(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSAiConditions                         __N_6_;                                            // 0x0B30(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	struct FSAiConditions                         ___K_0;                                            // 0x0BE8(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	float                                         E___timer;                                         // 0x0CA0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3E12[0x4];                                     // 0x0CA4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_361C[0x4];                                     // 0x0CA4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSAiConditions                         __z_K;                                             // 0x0CA8(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	struct FSAiConditions                         _a__K;                                             // 0x0D60(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	bool                                          _S_E__s_;                                          // 0x0E18(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3E13[0x3];                                     // 0x0E19(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_361D[0x3];                                     // 0x0E19(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         _______0;                                          // 0x0E1C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_AIC_ME1GuangtankeMd00501(int32 EntryPoint);
-	void Func______0(class ATsBaseCharacter_C* _r, const struct FGameplayTag& _MTag, class ATsBaseCharacter_C* ___);
-	void OnStart();
-	void _a___(bool bContent);
-	void ___K___0(bool bContent);
-	void _M____(class ATsBaseCharacter_C* _r, const struct FGameplayTag& _MTag, float __M____, float Param________);
-	void __z_K__(bool bContent);
-	void ___K__(bool bContent);
-	void Two___(bool bContent);
 	void _h_h_z();
+	void Two___(bool bContent);
+	void ___K__(bool bContent);
+	void __z_K__(bool bContent);
+	void _M____(class ATsBaseCharacter_C* _r, const struct FGameplayTag& _MTag, float __M____, float Param________);
+	void ___K___0(bool bContent);
+	void _a___(bool bContent);
+	void OnStart();
+	void Func______0(class ATsBaseCharacter_C* _r, const struct FGameplayTag& _MTag, class ATsBaseCharacter_C* ___);
+	void ExecuteUbergraph_AIC_ME1GuangtankeMd00501(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

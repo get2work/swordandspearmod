@@ -25,7 +25,7 @@ class UGA_LimitDodge_C final : public UGa_Passive_C
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_LimitDodge_C;                    // 0x0538(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class ATsBaseCharacter_C*                     _r;                                                // 0x0540(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3720[0x8];                                     // 0x0548(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_374B[0x8];                                     // 0x0548(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             Transform;                                         // 0x0550(0x0030)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:

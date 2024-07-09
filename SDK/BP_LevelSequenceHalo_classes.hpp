@@ -12,8 +12,8 @@
 
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "E_BillboardMode_structs.hpp"
 #include "KuroRenderingRuntimeBPPlugin_structs.hpp"
+#include "E_BillboardMode_structs.hpp"
 #include "CoreUObject_structs.hpp"
 
 
@@ -21,7 +21,7 @@ namespace SDK
 {
 
 // BlueprintGeneratedClass BP_LevelSequenceHalo.BP_LevelSequenceHalo_C
-// 0x0098 (0x0340 - 0x02A8)
+// 0x00A0 (0x0348 - 0x02A8)
 class ABP_LevelSequenceHalo_C final : public AActor
 {
 public:
@@ -30,7 +30,7 @@ public:
 	class UMaterialInstanceDynamic*               DynamicMaterialInstance;                           // 0x02B8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Enable;                                            // 0x02C0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor)
 	bool                                          bAcceptGI;                                         // 0x02C1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor)
-	uint8                                         Pad_19BC[0x2];                                     // 0x02C2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2D21[0x2];                                     // 0x02C2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         SizeScale;                                         // 0x02C4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	float                                         IntensityScale;                                    // 0x02C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	float                                         LightExponent;                                     // 0x02CC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
@@ -40,22 +40,23 @@ public:
 	float                                         DepthFadeDistance;                                 // 0x02E0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	float                                         AspectRatio;                                       // 0x02E4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	E_BillboardMode                               FaceCameraMode;                                    // 0x02E8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_19BD[0x7];                                     // 0x02E9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2D22[0x7];                                     // 0x02E9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UStaticMesh*                            HaloMesh;                                          // 0x02F0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	float                                         MinDrawDistance;                                   // 0x02F8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	float                                         MaxDrawDistance;                                   // 0x02FC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	float                                         MinDrawRange;                                      // 0x0300(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	float                                         MaxDrawRange;                                      // 0x0304(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	float                                         UseShapeTex;                                       // 0x0308(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_19BE[0x4];                                     // 0x030C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2D23[0x4];                                     // 0x030C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UTexture2D*                             VolumeTex;                                         // 0x0310(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UPD_HaloPointLightConfig_C*             HaloPointConfig;                                   // 0x0318(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EKuroFeatureLevel                             CurrentFeatureLevel;                               // 0x0320(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_19BF[0x3];                                     // 0x0321(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2D24[0x3];                                     // 0x0321(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         LightIntensity;                                    // 0x0324(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	struct FLinearColor                           LightColor;                                        // 0x0328(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	float                                         LightAttenRadius;                                  // 0x0338(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
 	float                                         LightFalloffExponent;                              // 0x033C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
+	int32                                         TranslucentSortPriority;                           // 0x0340(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_BP_LevelSequenceHalo(int32 EntryPoint);
@@ -78,7 +79,7 @@ public:
 	}
 };
 static_assert(alignof(ABP_LevelSequenceHalo_C) == 0x000008, "Wrong alignment on ABP_LevelSequenceHalo_C");
-static_assert(sizeof(ABP_LevelSequenceHalo_C) == 0x000340, "Wrong size on ABP_LevelSequenceHalo_C");
+static_assert(sizeof(ABP_LevelSequenceHalo_C) == 0x000348, "Wrong size on ABP_LevelSequenceHalo_C");
 static_assert(offsetof(ABP_LevelSequenceHalo_C, UberGraphFrame) == 0x0002A8, "Member 'ABP_LevelSequenceHalo_C::UberGraphFrame' has a wrong offset!");
 static_assert(offsetof(ABP_LevelSequenceHalo_C, KuroHalo) == 0x0002B0, "Member 'ABP_LevelSequenceHalo_C::KuroHalo' has a wrong offset!");
 static_assert(offsetof(ABP_LevelSequenceHalo_C, DynamicMaterialInstance) == 0x0002B8, "Member 'ABP_LevelSequenceHalo_C::DynamicMaterialInstance' has a wrong offset!");
@@ -106,6 +107,7 @@ static_assert(offsetof(ABP_LevelSequenceHalo_C, LightIntensity) == 0x000324, "Me
 static_assert(offsetof(ABP_LevelSequenceHalo_C, LightColor) == 0x000328, "Member 'ABP_LevelSequenceHalo_C::LightColor' has a wrong offset!");
 static_assert(offsetof(ABP_LevelSequenceHalo_C, LightAttenRadius) == 0x000338, "Member 'ABP_LevelSequenceHalo_C::LightAttenRadius' has a wrong offset!");
 static_assert(offsetof(ABP_LevelSequenceHalo_C, LightFalloffExponent) == 0x00033C, "Member 'ABP_LevelSequenceHalo_C::LightFalloffExponent' has a wrong offset!");
+static_assert(offsetof(ABP_LevelSequenceHalo_C, TranslucentSortPriority) == 0x000340, "Member 'ABP_LevelSequenceHalo_C::TranslucentSortPriority' has a wrong offset!");
 
 }
 

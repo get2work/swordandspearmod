@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "GA_Base_classes.hpp"
+#include "Engine_structs.hpp"
 
 
 namespace SDK
@@ -24,14 +24,12 @@ class UGA_WuYinQu_HuangShiGaoDi2_Attack_C final : public UGA_Base_C
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_WuYinQu_HuangShiGaoDi2_Attack_C; // 0x0530(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	int32                                         ___p;                                              // 0x0538(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2AFE[0x4];                                     // 0x053C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_351A[0x4];                                     // 0x053C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 P9_ID;                                             // 0x0540(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_GA_WuYinQu_HuangShiGaoDi2_Attack(int32 EntryPoint);
 	void K2_ActivateAbility();
-
-	bool K2_CanActivateAbility(const struct FGameplayAbilityActorInfo& ActorInfo, struct FGameplayTagContainer* RelevantTags) const;
 
 public:
 	static class UClass* StaticClass()

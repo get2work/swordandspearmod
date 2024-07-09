@@ -12,7 +12,6 @@
 
 #include "Engine_classes.hpp"
 #include "CoreUObject_structs.hpp"
-#include "CoreUObject_classes.hpp"
 #include "KuroAudio_structs.hpp"
 #include "MovieScene_classes.hpp"
 
@@ -20,15 +19,44 @@
 namespace SDK
 {
 
-// Class KuroAudio.KuroAudioEnvironmentSubsystem
-// 0x0138 (0x0170 - 0x0038)
-class alignas(0x10) UKuroAudioEnvironmentSubsystem final : public UWorldSubsystem
+// Class KuroAudio.KuroAudioStateVolume
+// 0x0028 (0x0308 - 0x02E0)
+class AKuroAudioStateVolume final : public AVolume
 {
 public:
-	uint8                                         Pad_1778[0x88];                                    // 0x0038(0x0088)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<EKuroAudioVolumeChannel, class UAkAudioEvent*> DefaultStateEventMap;                              // 0x00C0(0x0050)(NativeAccessSpecifierPrivate)
-	TMap<EKuroAudioVolumeChannel, class UAkAudioEvent*> CurrentStateEventMap;                              // 0x0110(0x0050)(NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1779[0x10];                                    // 0x0160(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	class FString                                 Group;                                             // 0x02E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 State;                                             // 0x02F0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Priority;                                          // 0x0300(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17B0[0x7];                                     // 0x0301(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"KuroAudioStateVolume">();
+	}
+	static class AKuroAudioStateVolume* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<AKuroAudioStateVolume>();
+	}
+};
+static_assert(alignof(AKuroAudioStateVolume) == 0x000008, "Wrong alignment on AKuroAudioStateVolume");
+static_assert(sizeof(AKuroAudioStateVolume) == 0x000308, "Wrong size on AKuroAudioStateVolume");
+static_assert(offsetof(AKuroAudioStateVolume, Group) == 0x0002E0, "Member 'AKuroAudioStateVolume::Group' has a wrong offset!");
+static_assert(offsetof(AKuroAudioStateVolume, State) == 0x0002F0, "Member 'AKuroAudioStateVolume::State' has a wrong offset!");
+static_assert(offsetof(AKuroAudioStateVolume, Priority) == 0x000300, "Member 'AKuroAudioStateVolume::Priority' has a wrong offset!");
+
+// Class KuroAudio.KuroAudioEnvironmentSubsystem
+// 0x0278 (0x02B0 - 0x0038)
+class UKuroAudioEnvironmentSubsystem final : public UWorldSubsystem
+{
+public:
+	uint8                                         Pad_17B1[0x278];                                   // 0x0038(0x0278)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	struct FKuroDynamicReverbParam CalculateDynamicReverbParam(const struct FVector& Location, const float HorizontalTraceDistance, const float VerticalTraceDistance) const;
+	struct FKuroAudioEnvironmentInfo GetEnvironmentInfo(const struct FVector& Location) const;
+	struct FKuroAudioEnvironmentInfo GetEnvironmentInfo_MusicCompatible(const struct FVector& Location) const;
+	TMap<class FString, class FString> GetEnvironmentStates(const struct FVector& Location) const;
 
 public:
 	static class UClass* StaticClass()
@@ -40,10 +68,8 @@ public:
 		return GetDefaultObjImpl<UKuroAudioEnvironmentSubsystem>();
 	}
 };
-static_assert(alignof(UKuroAudioEnvironmentSubsystem) == 0x000010, "Wrong alignment on UKuroAudioEnvironmentSubsystem");
-static_assert(sizeof(UKuroAudioEnvironmentSubsystem) == 0x000170, "Wrong size on UKuroAudioEnvironmentSubsystem");
-static_assert(offsetof(UKuroAudioEnvironmentSubsystem, DefaultStateEventMap) == 0x0000C0, "Member 'UKuroAudioEnvironmentSubsystem::DefaultStateEventMap' has a wrong offset!");
-static_assert(offsetof(UKuroAudioEnvironmentSubsystem, CurrentStateEventMap) == 0x000110, "Member 'UKuroAudioEnvironmentSubsystem::CurrentStateEventMap' has a wrong offset!");
+static_assert(alignof(UKuroAudioEnvironmentSubsystem) == 0x000008, "Wrong alignment on UKuroAudioEnvironmentSubsystem");
+static_assert(sizeof(UKuroAudioEnvironmentSubsystem) == 0x0002B0, "Wrong size on UKuroAudioEnvironmentSubsystem");
 
 // Class KuroAudio.KuroAmbientSoundActor
 // 0x0008 (0x02B0 - 0x02A8)
@@ -66,27 +92,6 @@ static_assert(alignof(AKuroAmbientSoundActor) == 0x000008, "Wrong alignment on A
 static_assert(sizeof(AKuroAmbientSoundActor) == 0x0002B0, "Wrong size on AKuroAmbientSoundActor");
 static_assert(offsetof(AKuroAmbientSoundActor, AmbientSoundComponent) == 0x0002A8, "Member 'AKuroAmbientSoundActor::AmbientSoundComponent' has a wrong offset!");
 
-// Class KuroAudio.KuroAudioSettings
-// 0x0050 (0x0080 - 0x0030)
-class UKuroAudioSettings final : public UObject
-{
-public:
-	TMap<class FName, struct FKuroAudioDefaultStateEventSettings> DefaultStateEventWorldSettings;                    // 0x0030(0x0050)(Edit, Config, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"KuroAudioSettings">();
-	}
-	static class UKuroAudioSettings* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UKuroAudioSettings>();
-	}
-};
-static_assert(alignof(UKuroAudioSettings) == 0x000008, "Wrong alignment on UKuroAudioSettings");
-static_assert(sizeof(UKuroAudioSettings) == 0x000080, "Wrong size on UKuroAudioSettings");
-static_assert(offsetof(UKuroAudioSettings, DefaultStateEventWorldSettings) == 0x000030, "Member 'UKuroAudioSettings::DefaultStateEventWorldSettings' has a wrong offset!");
-
 // Class KuroAudio.KuroAmbientSoundComponent
 // 0x0020 (0x0240 - 0x0220)
 class UKuroAmbientSoundComponent final : public USceneComponent
@@ -94,10 +99,10 @@ class UKuroAmbientSoundComponent final : public USceneComponent
 public:
 	class UAkAudioEvent*                          AudioEvent;                                        // 0x0218(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bAutoPlay;                                         // 0x0220(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_177A[0x3];                                     // 0x0221(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17B5[0x3];                                     // 0x0221(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         AttenuationScalingFactor;                          // 0x0224(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TArray<struct FTransform>                     SoundPositions;                                    // 0x0228(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_177B[0x8];                                     // 0x0238(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17B6[0x8];                                     // 0x0238(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	bool IsPlaying() const;
@@ -121,34 +126,34 @@ static_assert(offsetof(UKuroAmbientSoundComponent, bAutoPlay) == 0x000220, "Memb
 static_assert(offsetof(UKuroAmbientSoundComponent, AttenuationScalingFactor) == 0x000224, "Member 'UKuroAmbientSoundComponent::AttenuationScalingFactor' has a wrong offset!");
 static_assert(offsetof(UKuroAmbientSoundComponent, SoundPositions) == 0x000228, "Member 'UKuroAmbientSoundComponent::SoundPositions' has a wrong offset!");
 
-// Class KuroAudio.KuroAudioVolume
-// 0x0020 (0x0300 - 0x02E0)
-class AKuroAudioVolume final : public AVolume
+// Class KuroAudio.MovieSceneKuroAudioEventSection
+// 0x0018 (0x0110 - 0x00F8)
+class UMovieSceneKuroAudioEventSection final : public UMovieSceneSection
 {
 public:
-	EKuroAudioVolumeChannel                       Channel;                                           // 0x02E0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Priority;                                          // 0x02E1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_177C[0x6];                                     // 0x02E2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAkAudioEvent*                          StateEvent;                                        // 0x02E8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bEnableDynamicReverb;                              // 0x02F0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_177D[0xF];                                     // 0x02F1(0x000F)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	class UAkAudioEvent*                          AudioEvent;                                        // 0x00F8(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bStopAtSectionEnd;                                 // 0x0100(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17B7[0x3];                                     // 0x0101(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         FadeDuration;                                      // 0x0104(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EAudioFadeCurve                               FadeCurve;                                         // 0x0108(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17B8[0x7];                                     // 0x0109(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
 	{
-		return StaticClassImpl<"KuroAudioVolume">();
+		return StaticClassImpl<"MovieSceneKuroAudioEventSection">();
 	}
-	static class AKuroAudioVolume* GetDefaultObj()
+	static class UMovieSceneKuroAudioEventSection* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<AKuroAudioVolume>();
+		return GetDefaultObjImpl<UMovieSceneKuroAudioEventSection>();
 	}
 };
-static_assert(alignof(AKuroAudioVolume) == 0x000008, "Wrong alignment on AKuroAudioVolume");
-static_assert(sizeof(AKuroAudioVolume) == 0x000300, "Wrong size on AKuroAudioVolume");
-static_assert(offsetof(AKuroAudioVolume, Channel) == 0x0002E0, "Member 'AKuroAudioVolume::Channel' has a wrong offset!");
-static_assert(offsetof(AKuroAudioVolume, Priority) == 0x0002E1, "Member 'AKuroAudioVolume::Priority' has a wrong offset!");
-static_assert(offsetof(AKuroAudioVolume, StateEvent) == 0x0002E8, "Member 'AKuroAudioVolume::StateEvent' has a wrong offset!");
-static_assert(offsetof(AKuroAudioVolume, bEnableDynamicReverb) == 0x0002F0, "Member 'AKuroAudioVolume::bEnableDynamicReverb' has a wrong offset!");
+static_assert(alignof(UMovieSceneKuroAudioEventSection) == 0x000008, "Wrong alignment on UMovieSceneKuroAudioEventSection");
+static_assert(sizeof(UMovieSceneKuroAudioEventSection) == 0x000110, "Wrong size on UMovieSceneKuroAudioEventSection");
+static_assert(offsetof(UMovieSceneKuroAudioEventSection, AudioEvent) == 0x0000F8, "Member 'UMovieSceneKuroAudioEventSection::AudioEvent' has a wrong offset!");
+static_assert(offsetof(UMovieSceneKuroAudioEventSection, bStopAtSectionEnd) == 0x000100, "Member 'UMovieSceneKuroAudioEventSection::bStopAtSectionEnd' has a wrong offset!");
+static_assert(offsetof(UMovieSceneKuroAudioEventSection, FadeDuration) == 0x000104, "Member 'UMovieSceneKuroAudioEventSection::FadeDuration' has a wrong offset!");
+static_assert(offsetof(UMovieSceneKuroAudioEventSection, FadeCurve) == 0x000108, "Member 'UMovieSceneKuroAudioEventSection::FadeCurve' has a wrong offset!");
 
 // Class KuroAudio.KuroAmbientSoundPositionsProxyComponent
 // 0x0000 (0x0640 - 0x0640)
@@ -204,15 +209,17 @@ public:
 	static void ExecuteActionOnEventName(const class FString& EventName, const EAudioActionType ActionType, const class AActor* Actor, const int32 TransitionDuration, const EAudioFadeCurve TransitionFadeCurve);
 	static void ExecuteActionOnPlayingId(const int32 PlayingId, const EAudioActionType ActionType, const int32 TransitionDuration, const EAudioFadeCurve TransitionFadeCurve);
 	static class UAkComponent* GetAkComponent(class USceneComponent* Parent, const class FName& SocketName, bool* bCreated);
+	static class UKuroAudioEnvironmentSubsystem* GetAudioEnvironmentSubsystem(const class UWorld* World);
+	static int32 GetSourcePlayPosition(const int32 PlayingId);
 	static bool IsAndroidApiUsingOpenSL();
 	static bool IsDolbyAtmosGameSupported();
 	static void PostNotifyEvent(const class UAkAudioEvent* NotifyEvent, const class AActor* Actor);
+	static void SeekOnEventName(const class FString& EventName, const int32 Position, const class AActor* Actor, const int32 PlayingId, const bool bSnapToMarker);
 	static void SetIosAuditPackage(bool IsAuditPackage);
 	static void SetRtpcValue(const class FString& RtpcName, const float Value, const class AActor* Actor, const int32 TransitionDuration, const EAudioFadeCurve TransitionFadeCurve);
 	static void SetState(const class FString& StateGroup, const class FString& State);
 	static void SetSwitch(const class FString& SwitchGroup, const class FString& SwitchState, const class AActor* Actor);
 	static void StopAll(const class AActor* Actor);
-	static void UpdateAudioEnvironment(const class UWorld* World, const struct FVector& Location);
 
 public:
 	static class UClass* StaticClass()
@@ -226,6 +233,35 @@ public:
 };
 static_assert(alignof(UKuroAudioStatics) == 0x000008, "Wrong alignment on UKuroAudioStatics");
 static_assert(sizeof(UKuroAudioStatics) == 0x000030, "Wrong size on UKuroAudioStatics");
+
+// Class KuroAudio.KuroAudioVolume
+// 0x0018 (0x02F8 - 0x02E0)
+class AKuroAudioVolume final : public AVolume
+{
+public:
+	EKuroAudioVolumeChannel                       Channel;                                           // 0x02E0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Priority;                                          // 0x02E1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17C4[0x6];                                     // 0x02E2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAkAudioEvent*                          StateEvent;                                        // 0x02E8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bEnableDynamicReverb;                              // 0x02F0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17C5[0x7];                                     // 0x02F1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"KuroAudioVolume">();
+	}
+	static class AKuroAudioVolume* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<AKuroAudioVolume>();
+	}
+};
+static_assert(alignof(AKuroAudioVolume) == 0x000008, "Wrong alignment on AKuroAudioVolume");
+static_assert(sizeof(AKuroAudioVolume) == 0x0002F8, "Wrong size on AKuroAudioVolume");
+static_assert(offsetof(AKuroAudioVolume, Channel) == 0x0002E0, "Member 'AKuroAudioVolume::Channel' has a wrong offset!");
+static_assert(offsetof(AKuroAudioVolume, Priority) == 0x0002E1, "Member 'AKuroAudioVolume::Priority' has a wrong offset!");
+static_assert(offsetof(AKuroAudioVolume, StateEvent) == 0x0002E8, "Member 'AKuroAudioVolume::StateEvent' has a wrong offset!");
+static_assert(offsetof(AKuroAudioVolume, bEnableDynamicReverb) == 0x0002F0, "Member 'AKuroAudioVolume::bEnableDynamicReverb' has a wrong offset!");
 
 // Class KuroAudio.KuroBgPlayerStatic
 // 0x0000 (0x0030 - 0x0030)
@@ -248,41 +284,12 @@ public:
 static_assert(alignof(UKuroBgPlayerStatic) == 0x000008, "Wrong alignment on UKuroBgPlayerStatic");
 static_assert(sizeof(UKuroBgPlayerStatic) == 0x000030, "Wrong size on UKuroBgPlayerStatic");
 
-// Class KuroAudio.MovieSceneKuroAudioEventSection
-// 0x0018 (0x0108 - 0x00F0)
-class UMovieSceneKuroAudioEventSection final : public UMovieSceneSection
-{
-public:
-	class UAkAudioEvent*                          AudioEvent;                                        // 0x00F0(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bStopAtSectionEnd;                                 // 0x00F8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1788[0x3];                                     // 0x00F9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         FadeDuration;                                      // 0x00FC(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EAudioFadeCurve                               FadeCurve;                                         // 0x0100(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1789[0x7];                                     // 0x0101(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"MovieSceneKuroAudioEventSection">();
-	}
-	static class UMovieSceneKuroAudioEventSection* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMovieSceneKuroAudioEventSection>();
-	}
-};
-static_assert(alignof(UMovieSceneKuroAudioEventSection) == 0x000008, "Wrong alignment on UMovieSceneKuroAudioEventSection");
-static_assert(sizeof(UMovieSceneKuroAudioEventSection) == 0x000108, "Wrong size on UMovieSceneKuroAudioEventSection");
-static_assert(offsetof(UMovieSceneKuroAudioEventSection, AudioEvent) == 0x0000F0, "Member 'UMovieSceneKuroAudioEventSection::AudioEvent' has a wrong offset!");
-static_assert(offsetof(UMovieSceneKuroAudioEventSection, bStopAtSectionEnd) == 0x0000F8, "Member 'UMovieSceneKuroAudioEventSection::bStopAtSectionEnd' has a wrong offset!");
-static_assert(offsetof(UMovieSceneKuroAudioEventSection, FadeDuration) == 0x0000FC, "Member 'UMovieSceneKuroAudioEventSection::FadeDuration' has a wrong offset!");
-static_assert(offsetof(UMovieSceneKuroAudioEventSection, FadeCurve) == 0x000100, "Member 'UMovieSceneKuroAudioEventSection::FadeCurve' has a wrong offset!");
-
 // Class KuroAudio.MovieSceneKuroAudioEventTrack
 // 0x0018 (0x0098 - 0x0080)
 class UMovieSceneKuroAudioEventTrack final : public UMovieSceneTrack
 {
 public:
-	uint8                                         Pad_178A[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17C6[0x8];                                     // 0x0080(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMovieSceneSection*>             Sections;                                          // 0x0088(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:

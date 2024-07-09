@@ -10,34 +10,34 @@
 
 #include "Basic.hpp"
 
+#include "GA_Base_classes.hpp"
 #include "Engine_structs.hpp"
 #include "SCameraModifier_Settings_structs.hpp"
-#include "GA_Base_classes.hpp"
 
 
 namespace SDK
 {
 
 // BlueprintGeneratedClass GA_HoldAttack_Soul_2.GA_HoldAttack_Soul_2_C
-// 0x0128 (0x0658 - 0x0530)
+// 0x0130 (0x0660 - 0x0530)
 class UGA_HoldAttack_Soul_2_C final : public UGA_Base_C
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_HoldAttack_Soul_2_C;             // 0x0530(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	bool                                          ____;                                              // 0x0538(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3D7C[0x3];                                     // 0x0539(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3CF1[0x3];                                     // 0x0539(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         __;                                                // 0x053C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         ___0;                                              // 0x0540(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         _____;                                             // 0x0544(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	ECollisionResponse                            _____0;                                            // 0x0548(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3D7D[0x7];                                     // 0x0549(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSCameraModifier_Settings              Camera_Modify_Settings;                            // 0x0550(0x00E8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	float                                         CurrentHP;                                         // 0x0638(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         TargetObjectEntityID;                              // 0x063C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         HitTimes;                                          // 0x0640(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3D7E[0x4];                                     // 0x0644(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     ___1;                                              // 0x0648(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ABP_BaiLian_Soul_C*                     B_;                                                // 0x0650(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3CF2[0x7];                                     // 0x0549(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSCameraModifier_Settings              Camera_Modify_Settings;                            // 0x0550(0x00F0)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	float                                         CurrentHP;                                         // 0x0640(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         TargetObjectEntityID;                              // 0x0644(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         HitTimes;                                          // 0x0648(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3CF3[0x4];                                     // 0x064C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     ___1;                                              // 0x0650(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ABP_BaiLian_Soul_C*                     B_;                                                // 0x0658(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_GA_HoldAttack_Soul_2(int32 EntryPoint);
@@ -79,7 +79,7 @@ public:
 	}
 };
 static_assert(alignof(UGA_HoldAttack_Soul_2_C) == 0x000008, "Wrong alignment on UGA_HoldAttack_Soul_2_C");
-static_assert(sizeof(UGA_HoldAttack_Soul_2_C) == 0x000658, "Wrong size on UGA_HoldAttack_Soul_2_C");
+static_assert(sizeof(UGA_HoldAttack_Soul_2_C) == 0x000660, "Wrong size on UGA_HoldAttack_Soul_2_C");
 static_assert(offsetof(UGA_HoldAttack_Soul_2_C, UberGraphFrame_GA_HoldAttack_Soul_2_C) == 0x000530, "Member 'UGA_HoldAttack_Soul_2_C::UberGraphFrame_GA_HoldAttack_Soul_2_C' has a wrong offset!");
 static_assert(offsetof(UGA_HoldAttack_Soul_2_C, ____) == 0x000538, "Member 'UGA_HoldAttack_Soul_2_C::____' has a wrong offset!");
 static_assert(offsetof(UGA_HoldAttack_Soul_2_C, __) == 0x00053C, "Member 'UGA_HoldAttack_Soul_2_C::__' has a wrong offset!");
@@ -87,11 +87,11 @@ static_assert(offsetof(UGA_HoldAttack_Soul_2_C, ___0) == 0x000540, "Member 'UGA_
 static_assert(offsetof(UGA_HoldAttack_Soul_2_C, _____) == 0x000544, "Member 'UGA_HoldAttack_Soul_2_C::_____' has a wrong offset!");
 static_assert(offsetof(UGA_HoldAttack_Soul_2_C, _____0) == 0x000548, "Member 'UGA_HoldAttack_Soul_2_C::_____0' has a wrong offset!");
 static_assert(offsetof(UGA_HoldAttack_Soul_2_C, Camera_Modify_Settings) == 0x000550, "Member 'UGA_HoldAttack_Soul_2_C::Camera_Modify_Settings' has a wrong offset!");
-static_assert(offsetof(UGA_HoldAttack_Soul_2_C, CurrentHP) == 0x000638, "Member 'UGA_HoldAttack_Soul_2_C::CurrentHP' has a wrong offset!");
-static_assert(offsetof(UGA_HoldAttack_Soul_2_C, TargetObjectEntityID) == 0x00063C, "Member 'UGA_HoldAttack_Soul_2_C::TargetObjectEntityID' has a wrong offset!");
-static_assert(offsetof(UGA_HoldAttack_Soul_2_C, HitTimes) == 0x000640, "Member 'UGA_HoldAttack_Soul_2_C::HitTimes' has a wrong offset!");
-static_assert(offsetof(UGA_HoldAttack_Soul_2_C, ___1) == 0x000648, "Member 'UGA_HoldAttack_Soul_2_C::___1' has a wrong offset!");
-static_assert(offsetof(UGA_HoldAttack_Soul_2_C, B_) == 0x000650, "Member 'UGA_HoldAttack_Soul_2_C::B_' has a wrong offset!");
+static_assert(offsetof(UGA_HoldAttack_Soul_2_C, CurrentHP) == 0x000640, "Member 'UGA_HoldAttack_Soul_2_C::CurrentHP' has a wrong offset!");
+static_assert(offsetof(UGA_HoldAttack_Soul_2_C, TargetObjectEntityID) == 0x000644, "Member 'UGA_HoldAttack_Soul_2_C::TargetObjectEntityID' has a wrong offset!");
+static_assert(offsetof(UGA_HoldAttack_Soul_2_C, HitTimes) == 0x000648, "Member 'UGA_HoldAttack_Soul_2_C::HitTimes' has a wrong offset!");
+static_assert(offsetof(UGA_HoldAttack_Soul_2_C, ___1) == 0x000650, "Member 'UGA_HoldAttack_Soul_2_C::___1' has a wrong offset!");
+static_assert(offsetof(UGA_HoldAttack_Soul_2_C, B_) == 0x000658, "Member 'UGA_HoldAttack_Soul_2_C::B_' has a wrong offset!");
 
 }
 

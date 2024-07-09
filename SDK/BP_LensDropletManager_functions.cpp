@@ -106,8 +106,10 @@ void ABP_LensDropletManager_C::ConstructPolyMesh(int32 DropletAmount)
 // Parameters:
 // float                                   RainIntensity                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Param_Gravity                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EKuroRainType                           Param_RainType                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    IsInCave                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void ABP_LensDropletManager_C::SetBasicDropletParameters(float RainIntensity, float Param_Gravity)
+void ABP_LensDropletManager_C::SetBasicDropletParameters(float RainIntensity, float Param_Gravity, EKuroRainType Param_RainType, bool IsInCave)
 {
 	static class UFunction* Func = nullptr;
 
@@ -118,6 +120,8 @@ void ABP_LensDropletManager_C::SetBasicDropletParameters(float RainIntensity, fl
 
 	Parms.RainIntensity = RainIntensity;
 	Parms.Param_Gravity = Param_Gravity;
+	Parms.Param_RainType = Param_RainType;
+	Parms.IsInCave = IsInCave;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -179,6 +183,20 @@ void ABP_LensDropletManager_C::CustomEvent_1()
 }
 
 
+// Function BP_LensDropletManager.BP_LensDropletManager_C.CleanMesh
+// (BlueprintCallable, BlueprintEvent)
+
+void ABP_LensDropletManager_C::CleanMesh()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_LensDropletManager_C", "CleanMesh");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function BP_LensDropletManager.BP_LensDropletManager_C.DropletEnd
 // (BlueprintCallable, BlueprintEvent)
 
@@ -202,20 +220,6 @@ void ABP_LensDropletManager_C::DropletStart()
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("BP_LensDropletManager_C", "DropletStart");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LensDropletManager.BP_LensDropletManager_C.CleanMesh
-// (BlueprintCallable, BlueprintEvent)
-
-void ABP_LensDropletManager_C::CleanMesh()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_LensDropletManager_C", "CleanMesh");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -286,6 +290,20 @@ void ABP_LensDropletManager_C::ReceiveTick(float DeltaSeconds)
 	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LensDropletManager.BP_LensDropletManager_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_LensDropletManager_C::ReceiveBeginPlay()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_LensDropletManager_C", "ReceiveBeginPlay");
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

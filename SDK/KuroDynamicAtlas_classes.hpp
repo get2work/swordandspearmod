@@ -21,8 +21,10 @@ namespace SDK
 class UDynamicAtlasBlueprintLibrary final : public UBlueprintFunctionLibrary
 {
 public:
-	static bool AddTextureAsync(const class FString& InAtlasTag, const TArray<struct FSoftObjectPath>& InSoftObjectPath, TDelegate<void(const TArray<struct FDynamicAtlasSlotManagedHandle>& ManagedHandle)> CompleteCallback);
+	static bool AddTextureAsync(const class FString& InAtlasTag, const TArray<struct FSoftObjectPath>& InSoftObjectPath, TDelegate<void(TArray<struct FDynamicAtlasSlotManagedHandle>& ManagedHandle)> CompleteCallback);
+	static void CleanAllAtlas(const class FString& InAtlasTag);
 	static bool HasOverrideSetting(const class FString& InAtlasTag);
+	static void RebuildAllAtlas(const class FString& InAtlasTag);
 	static void SetOverrideSetting(const class FString& InAtlasTag, struct FDynamicTextureAtlasSetting* InSetting);
 
 public:

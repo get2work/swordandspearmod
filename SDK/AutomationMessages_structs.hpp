@@ -16,23 +16,13 @@
 namespace SDK
 {
 
-// ScriptStruct AutomationMessages.AutomationWorkerPing
-// 0x0001 (0x0001 - 0x0000)
-struct FAutomationWorkerPing final
-{
-public:
-	uint8                                         Pad_2982[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-static_assert(alignof(FAutomationWorkerPing) == 0x000001, "Wrong alignment on FAutomationWorkerPing");
-static_assert(sizeof(FAutomationWorkerPing) == 0x000001, "Wrong size on FAutomationWorkerPing");
-
 // ScriptStruct AutomationMessages.AutomationWorkerPerformanceDataResponse
 // 0x0018 (0x0018 - 0x0000)
 struct FAutomationWorkerPerformanceDataResponse final
 {
 public:
 	bool                                          bSuccess;                                          // 0x0000(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2983[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29BC[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 ErrorMessage;                                      // 0x0008(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(FAutomationWorkerPerformanceDataResponse) == 0x000008, "Wrong alignment on FAutomationWorkerPerformanceDataResponse");
@@ -57,16 +47,6 @@ static_assert(offsetof(FAutomationWorkerPerformanceDataRequest, Hardware) == 0x0
 static_assert(offsetof(FAutomationWorkerPerformanceDataRequest, TestName) == 0x000020, "Member 'FAutomationWorkerPerformanceDataRequest::TestName' has a wrong offset!");
 static_assert(offsetof(FAutomationWorkerPerformanceDataRequest, DataPoints) == 0x000030, "Member 'FAutomationWorkerPerformanceDataRequest::DataPoints' has a wrong offset!");
 
-// ScriptStruct AutomationMessages.AutomationWorkerNextNetworkCommandReply
-// 0x0001 (0x0001 - 0x0000)
-struct FAutomationWorkerNextNetworkCommandReply final
-{
-public:
-	uint8                                         Pad_2984[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-static_assert(alignof(FAutomationWorkerNextNetworkCommandReply) == 0x000001, "Wrong alignment on FAutomationWorkerNextNetworkCommandReply");
-static_assert(sizeof(FAutomationWorkerNextNetworkCommandReply) == 0x000001, "Wrong size on FAutomationWorkerNextNetworkCommandReply");
-
 // ScriptStruct AutomationMessages.AutomationWorkerTestDataResponse
 // 0x0018 (0x0018 - 0x0000)
 struct FAutomationWorkerTestDataResponse final
@@ -74,12 +54,53 @@ struct FAutomationWorkerTestDataResponse final
 public:
 	class FString                                 JsonData;                                          // 0x0000(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIsNew;                                            // 0x0010(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2985[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29BD[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAutomationWorkerTestDataResponse) == 0x000008, "Wrong alignment on FAutomationWorkerTestDataResponse");
 static_assert(sizeof(FAutomationWorkerTestDataResponse) == 0x000018, "Wrong size on FAutomationWorkerTestDataResponse");
 static_assert(offsetof(FAutomationWorkerTestDataResponse, JsonData) == 0x000000, "Member 'FAutomationWorkerTestDataResponse::JsonData' has a wrong offset!");
 static_assert(offsetof(FAutomationWorkerTestDataResponse, bIsNew) == 0x000010, "Member 'FAutomationWorkerTestDataResponse::bIsNew' has a wrong offset!");
+
+// ScriptStruct AutomationMessages.AutomationWorkerTestDataRequest
+// 0x0050 (0x0050 - 0x0000)
+struct FAutomationWorkerTestDataRequest final
+{
+public:
+	class FString                                 DataType;                                          // 0x0000(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 DataPlatform;                                      // 0x0010(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 DataTestName;                                      // 0x0020(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 DataName;                                          // 0x0030(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 JsonData;                                          // 0x0040(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FAutomationWorkerTestDataRequest) == 0x000008, "Wrong alignment on FAutomationWorkerTestDataRequest");
+static_assert(sizeof(FAutomationWorkerTestDataRequest) == 0x000050, "Wrong size on FAutomationWorkerTestDataRequest");
+static_assert(offsetof(FAutomationWorkerTestDataRequest, DataType) == 0x000000, "Member 'FAutomationWorkerTestDataRequest::DataType' has a wrong offset!");
+static_assert(offsetof(FAutomationWorkerTestDataRequest, DataPlatform) == 0x000010, "Member 'FAutomationWorkerTestDataRequest::DataPlatform' has a wrong offset!");
+static_assert(offsetof(FAutomationWorkerTestDataRequest, DataTestName) == 0x000020, "Member 'FAutomationWorkerTestDataRequest::DataTestName' has a wrong offset!");
+static_assert(offsetof(FAutomationWorkerTestDataRequest, DataName) == 0x000030, "Member 'FAutomationWorkerTestDataRequest::DataName' has a wrong offset!");
+static_assert(offsetof(FAutomationWorkerTestDataRequest, JsonData) == 0x000040, "Member 'FAutomationWorkerTestDataRequest::JsonData' has a wrong offset!");
+
+// ScriptStruct AutomationMessages.AutomationWorkerImageComparisonResults
+// 0x0038 (0x0038 - 0x0000)
+struct FAutomationWorkerImageComparisonResults final
+{
+public:
+	struct FGuid                                  UniqueId;                                          // 0x0000(0x0010)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bNew;                                              // 0x0010(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bSimilar;                                          // 0x0011(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_29BE[0x6];                                     // 0x0012(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	double                                        MaxLocalDifference;                                // 0x0018(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	double                                        GlobalDifference;                                  // 0x0020(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 ErrorMessage;                                      // 0x0028(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FAutomationWorkerImageComparisonResults) == 0x000008, "Wrong alignment on FAutomationWorkerImageComparisonResults");
+static_assert(sizeof(FAutomationWorkerImageComparisonResults) == 0x000038, "Wrong size on FAutomationWorkerImageComparisonResults");
+static_assert(offsetof(FAutomationWorkerImageComparisonResults, UniqueId) == 0x000000, "Member 'FAutomationWorkerImageComparisonResults::UniqueId' has a wrong offset!");
+static_assert(offsetof(FAutomationWorkerImageComparisonResults, bNew) == 0x000010, "Member 'FAutomationWorkerImageComparisonResults::bNew' has a wrong offset!");
+static_assert(offsetof(FAutomationWorkerImageComparisonResults, bSimilar) == 0x000011, "Member 'FAutomationWorkerImageComparisonResults::bSimilar' has a wrong offset!");
+static_assert(offsetof(FAutomationWorkerImageComparisonResults, MaxLocalDifference) == 0x000018, "Member 'FAutomationWorkerImageComparisonResults::MaxLocalDifference' has a wrong offset!");
+static_assert(offsetof(FAutomationWorkerImageComparisonResults, GlobalDifference) == 0x000020, "Member 'FAutomationWorkerImageComparisonResults::GlobalDifference' has a wrong offset!");
+static_assert(offsetof(FAutomationWorkerImageComparisonResults, ErrorMessage) == 0x000028, "Member 'FAutomationWorkerImageComparisonResults::ErrorMessage' has a wrong offset!");
 
 // ScriptStruct AutomationMessages.AutomationScreenshotMetadata
 // 0x0128 (0x0128 - 0x0000)
@@ -98,7 +119,7 @@ public:
 	class FString                                 Platform;                                          // 0x0078(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 FeatureLevel;                                      // 0x0088(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIsStereo;                                         // 0x0098(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2986[0x7];                                     // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29BF[0x7];                                     // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 Vendor;                                            // 0x00A0(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 AdapterName;                                       // 0x00B0(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 AdapterInternalDriverVersion;                      // 0x00C0(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -120,12 +141,12 @@ public:
 	uint8                                         ToleranceAlpha;                                    // 0x0118(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         ToleranceMinBrightness;                            // 0x0119(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         ToleranceMaxBrightness;                            // 0x011A(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2987[0x1];                                     // 0x011B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29C0[0x1];                                     // 0x011B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         MaximumLocalError;                                 // 0x011C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         MaximumGlobalError;                                // 0x0120(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIgnoreAntiAliasing;                               // 0x0124(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIgnoreColors;                                     // 0x0125(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2988[0x2];                                     // 0x0126(0x0002)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29C1[0x2];                                     // 0x0126(0x0002)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAutomationScreenshotMetadata) == 0x000008, "Wrong alignment on FAutomationScreenshotMetadata");
 static_assert(sizeof(FAutomationScreenshotMetadata) == 0x000128, "Wrong size on FAutomationScreenshotMetadata");
@@ -167,47 +188,6 @@ static_assert(offsetof(FAutomationScreenshotMetadata, MaximumGlobalError) == 0x0
 static_assert(offsetof(FAutomationScreenshotMetadata, bIgnoreAntiAliasing) == 0x000124, "Member 'FAutomationScreenshotMetadata::bIgnoreAntiAliasing' has a wrong offset!");
 static_assert(offsetof(FAutomationScreenshotMetadata, bIgnoreColors) == 0x000125, "Member 'FAutomationScreenshotMetadata::bIgnoreColors' has a wrong offset!");
 
-// ScriptStruct AutomationMessages.AutomationWorkerTestDataRequest
-// 0x0050 (0x0050 - 0x0000)
-struct FAutomationWorkerTestDataRequest final
-{
-public:
-	class FString                                 DataType;                                          // 0x0000(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 DataPlatform;                                      // 0x0010(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 DataTestName;                                      // 0x0020(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 DataName;                                          // 0x0030(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 JsonData;                                          // 0x0040(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-static_assert(alignof(FAutomationWorkerTestDataRequest) == 0x000008, "Wrong alignment on FAutomationWorkerTestDataRequest");
-static_assert(sizeof(FAutomationWorkerTestDataRequest) == 0x000050, "Wrong size on FAutomationWorkerTestDataRequest");
-static_assert(offsetof(FAutomationWorkerTestDataRequest, DataType) == 0x000000, "Member 'FAutomationWorkerTestDataRequest::DataType' has a wrong offset!");
-static_assert(offsetof(FAutomationWorkerTestDataRequest, DataPlatform) == 0x000010, "Member 'FAutomationWorkerTestDataRequest::DataPlatform' has a wrong offset!");
-static_assert(offsetof(FAutomationWorkerTestDataRequest, DataTestName) == 0x000020, "Member 'FAutomationWorkerTestDataRequest::DataTestName' has a wrong offset!");
-static_assert(offsetof(FAutomationWorkerTestDataRequest, DataName) == 0x000030, "Member 'FAutomationWorkerTestDataRequest::DataName' has a wrong offset!");
-static_assert(offsetof(FAutomationWorkerTestDataRequest, JsonData) == 0x000040, "Member 'FAutomationWorkerTestDataRequest::JsonData' has a wrong offset!");
-
-// ScriptStruct AutomationMessages.AutomationWorkerImageComparisonResults
-// 0x0038 (0x0038 - 0x0000)
-struct FAutomationWorkerImageComparisonResults final
-{
-public:
-	struct FGuid                                  UniqueId;                                          // 0x0000(0x0010)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bNew;                                              // 0x0010(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bSimilar;                                          // 0x0011(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2989[0x6];                                     // 0x0012(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	double                                        MaxLocalDifference;                                // 0x0018(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	double                                        GlobalDifference;                                  // 0x0020(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 ErrorMessage;                                      // 0x0028(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-static_assert(alignof(FAutomationWorkerImageComparisonResults) == 0x000008, "Wrong alignment on FAutomationWorkerImageComparisonResults");
-static_assert(sizeof(FAutomationWorkerImageComparisonResults) == 0x000038, "Wrong size on FAutomationWorkerImageComparisonResults");
-static_assert(offsetof(FAutomationWorkerImageComparisonResults, UniqueId) == 0x000000, "Member 'FAutomationWorkerImageComparisonResults::UniqueId' has a wrong offset!");
-static_assert(offsetof(FAutomationWorkerImageComparisonResults, bNew) == 0x000010, "Member 'FAutomationWorkerImageComparisonResults::bNew' has a wrong offset!");
-static_assert(offsetof(FAutomationWorkerImageComparisonResults, bSimilar) == 0x000011, "Member 'FAutomationWorkerImageComparisonResults::bSimilar' has a wrong offset!");
-static_assert(offsetof(FAutomationWorkerImageComparisonResults, MaxLocalDifference) == 0x000018, "Member 'FAutomationWorkerImageComparisonResults::MaxLocalDifference' has a wrong offset!");
-static_assert(offsetof(FAutomationWorkerImageComparisonResults, GlobalDifference) == 0x000020, "Member 'FAutomationWorkerImageComparisonResults::GlobalDifference' has a wrong offset!");
-static_assert(offsetof(FAutomationWorkerImageComparisonResults, ErrorMessage) == 0x000028, "Member 'FAutomationWorkerImageComparisonResults::ErrorMessage' has a wrong offset!");
-
 // ScriptStruct AutomationMessages.AutomationWorkerScreenImage
 // 0x0158 (0x0158 - 0x0000)
 struct FAutomationWorkerScreenImage final
@@ -224,6 +204,16 @@ static_assert(offsetof(FAutomationWorkerScreenImage, ScreenImage) == 0x000000, "
 static_assert(offsetof(FAutomationWorkerScreenImage, FrameTrace) == 0x000010, "Member 'FAutomationWorkerScreenImage::FrameTrace' has a wrong offset!");
 static_assert(offsetof(FAutomationWorkerScreenImage, ScreenShotName) == 0x000020, "Member 'FAutomationWorkerScreenImage::ScreenShotName' has a wrong offset!");
 static_assert(offsetof(FAutomationWorkerScreenImage, Metadata) == 0x000030, "Member 'FAutomationWorkerScreenImage::Metadata' has a wrong offset!");
+
+// ScriptStruct AutomationMessages.AutomationWorkerNextNetworkCommandReply
+// 0x0001 (0x0001 - 0x0000)
+struct FAutomationWorkerNextNetworkCommandReply final
+{
+public:
+	uint8                                         Pad_29C2[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(FAutomationWorkerNextNetworkCommandReply) == 0x000001, "Wrong alignment on FAutomationWorkerNextNetworkCommandReply");
+static_assert(sizeof(FAutomationWorkerNextNetworkCommandReply) == 0x000001, "Wrong size on FAutomationWorkerNextNetworkCommandReply");
 
 // ScriptStruct AutomationMessages.AutomationWorkerRequestNextNetworkCommand
 // 0x0004 (0x0004 - 0x0000)
@@ -248,7 +238,7 @@ public:
 	float                                         Duration;                                          // 0x0028(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint32                                        ExecutionCount;                                    // 0x002C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Success;                                           // 0x0030(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_298A[0x7];                                     // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29C3[0x7];                                     // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAutomationWorkerRunTestsReply) == 0x000008, "Wrong alignment on FAutomationWorkerRunTestsReply");
 static_assert(sizeof(FAutomationWorkerRunTestsReply) == 0x000038, "Wrong size on FAutomationWorkerRunTestsReply");
@@ -270,7 +260,7 @@ public:
 	class FString                                 TestName;                                          // 0x0008(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 BeautifiedTestName;                                // 0x0018(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bSendAnalytics;                                    // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_298B[0x7];                                     // 0x0029(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29C4[0x7];                                     // 0x0029(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAutomationWorkerRunTests) == 0x000008, "Wrong alignment on FAutomationWorkerRunTests");
 static_assert(sizeof(FAutomationWorkerRunTests) == 0x000030, "Wrong size on FAutomationWorkerRunTests");
@@ -291,7 +281,7 @@ public:
 	class FString                                 TestParameter;                                     // 0x0030(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 SourceFile;                                        // 0x0040(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         SourceFileLine;                                    // 0x0050(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_298C[0x4];                                     // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29C5[0x4];                                     // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 AssetPath;                                         // 0x0058(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 OpenCommand;                                       // 0x0068(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint32                                        TestFlags;                                         // 0x0078(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -327,7 +317,7 @@ struct FAutomationWorkerRequestTests final
 {
 public:
 	bool                                          DeveloperDirectoryIncluded;                        // 0x0000(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_298D[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29C6[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	uint32                                        RequestedTestFlags;                                // 0x0004(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(FAutomationWorkerRequestTests) == 0x000004, "Wrong alignment on FAutomationWorkerRequestTests");
@@ -340,7 +330,7 @@ static_assert(offsetof(FAutomationWorkerRequestTests, RequestedTestFlags) == 0x0
 struct FAutomationWorkerPong final
 {
 public:
-	uint8                                         Pad_298E[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29C7[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAutomationWorkerPong) == 0x000001, "Wrong alignment on FAutomationWorkerPong");
 static_assert(sizeof(FAutomationWorkerPong) == 0x000001, "Wrong size on FAutomationWorkerPong");
@@ -350,7 +340,7 @@ static_assert(sizeof(FAutomationWorkerPong) == 0x000001, "Wrong size on FAutomat
 struct FAutomationWorkerStopTests final
 {
 public:
-	uint8                                         Pad_298F[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29C8[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAutomationWorkerStopTests) == 0x000001, "Wrong alignment on FAutomationWorkerStopTests");
 static_assert(sizeof(FAutomationWorkerStopTests) == 0x000001, "Wrong size on FAutomationWorkerStopTests");
@@ -360,17 +350,27 @@ static_assert(sizeof(FAutomationWorkerStopTests) == 0x000001, "Wrong size on FAu
 struct FAutomationWorkerResetTests final
 {
 public:
-	uint8                                         Pad_2990[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29C9[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAutomationWorkerResetTests) == 0x000001, "Wrong alignment on FAutomationWorkerResetTests");
 static_assert(sizeof(FAutomationWorkerResetTests) == 0x000001, "Wrong size on FAutomationWorkerResetTests");
+
+// ScriptStruct AutomationMessages.AutomationWorkerPing
+// 0x0001 (0x0001 - 0x0000)
+struct FAutomationWorkerPing final
+{
+public:
+	uint8                                         Pad_29CA[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(FAutomationWorkerPing) == 0x000001, "Wrong alignment on FAutomationWorkerPing");
+static_assert(sizeof(FAutomationWorkerPing) == 0x000001, "Wrong size on FAutomationWorkerPing");
 
 // ScriptStruct AutomationMessages.AutomationWorkerWorkerOffline
 // 0x0001 (0x0001 - 0x0000)
 struct FAutomationWorkerWorkerOffline final
 {
 public:
-	uint8                                         Pad_2991[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29CB[0x1];                                     // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FAutomationWorkerWorkerOffline) == 0x000001, "Wrong alignment on FAutomationWorkerWorkerOffline");
 static_assert(sizeof(FAutomationWorkerWorkerOffline) == 0x000001, "Wrong size on FAutomationWorkerWorkerOffline");
@@ -388,7 +388,7 @@ public:
 	class FString                                 GPUName;                                           // 0x0050(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 CPUModelName;                                      // 0x0060(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint32                                        RAMInGB;                                           // 0x0070(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2992[0x4];                                     // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29CC[0x4];                                     // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 RenderModeName;                                    // 0x0078(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FGuid                                  SessionId;                                         // 0x0088(0x0010)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
@@ -411,7 +411,7 @@ struct FAutomationWorkerFindWorkers final
 {
 public:
 	int32                                         Changelist;                                        // 0x0000(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2993[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_29CD[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 GameName;                                          // 0x0008(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 ProcessName;                                       // 0x0018(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FGuid                                  SessionId;                                         // 0x0028(0x0010)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)

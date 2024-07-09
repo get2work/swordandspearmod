@@ -41,28 +41,28 @@ static_assert(sizeof(BP_BaseVision_C_ReceiveTick) == 0x000004, "Wrong size on BP
 static_assert(offsetof(BP_BaseVision_C_ReceiveTick, DeltaSeconds) == 0x000000, "Member 'BP_BaseVision_C_ReceiveTick::DeltaSeconds' has a wrong offset!");
 
 // Function BP_BaseVision.BP_BaseVision_C.∑÷{apn
-// 0x0160 (0x0160 - 0x0000)
+// 0x0210 (0x0210 - 0x0000)
 struct BP_BaseVision_C____apn final
 {
 public:
-	struct FSVisionData                           _apn;                                              // 0x0000(0x0098)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
-	int32                                         CallFunc_GetEntityId_ReturnValue;                  // 0x0098(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_GetVisionId_ReturnValue;                  // 0x009C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x00A0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x00B0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2C7B[0x4];                                     // 0x00BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSVisionData                           CallFunc_GetDataTableRowFromName_OutRow;           // 0x00C0(0x0098)(ContainsInstancedReference, HasGetValueTypeHash)
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0158(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FSVisionData                           _apn;                                              // 0x0000(0x00F0)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+	int32                                         CallFunc_GetEntityId_ReturnValue;                  // 0x00F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_GetVisionId_ReturnValue;                  // 0x00F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x00F8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0108(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_395D[0x4];                                     // 0x0114(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSVisionData                           CallFunc_GetDataTableRowFromName_OutRow;           // 0x0118(0x00F0)(ContainsInstancedReference, HasGetValueTypeHash)
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0208(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_BaseVision_C____apn) == 0x000008, "Wrong alignment on BP_BaseVision_C____apn");
-static_assert(sizeof(BP_BaseVision_C____apn) == 0x000160, "Wrong size on BP_BaseVision_C____apn");
+static_assert(sizeof(BP_BaseVision_C____apn) == 0x000210, "Wrong size on BP_BaseVision_C____apn");
 static_assert(offsetof(BP_BaseVision_C____apn, _apn) == 0x000000, "Member 'BP_BaseVision_C____apn::_apn' has a wrong offset!");
-static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_GetEntityId_ReturnValue) == 0x000098, "Member 'BP_BaseVision_C____apn::CallFunc_GetEntityId_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_GetVisionId_ReturnValue) == 0x00009C, "Member 'BP_BaseVision_C____apn::CallFunc_GetVisionId_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_Conv_IntToString_ReturnValue) == 0x0000A0, "Member 'BP_BaseVision_C____apn::CallFunc_Conv_IntToString_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_Conv_StringToName_ReturnValue) == 0x0000B0, "Member 'BP_BaseVision_C____apn::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_GetDataTableRowFromName_OutRow) == 0x0000C0, "Member 'BP_BaseVision_C____apn::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
-static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000158, "Member 'BP_BaseVision_C____apn::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_GetEntityId_ReturnValue) == 0x0000F0, "Member 'BP_BaseVision_C____apn::CallFunc_GetEntityId_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_GetVisionId_ReturnValue) == 0x0000F4, "Member 'BP_BaseVision_C____apn::CallFunc_GetVisionId_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_Conv_IntToString_ReturnValue) == 0x0000F8, "Member 'BP_BaseVision_C____apn::CallFunc_Conv_IntToString_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_Conv_StringToName_ReturnValue) == 0x000108, "Member 'BP_BaseVision_C____apn::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_GetDataTableRowFromName_OutRow) == 0x000118, "Member 'BP_BaseVision_C____apn::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
+static_assert(offsetof(BP_BaseVision_C____apn, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000208, "Member 'BP_BaseVision_C____apn::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
 
 // Function BP_BaseVision.BP_BaseVision_C.∑÷Ï$“r
 // 0x0028 (0x0028 - 0x0000)

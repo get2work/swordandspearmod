@@ -37,6 +37,26 @@ void Ani_MissionPnlProcess_StartWithChild::USequenceDirector_C::ExecuteUbergraph
 }
 
 
+// Function Ani_MissionPnlProcess_StartWithChild.SequenceDirector_C.PnlSubTitle_Event_0
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class AUIContainerActor*                PnlSubTitle                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Ani_MissionPnlProcess_StartWithChild::USequenceDirector_C::PnlSubTitle_Event_0(class AUIContainerActor* PnlSubTitle)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("SequenceDirector_C", "PnlSubTitle_Event_0");
+
+	Params::SequenceDirector_C_PnlSubTitle_Event_0 Parms{};
+
+	Parms.PnlSubTitle = PnlSubTitle;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function Ani_MissionPnlProcess_StartWithChild.SequenceDirector_C.PnlParentEvent
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:

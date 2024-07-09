@@ -18,11 +18,11 @@ namespace SDK
 {
 
 // TypeScriptGeneratedClass TsAnimNotifyStateVisionCounterAttack.TsAnimNotifyStateVisionCounterAttack_C
-// 0x01A8 (0x01F0 - 0x0048)
+// 0x01B0 (0x01F8 - 0x0048)
 class UTsAnimNotifyStateVisionCounterAttack_C final : public UKuroAnimNotifyState
 {
 public:
-	struct FSVisionCounterAttack                  _V_n;                                              // 0x0048(0x01A8)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	struct FSVisionCounterAttack                  _V_n;                                              // 0x0048(0x01B0)(Edit, BlueprintVisible, HasGetValueTypeHash)
 
 public:
 	bool K2_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration);
@@ -41,7 +41,7 @@ public:
 	}
 };
 static_assert(alignof(UTsAnimNotifyStateVisionCounterAttack_C) == 0x000008, "Wrong alignment on UTsAnimNotifyStateVisionCounterAttack_C");
-static_assert(sizeof(UTsAnimNotifyStateVisionCounterAttack_C) == 0x0001F0, "Wrong size on UTsAnimNotifyStateVisionCounterAttack_C");
+static_assert(sizeof(UTsAnimNotifyStateVisionCounterAttack_C) == 0x0001F8, "Wrong size on UTsAnimNotifyStateVisionCounterAttack_C");
 static_assert(offsetof(UTsAnimNotifyStateVisionCounterAttack_C, _V_n) == 0x000048, "Member 'UTsAnimNotifyStateVisionCounterAttack_C::_V_n' has a wrong offset!");
 
 }

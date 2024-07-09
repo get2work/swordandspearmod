@@ -18,7 +18,7 @@ namespace SDK
 {
 
 // Function BP_EffectActor.BP_EffectActor_C.ExecuteUbergraph_BP_EffectActor
-// (Final, UbergraphFunction)
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
@@ -85,37 +85,23 @@ void ABP_EffectActor_C::DoHiddenInGame(bool bValue)
 }
 
 
-// Function BP_EffectActor.BP_EffectActor_C.SetHandle
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function BP_EffectActor.BP_EffectActor_C.EditorTick
+// (Event, Public, BlueprintEvent)
 // Parameters:
-// int32                                   Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_EffectActor_C::SetHandle(int32 Handle)
+void ABP_EffectActor_C::EditorTick(float DeltaSeconds)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EffectActor_C", "SetHandle");
+		Func = Class->GetFunction("BP_EffectActor_C", "EditorTick");
 
-	Params::BP_EffectActor_C_SetHandle Parms{};
+	Params::BP_EffectActor_C_EditorTick Parms{};
 
-	Parms.Handle = Handle;
+	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_EffectActor.BP_EffectActor_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABP_EffectActor_C::ReceiveBeginPlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EffectActor_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -139,6 +125,20 @@ void ABP_EffectActor_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 }
 
 
+// Function BP_EffectActor.BP_EffectActor_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABP_EffectActor_C::ReceiveBeginPlay()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_EffectActor_C", "ReceiveBeginPlay");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function BP_EffectActor.BP_EffectActor_C.RemoveHandle
 // (Public, BlueprintCallable, BlueprintEvent)
 
@@ -153,21 +153,21 @@ void ABP_EffectActor_C::RemoveHandle()
 }
 
 
-// Function BP_EffectActor.BP_EffectActor_C.EditorTick
-// (Event, Public, BlueprintEvent)
+// Function BP_EffectActor.BP_EffectActor_C.SetHandle
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_EffectActor_C::EditorTick(float DeltaSeconds)
+void ABP_EffectActor_C::SetHandle(int32 Handle)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EffectActor_C", "EditorTick");
+		Func = Class->GetFunction("BP_EffectActor_C", "SetHandle");
 
-	Params::BP_EffectActor_C_EditorTick Parms{};
+	Params::BP_EffectActor_C_SetHandle Parms{};
 
-	Parms.DeltaSeconds = DeltaSeconds;
+	Parms.Handle = Handle;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "ApexDestruction_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "ApexDestruction_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
 
@@ -20,43 +20,20 @@
 namespace SDK
 {
 
-// Class ApexDestruction.DestructibleActor
-// 0x0018 (0x02C0 - 0x02A8)
-class ADestructibleActor : public AActor
-{
-public:
-	class UDestructibleComponent*                 DestructibleComponent;                             // 0x02A8(0x0008)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, EditConst, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	FMulticastInlineDelegateProperty_             OnActorFracture;                                   // 0x02B0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"DestructibleActor">();
-	}
-	static class ADestructibleActor* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<ADestructibleActor>();
-	}
-};
-static_assert(alignof(ADestructibleActor) == 0x000008, "Wrong alignment on ADestructibleActor");
-static_assert(sizeof(ADestructibleActor) == 0x0002C0, "Wrong size on ADestructibleActor");
-static_assert(offsetof(ADestructibleActor, DestructibleComponent) == 0x0002A8, "Member 'ADestructibleActor::DestructibleComponent' has a wrong offset!");
-static_assert(offsetof(ADestructibleActor, OnActorFracture) == 0x0002B0, "Member 'ADestructibleActor::OnActorFracture' has a wrong offset!");
-
 // Class ApexDestruction.DestructibleComponent
 // 0x00E0 (0x08B0 - 0x07D0)
 class UDestructibleComponent final : public USkinnedMeshComponent
 {
 public:
 	uint8                                         bFractureEffectOverride : 1;                       // 0x07D0(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_2307[0x7];                                     // 0x07D1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2361[0x7];                                     // 0x07D1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FFractureEffect>                FractureEffects;                                   // 0x07D8(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, EditFixedSize, ZeroConstructor, NativeAccessSpecifierPublic)
 	bool                                          bEnableHardSleeping;                               // 0x07E8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2308[0x3];                                     // 0x07E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2362[0x3];                                     // 0x07E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         LargeChunkThreshold;                               // 0x07EC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2309[0x10];                                    // 0x07F0(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2363[0x10];                                    // 0x07F0(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
 	FMulticastInlineDelegateProperty_             OnComponentFracture;                               // 0x0800(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	uint8                                         Pad_230A[0xA0];                                    // 0x0810(0x00A0)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2364[0xA0];                                    // 0x0810(0x00A0)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void ApplyDamage(float DamageAmount, const struct FVector& HitLocation, const struct FVector& ImpulseDir, float ImpulseStrength);
@@ -81,6 +58,29 @@ static_assert(offsetof(UDestructibleComponent, bEnableHardSleeping) == 0x0007E8,
 static_assert(offsetof(UDestructibleComponent, LargeChunkThreshold) == 0x0007EC, "Member 'UDestructibleComponent::LargeChunkThreshold' has a wrong offset!");
 static_assert(offsetof(UDestructibleComponent, OnComponentFracture) == 0x000800, "Member 'UDestructibleComponent::OnComponentFracture' has a wrong offset!");
 
+// Class ApexDestruction.DestructibleActor
+// 0x0018 (0x02C0 - 0x02A8)
+class ADestructibleActor : public AActor
+{
+public:
+	class UDestructibleComponent*                 DestructibleComponent;                             // 0x02A8(0x0008)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, EditConst, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	FMulticastInlineDelegateProperty_             OnActorFracture;                                   // 0x02B0(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"DestructibleActor">();
+	}
+	static class ADestructibleActor* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<ADestructibleActor>();
+	}
+};
+static_assert(alignof(ADestructibleActor) == 0x000008, "Wrong alignment on ADestructibleActor");
+static_assert(sizeof(ADestructibleActor) == 0x0002C0, "Wrong size on ADestructibleActor");
+static_assert(offsetof(ADestructibleActor, DestructibleComponent) == 0x0002A8, "Member 'ADestructibleActor::DestructibleComponent' has a wrong offset!");
+static_assert(offsetof(ADestructibleActor, OnActorFracture) == 0x0002B0, "Member 'ADestructibleActor::OnActorFracture' has a wrong offset!");
+
 // Class ApexDestruction.DestructibleFractureSettings
 // 0x0090 (0x00C0 - 0x0030)
 class UDestructibleFractureSettings final : public UObject
@@ -89,13 +89,13 @@ public:
 	int32                                         CellSiteCount;                                     // 0x0030(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FFractureMaterial                      FractureMaterialDesc;                              // 0x0034(0x0024)(Edit, Transient, NoDestructor, NativeAccessSpecifierPublic)
 	int32                                         RandomSeed;                                        // 0x0058(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_230C[0x4];                                     // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2366[0x4];                                     // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FVector>                        VoronoiSites;                                      // 0x0060(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	int32                                         OriginalSubmeshCount;                              // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_230D[0x4];                                     // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2367[0x4];                                     // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UMaterialInterface*>             Materials;                                         // 0x0078(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	TArray<struct FDestructibleChunkParameters>   ChunkParameters;                                   // 0x0088(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_230E[0x28];                                    // 0x0098(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2368[0x28];                                    // 0x0098(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -125,7 +125,7 @@ public:
 	struct FDestructibleParameters                DefaultDestructibleParameters;                     // 0x0420(0x0088)(Edit, NativeAccessSpecifierPublic)
 	TArray<struct FFractureEffect>                FractureEffects;                                   // 0x04A8(0x0010)(Edit, EditFixedSize, ZeroConstructor, NativeAccessSpecifierPublic)
 	class UStaticMesh*                            StaticMeshProxy;                                   // 0x04B8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_230F[0x8];                                     // 0x04C0(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2369[0x8];                                     // 0x04C0(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()

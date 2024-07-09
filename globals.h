@@ -2,6 +2,7 @@
 #include "SDK/Engine_classes.hpp"
 #include "imgui/imgui.h"
 #include "pch.h"
+#include "menu.h"
 
 enum class e_esp {
 	items,
@@ -9,21 +10,28 @@ enum class e_esp {
 	custom
 };
 
-namespace globals {
-	inline SDK::UEngine* engine = nullptr;
-	inline SDK::UWorld* world = nullptr;
-	inline SDK::ULocalPlayer* local = nullptr;
-	inline SDK::APlayerController* controller = nullptr;
+class c_globals {
+public:
+	SDK::UEngine* engine;
+	SDK::UGameViewportClient* view_port;
+	SDK::UWorld* world;
+	SDK::ULocalPlayer* local;
+	SDK::APlayerController* controller;
+	SDK::UGameInstance* game_instance;
+	SDK::UGameplayStatics* gameplay_statics;
+	SDK::APawn* local_pawn;
+	SDK::ACharacter* local_character;
 
-	inline HWND h_wnd;
-	inline bool unload = false;
-	inline bool bprocevent = false;
-	inline bool in_game = false;
-	inline bool loaded_scripts = false;
+	HWND h_wnd;
+	bool unload = false;
+	bool bprocevent = false;
+	bool in_game = false;
+	bool loaded_scripts = false;
+	std::string username = "";
 
-	inline std::unordered_map<std::string, std::string> custom_items;
+	std::unordered_map<std::string, std::string> custom_items;
 
-	inline struct s_settings {
+	struct s_settings {
 		// 
 		// Player Combat
 		// 
@@ -31,6 +39,7 @@ namespace globals {
 		bool pc_forcecrit = true;
 		int pc_forcecritkey = 0;
 		int pc_forcecritkeymode = 0;
+		bool pc_forcecritkeystate = false;
 		bool pc_nofalldmg = true;
 		bool pc_godmode = true;
 		bool pc_dmgmultenable = true;
@@ -74,7 +83,11 @@ namespace globals {
 		// 
 		// WORLD
 		//
-
+		bool world_gamedilation = false;
+		bool world_gamedilationkeystate = false;
+		int world_gamedilationkey = 0;
+		int world_gamedilationkeymode = 0;
+		float world_gamedilationamount = 1.f;
 		//
 		// MISC
 		//
@@ -96,17 +109,24 @@ namespace globals {
 
 	} menu;
 
-	inline void print(const char* format, ...)
+	auto print(const char* format, ...) -> void
 	{
-#ifdef _DEBUG
+		/*
+		* 
+		*/
 		va_list argptr;
 		va_start(argptr, format);
+
+		char buffer[2048] = { NULL };
 			
-		vprintf(format, argptr);
+		vsprintf_s(buffer, format, argptr);
 
 		va_end(argptr);
-#endif
+
+		g_menu.add_log(buffer);
 	}
 
-	inline ImVec2 menusize{700.f, 750.f};
-}
+	ImVec2 menusize{700.f, 750.f};
+};
+
+extern c_globals g_globals;

@@ -44,31 +44,31 @@ static_assert(sizeof(BP_RainComponent_CommonReverse_C_StopRain) == 0x000001, "Wr
 static_assert(offsetof(BP_RainComponent_CommonReverse_C_StopRain, CallFunc_GetIsPlaying_ReturnValue) == 0x000000, "Member 'BP_RainComponent_CommonReverse_C_StopRain::CallFunc_GetIsPlaying_ReturnValue' has a wrong offset!");
 
 // Function BP_RainComponent_CommonReverse.BP_RainComponent_CommonReverse_C.Start Rain
-// 0x0038 (0x0038 - 0x0000)
+// 0x0050 (0x0050 - 0x0000)
 struct BP_RainComponent_CommonReverse_C_Start_Rain final
 {
 public:
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_35C8[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> ___delegate_Variable;                              // 0x0004(0x0014)(ConstParm, ZeroConstructor, NoDestructor)
-	int32                                         CallFunc_PostEvent_ReturnValue;                    // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x001C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_35C9[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class USceneComponent*                        CallFunc_GetChildComponent_ReturnValue;            // 0x0020(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UNiagaraComponent*                      K2Node_DynamicCast_AsNiagara____;                  // 0x0028(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_GetIsPlaying_ReturnValue;                 // 0x0031(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_307E[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(EAkCallbackType CallbackType, class UAkCallbackInfo* CallbackInfo)> ___delegate_Variable;                              // 0x0008(0x0028)(ConstParm, ZeroConstructor)
+	int32                                         CallFunc_PostEvent_ReturnValue;                    // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0034(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_307F[0x3];                                     // 0x0035(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class USceneComponent*                        CallFunc_GetChildComponent_ReturnValue;            // 0x0038(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UNiagaraComponent*                      K2Node_DynamicCast_AsNiagara____;                  // 0x0040(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_GetIsPlaying_ReturnValue;                 // 0x0049(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_RainComponent_CommonReverse_C_Start_Rain) == 0x000008, "Wrong alignment on BP_RainComponent_CommonReverse_C_Start_Rain");
-static_assert(sizeof(BP_RainComponent_CommonReverse_C_Start_Rain) == 0x000038, "Wrong size on BP_RainComponent_CommonReverse_C_Start_Rain");
+static_assert(sizeof(BP_RainComponent_CommonReverse_C_Start_Rain) == 0x000050, "Wrong size on BP_RainComponent_CommonReverse_C_Start_Rain");
 static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, CallFunc_IsValid_ReturnValue) == 0x000000, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, ___delegate_Variable) == 0x000004, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::___delegate_Variable' has a wrong offset!");
-static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, CallFunc_PostEvent_ReturnValue) == 0x000018, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::CallFunc_PostEvent_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, CallFunc_IsValid_ReturnValue_1) == 0x00001C, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, CallFunc_GetChildComponent_ReturnValue) == 0x000020, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::CallFunc_GetChildComponent_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, K2Node_DynamicCast_AsNiagara____) == 0x000028, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::K2Node_DynamicCast_AsNiagara____' has a wrong offset!");
-static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, K2Node_DynamicCast_bSuccess) == 0x000030, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::K2Node_DynamicCast_bSuccess' has a wrong offset!");
-static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, CallFunc_GetIsPlaying_ReturnValue) == 0x000031, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::CallFunc_GetIsPlaying_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, ___delegate_Variable) == 0x000008, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::___delegate_Variable' has a wrong offset!");
+static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, CallFunc_PostEvent_ReturnValue) == 0x000030, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::CallFunc_PostEvent_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, CallFunc_IsValid_ReturnValue_1) == 0x000034, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, CallFunc_GetChildComponent_ReturnValue) == 0x000038, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::CallFunc_GetChildComponent_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, K2Node_DynamicCast_AsNiagara____) == 0x000040, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::K2Node_DynamicCast_AsNiagara____' has a wrong offset!");
+static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, K2Node_DynamicCast_bSuccess) == 0x000048, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::K2Node_DynamicCast_bSuccess' has a wrong offset!");
+static_assert(offsetof(BP_RainComponent_CommonReverse_C_Start_Rain, CallFunc_GetIsPlaying_ReturnValue) == 0x000049, "Member 'BP_RainComponent_CommonReverse_C_Start_Rain::CallFunc_GetIsPlaying_ReturnValue' has a wrong offset!");
 
 // Function BP_RainComponent_CommonReverse.BP_RainComponent_CommonReverse_C.PreSolveRainParticles
 // 0x0004 (0x0004 - 0x0000)
@@ -107,7 +107,7 @@ public:
 	int32                                         CallFunc_AddCycleBoxProcessor_ReturnValue;         // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0024(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_35CA[0x3];                                     // 0x0025(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3080[0x3];                                     // 0x0025(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         ___int_Array_Index_Variable_1;                     // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSCommonRainSpawnerConfig              CallFunc_Array_Get_Item;                           // 0x002C(0x0044)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_AddRandomSpawner_ReturnValue;             // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -120,13 +120,13 @@ public:
 	struct FSCommonRainSpawnerConfig              CallFunc_Array_Get_Item_1;                         // 0x008C(0x0044)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x00D4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_35CB[0x3];                                     // 0x00D5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3081[0x3];                                     // 0x00D5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Map_Find_Value;                           // 0x00D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x00DC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_35CC[0x3];                                     // 0x00DD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3082[0x3];                                     // 0x00DD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Map_Find_Value_1;                         // 0x00E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue_1;                   // 0x00E4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_35CD[0x3];                                     // 0x00E5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3083[0x3];                                     // 0x00E5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                CallFunc_MakeVector_ReturnValue;                   // 0x00E8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Subtract_VectorVector_ReturnValue;        // 0x00F4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_MakeVector_ReturnValue_1;                 // 0x0100(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -136,15 +136,15 @@ public:
 	struct FVector                                CallFunc_Add_VectorVector_ReturnValue_1;           // 0x0128(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue;          // 0x0134(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_1;        // 0x0138(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_35CE[0x4];                                     // 0x013C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3084[0x4];                                     // 0x013C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	int64                                         CallFunc_GetAndAddCurveFloatSampleTask_OutHandle;  // 0x0140(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetAndAddCurveFloatSampleTask_ReturnValue; // 0x0148(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_AddCustomRandomByVelocityProcessor_ReturnValue_1; // 0x014C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue;         // 0x0150(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_35CF[0x4];                                     // 0x015C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3085[0x4];                                     // 0x015C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	int64                                         CallFunc_GetAndAddCurveFloatSampleTask_OutHandle_1; // 0x0160(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetAndAddCurveFloatSampleTask_ReturnValue_1; // 0x0168(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_35D0[0x4];                                     // 0x016C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3086[0x4];                                     // 0x016C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	int64                                         CallFunc_GetAndAddCurveFloatSampleTask_OutHandle_2; // 0x0170(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetAndAddCurveFloatSampleTask_ReturnValue_2; // 0x0178(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_2;        // 0x017C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -156,7 +156,7 @@ public:
 	struct FVector                                CallFunc_MakeVector_ReturnValue_2;                 // 0x01A0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Multiply_VectorFloat_ReturnValue_1;       // 0x01AC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Add_VectorVector_ReturnValue_2;           // 0x01B8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_35D1[0x4];                                     // 0x01C4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3087[0x4];                                     // 0x01C4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	int64                                         CallFunc_GetAndAddCurveFloatSampleTask_OutHandle_4; // 0x01C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetAndAddCurveFloatSampleTask_ReturnValue_4; // 0x01D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_VSize_ReturnValue;                        // 0x01D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

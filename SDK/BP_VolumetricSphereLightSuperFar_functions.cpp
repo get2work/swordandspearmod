@@ -37,6 +37,26 @@ void ABP_VolumetricSphereLightSuperFar_C::ExecuteUbergraph_BP_VolumetricSphereLi
 }
 
 
+// Function BP_VolumetricSphereLightSuperFar.BP_VolumetricSphereLightSuperFar_C.EditorTick
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// float                                   DeltaSeconds                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_VolumetricSphereLightSuperFar_C::EditorTick(float DeltaSeconds)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_VolumetricSphereLightSuperFar_C", "EditorTick");
+
+	Params::BP_VolumetricSphereLightSuperFar_C_EditorTick Parms{};
+
+	Parms.DeltaSeconds = DeltaSeconds;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function BP_VolumetricSphereLightSuperFar.BP_VolumetricSphereLightSuperFar_C.ReceiveTick
 // (Event, Public, BlueprintEvent)
 // Parameters:

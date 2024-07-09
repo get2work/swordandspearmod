@@ -17,6 +17,82 @@
 namespace SDK
 {
 
+// Function TsUiHotKeyActorComponent.TsUiHotKeyActorComponent_C.OnDestroyBP
+// (Native, Event, Public, Protected, BlueprintCallable, BlueprintEvent)
+
+void UTsUiHotKeyActorComponent_C::OnDestroyBP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("TsUiHotKeyActorComponent_C", "OnDestroyBP");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function TsUiHotKeyActorComponent.TsUiHotKeyActorComponent_C.StartBP
+// (Native, Event, Public, Protected, BlueprintCallable, BlueprintEvent)
+
+void UTsUiHotKeyActorComponent_C::StartBP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("TsUiHotKeyActorComponent_C", "StartBP");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function TsUiHotKeyActorComponent.TsUiHotKeyActorComponent_C.AwakeBP
+// (Native, Event, Public, Protected, BlueprintCallable, BlueprintEvent)
+
+void UTsUiHotKeyActorComponent_C::AwakeBP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("TsUiHotKeyActorComponent_C", "AwakeBP");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function TsUiHotKeyActorComponent.TsUiHotKeyActorComponent_C.OnEnableBP
+// (Native, Event, Public, Protected, BlueprintCallable, BlueprintEvent)
+
+void UTsUiHotKeyActorComponent_C::OnEnableBP()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("TsUiHotKeyActorComponent_C", "OnEnableBP");
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
 // Function TsUiHotKeyActorComponent.TsUiHotKeyActorComponent_C.ExecuteUbergraph_TsUiHotKeyActorComponent
 // (Final, Native, UbergraphFunction, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -51,82 +127,6 @@ void UTsUiHotKeyActorComponent_C::OnDisableBP()
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("TsUiHotKeyActorComponent_C", "OnDisableBP");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function TsUiHotKeyActorComponent.TsUiHotKeyActorComponent_C.OnEnableBP
-// (Native, Event, Public, Protected, BlueprintCallable, BlueprintEvent)
-
-void UTsUiHotKeyActorComponent_C::OnEnableBP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("TsUiHotKeyActorComponent_C", "OnEnableBP");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function TsUiHotKeyActorComponent.TsUiHotKeyActorComponent_C.AwakeBP
-// (Native, Event, Public, Protected, BlueprintCallable, BlueprintEvent)
-
-void UTsUiHotKeyActorComponent_C::AwakeBP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("TsUiHotKeyActorComponent_C", "AwakeBP");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function TsUiHotKeyActorComponent.TsUiHotKeyActorComponent_C.StartBP
-// (Native, Event, Public, Protected, BlueprintCallable, BlueprintEvent)
-
-void UTsUiHotKeyActorComponent_C::StartBP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("TsUiHotKeyActorComponent_C", "StartBP");
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function TsUiHotKeyActorComponent.TsUiHotKeyActorComponent_C.OnDestroyBP
-// (Native, Event, Public, Protected, BlueprintCallable, BlueprintEvent)
-
-void UTsUiHotKeyActorComponent_C::OnDestroyBP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("TsUiHotKeyActorComponent_C", "OnDestroyBP");
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;

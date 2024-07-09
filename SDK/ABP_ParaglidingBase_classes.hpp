@@ -10,20 +10,20 @@
 
 #include "Basic.hpp"
 
+#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "AnimGraphRuntime_structs.hpp"
 
 
 namespace SDK
 {
 
 // AnimBlueprintGeneratedClass ABP_ParaglidingBase.ABP_ParaglidingBase_C
-// 0x04C0 (0x0840 - 0x0380)
+// 0x04D0 (0x0850 - 0x0380)
 class UABP_ParaglidingBase_C : public UAnimInstance
 {
 public:
-	uint8                                         Pad_2EFD[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3E44[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0380(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x0388(0x0038)()
 	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_5;                  // 0x03C0(0x0028)()
@@ -37,17 +37,17 @@ public:
 	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_1;                       // 0x05E0(0x0038)()
 	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer;                      // 0x0618(0x0090)()
 	struct FAnimNode_StateResult                  AnimGraphNode_StateResult;                         // 0x06A8(0x0038)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine;                        // 0x06E0(0x0138)()
-	class ATsBaseCharacter_C*                     _r__;                                              // 0x0818(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          __;                                                // 0x0820(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2EFE[0x7];                                     // 0x0821(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UEffectModelGroup_C*                    _cyH;                                              // 0x0828(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          ___z;                                              // 0x0830(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          ___G;                                              // 0x0831(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2EFF[0x2];                                     // 0x0832(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         ____SM_;                                           // 0x0834(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         _______;                                           // 0x0838(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         _________;                                         // 0x083C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine;                        // 0x06E0(0x0148)()
+	class ATsBaseCharacter_C*                     _r__;                                              // 0x0828(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          __;                                                // 0x0830(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3E45[0x7];                                     // 0x0831(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UEffectModelGroup_C*                    _cyH;                                              // 0x0838(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          ___z;                                              // 0x0840(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          ___G;                                              // 0x0841(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3E46[0x2];                                     // 0x0842(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         ____SM_;                                           // 0x0844(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         _______;                                           // 0x0848(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         _________;                                         // 0x084C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_ABP_ParaglidingBase(int32 EntryPoint);
@@ -71,7 +71,7 @@ public:
 	}
 };
 static_assert(alignof(UABP_ParaglidingBase_C) == 0x000010, "Wrong alignment on UABP_ParaglidingBase_C");
-static_assert(sizeof(UABP_ParaglidingBase_C) == 0x000840, "Wrong size on UABP_ParaglidingBase_C");
+static_assert(sizeof(UABP_ParaglidingBase_C) == 0x000850, "Wrong size on UABP_ParaglidingBase_C");
 static_assert(offsetof(UABP_ParaglidingBase_C, UberGraphFrame) == 0x000380, "Member 'UABP_ParaglidingBase_C::UberGraphFrame' has a wrong offset!");
 static_assert(offsetof(UABP_ParaglidingBase_C, AnimGraphNode_Root) == 0x000388, "Member 'UABP_ParaglidingBase_C::AnimGraphNode_Root' has a wrong offset!");
 static_assert(offsetof(UABP_ParaglidingBase_C, AnimGraphNode_TransitionResult_5) == 0x0003C0, "Member 'UABP_ParaglidingBase_C::AnimGraphNode_TransitionResult_5' has a wrong offset!");
@@ -86,14 +86,14 @@ static_assert(offsetof(UABP_ParaglidingBase_C, AnimGraphNode_StateResult_1) == 0
 static_assert(offsetof(UABP_ParaglidingBase_C, AnimGraphNode_SequencePlayer) == 0x000618, "Member 'UABP_ParaglidingBase_C::AnimGraphNode_SequencePlayer' has a wrong offset!");
 static_assert(offsetof(UABP_ParaglidingBase_C, AnimGraphNode_StateResult) == 0x0006A8, "Member 'UABP_ParaglidingBase_C::AnimGraphNode_StateResult' has a wrong offset!");
 static_assert(offsetof(UABP_ParaglidingBase_C, AnimGraphNode_StateMachine) == 0x0006E0, "Member 'UABP_ParaglidingBase_C::AnimGraphNode_StateMachine' has a wrong offset!");
-static_assert(offsetof(UABP_ParaglidingBase_C, _r__) == 0x000818, "Member 'UABP_ParaglidingBase_C::_r__' has a wrong offset!");
-static_assert(offsetof(UABP_ParaglidingBase_C, __) == 0x000820, "Member 'UABP_ParaglidingBase_C::__' has a wrong offset!");
-static_assert(offsetof(UABP_ParaglidingBase_C, _cyH) == 0x000828, "Member 'UABP_ParaglidingBase_C::_cyH' has a wrong offset!");
-static_assert(offsetof(UABP_ParaglidingBase_C, ___z) == 0x000830, "Member 'UABP_ParaglidingBase_C::___z' has a wrong offset!");
-static_assert(offsetof(UABP_ParaglidingBase_C, ___G) == 0x000831, "Member 'UABP_ParaglidingBase_C::___G' has a wrong offset!");
-static_assert(offsetof(UABP_ParaglidingBase_C, ____SM_) == 0x000834, "Member 'UABP_ParaglidingBase_C::____SM_' has a wrong offset!");
-static_assert(offsetof(UABP_ParaglidingBase_C, _______) == 0x000838, "Member 'UABP_ParaglidingBase_C::_______' has a wrong offset!");
-static_assert(offsetof(UABP_ParaglidingBase_C, _________) == 0x00083C, "Member 'UABP_ParaglidingBase_C::_________' has a wrong offset!");
+static_assert(offsetof(UABP_ParaglidingBase_C, _r__) == 0x000828, "Member 'UABP_ParaglidingBase_C::_r__' has a wrong offset!");
+static_assert(offsetof(UABP_ParaglidingBase_C, __) == 0x000830, "Member 'UABP_ParaglidingBase_C::__' has a wrong offset!");
+static_assert(offsetof(UABP_ParaglidingBase_C, _cyH) == 0x000838, "Member 'UABP_ParaglidingBase_C::_cyH' has a wrong offset!");
+static_assert(offsetof(UABP_ParaglidingBase_C, ___z) == 0x000840, "Member 'UABP_ParaglidingBase_C::___z' has a wrong offset!");
+static_assert(offsetof(UABP_ParaglidingBase_C, ___G) == 0x000841, "Member 'UABP_ParaglidingBase_C::___G' has a wrong offset!");
+static_assert(offsetof(UABP_ParaglidingBase_C, ____SM_) == 0x000844, "Member 'UABP_ParaglidingBase_C::____SM_' has a wrong offset!");
+static_assert(offsetof(UABP_ParaglidingBase_C, _______) == 0x000848, "Member 'UABP_ParaglidingBase_C::_______' has a wrong offset!");
+static_assert(offsetof(UABP_ParaglidingBase_C, _________) == 0x00084C, "Member 'UABP_ParaglidingBase_C::_________' has a wrong offset!");
 
 }
 

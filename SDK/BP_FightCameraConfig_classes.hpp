@@ -10,28 +10,28 @@
 
 #include "Basic.hpp"
 
-#include "EFightCameraAuto_structs.hpp"
-#include "EFightCameraModify_structs.hpp"
 #include "EFightCameraDefault_structs.hpp"
+#include "EFightCameraHook_structs.hpp"
 #include "SBaseCurve_structs.hpp"
 #include "EFightCameraAdjust_structs.hpp"
+#include "Engine_classes.hpp"
+#include "EFightCameraInput_structs.hpp"
 #include "EFightCameraGuide_structs.hpp"
 #include "EFightCameraFocus_structs.hpp"
-#include "EFightCameraInput_structs.hpp"
+#include "EFightCameraAuto_structs.hpp"
+#include "EFightCameraModify_structs.hpp"
 #include "EFightCameraExplore_structs.hpp"
 #include "EFightCameraDialogue_structs.hpp"
 #include "EFightCameraClimb_structs.hpp"
 #include "EFightCameraSidestep_structs.hpp"
-#include "EFightCameraHook_structs.hpp"
 #include "SSettlementCamera_structs.hpp"
-#include "Engine_classes.hpp"
 
 
 namespace SDK
 {
 
 // BlueprintGeneratedClass BP_FightCameraConfig.BP_FightCameraConfig_C
-// 0x08B0 (0x08E8 - 0x0038)
+// 0x08B8 (0x08F0 - 0x0038)
 class UBP_FightCameraConfig_C final : public UPrimaryDataAsset
 {
 public:
@@ -59,7 +59,7 @@ public:
 	TMap<EFightCameraSidestep, struct FSBaseCurve> _____4__Mn;                                        // 0x06C8(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
 	TMap<EFightCameraHook, float>                 ___4_5;                                            // 0x0718(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
 	TMap<EFightCameraHook, struct FSBaseCurve>    ___4__Mn_5;                                        // 0x0768(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
-	struct FSSettlementCamera                     ___4_6;                                            // 0x07B8(0x0130)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	struct FSSettlementCamera                     ___4_6;                                            // 0x07B8(0x0138)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()
@@ -72,7 +72,7 @@ public:
 	}
 };
 static_assert(alignof(UBP_FightCameraConfig_C) == 0x000008, "Wrong alignment on UBP_FightCameraConfig_C");
-static_assert(sizeof(UBP_FightCameraConfig_C) == 0x0008E8, "Wrong size on UBP_FightCameraConfig_C");
+static_assert(sizeof(UBP_FightCameraConfig_C) == 0x0008F0, "Wrong size on UBP_FightCameraConfig_C");
 static_assert(offsetof(UBP_FightCameraConfig_C, __) == 0x000038, "Member 'UBP_FightCameraConfig_C::__' has a wrong offset!");
 static_assert(offsetof(UBP_FightCameraConfig_C, ____Mn) == 0x000088, "Member 'UBP_FightCameraConfig_C::____Mn' has a wrong offset!");
 static_assert(offsetof(UBP_FightCameraConfig_C, ___c) == 0x0000D8, "Member 'UBP_FightCameraConfig_C::___c' has a wrong offset!");

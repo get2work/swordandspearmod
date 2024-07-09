@@ -769,31 +769,6 @@ void UCharRenderingComponent_C::RemoveComponentByCase(ECharacterControllerCaseTy
 }
 
 
-// Function CharRenderingComponent.CharRenderingComponent_C.RegisterBodyEffect
-// (Native, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// float                                   Handle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UCharRenderingComponent_C::RegisterBodyEffect(float Handle)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("CharRenderingComponent_C", "RegisterBodyEffect");
-
-	Params::CharRenderingComponent_C_RegisterBodyEffect Parms{};
-
-	Parms.Handle = Handle;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
 // Function CharRenderingComponent.CharRenderingComponent_C.SetBodyEffectOpacity
 // (Native, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -960,6 +935,131 @@ void UCharRenderingComponent_C::ReceiveSeqTick(float DeltaSeconds)
 	Params::CharRenderingComponent_C_ReceiveSeqTick Parms{};
 
 	Parms.DeltaSeconds = DeltaSeconds;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function CharRenderingComponent.CharRenderingComponent_C.SetLogicOwner
+// (Native, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class AActor*                           Owner                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UCharRenderingComponent_C::SetLogicOwner(class AActor* Owner)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("CharRenderingComponent_C", "SetLogicOwner");
+
+	Params::CharRenderingComponent_C_SetLogicOwner Parms{};
+
+	Parms.Owner = Owner;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function CharRenderingComponent.CharRenderingComponent_C.GetTimeDilation
+// (Native, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+float UCharRenderingComponent_C::GetTimeDilation()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("CharRenderingComponent_C", "GetTimeDilation");
+
+	Params::CharRenderingComponent_C_GetTimeDilation Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function CharRenderingComponent.CharRenderingComponent_C.SetRealtimeShadowEnabled
+// (Native, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+
+void UCharRenderingComponent_C::SetRealtimeShadowEnabled(bool Enable)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("CharRenderingComponent_C", "SetRealtimeShadowEnabled");
+
+	Params::CharRenderingComponent_C_SetRealtimeShadowEnabled Parms{};
+
+	Parms.Enable = Enable;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function CharRenderingComponent.CharRenderingComponent_C.SetDecalShadowOpacity
+// (Native, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// float                                   Opacity                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UCharRenderingComponent_C::SetDecalShadowOpacity(float Opacity)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("CharRenderingComponent_C", "SetDecalShadowOpacity");
+
+	Params::CharRenderingComponent_C_SetDecalShadowOpacity Parms{};
+
+	Parms.Opacity = Opacity;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function CharRenderingComponent.CharRenderingComponent_C.SetRealtimeShadowOpacity
+// (Native, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// float                                   Opacity                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UCharRenderingComponent_C::SetRealtimeShadowOpacity(float Opacity)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("CharRenderingComponent_C", "SetRealtimeShadowOpacity");
+
+	Params::CharRenderingComponent_C_SetRealtimeShadowOpacity Parms{};
+
+	Parms.Opacity = Opacity;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;

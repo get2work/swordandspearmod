@@ -32,19 +32,20 @@ public:
 	bool                                          IsWholeDay;                                        // 0x02E1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          OutDistanceFade;                                   // 0x02E2(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          ApplyFog;                                          // 0x02E3(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	float                                         NearDestroyDistance;                               // 0x02E4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         FogInt;                                            // 0x02E8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         FogPower;                                          // 0x02EC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         SkyLightInt;                                       // 0x02F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         SkyLightOffset;                                    // 0x02F4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FLinearColor                           InsideColor;                                       // 0x02F8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FLinearColor                           OutSideColor;                                      // 0x0308(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         SphereRadius;                                      // 0x0318(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         LightStart;                                        // 0x031C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         NearFadeStart;                                     // 0x0320(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         FullIntLength;                                     // 0x0324(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         FarFadeLength;                                     // 0x0328(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_396D[0x4];                                     // 0x032C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          IsTickIntenisty;                                   // 0x02E4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3BBF[0x3];                                     // 0x02E5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         NearDestroyDistance;                               // 0x02E8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         FogInt;                                            // 0x02EC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, Interp, NoDestructor, HasGetValueTypeHash)
+	float                                         FogPower;                                          // 0x02F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         SkyLightInt;                                       // 0x02F4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         SkyLightOffset;                                    // 0x02F8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FLinearColor                           InsideColor;                                       // 0x02FC(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FLinearColor                           OutSideColor;                                      // 0x030C(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         SphereRadius;                                      // 0x031C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         LightStart;                                        // 0x0320(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         NearFadeStart;                                     // 0x0324(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         FullIntLength;                                     // 0x0328(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         FarFadeLength;                                     // 0x032C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInstanceDynamic*               MaterialInstanceDynamic;                           // 0x0330(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInstance*                      SphereLightMatWithOutDF;                           // 0x0338(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInstance*                      SphereLightMatWithOutFog;                          // 0x0340(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -52,6 +53,7 @@ public:
 
 public:
 	void ExecuteUbergraph_BP_VolumetricSphereLightSuperFar(int32 EntryPoint);
+	void EditorTick(float DeltaSeconds);
 	void ReceiveTick(float DeltaSeconds);
 	void ReceiveBeginPlay();
 	void UserConstructionScript();
@@ -78,18 +80,19 @@ static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, IsReverseCulling) ==
 static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, IsWholeDay) == 0x0002E1, "Member 'ABP_VolumetricSphereLightSuperFar_C::IsWholeDay' has a wrong offset!");
 static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, OutDistanceFade) == 0x0002E2, "Member 'ABP_VolumetricSphereLightSuperFar_C::OutDistanceFade' has a wrong offset!");
 static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, ApplyFog) == 0x0002E3, "Member 'ABP_VolumetricSphereLightSuperFar_C::ApplyFog' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, NearDestroyDistance) == 0x0002E4, "Member 'ABP_VolumetricSphereLightSuperFar_C::NearDestroyDistance' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, FogInt) == 0x0002E8, "Member 'ABP_VolumetricSphereLightSuperFar_C::FogInt' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, FogPower) == 0x0002EC, "Member 'ABP_VolumetricSphereLightSuperFar_C::FogPower' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, SkyLightInt) == 0x0002F0, "Member 'ABP_VolumetricSphereLightSuperFar_C::SkyLightInt' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, SkyLightOffset) == 0x0002F4, "Member 'ABP_VolumetricSphereLightSuperFar_C::SkyLightOffset' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, InsideColor) == 0x0002F8, "Member 'ABP_VolumetricSphereLightSuperFar_C::InsideColor' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, OutSideColor) == 0x000308, "Member 'ABP_VolumetricSphereLightSuperFar_C::OutSideColor' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, SphereRadius) == 0x000318, "Member 'ABP_VolumetricSphereLightSuperFar_C::SphereRadius' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, LightStart) == 0x00031C, "Member 'ABP_VolumetricSphereLightSuperFar_C::LightStart' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, NearFadeStart) == 0x000320, "Member 'ABP_VolumetricSphereLightSuperFar_C::NearFadeStart' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, FullIntLength) == 0x000324, "Member 'ABP_VolumetricSphereLightSuperFar_C::FullIntLength' has a wrong offset!");
-static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, FarFadeLength) == 0x000328, "Member 'ABP_VolumetricSphereLightSuperFar_C::FarFadeLength' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, IsTickIntenisty) == 0x0002E4, "Member 'ABP_VolumetricSphereLightSuperFar_C::IsTickIntenisty' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, NearDestroyDistance) == 0x0002E8, "Member 'ABP_VolumetricSphereLightSuperFar_C::NearDestroyDistance' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, FogInt) == 0x0002EC, "Member 'ABP_VolumetricSphereLightSuperFar_C::FogInt' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, FogPower) == 0x0002F0, "Member 'ABP_VolumetricSphereLightSuperFar_C::FogPower' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, SkyLightInt) == 0x0002F4, "Member 'ABP_VolumetricSphereLightSuperFar_C::SkyLightInt' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, SkyLightOffset) == 0x0002F8, "Member 'ABP_VolumetricSphereLightSuperFar_C::SkyLightOffset' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, InsideColor) == 0x0002FC, "Member 'ABP_VolumetricSphereLightSuperFar_C::InsideColor' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, OutSideColor) == 0x00030C, "Member 'ABP_VolumetricSphereLightSuperFar_C::OutSideColor' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, SphereRadius) == 0x00031C, "Member 'ABP_VolumetricSphereLightSuperFar_C::SphereRadius' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, LightStart) == 0x000320, "Member 'ABP_VolumetricSphereLightSuperFar_C::LightStart' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, NearFadeStart) == 0x000324, "Member 'ABP_VolumetricSphereLightSuperFar_C::NearFadeStart' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, FullIntLength) == 0x000328, "Member 'ABP_VolumetricSphereLightSuperFar_C::FullIntLength' has a wrong offset!");
+static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, FarFadeLength) == 0x00032C, "Member 'ABP_VolumetricSphereLightSuperFar_C::FarFadeLength' has a wrong offset!");
 static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, MaterialInstanceDynamic) == 0x000330, "Member 'ABP_VolumetricSphereLightSuperFar_C::MaterialInstanceDynamic' has a wrong offset!");
 static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, SphereLightMatWithOutDF) == 0x000338, "Member 'ABP_VolumetricSphereLightSuperFar_C::SphereLightMatWithOutDF' has a wrong offset!");
 static_assert(offsetof(ABP_VolumetricSphereLightSuperFar_C, SphereLightMatWithOutFog) == 0x000340, "Member 'ABP_VolumetricSphereLightSuperFar_C::SphereLightMatWithOutFog' has a wrong offset!");

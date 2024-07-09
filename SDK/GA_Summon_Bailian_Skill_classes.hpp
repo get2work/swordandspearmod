@@ -25,7 +25,7 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_Summon_Bailian_Skill_C;          // 0x0558(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	int64                                         ___S_ID_0;                                         // 0x0560(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ______0;                                           // 0x0568(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3418[0x3];                                     // 0x0569(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_38A5[0x3];                                     // 0x0569(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         P9__CD;                                            // 0x056C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ___;                                               // 0x0570(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         __i_ID;                                            // 0x0574(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

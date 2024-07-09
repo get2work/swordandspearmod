@@ -26,11 +26,11 @@ public:
 	class UStaticMeshComponent*                   Cloud_Anomalies;                                   // 0x03C0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ExecuteUbergraph_BP_Cloud_Anomalies(int32 EntryPoint);
-	void EditorTick(float DeltaSeconds);
-	void ReceiveTick(float DeltaSeconds);
-	void ReceiveBeginPlay();
 	void UserConstructionScript();
+	void ReceiveBeginPlay();
+	void ReceiveTick(float DeltaSeconds);
+	void EditorTick(float DeltaSeconds);
+	void ExecuteUbergraph_BP_Cloud_Anomalies(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

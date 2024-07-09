@@ -29,10 +29,10 @@ public:
 	int32                                         EntityId;                                          // 0x02D8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
+	void ReceiveBeginPlay();
 	void ExecuteUbergraph_BP_BaseItem(int32 EntryPoint);
 	void ApplyEntityId(int32 Param_EntityId);
 	int32 GetEntityId();
-	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

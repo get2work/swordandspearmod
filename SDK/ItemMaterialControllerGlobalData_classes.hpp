@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "KuroCurve_structs.hpp"
 #include "Engine_classes.hpp"
+#include "KuroCurve_structs.hpp"
 
 
 namespace SDK
@@ -26,16 +26,16 @@ public:
 	float                                         LoopTime;                                          // 0x003C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         EndTime;                                           // 0x0040(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          EnableBaseColorScale;                              // 0x0044(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3412[0x3];                                     // 0x0045(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B8A[0x3];                                     // 0x0045(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FKuroCurveFloat                        BaseColorScale;                                    // 0x0048(0x0090)(Edit, BlueprintVisible, DisableEditOnInstance)
 	bool                                          EnableAddEmissionColor;                            // 0x00D8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3413[0x7];                                     // 0x00D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B8B[0x7];                                     // 0x00D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FKuroCurveLinearColor                  AddEmissionColor;                                  // 0x00E0(0x0220)(Edit, BlueprintVisible, DisableEditOnInstance)
 	bool                                          EnableRimLight;                                    // 0x0300(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3414[0x7];                                     // 0x0301(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B8C[0x7];                                     // 0x0301(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FKuroCurveLinearColor                  AddRimLightColor;                                  // 0x0308(0x0220)(Edit, BlueprintVisible, DisableEditOnInstance)
 	bool                                          EnableScanningOutline;                             // 0x0528(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3415[0x7];                                     // 0x0529(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2B8D[0x7];                                     // 0x0529(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FKuroCurveLinearColor                  ScanningOutlineColor;                              // 0x0530(0x0220)(Edit, BlueprintVisible, DisableEditOnInstance)
 	struct FKuroCurveFloat                        ScanningOutlineWidth;                              // 0x0750(0x0090)(Edit, BlueprintVisible, DisableEditOnInstance)
 	struct FKuroCurveFloat                        RimWidth;                                          // 0x07E0(0x0090)(Edit, BlueprintVisible, DisableEditOnInstance)

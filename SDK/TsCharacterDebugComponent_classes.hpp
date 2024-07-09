@@ -25,9 +25,9 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	float                                         MaxFixSpeed;                                       // 0x00C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          StaticInit;                                        // 0x00CC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2B71[0x3];                                     // 0x00CD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2880[0x3];                                     // 0x00CD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         StaticAttrId;                                      // 0x00D0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2B72[0x4];                                     // 0x00D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2881[0x4];                                     // 0x00D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 StaticAiId;                                        // 0x00D8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
 	float                                         TestRiseSpeed;                                     // 0x00E8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EDrawDebugTrace                               EnterClimbTrace;                                   // 0x00EC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -37,26 +37,26 @@ public:
 	class UBehaviorTree*                          BehaviorTree;                                      // 0x00F0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 PatrolSpline;                                      // 0x00F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         DebugEntityId;                                     // 0x0100(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2B73[0x4];                                     // 0x0104(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2882[0x4];                                     // 0x0104(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	int64                                         DebugCreatureId;                                   // 0x0108(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         DebugInteractCount;                                // 0x0110(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
+	void AiDebugDraw();
+	void SetMovementDebug(bool NewDebug);
+	void DrawErrorNavigationPaths();
+	void DrawDebugPatrolPoints();
+	void SetDebugRiseEnable(bool Enable);
+	void ChangeClimbingTrace();
+	void ChangeUpArriveClimbTrace();
+	void ChangeVaultClimbTrace();
+	void ChangeEnterClimbTrace();
+	void ChangeNoTop();
+	void DebugDrawActivateArea();
+	void ActivateDebugSpeed(bool Param_Activate);
+	void ReceiveBeginPlay();
 	void ExecuteUbergraph_TsCharacterDebugComponent(int32 EntryPoint);
 	void ReceiveTick(float DeltaSeconds);
-	void ReceiveBeginPlay();
-	void ActivateDebugSpeed(bool Param_Activate);
-	void DebugDrawActivateArea();
-	void ChangeNoTop();
-	void ChangeEnterClimbTrace();
-	void ChangeVaultClimbTrace();
-	void ChangeUpArriveClimbTrace();
-	void ChangeClimbingTrace();
-	void SetDebugRiseEnable(bool Enable);
-	void DrawDebugPatrolPoints();
-	void DrawErrorNavigationPaths();
-	void SetMovementDebug(bool NewDebug);
-	void AiDebugDraw();
 
 public:
 	static class UClass* StaticClass()

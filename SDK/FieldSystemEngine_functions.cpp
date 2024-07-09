@@ -582,31 +582,6 @@ class UNoiseField* UNoiseField::SetNoiseField(float Param_MinRange, float Param_
 }
 
 
-// Function FieldSystemEngine.ReturnResultsTerminal.SetReturnResultsTerminal
-// (Final, Native, Public, BlueprintCallable, BlueprintPure)
-// Parameters:
-// class UReturnResultsTerminal*           ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-class UReturnResultsTerminal* UReturnResultsTerminal::SetReturnResultsTerminal()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ReturnResultsTerminal", "SetReturnResultsTerminal");
-
-	Params::ReturnResultsTerminal_SetReturnResultsTerminal Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
 // Function FieldSystemEngine.UniformVector.SetUniformVector
 // (Final, Native, Public, HasDefaults, BlueprintCallable, BlueprintPure)
 // Parameters:
@@ -805,6 +780,31 @@ class UCullingField* UCullingField::SetCullingField(const class UFieldNodeBase* 
 	Parms.Param_Culling = Param_Culling;
 	Parms.Param_Field = Param_Field;
 	Parms.Param_Operation = Param_Operation;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function FieldSystemEngine.ReturnResultsTerminal.SetReturnResultsTerminal
+// (Final, Native, Public, BlueprintCallable, BlueprintPure)
+// Parameters:
+// class UReturnResultsTerminal*           ReturnValue                                            (ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class UReturnResultsTerminal* UReturnResultsTerminal::SetReturnResultsTerminal()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("ReturnResultsTerminal", "SetReturnResultsTerminal");
+
+	Params::ReturnResultsTerminal_SetReturnResultsTerminal Parms{};
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;

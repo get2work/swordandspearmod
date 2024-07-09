@@ -48,9 +48,9 @@ public:
 	static struct FRotator CalcBulletRotator(const struct FSReBulletDataMain& DataMain, class AActor* bulletActor, class AActor* Attacker, const struct FVector& Target, float Delta, class UObject* __WorldContext);
 	static struct FVector CalcBulletLocation(const struct FSReBulletDataMain& DataMain, class AActor* bulletActor, float Delta, class UObject* __WorldContext);
 	static void DestroyAllBullet(bool SummonChild, class UObject* __WorldContext);
-	static int32 CreateBullet(class ATsBaseCharacter_C* Owner, const class FString& bulletRowName, const struct FTransform& InitialTransform, const class FString& SkillId, bool NeedSync, const struct FVector& TargetLocation, class UObject* __WorldContext);
-	static int32 CreateBulletFromAN(class ATsBaseCharacter_C* Owner, const class FString& bulletRowName, const struct FTransform& InitialTransform, const class FString& SkillId, bool NeedSync, const struct FVector& TargetLocation, class UObject* __WorldContext);
 	static int32 CreateBulletFromGA(class ATsBaseCharacter_C* Owner, const class FString& bulletRowName, const struct FTransform& InitialTransform, const class FString& SkillId, bool NeedSync, const struct FVector& TargetLocation, class UObject* __WorldContext);
+	static float CreateBulletForDebug(class ATsBaseCharacter_C* Owner, const class FString& bulletRowName, class UObject* __WorldContext);
+	static class FString GetSpecialBulletToSkillId(const class FString& bulletRowName, const class FString& SkillId, class UObject* __WorldContext);
 
 public:
 	static class UClass* StaticClass()

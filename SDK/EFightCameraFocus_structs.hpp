@@ -15,7 +15,7 @@ namespace SDK
 {
 
 // UserDefinedEnum EFightCameraFocus.EFightCameraFocus
-// NumValues: 0x0021
+// NumValues: 0x0023
 enum class EFightCameraFocus : uint8
 {
 	NewEnumerator1                           = 0,
@@ -50,7 +50,9 @@ enum class EFightCameraFocus : uint8
 	NewEnumerator35                          = 29,
 	NewEnumerator36                          = 30,
 	NewEnumerator37                          = 31,
-	EFightCameraFocus_MAX                    = 32,
+	NewEnumerator38                          = 32,
+	NewEnumerator39                          = 33,
+	EFightCameraFocus_MAX                    = 34,
 };
 
 }

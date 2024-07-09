@@ -581,5 +581,29 @@ void UBPL_CharacterUtility_C::CheckSimpleNpc(class UObject* __WorldContext, TArr
 		*ReturnValues = std::move(Parms.ReturnValues);
 }
 
+
+// Function BPL_CharacterUtility.BPL_CharacterUtility_C.CheckNpcSetupTools
+// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// TArray<class AActor*>                   ReturnValues                                           (Parm, OutParm)
+
+void UBPL_CharacterUtility_C::CheckNpcSetupTools(class UObject* __WorldContext, TArray<class AActor*>* ReturnValues)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("BPL_CharacterUtility_C", "CheckNpcSetupTools");
+
+	Params::BPL_CharacterUtility_C_CheckNpcSetupTools Parms{};
+
+	Parms.__WorldContext = __WorldContext;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	if (ReturnValues != nullptr)
+		*ReturnValues = std::move(Parms.ReturnValues);
+}
+
 }
 

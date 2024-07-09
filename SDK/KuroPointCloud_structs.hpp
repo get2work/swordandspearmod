@@ -16,6 +16,16 @@
 namespace SDK
 {
 
+// ScriptStruct KuroPointCloud.KuroPointCloudInstanceQueryResult
+// 0x0020 (0x0020 - 0x0000)
+struct alignas(0x08) FKuroPointCloudInstanceQueryResult final
+{
+public:
+	uint8                                         Pad_1873[0x20];                                    // 0x0000(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+static_assert(alignof(FKuroPointCloudInstanceQueryResult) == 0x000008, "Wrong alignment on FKuroPointCloudInstanceQueryResult");
+static_assert(sizeof(FKuroPointCloudInstanceQueryResult) == 0x000020, "Wrong size on FKuroPointCloudInstanceQueryResult");
+
 // ScriptStruct KuroPointCloud.PointData
 // 0x0010 (0x0010 - 0x0000)
 struct FPointData final
@@ -34,10 +44,10 @@ static_assert(offsetof(FPointData, Position) == 0x000004, "Member 'FPointData::P
 struct FKuroPointSpatialTree
 {
 public:
-	uint8                                         Pad_1846[0x8];                                     // 0x0000(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1874[0x8];                                     // 0x0000(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FPointData>                     PointCloudData;                                    // 0x0008(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	struct FBox                                   MaxBound;                                          // 0x0018(0x001C)(ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1847[0x4];                                     // 0x0034(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1875[0x4];                                     // 0x0034(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKuroPointSpatialTree) == 0x000008, "Wrong alignment on FKuroPointSpatialTree");
 static_assert(sizeof(FKuroPointSpatialTree) == 0x000038, "Wrong size on FKuroPointSpatialTree");
@@ -72,7 +82,7 @@ public:
 	float                                         BoxLengthToStopDivide;                             // 0x003C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TArray<struct FKuroPointKdTreeNode>           TreeNodes;                                         // 0x0040(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	int32                                         RootNodeId;                                        // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1848[0x4];                                     // 0x0054(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1876[0x4];                                     // 0x0054(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(FKuroPointKdTree) == 0x000008, "Wrong alignment on FKuroPointKdTree");
 static_assert(sizeof(FKuroPointKdTree) == 0x000058, "Wrong size on FKuroPointKdTree");
@@ -80,6 +90,46 @@ static_assert(offsetof(FKuroPointKdTree, PointNumToStopDivide) == 0x000038, "Mem
 static_assert(offsetof(FKuroPointKdTree, BoxLengthToStopDivide) == 0x00003C, "Member 'FKuroPointKdTree::BoxLengthToStopDivide' has a wrong offset!");
 static_assert(offsetof(FKuroPointKdTree, TreeNodes) == 0x000040, "Member 'FKuroPointKdTree::TreeNodes' has a wrong offset!");
 static_assert(offsetof(FKuroPointKdTree, RootNodeId) == 0x000050, "Member 'FKuroPointKdTree::RootNodeId' has a wrong offset!");
+
+// ScriptStruct KuroPointCloud.KuroPointCloudCollectionInstance
+// 0x0030 (0x0030 - 0x0000)
+struct FKuroPointCloudCollectionInstance final
+{
+public:
+	class FName                                   CollectionName;                                    // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1877[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSoftObjectPath                        Instance;                                          // 0x0010(0x0020)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FKuroPointCloudCollectionInstance) == 0x000008, "Wrong alignment on FKuroPointCloudCollectionInstance");
+static_assert(sizeof(FKuroPointCloudCollectionInstance) == 0x000030, "Wrong size on FKuroPointCloudCollectionInstance");
+static_assert(offsetof(FKuroPointCloudCollectionInstance, CollectionName) == 0x000000, "Member 'FKuroPointCloudCollectionInstance::CollectionName' has a wrong offset!");
+static_assert(offsetof(FKuroPointCloudCollectionInstance, Instance) == 0x000010, "Member 'FKuroPointCloudCollectionInstance::Instance' has a wrong offset!");
+
+// ScriptStruct KuroPointCloud.KuroPointCloudStreamingCell
+// 0x0018 (0x0018 - 0x0000)
+struct FKuroPointCloudStreamingCell final
+{
+public:
+	int32                                         CellX;                                             // 0x0000(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         CellY;                                             // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FKuroPointCloudCollectionInstance> InstanceData;                                      // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FKuroPointCloudStreamingCell) == 0x000008, "Wrong alignment on FKuroPointCloudStreamingCell");
+static_assert(sizeof(FKuroPointCloudStreamingCell) == 0x000018, "Wrong size on FKuroPointCloudStreamingCell");
+static_assert(offsetof(FKuroPointCloudStreamingCell, CellX) == 0x000000, "Member 'FKuroPointCloudStreamingCell::CellX' has a wrong offset!");
+static_assert(offsetof(FKuroPointCloudStreamingCell, CellY) == 0x000004, "Member 'FKuroPointCloudStreamingCell::CellY' has a wrong offset!");
+static_assert(offsetof(FKuroPointCloudStreamingCell, InstanceData) == 0x000008, "Member 'FKuroPointCloudStreamingCell::InstanceData' has a wrong offset!");
+
+// ScriptStruct KuroPointCloud.KuroPointCloudWorldCollection
+// 0x0010 (0x0010 - 0x0000)
+struct FKuroPointCloudWorldCollection final
+{
+public:
+	TArray<class UKuroPointCloudWorldComponent*>  PointCloudWorldComponents;                         // 0x0000(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FKuroPointCloudWorldCollection) == 0x000008, "Wrong alignment on FKuroPointCloudWorldCollection");
+static_assert(sizeof(FKuroPointCloudWorldCollection) == 0x000010, "Wrong size on FKuroPointCloudWorldCollection");
+static_assert(offsetof(FKuroPointCloudWorldCollection, PointCloudWorldComponents) == 0x000000, "Member 'FKuroPointCloudWorldCollection::PointCloudWorldComponents' has a wrong offset!");
 
 }
 

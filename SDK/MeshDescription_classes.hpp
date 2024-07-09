@@ -38,7 +38,7 @@ static_assert(sizeof(UMeshDescription) == 0x000030, "Wrong size on UMeshDescript
 class UMeshDescriptionBase : public UObject
 {
 public:
-	uint8                                         Pad_27CA[0x398];                                   // 0x0030(0x0398)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_27B5[0x398];                                   // 0x0030(0x0398)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void ComputePolygonTriangulation(const struct FPolygonID& PolygonID);

@@ -27,26 +27,29 @@ public:
 	int32                                         _9__p_;                                            // 0x0548(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         _9_Minus_p;                                        // 0x054C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ____9__;                                           // 0x0550(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3762[0x7];                                     // 0x0551(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2FD6[0x7];                                     // 0x0551(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     B_;                                                // 0x0558(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          __E_CD;                                            // 0x0560(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          __P9;                                              // 0x0561(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:
 	void ExecuteUbergraph_GA_Passive_Bailian_Rogue(int32 EntryPoint);
 	void ____Minus(class ATsBaseCharacter_C* _r, const struct FSHitInformation& __pn);
-	void __P9();
+	void Func___P9();
 	void K2_OnEndAbility(bool bWasCancelled);
 	void K2_ActivateAbility();
 	void OnFinish_056156B947AA9044B06C73B910D453D4();
 	void OnFinish_24EB8B844D21D066CA74859F896AA054();
-	void EventReceived_18B59F5945020DB23C42FD885280A0D0(const struct FGameplayEventData& Payload);
+	void EventReceived_18B59F5945020DB23C42FD887802422F(const struct FGameplayEventData& Payload);
+	void EventReceived_18B59F5945020DB23C42FD88764B4BC3(const struct FGameplayEventData& Payload);
 	void OnFinish_B092FC5E4D581E3C0790AE86EF80D3BB();
 	void OnFinish_704CBA004A3FA84A92CA06919C4280A9();
+	void EventReceived_18B59F5945020DB23C42FD883DA72164(const struct FGameplayEventData& Payload);
+	void EventReceived_18B59F5945020DB23C42FD885280A0D0(const struct FGameplayEventData& Payload);
 	void Removed_DB9F64004F8908FEAD99D381F3D22D70(const struct FGameplayTag& Tag);
 	void EventReceived_18B59F5945020DB23C42FD8859D1CA2E(const struct FGameplayEventData& Payload);
-	void EventReceived_18B59F5945020DB23C42FD887802422F(const struct FGameplayEventData& Payload);
-	void EventReceived_18B59F5945020DB23C42FD883DA72164(const struct FGameplayEventData& Payload);
-	void EventReceived_18B59F5945020DB23C42FD88764B4BC3(const struct FGameplayEventData& Payload);
+	void ____n_P9();
+	void ______P9();
 
 public:
 	static class UClass* StaticClass()
@@ -67,6 +70,7 @@ static_assert(offsetof(UGA_Passive_Bailian_Rogue_C, _9_Minus_p) == 0x00054C, "Me
 static_assert(offsetof(UGA_Passive_Bailian_Rogue_C, ____9__) == 0x000550, "Member 'UGA_Passive_Bailian_Rogue_C::____9__' has a wrong offset!");
 static_assert(offsetof(UGA_Passive_Bailian_Rogue_C, B_) == 0x000558, "Member 'UGA_Passive_Bailian_Rogue_C::B_' has a wrong offset!");
 static_assert(offsetof(UGA_Passive_Bailian_Rogue_C, __E_CD) == 0x000560, "Member 'UGA_Passive_Bailian_Rogue_C::__E_CD' has a wrong offset!");
+static_assert(offsetof(UGA_Passive_Bailian_Rogue_C, __P9) == 0x000561, "Member 'UGA_Passive_Bailian_Rogue_C::__P9' has a wrong offset!");
 
 }
 

@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "TsAiController_classes.hpp"
-#include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "TsAiController_classes.hpp"
 #include "SAiConditions_structs.hpp"
 #include "ECharacterState_structs.hpp"
 
@@ -28,18 +28,18 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_AIC_AICommon_C;                     // 0x03D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class ATsBaseCharacter_C*                     Stari___a;                                         // 0x03E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                __Mn;                                              // 0x03E8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_31B8[0x4];                                     // 0x03F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_309A[0x4];                                     // 0x03F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSAiConditions                         L___LMna_;                                         // 0x03F8(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	struct FSAiConditions                         ______;                                            // 0x04B0(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	struct FSAiConditions                         __L__Mn;                                           // 0x0568(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	TArray<class AActor*>                         _h___ap_;                                          // 0x0620(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
 	TArray<class AActor*>                         _h_d_ap_;                                          // 0x0630(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
 	int32                                         SM_h_hp_;                                          // 0x0640(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_31B9[0x4];                                     // 0x0644(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_309B[0x4];                                     // 0x0644(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class AActor*>                         _____ap_;                                          // 0x0648(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
 	TArray<class AActor*>                         ___d_ap_;                                          // 0x0658(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
 	int32                                         SM___hp_;                                          // 0x0668(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_31BA[0x4];                                     // 0x066C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_309C[0x4];                                     // 0x066C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class AActor*>                         _h_____;                                           // 0x0670(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
 	TArray<class AActor*>                         _h____d;                                           // 0x0680(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
 	int32                                         _h__ap_;                                           // 0x0690(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -66,11 +66,11 @@ public:
 	void ReceiveTick(float DeltaSeconds);
 	void ___b_p(class UObject* _r, ECharacterState ___, ECharacterState ____0, bool Param___, class UObject** _r__, ECharacterState* _____, ECharacterState* ______0, bool* Param_____);
 	void __0_h__();
-	void ___b_(ECharacterState OldState, ECharacterState NewState, bool Param_IsAutonomousProxy);
-	void ___6C_();
 	void _n_____a();
 	void __(const TDelegate<void()>& b___);
 	void _______p(const class FString& Param_____, const TDelegate<void(bool IsInRegion, class AActor* Target)>& __);
+	void ___b_(ECharacterState OldState, ECharacterState NewState, bool Param_IsAutonomousProxy);
+	void ___6C_();
 
 public:
 	static class UClass* StaticClass()

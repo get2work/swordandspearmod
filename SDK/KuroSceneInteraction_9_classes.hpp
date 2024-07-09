@@ -16,22 +16,22 @@
 namespace SDK
 {
 
-// BlueprintGeneratedClass KuroSceneInteraction_9.TPrefab_SM_Gat_41A_C
+// BlueprintGeneratedClass KuroSceneInteraction_9.TPrefab_SM_Pro_Box_08_C
 // 0x0000 (0x02B0 - 0x02B0)
-class KuroSceneInteraction_9::ATPrefab_SM_Gat_41A_C final : public ALevelScriptActor
+class KuroSceneInteraction_9::ATPrefab_SM_Pro_Box_08_C final : public ALevelScriptActor
 {
 public:
 	static class UClass* StaticClass()
 	{
-		return StaticBPGeneratedClassImpl<"BlueprintGeneratedClass KuroSceneInteraction_9.TPrefab_SM_Gat_41A_C", true, "TPrefab_SM_Gat_41A_C">();
+		return StaticBPGeneratedClassImpl<"BlueprintGeneratedClass KuroSceneInteraction_9.TPrefab_SM_Pro_Box_08_C", true, "TPrefab_SM_Pro_Box_08_C">();
 	}
-	static class KuroSceneInteraction_9::ATPrefab_SM_Gat_41A_C* GetDefaultObj()
+	static class KuroSceneInteraction_9::ATPrefab_SM_Pro_Box_08_C* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<KuroSceneInteraction_9::ATPrefab_SM_Gat_41A_C>();
+		return GetDefaultObjImpl<KuroSceneInteraction_9::ATPrefab_SM_Pro_Box_08_C>();
 	}
 };
-static_assert(alignof(KuroSceneInteraction_9::ATPrefab_SM_Gat_41A_C) == 0x000008, "Wrong alignment on KuroSceneInteraction_9::ATPrefab_SM_Gat_41A_C");
-static_assert(sizeof(KuroSceneInteraction_9::ATPrefab_SM_Gat_41A_C) == 0x0002B0, "Wrong size on KuroSceneInteraction_9::ATPrefab_SM_Gat_41A_C");
+static_assert(alignof(KuroSceneInteraction_9::ATPrefab_SM_Pro_Box_08_C) == 0x000008, "Wrong alignment on KuroSceneInteraction_9::ATPrefab_SM_Pro_Box_08_C");
+static_assert(sizeof(KuroSceneInteraction_9::ATPrefab_SM_Pro_Box_08_C) == 0x0002B0, "Wrong size on KuroSceneInteraction_9::ATPrefab_SM_Pro_Box_08_C");
 
 }
 

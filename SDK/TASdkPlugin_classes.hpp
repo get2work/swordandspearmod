@@ -24,12 +24,12 @@ class UTASaveConfig final : public USaveGame
 {
 public:
 	int32                                         TrackState;                                        // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CA8[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CE9[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 DistinctID;                                        // 0x0038(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 AccountID;                                         // 0x0048(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 SuperProperties;                                   // 0x0058(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint32                                        UserIndex;                                         // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CA9[0x4];                                     // 0x006C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CEA[0x4];                                     // 0x006C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -56,7 +56,7 @@ class UTASaveEvent final : public USaveGame
 public:
 	TArray<class FString>                         EventJsons;                                        // 0x0030(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	uint32                                        UserIndex;                                         // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CAA[0x4];                                     // 0x0044(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CEB[0x4];                                     // 0x0044(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -101,6 +101,7 @@ class UThinkingAnalytics final : public UBlueprintFunctionLibrary
 public:
 	static void CalibrateTime(const TDelegate<void(int32 Index)>& OnTimeCalibrated, int32 Param_Index);
 	static bool CreateSimpleInstance(const struct FCreateInstanceParam& Param);
+	static void DestroyAllInstance(const bool Param_Flush);
 	static void DestroyInstance(const int32 Param_Index, const bool Param_Flush);
 	static void EnableAutoTrack(int32 Param_Index);
 	static void EnableAutoTrackWithType(const TArray<class FString>& EventTypeList, int32 Param_Index);
@@ -108,19 +109,21 @@ public:
 	static void EnableThirdPartySharing(const TArray<class FString>& EventTypeList, int32 Param_Index);
 	static void EnableTracking(bool bIsEnable, int32 Param_Index);
 	static void Flush(int32 Param_Index);
+	static class FString GetAppId(const int32 Param_Index);
 	static float GetCurrentCPUSampledAvgFrequency();
 	static float GetCurrentCPUSampledMaxFrequency();
 	static class FString GetDeviceId(int32 Param_Index);
 	static class FString GetDistinctId(int32 Param_Index);
 	static class FString GetMachineID();
 	static class FString GetPresetProperties(int32 Param_Index);
+	static class FString GetServerUrl(const int32 Param_Index);
 	static class FString GetSuperProperties(int32 Param_Index);
 	static bool HasDefaultInstanceInitialized();
 	static bool HasInstanceInitialized(int32 Param_Index);
 	static bool HasInstanceTimeCalibrated(int32 Param_Index);
 	static void Identify(const class FString& DistinctId, int32 Param_Index);
-	static bool Initialize(bool bUseUtf8);
-	static bool InitializeDefaultInsWithURL_Appid(const class FString& ServerURL, const class FString& Appid, bool bUseUtf8);
+	static bool Initialize();
+	static bool InitializeDefaultInsWithURL_Appid(const class FString& ServerURL, const class FString& Appid, const float ExitWaitTime, const int32 MaxPendingLog, const float SendHttpTimeout, const bool bExitFlush, const float CalibrateIntervalTime, const bool bCalibratedStopTimer);
 	static void InitializeEncryptInstance(const class FString& Appid, const class FString& Serverurl, ETAMode Mode, bool bEnableLog, const class FString& TimeZone, bool bEnableEncrypt, const class FString& EncryptPublicKey, int32 EncryptVersion, const class FString& SymmetricEncryption, const class FString& AsymmetricEncryption);
 	static void Login(const class FString& AccountId, int32 Param_Index);
 	static void Logout(int32 Param_Index);
@@ -165,10 +168,10 @@ public:
 	class FString                                 AppID;                                             // 0x0040(0x0010)(Edit, ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableLog;                                        // 0x0050(0x0001)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableEncrypt;                                    // 0x0051(0x0001)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CCA[0x6];                                     // 0x0052(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D0F[0x6];                                     // 0x0052(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 EncryptPublicKey;                                  // 0x0058(0x0010)(Edit, ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         EncryptVersion;                                    // 0x0068(0x0004)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1CCB[0x4];                                     // 0x006C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D10[0x4];                                     // 0x006C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 SymmetricEncryption;                               // 0x0070(0x0010)(Edit, ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 AsymmetricEncryption;                              // 0x0080(0x0010)(Edit, ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         MaxNumInBatch;                                     // 0x0090(0x0004)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)

@@ -11,277 +11,159 @@
 #include "Basic.hpp"
 
 #include "CoreUObject_structs.hpp"
-#include "SVisionData_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
+#include "SVisionData_structs.hpp"
 
 
 namespace SDK::Params
 {
 
 // Function GA_Destroy_Zhaohuan_Vision.GA_Destroy_Zhaohuan_Vision_C.ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision
-// 0x04B0 (0x04B0 - 0x0000)
+// 0x03F8 (0x03F8 - 0x0000)
 struct GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_367F[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc__________;                                // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate;              // 0x0010(0x0014)(ZeroConstructor, NoDestructor)
-	uint8                                         Pad_3680[0x4];                                     // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAnimMontage*                           CallFunc___________1;                              // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3681[0x7];                                     // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayEventData                     ___struct_Variable;                                // 0x0038(0x00B8)()
-	class UAnimMontage*                           CallFunc___________2;                              // 0x00F0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x00F8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_1;            // 0x0108(0x0014)(ZeroConstructor, NoDestructor)
-	uint8                                         Pad_3682[0x4];                                     // 0x011C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UClass*                                 CallFunc_GetObjectClass_ReturnValue;               // 0x0120(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Conv_IntToFloat_ReturnValue;              // 0x0128(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_ClassClass_ReturnValue;        // 0x012C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3683[0x3];                                     // 0x012D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayEventData                     K2Node_CustomEvent_Payload;                        // 0x0130(0x00B8)()
-	int32                                         ___int_Variable;                                   // 0x01E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x01EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_LessEqual_IntInt_ReturnValue;             // 0x01F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          ___bool_Variable;                                  // 0x01F1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x01F2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3684[0x1];                                     // 0x01F3(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         ___int_Variable_1;                                 // 0x01F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x01F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x01FC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          ___bool_Variable_1;                                // 0x01FD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3685[0x2];                                     // 0x01FE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(const struct FGameplayEventData& Payload)> K2Node_CreateDelegate_OutputDelegate_2;            // 0x0200(0x0014)(ZeroConstructor, NoDestructor)
-	bool                                          CallFunc_Not_PreBool_ReturnValue_1;                // 0x0214(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3686[0x3];                                     // 0x0215(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_3;            // 0x0218(0x0014)(ZeroConstructor, NoDestructor)
-	bool                                          ___bool_IsClosed_Variable;                         // 0x022C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3687[0x3];                                     // 0x022D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 CallFunc_GetOwningActorFromActorInfo_ReturnValue;  // 0x0230(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     K2Node_DynamicCast_AsTs_Base_Character;            // 0x0238(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0240(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          ___bool_Has_Been_Initd_Variable;                   // 0x0241(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3688[0x6];                                     // 0x0242(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0248(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________3;                              // 0x0258(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc______________;                            // 0x0260(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          K2Node_Event_bWasCancelled;                        // 0x0261(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3689[0x6];                                     // 0x0262(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________4;                              // 0x0268(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_____ID___ID;                              // 0x0270(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_GetSummonerEntityId_ReturnValue;          // 0x0274(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UBP_EventManager_C*                     CallFunc________________;                          // 0x0278(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	int32                                         K2Node_CustomEvent___ID_1;                         // 0x0280(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_368A[0x4];                                     // 0x0284(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________5;                              // 0x0288(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0290(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_368B[0x3];                                     // 0x0291(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_AddMaterialControllerDataGroup_ReturnValue; // 0x0294(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UBP_EventManager_C*                     CallFunc_________________1;                        // 0x0298(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________6;                              // 0x02A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAnimMontage*                           CallFunc___________7;                              // 0x02A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x02B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_368C[0x7];                                     // 0x02B1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________8;                              // 0x02B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UBP_EventManager_C*                     CallFunc_________________2;                        // 0x02C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	int32                                         K2Node_CustomEvent___ID;                           // 0x02C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_368D[0x4];                                     // 0x02CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UBP_EventManager_C*                     CallFunc_________________3;                        // 0x02D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc_Map_Find_Value;                           // 0x02D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x02E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_368E[0x7];                                     // 0x02E1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________9;                              // 0x02E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_____ID___ID_1;                            // 0x02F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_GetCustomEntityId_ReturnValue;            // 0x02F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________10;                             // 0x02F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GetEntityEnable_ReturnValue;              // 0x0300(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_368F[0x7];                                     // 0x0301(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc_____ID_______;                            // 0x0308(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_____ID___________;                        // 0x0310(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3690[0x7];                                     // 0x0311(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________11;                             // 0x0318(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_4;            // 0x0320(0x0014)(ZeroConstructor, NoDestructor)
-	int32                                         CallFunc_____ID___ID_2;                            // 0x0334(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________12;                             // 0x0338(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_5;            // 0x0340(0x0014)(ZeroConstructor, NoDestructor)
-	bool                                          CallFunc_______________1;                          // 0x0354(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_LessEqual_IntInt_ReturnValue_1;           // 0x0355(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue_1;                 // 0x0356(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3691[0x1];                                     // 0x0357(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_____ID___ID_3;                            // 0x0358(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3692[0x4];                                     // 0x035C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________13;                             // 0x0360(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc__________SpeedRatio;                      // 0x0368(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3693[0x4];                                     // 0x036C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAbilityTask_PlayMontageAndWait*        CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue; // 0x0370(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________14;                             // 0x0378(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FTransform                             CallFunc_GetTransform_ReturnValue;                 // 0x0380(0x0030)(ConstParm, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x03B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3694[0x3];                                     // 0x03B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_________ReturnValue;                      // 0x03B4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(int32 P_ID)>                   K2Node_CreateDelegate_OutputDelegate_6;            // 0x03B8(0x0014)(ZeroConstructor, NoDestructor)
-	uint8                                         Pad_3695[0x4];                                     // 0x03CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_____GA______________;                     // 0x03D0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TDelegate<void(int32 P_ID)>                   K2Node_CreateDelegate_OutputDelegate_7;            // 0x03E0(0x0014)(ZeroConstructor, NoDestructor)
-	uint8                                         Pad_3696[0x4];                                     // 0x03F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 CallFunc____________;                              // 0x03F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_3;                    // 0x0400(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3697[0x7];                                     // 0x0401(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     K2Node_DynamicCast_AsTs_Base_Character_1;          // 0x0408(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x0410(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3698[0x3];                                     // 0x0411(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue;          // 0x0414(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_____ID___ID_4;                            // 0x0420(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3699[0x4];                                     // 0x0424(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc___________15;                             // 0x0428(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               CallFunc_K2_GetActorRotation_ReturnValue;          // 0x0430(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue_1;        // 0x043C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_BreakRotator_Roll;                        // 0x0448(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_BreakRotator_Pitch;                       // 0x044C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_BreakRotator_Yaw;                         // 0x0450(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               CallFunc_FindLookAtRotation_ReturnValue;           // 0x0454(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	float                                         CallFunc_BreakRotator_Roll_1;                      // 0x0460(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_BreakRotator_Pitch_1;                     // 0x0464(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_BreakRotator_Yaw_1;                       // 0x0468(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_369A[0x4];                                     // 0x046C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class ATsBaseCharacter_C*                     CallFunc_____ID________1;                          // 0x0470(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_____ID____________1;                      // 0x0478(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_369B[0x3];                                     // 0x0479(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FRotator                               CallFunc_MakeRotator_ReturnValue;                  // 0x047C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc________ReturnValue;                       // 0x0488(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_369C[0x7];                                     // 0x0489(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAbilityTask_WaitGameplayEvent*         CallFunc_WaitGameplayEvent_ReturnValue;            // 0x0490(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsBaseCharacter_C*                     CallFunc___________16;                             // 0x0498(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GetEntityEnable_ReturnValue_1;            // 0x04A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue_4;                    // 0x04A1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39B9[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate;              // 0x0008(0x0028)(ZeroConstructor)
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_1;            // 0x0030(0x0028)(ZeroConstructor)
+	float                                         CallFunc_Conv_IntToFloat_ReturnValue;              // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_39BA[0x4];                                     // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_2;            // 0x0060(0x0028)(ZeroConstructor)
+	class UAnimMontage*                           CallFunc__________;                                // 0x0088(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0090(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class UClass*                                 CallFunc_GetObjectClass_ReturnValue;               // 0x00A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_ClassClass_ReturnValue;        // 0x00A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39BB[0x7];                                     // 0x00A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_3;            // 0x00B0(0x0028)(ZeroConstructor)
+	class FString                                 CallFunc_____GA______________;                     // 0x00D8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_4;            // 0x00E8(0x0028)(ZeroConstructor)
+	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0110(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class UAnimMontage*                           CallFunc___________1;                              // 0x0120(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 CallFunc____________;                              // 0x0128(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0130(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0131(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39BC[0x6];                                     // 0x0132(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     K2Node_DynamicCast_AsTs_Base_Character;            // 0x0138(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39BD[0x3];                                     // 0x0141(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue;          // 0x0144(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_____ID___ID;                              // 0x0150(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_39BE[0x4];                                     // 0x0154(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     CallFunc_____ID_______;                            // 0x0158(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_____ID___________;                        // 0x0160(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39BF[0x7];                                     // 0x0161(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FGameplayEventData                     K2Node_CustomEvent_Payload;                        // 0x0168(0x00B8)()
+	class UAbilityTask_WaitGameplayEvent*         CallFunc_WaitGameplayEvent_ReturnValue;            // 0x0220(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc___________2;                              // 0x0228(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc______________;                            // 0x0230(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x0231(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          ___bool_IsClosed_Variable;                         // 0x0232(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39C0[0x5];                                     // 0x0233(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(const struct FGameplayEventData& Payload)> K2Node_CreateDelegate_OutputDelegate_5;            // 0x0238(0x0028)(ZeroConstructor)
+	bool                                          ___bool_Has_Been_Initd_Variable;                   // 0x0260(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39C1[0x7];                                     // 0x0261(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 CallFunc_GetOwningActorFromActorInfo_ReturnValue;  // 0x0268(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     K2Node_DynamicCast_AsTs_Base_Character_1;          // 0x0270(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x0278(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39C2[0x7];                                     // 0x0279(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     CallFunc___________3;                              // 0x0280(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_Event_bWasCancelled;                        // 0x0288(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39C3[0x7];                                     // 0x0289(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     CallFunc___________4;                              // 0x0290(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_____ID___ID_1;                            // 0x0298(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_GetSummonerEntityId_ReturnValue;          // 0x029C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc___________5;                              // 0x02A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_______________1;                          // 0x02A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39C4[0x7];                                     // 0x02A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class ATsBaseCharacter_C*                     CallFunc___________6;                              // 0x02B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UAnimMontage*                           CallFunc___________7;                              // 0x02B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc__________SpeedRatio;                      // 0x02C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_3;                    // 0x02C4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39C5[0x3];                                     // 0x02C5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAbilityTask_PlayMontageAndWait*        CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue; // 0x02C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_4;                    // 0x02D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39C6[0x7];                                     // 0x02D1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FGameplayEventData                     ___struct_Variable;                                // 0x02D8(0x00B8)()
+	class ATsBaseCharacter_C*                     CallFunc___________8;                              // 0x0390(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc___________9;                              // 0x0398(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsBaseCharacter_C*                     CallFunc___________10;                             // 0x03A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               CallFunc_K2_GetActorRotation_ReturnValue;          // 0x03A8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	float                                         CallFunc_BreakRotator_Roll;                        // 0x03B4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_BreakRotator_Pitch;                       // 0x03B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_BreakRotator_Yaw;                         // 0x03BC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue_1;        // 0x03C0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               CallFunc_FindLookAtRotation_ReturnValue;           // 0x03CC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	float                                         CallFunc_BreakRotator_Roll_1;                      // 0x03D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_BreakRotator_Pitch_1;                     // 0x03DC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_BreakRotator_Yaw_1;                       // 0x03E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               CallFunc_MakeRotator_ReturnValue;                  // 0x03E4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc________ReturnValue;                       // 0x03F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
-static_assert(alignof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision) == 0x000010, "Wrong alignment on GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision");
-static_assert(sizeof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision) == 0x0004B0, "Wrong size on GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision");
+static_assert(alignof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision) == 0x000008, "Wrong alignment on GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision");
+static_assert(sizeof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision) == 0x0003F8, "Wrong size on GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision");
 static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, EntryPoint) == 0x000000, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::EntryPoint' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc__________) == 0x000008, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc__________' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate) == 0x000010, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________1) == 0x000028, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_IsValid_ReturnValue) == 0x000030, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, ___struct_Variable) == 0x000038, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::___struct_Variable' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________2) == 0x0000F0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________2' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetDisplayName_ReturnValue) == 0x0000F8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetDisplayName_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_1) == 0x000108, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetObjectClass_ReturnValue) == 0x000120, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetObjectClass_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_Conv_IntToFloat_ReturnValue) == 0x000128, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_Conv_IntToFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_EqualEqual_ClassClass_ReturnValue) == 0x00012C, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_EqualEqual_ClassClass_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CustomEvent_Payload) == 0x000130, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CustomEvent_Payload' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, ___int_Variable) == 0x0001E8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::___int_Variable' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_Add_IntInt_ReturnValue) == 0x0001EC, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_Add_IntInt_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_LessEqual_IntInt_ReturnValue) == 0x0001F0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_LessEqual_IntInt_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, ___bool_Variable) == 0x0001F1, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::___bool_Variable' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_Not_PreBool_ReturnValue) == 0x0001F2, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_Not_PreBool_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, ___int_Variable_1) == 0x0001F4, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::___int_Variable_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_Add_IntInt_ReturnValue_1) == 0x0001F8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_Add_IntInt_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BooleanAND_ReturnValue) == 0x0001FC, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BooleanAND_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, ___bool_Variable_1) == 0x0001FD, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::___bool_Variable_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_2) == 0x000200, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_2' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_Not_PreBool_ReturnValue_1) == 0x000214, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_Not_PreBool_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_3) == 0x000218, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_3' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, ___bool_IsClosed_Variable) == 0x00022C, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::___bool_IsClosed_Variable' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetOwningActorFromActorInfo_ReturnValue) == 0x000230, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetOwningActorFromActorInfo_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_DynamicCast_AsTs_Base_Character) == 0x000238, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_DynamicCast_AsTs_Base_Character' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_DynamicCast_bSuccess) == 0x000240, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_DynamicCast_bSuccess' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, ___bool_Has_Been_Initd_Variable) == 0x000241, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::___bool_Has_Been_Initd_Variable' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_Conv_NameToString_ReturnValue) == 0x000248, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_Conv_NameToString_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________3) == 0x000258, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________3' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc______________) == 0x000260, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc______________' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_Event_bWasCancelled) == 0x000261, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_Event_bWasCancelled' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________4) == 0x000268, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________4' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID___ID) == 0x000270, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID___ID' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetSummonerEntityId_ReturnValue) == 0x000274, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetSummonerEntityId_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc________________) == 0x000278, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc________________' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CustomEvent___ID_1) == 0x000280, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CustomEvent___ID_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________5) == 0x000288, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________5' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_EqualEqual_IntInt_ReturnValue) == 0x000290, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_EqualEqual_IntInt_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_AddMaterialControllerDataGroup_ReturnValue) == 0x000294, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_AddMaterialControllerDataGroup_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_________________1) == 0x000298, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_________________1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________6) == 0x0002A0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________6' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________7) == 0x0002A8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________7' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_IsValid_ReturnValue_1) == 0x0002B0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________8) == 0x0002B8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________8' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_________________2) == 0x0002C0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_________________2' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CustomEvent___ID) == 0x0002C8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CustomEvent___ID' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_________________3) == 0x0002D0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_________________3' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_Map_Find_Value) == 0x0002D8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_Map_Find_Value' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_Map_Find_ReturnValue) == 0x0002E0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_Map_Find_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________9) == 0x0002E8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________9' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID___ID_1) == 0x0002F0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID___ID_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetCustomEntityId_ReturnValue) == 0x0002F4, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetCustomEntityId_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________10) == 0x0002F8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________10' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetEntityEnable_ReturnValue) == 0x000300, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetEntityEnable_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID_______) == 0x000308, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID_______' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID___________) == 0x000310, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID___________' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________11) == 0x000318, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________11' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_4) == 0x000320, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_4' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID___ID_2) == 0x000334, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID___ID_2' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________12) == 0x000338, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________12' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_5) == 0x000340, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_5' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_______________1) == 0x000354, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_______________1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_LessEqual_IntInt_ReturnValue_1) == 0x000355, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_LessEqual_IntInt_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BooleanAND_ReturnValue_1) == 0x000356, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BooleanAND_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID___ID_3) == 0x000358, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID___ID_3' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________13) == 0x000360, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________13' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc__________SpeedRatio) == 0x000368, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc__________SpeedRatio' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue) == 0x000370, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________14) == 0x000378, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________14' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetTransform_ReturnValue) == 0x000380, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetTransform_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_IsValid_ReturnValue_2) == 0x0003B0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_IsValid_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_________ReturnValue) == 0x0003B4, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_________ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_6) == 0x0003B8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_6' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____GA______________) == 0x0003D0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____GA______________' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_7) == 0x0003E0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_7' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc____________) == 0x0003F8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc____________' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_IsValid_ReturnValue_3) == 0x000400, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_IsValid_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_DynamicCast_AsTs_Base_Character_1) == 0x000408, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_DynamicCast_AsTs_Base_Character_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_DynamicCast_bSuccess_1) == 0x000410, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_DynamicCast_bSuccess_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_K2_GetActorLocation_ReturnValue) == 0x000414, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_K2_GetActorLocation_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID___ID_4) == 0x000420, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID___ID_4' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________15) == 0x000428, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________15' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_K2_GetActorRotation_ReturnValue) == 0x000430, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_K2_GetActorRotation_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_K2_GetActorLocation_ReturnValue_1) == 0x00043C, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_K2_GetActorLocation_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Roll) == 0x000448, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Roll' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Pitch) == 0x00044C, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Pitch' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Yaw) == 0x000450, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Yaw' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_FindLookAtRotation_ReturnValue) == 0x000454, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_FindLookAtRotation_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Roll_1) == 0x000460, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Roll_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Pitch_1) == 0x000464, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Pitch_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Yaw_1) == 0x000468, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Yaw_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID________1) == 0x000470, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID________1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID____________1) == 0x000478, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID____________1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_MakeRotator_ReturnValue) == 0x00047C, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_MakeRotator_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc________ReturnValue) == 0x000488, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc________ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_WaitGameplayEvent_ReturnValue) == 0x000490, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_WaitGameplayEvent_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________16) == 0x000498, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________16' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetEntityEnable_ReturnValue_1) == 0x0004A0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetEntityEnable_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_IsValid_ReturnValue_4) == 0x0004A1, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_IsValid_ReturnValue_4' has a wrong offset!");
-
-// Function GA_Destroy_Zhaohuan_Vision.GA_Destroy_Zhaohuan_Vision_C.4iP(Ó_
-// 0x0004 (0x0004 - 0x0000)
-struct GA_Destroy_Zhaohuan_Vision_C_Four_iP___ final
-{
-public:
-	int32                                         P_ID;                                              // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-static_assert(alignof(GA_Destroy_Zhaohuan_Vision_C_Four_iP___) == 0x000004, "Wrong alignment on GA_Destroy_Zhaohuan_Vision_C_Four_iP___");
-static_assert(sizeof(GA_Destroy_Zhaohuan_Vision_C_Four_iP___) == 0x000004, "Wrong size on GA_Destroy_Zhaohuan_Vision_C_Four_iP___");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_Four_iP___, P_ID) == 0x000000, "Member 'GA_Destroy_Zhaohuan_Vision_C_Four_iP___::P_ID' has a wrong offset!");
-
-// Function GA_Destroy_Zhaohuan_Vision.GA_Destroy_Zhaohuan_Vision_C.P(Ó_
-// 0x0004 (0x0004 - 0x0000)
-struct GA_Destroy_Zhaohuan_Vision_C_P___ final
-{
-public:
-	int32                                         P_ID;                                              // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-static_assert(alignof(GA_Destroy_Zhaohuan_Vision_C_P___) == 0x000004, "Wrong alignment on GA_Destroy_Zhaohuan_Vision_C_P___");
-static_assert(sizeof(GA_Destroy_Zhaohuan_Vision_C_P___) == 0x000004, "Wrong size on GA_Destroy_Zhaohuan_Vision_C_P___");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_P___, P_ID) == 0x000000, "Member 'GA_Destroy_Zhaohuan_Vision_C_P___::P_ID' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate) == 0x000008, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_1) == 0x000030, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_1' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_Conv_IntToFloat_ReturnValue) == 0x000058, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_Conv_IntToFloat_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_2) == 0x000060, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_2' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc__________) == 0x000088, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc__________' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetDisplayName_ReturnValue) == 0x000090, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetDisplayName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetObjectClass_ReturnValue) == 0x0000A0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetObjectClass_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_EqualEqual_ClassClass_ReturnValue) == 0x0000A8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_EqualEqual_ClassClass_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_3) == 0x0000B0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_3' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____GA______________) == 0x0000D8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____GA______________' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_4) == 0x0000E8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_4' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_Conv_NameToString_ReturnValue) == 0x000110, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_Conv_NameToString_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________1) == 0x000120, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________1' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc____________) == 0x000128, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc____________' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_IsValid_ReturnValue) == 0x000130, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_IsValid_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_IsValid_ReturnValue_1) == 0x000131, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_DynamicCast_AsTs_Base_Character) == 0x000138, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_DynamicCast_AsTs_Base_Character' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_DynamicCast_bSuccess) == 0x000140, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_DynamicCast_bSuccess' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_K2_GetActorLocation_ReturnValue) == 0x000144, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_K2_GetActorLocation_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID___ID) == 0x000150, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID___ID' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID_______) == 0x000158, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID_______' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID___________) == 0x000160, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID___________' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CustomEvent_Payload) == 0x000168, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CustomEvent_Payload' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_WaitGameplayEvent_ReturnValue) == 0x000220, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_WaitGameplayEvent_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________2) == 0x000228, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________2' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc______________) == 0x000230, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc______________' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_IsValid_ReturnValue_2) == 0x000231, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_IsValid_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, ___bool_IsClosed_Variable) == 0x000232, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::___bool_IsClosed_Variable' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_CreateDelegate_OutputDelegate_5) == 0x000238, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_CreateDelegate_OutputDelegate_5' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, ___bool_Has_Been_Initd_Variable) == 0x000260, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::___bool_Has_Been_Initd_Variable' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetOwningActorFromActorInfo_ReturnValue) == 0x000268, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetOwningActorFromActorInfo_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_DynamicCast_AsTs_Base_Character_1) == 0x000270, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_DynamicCast_AsTs_Base_Character_1' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_DynamicCast_bSuccess_1) == 0x000278, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_DynamicCast_bSuccess_1' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________3) == 0x000280, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________3' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, K2Node_Event_bWasCancelled) == 0x000288, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::K2Node_Event_bWasCancelled' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________4) == 0x000290, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________4' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_____ID___ID_1) == 0x000298, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_____ID___ID_1' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_GetSummonerEntityId_ReturnValue) == 0x00029C, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_GetSummonerEntityId_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________5) == 0x0002A0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________5' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_______________1) == 0x0002A8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_______________1' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________6) == 0x0002B0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________6' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________7) == 0x0002B8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________7' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc__________SpeedRatio) == 0x0002C0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc__________SpeedRatio' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_IsValid_ReturnValue_3) == 0x0002C4, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_IsValid_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue) == 0x0002C8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_CreatePlayMontageAndWaitProxy_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_IsValid_ReturnValue_4) == 0x0002D0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_IsValid_ReturnValue_4' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, ___struct_Variable) == 0x0002D8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::___struct_Variable' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________8) == 0x000390, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________8' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________9) == 0x000398, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________9' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc___________10) == 0x0003A0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc___________10' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_K2_GetActorRotation_ReturnValue) == 0x0003A8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_K2_GetActorRotation_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Roll) == 0x0003B4, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Roll' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Pitch) == 0x0003B8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Pitch' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Yaw) == 0x0003BC, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Yaw' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_K2_GetActorLocation_ReturnValue_1) == 0x0003C0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_K2_GetActorLocation_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_FindLookAtRotation_ReturnValue) == 0x0003CC, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_FindLookAtRotation_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Roll_1) == 0x0003D8, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Roll_1' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Pitch_1) == 0x0003DC, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Pitch_1' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_BreakRotator_Yaw_1) == 0x0003E0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_BreakRotator_Yaw_1' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc_MakeRotator_ReturnValue) == 0x0003E4, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc_MakeRotator_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision, CallFunc________ReturnValue) == 0x0003F0, "Member 'GA_Destroy_Zhaohuan_Vision_C_ExecuteUbergraph_GA_Destroy_Zhaohuan_Vision::CallFunc________ReturnValue' has a wrong offset!");
 
 // Function GA_Destroy_Zhaohuan_Vision.GA_Destroy_Zhaohuan_Vision_C.K2_OnEndAbility
 // 0x0001 (0x0001 - 0x0000)
@@ -331,32 +213,32 @@ static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_____p, CallFunc_____ID___ID_
 static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C_____p, CallFunc_____ID___ID_3) == 0x00002C, "Member 'GA_Destroy_Zhaohuan_Vision_C_____p::CallFunc_____ID___ID_3' has a wrong offset!");
 
 // Function GA_Destroy_Zhaohuan_Vision.GA_Destroy_Zhaohuan_Vision_C.·Ö{apn
-// 0x0170 (0x0170 - 0x0000)
+// 0x0220 (0x0220 - 0x0000)
 struct GA_Destroy_Zhaohuan_Vision_C____apn final
 {
 public:
 	class ATsBaseCharacter_C*                     Entity;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          __0;                                               // 0x0008(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_369D[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSVisionData                           __L;                                               // 0x0010(0x0098)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
-	int32                                         CallFunc_GetIntValueByEntityWithCharacter_ReturnValue; // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_369E[0x4];                                     // 0x00AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x00B0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x00C0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_369F[0x4];                                     // 0x00CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSVisionData                           CallFunc_GetDataTableRowFromName_OutRow;           // 0x00D0(0x0098)(ContainsInstancedReference, HasGetValueTypeHash)
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0168(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_39C7[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSVisionData                           __L;                                               // 0x0010(0x00F0)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+	int32                                         CallFunc_GetIntValueByEntityWithCharacter_ReturnValue; // 0x0100(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_39C8[0x4];                                     // 0x0104(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x0108(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0118(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_39C9[0x4];                                     // 0x0124(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSVisionData                           CallFunc_GetDataTableRowFromName_OutRow;           // 0x0128(0x00F0)(ContainsInstancedReference, HasGetValueTypeHash)
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0218(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(GA_Destroy_Zhaohuan_Vision_C____apn) == 0x000008, "Wrong alignment on GA_Destroy_Zhaohuan_Vision_C____apn");
-static_assert(sizeof(GA_Destroy_Zhaohuan_Vision_C____apn) == 0x000170, "Wrong size on GA_Destroy_Zhaohuan_Vision_C____apn");
+static_assert(sizeof(GA_Destroy_Zhaohuan_Vision_C____apn) == 0x000220, "Wrong size on GA_Destroy_Zhaohuan_Vision_C____apn");
 static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, Entity) == 0x000000, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::Entity' has a wrong offset!");
 static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, __0) == 0x000008, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::__0' has a wrong offset!");
 static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, __L) == 0x000010, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::__L' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, CallFunc_GetIntValueByEntityWithCharacter_ReturnValue) == 0x0000A8, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::CallFunc_GetIntValueByEntityWithCharacter_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, CallFunc_Conv_IntToString_ReturnValue) == 0x0000B0, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::CallFunc_Conv_IntToString_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, CallFunc_Conv_StringToName_ReturnValue) == 0x0000C0, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, CallFunc_GetDataTableRowFromName_OutRow) == 0x0000D0, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
-static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000168, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, CallFunc_GetIntValueByEntityWithCharacter_ReturnValue) == 0x000100, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::CallFunc_GetIntValueByEntityWithCharacter_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, CallFunc_Conv_IntToString_ReturnValue) == 0x000108, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::CallFunc_Conv_IntToString_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, CallFunc_Conv_StringToName_ReturnValue) == 0x000118, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, CallFunc_GetDataTableRowFromName_OutRow) == 0x000128, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
+static_assert(offsetof(GA_Destroy_Zhaohuan_Vision_C____apn, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000218, "Member 'GA_Destroy_Zhaohuan_Vision_C____apn::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
 
 // Function GA_Destroy_Zhaohuan_Vision.GA_Destroy_Zhaohuan_Vision_C.Ó_ì$¶
 // 0x0090 (0x0090 - 0x0000)
@@ -366,13 +248,13 @@ public:
 	class ATsBaseCharacter_C*                     CallFunc__________;                                // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class ATsBaseCharacter_C*                     CallFunc___________1;                              // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_____ID___ID;                              // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_36A0[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_39CA[0x4];                                     // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     CallFunc___________2;                              // 0x0018(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_____GA______________;                     // 0x0020(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class ATsBaseCharacter_C*                     CallFunc___________3;                              // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetScaledCapsuleHalfHeight_ReturnValue;   // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_MakeVector_ReturnValue;                   // 0x003C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_36A1[0x8];                                     // 0x0048(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_39CB[0x8];                                     // 0x0048(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x0050(0x0030)(IsPlainOldData, NoDestructor)
 	int32                                         CallFunc_CreateBulletFromGA_ReturnValue;           // 0x0080(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -396,18 +278,18 @@ struct GA_Destroy_Zhaohuan_Vision_C___4_i final
 public:
 	bool                                          ___bool_Variable;                                  // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_36A2[0x2];                                     // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_39CC[0x2];                                     // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         ___int_Variable;                                   // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class ATsBaseCharacter_C*                     CallFunc__________;                                // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_____ID___ID;                              // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_GetCustomEntityId_ReturnValue;            // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GetEntityEnable_ReturnValue;              // 0x001C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_36A3[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_39CD[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     CallFunc_____ID_______;                            // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_____ID___________;                        // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_LessEqual_IntInt_ReturnValue;             // 0x0029(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_36A4[0x2];                                     // 0x002A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_39CE[0x2];                                     // 0x002A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_AddMaterialControllerDataGroup_ReturnValue; // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };

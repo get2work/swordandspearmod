@@ -37,21 +37,23 @@ void UGA_Comboo_Vision_C::ExecuteUbergraph_GA_Comboo_Vision(int32 EntryPoint)
 }
 
 
-// Function GA_Comboo_Vision.GA_Comboo_Vision_C.P(Ó_
+// Function GA_Comboo_Vision.GA_Comboo_Vision_C.Òr×û
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   P_ID                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class ATsBaseCharacter_C*               _r                                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// struct FSHitInformation                 __pn                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ContainsInstancedReference, HasGetValueTypeHash)
 
-void UGA_Comboo_Vision_C::P___(int32 P_ID)
+void UGA_Comboo_Vision_C::_r__(class ATsBaseCharacter_C* _r, const struct FSHitInformation& __pn)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Comboo_Vision_C", "P(Ó_");
+		Func = Class->GetFunction("GA_Comboo_Vision_C", "Òr×û");
 
-	Params::GA_Comboo_Vision_C_P___ Parms{};
+	Params::GA_Comboo_Vision_C__r__ Parms{};
 
-	Parms.P_ID = P_ID;
+	Parms._r = _r;
+	Parms.__pn = std::move(__pn);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -88,6 +90,46 @@ void UGA_Comboo_Vision_C::K2_ActivateAbility()
 		Func = Class->GetFunction("GA_Comboo_Vision_C", "K2_ActivateAbility");
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function GA_Comboo_Vision.GA_Comboo_Vision_C.EventReceived_18B59F5945020DB23C42FD88BD385F36
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UGA_Comboo_Vision_C::EventReceived_18B59F5945020DB23C42FD88BD385F36(const struct FGameplayEventData& Payload)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Comboo_Vision_C", "EventReceived_18B59F5945020DB23C42FD88BD385F36");
+
+	Params::GA_Comboo_Vision_C_EventReceived_18B59F5945020DB23C42FD88BD385F36 Parms{};
+
+	Parms.Payload = std::move(Payload);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function GA_Comboo_Vision.GA_Comboo_Vision_C.Added_21071CB943CD992BF8EFD6A39F485527
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayTag                     Tag                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash)
+
+void UGA_Comboo_Vision_C::Added_21071CB943CD992BF8EFD6A39F485527(const struct FGameplayTag& Tag)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Comboo_Vision_C", "Added_21071CB943CD992BF8EFD6A39F485527");
+
+	Params::GA_Comboo_Vision_C_Added_21071CB943CD992BF8EFD6A39F485527 Parms{};
+
+	Parms.Tag = std::move(Tag);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -161,61 +203,21 @@ void UGA_Comboo_Vision_C::OnTick_5D118C384AE61F1C80292E811927A939()
 }
 
 
-// Function GA_Comboo_Vision.GA_Comboo_Vision_C.Added_21071CB943CD992BF8EFD6A34D14860F
+// Function GA_Comboo_Vision.GA_Comboo_Vision_C.Added_21071CB943CD992BF8EFD6A3031ED77E
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // struct FGameplayTag                     Tag                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash)
 
-void UGA_Comboo_Vision_C::Added_21071CB943CD992BF8EFD6A34D14860F(const struct FGameplayTag& Tag)
+void UGA_Comboo_Vision_C::Added_21071CB943CD992BF8EFD6A3031ED77E(const struct FGameplayTag& Tag)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Comboo_Vision_C", "Added_21071CB943CD992BF8EFD6A34D14860F");
+		Func = Class->GetFunction("GA_Comboo_Vision_C", "Added_21071CB943CD992BF8EFD6A3031ED77E");
 
-	Params::GA_Comboo_Vision_C_Added_21071CB943CD992BF8EFD6A34D14860F Parms{};
+	Params::GA_Comboo_Vision_C_Added_21071CB943CD992BF8EFD6A3031ED77E Parms{};
 
 	Parms.Tag = std::move(Tag);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function GA_Comboo_Vision.GA_Comboo_Vision_C.Added_21071CB943CD992BF8EFD6A34C7C8B37
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FGameplayTag                     Tag                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor, HasGetValueTypeHash)
-
-void UGA_Comboo_Vision_C::Added_21071CB943CD992BF8EFD6A34C7C8B37(const struct FGameplayTag& Tag)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Comboo_Vision_C", "Added_21071CB943CD992BF8EFD6A34C7C8B37");
-
-	Params::GA_Comboo_Vision_C_Added_21071CB943CD992BF8EFD6A34C7C8B37 Parms{};
-
-	Parms.Tag = std::move(Tag);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function GA_Comboo_Vision.GA_Comboo_Vision_C.EventReceived_18B59F5945020DB23C42FD882A778DD5
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UGA_Comboo_Vision_C::EventReceived_18B59F5945020DB23C42FD882A778DD5(const struct FGameplayEventData& Payload)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Comboo_Vision_C", "EventReceived_18B59F5945020DB23C42FD882A778DD5");
-
-	Params::GA_Comboo_Vision_C_EventReceived_18B59F5945020DB23C42FD882A778DD5 Parms{};
-
-	Parms.Payload = std::move(Payload);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -234,6 +236,26 @@ void UGA_Comboo_Vision_C::EventReceived_18B59F5945020DB23C42FD8807650D1C(const s
 		Func = Class->GetFunction("GA_Comboo_Vision_C", "EventReceived_18B59F5945020DB23C42FD8807650D1C");
 
 	Params::GA_Comboo_Vision_C_EventReceived_18B59F5945020DB23C42FD8807650D1C Parms{};
+
+	Parms.Payload = std::move(Payload);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function GA_Comboo_Vision.GA_Comboo_Vision_C.EventReceived_18B59F5945020DB23C42FD88D3AB825D
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UGA_Comboo_Vision_C::EventReceived_18B59F5945020DB23C42FD88D3AB825D(const struct FGameplayEventData& Payload)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Comboo_Vision_C", "EventReceived_18B59F5945020DB23C42FD88D3AB825D");
+
+	Params::GA_Comboo_Vision_C_EventReceived_18B59F5945020DB23C42FD88D3AB825D Parms{};
 
 	Parms.Payload = std::move(Payload);
 

@@ -59,14 +59,14 @@ static_assert(sizeof(KuroPakKeyLibrary_NeedExtPakKeys) == 0x000001, "Wrong size 
 static_assert(offsetof(KuroPakKeyLibrary_NeedExtPakKeys, ReturnValue) == 0x000000, "Member 'KuroPakKeyLibrary_NeedExtPakKeys::ReturnValue' has a wrong offset!");
 
 // Function KuroPakKey.KuroPakKeyLibrary.SetCompleteCallback
-// 0x0014 (0x0014 - 0x0000)
+// 0x0028 (0x0028 - 0x0000)
 struct KuroPakKeyLibrary_SetCompleteCallback final
 {
 public:
-	TDelegate<void(bool Success)>                 Callback;                                          // 0x0000(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+	TDelegate<void(bool Success)>                 Callback;                                          // 0x0000(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(KuroPakKeyLibrary_SetCompleteCallback) == 0x000004, "Wrong alignment on KuroPakKeyLibrary_SetCompleteCallback");
-static_assert(sizeof(KuroPakKeyLibrary_SetCompleteCallback) == 0x000014, "Wrong size on KuroPakKeyLibrary_SetCompleteCallback");
+static_assert(sizeof(KuroPakKeyLibrary_SetCompleteCallback) == 0x000028, "Wrong size on KuroPakKeyLibrary_SetCompleteCallback");
 static_assert(offsetof(KuroPakKeyLibrary_SetCompleteCallback, Callback) == 0x000000, "Member 'KuroPakKeyLibrary_SetCompleteCallback::Callback' has a wrong offset!");
 
 // Function KuroPakKey.KuroPakKeyLibrary.SetRSAPublicKey

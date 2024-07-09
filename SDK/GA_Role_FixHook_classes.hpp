@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
 #include "GA_Base_classes.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 namespace SDK
@@ -33,14 +33,9 @@ public:
 
 public:
 	void ExecuteUbergraph_GA_Role_FixHook(int32 EntryPoint);
-	void MovementModeChange(class ACharacter* Character, EMovementMode PrevMovementMode, uint8 PreviousCustomMode);
-	void K2_OnEndAbility(bool bWasCancelled);
 	void K2_ActivateAbility();
-	void OnCompleted_5D118C384AE61F1C80292E816508B9E5();
-	void OnBlendOut_5D118C384AE61F1C80292E816508B9E5();
-	void OnInterrupted_5D118C384AE61F1C80292E816508B9E5();
-	void OnCancelled_5D118C384AE61F1C80292E816508B9E5();
-	void OnTick_5D118C384AE61F1C80292E816508B9E5();
+	void K2_OnEndAbility(bool bWasCancelled);
+	void MovementModeChange(class ACharacter* Character, EMovementMode PrevMovementMode, uint8 PreviousCustomMode);
 	void OnTick_1AD12E0F4865557B76E6619F9D0D670F();
 	void OnFinish_1AD12E0F4865557B76E6619F9D0D670F();
 	class AActor* FindBestHookPoint();

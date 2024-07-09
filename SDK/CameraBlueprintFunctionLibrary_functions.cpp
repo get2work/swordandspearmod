@@ -372,52 +372,6 @@ void UCameraBlueprintFunctionLibrary_C::ExitSequenceDialogue(class UObject* __Wo
 }
 
 
-// Function CameraBlueprintFunctionLibrary.CameraBlueprintFunctionLibrary_C.PlayCameraSequence
-// (Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FSSequenceCamera_Settings        Settings                                               (BlueprintVisible, BlueprintReadOnly, Parm, UObjectWrapper, HasGetValueTypeHash)
-// bool                                    ResetFightCamera                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
-// struct FRotator                         AdditiveRotation                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
-// class ATsBaseCharacter_C*               Target                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class FString                           SocketName1                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-// class FString                           LockSocketName1                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-// struct FVector                          RelativeLocation                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float                                   Radius                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-// bool                                    IsShowLine                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper)
-// class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
-
-bool UCameraBlueprintFunctionLibrary_C::PlayCameraSequence(const struct FSSequenceCamera_Settings& Settings, bool ResetFightCamera, const struct FRotator& AdditiveRotation, class ATsBaseCharacter_C* Target, const class FString& SocketName1, const class FString& LockSocketName1, const struct FVector& RelativeLocation, float Radius, bool IsShowLine, class UObject* __WorldContext)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("CameraBlueprintFunctionLibrary_C", "PlayCameraSequence");
-
-	Params::CameraBlueprintFunctionLibrary_C_PlayCameraSequence Parms{};
-
-	Parms.Settings = std::move(Settings);
-	Parms.ResetFightCamera = ResetFightCamera;
-	Parms.AdditiveRotation = std::move(AdditiveRotation);
-	Parms.Target = Target;
-	Parms.SocketName1 = std::move(SocketName1);
-	Parms.LockSocketName1 = std::move(LockSocketName1);
-	Parms.RelativeLocation = std::move(RelativeLocation);
-	Parms.Radius = Radius;
-	Parms.IsShowLine = IsShowLine;
-	Parms.__WorldContext = __WorldContext;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
 // Function CameraBlueprintFunctionLibrary.CameraBlueprintFunctionLibrary_C.EnterCameraMode
 // (Native, Static, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -1180,6 +1134,90 @@ void UCameraBlueprintFunctionLibrary_C::SwitchCameraDebugToolDrawSettlementCamer
 	GetDefaultObj()->ProcessEvent(Func, &Parms);
 
 	Func->FunctionFlags = Flgs;
+}
+
+
+// Function CameraBlueprintFunctionLibrary.CameraBlueprintFunctionLibrary_C.PlayCameraSequence
+// (Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// ESequenceCameraAnsEffectiveClientType   _H_7_                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntityId                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// struct FSSequenceCamera_Settings        Settings                                               (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+// bool                                    ResetLockOnCamera                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// struct FRotator                         AdditiveRotation                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// class FString                           CameraAttachSocket                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+// class FString                           CameraDetectSocket                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+// struct FVector                          ExtraSphereLocation                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   ExtraDetectSphereRadius                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    IsShowExtraSphere                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    IsIgnoreCharacterCollision                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    DisableMovementInput                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    DisableLookAtInput                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    DisableMotionBlur                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
+
+bool UCameraBlueprintFunctionLibrary_C::PlayCameraSequence(ESequenceCameraAnsEffectiveClientType _H_7_, int32 EntityId, const struct FSSequenceCamera_Settings& Settings, bool ResetLockOnCamera, const struct FRotator& AdditiveRotation, const class FString& CameraAttachSocket, const class FString& CameraDetectSocket, const struct FVector& ExtraSphereLocation, float ExtraDetectSphereRadius, bool IsShowExtraSphere, bool IsIgnoreCharacterCollision, bool DisableMovementInput, bool DisableLookAtInput, bool DisableMotionBlur, class UObject* __WorldContext)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("CameraBlueprintFunctionLibrary_C", "PlayCameraSequence");
+
+	Params::CameraBlueprintFunctionLibrary_C_PlayCameraSequence Parms{};
+
+	Parms._H_7_ = _H_7_;
+	Parms.EntityId = EntityId;
+	Parms.Settings = std::move(Settings);
+	Parms.ResetLockOnCamera = ResetLockOnCamera;
+	Parms.AdditiveRotation = std::move(AdditiveRotation);
+	Parms.CameraAttachSocket = std::move(CameraAttachSocket);
+	Parms.CameraDetectSocket = std::move(CameraDetectSocket);
+	Parms.ExtraSphereLocation = std::move(ExtraSphereLocation);
+	Parms.ExtraDetectSphereRadius = ExtraDetectSphereRadius;
+	Parms.IsShowExtraSphere = IsShowExtraSphere;
+	Parms.IsIgnoreCharacterCollision = IsIgnoreCharacterCollision;
+	Parms.DisableMovementInput = DisableMovementInput;
+	Parms.DisableLookAtInput = DisableLookAtInput;
+	Parms.DisableMotionBlur = DisableMotionBlur;
+	Parms.__WorldContext = __WorldContext;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function CameraBlueprintFunctionLibrary.CameraBlueprintFunctionLibrary_C.IsTargetSocketLocationValid
+// (Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
+
+bool UCameraBlueprintFunctionLibrary_C::IsTargetSocketLocationValid(class UObject* __WorldContext)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("CameraBlueprintFunctionLibrary_C", "IsTargetSocketLocationValid");
+
+	Params::CameraBlueprintFunctionLibrary_C_IsTargetSocketLocationValid Parms{};
+
+	Parms.__WorldContext = __WorldContext;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
 }
 
 }

@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "AnimGraphRuntime_structs.hpp"
 
 
 namespace SDK
@@ -23,7 +23,7 @@ namespace SDK
 class UABP_Switch_Seq_V2_C : public UAnimInstance
 {
 public:
-	uint8                                         Pad_35EC[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2E41[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0380(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x0388(0x0038)()
 	struct FAnimNode_BlendListByBool              AnimGraphNode_BlendListByBool;                     // 0x03C0(0x00B0)()
@@ -31,7 +31,7 @@ public:
 	struct FAnimNode_LinkedInputPose              AnimGraphNode_LinkedInputPose;                     // 0x0520(0x0138)()
 	struct FPoseSnapshot                          CachePose;                                         // 0x0658(0x0040)(Edit, BlueprintVisible)
 	bool                                          EnableSwitchPose;                                  // 0x0698(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_35ED[0x3];                                     // 0x0699(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2E42[0x3];                                     // 0x0699(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         FalseBlendTime;                                    // 0x069C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

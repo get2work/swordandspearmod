@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "AIC_AICommon_classes.hpp"
 #include "SAiConditions_structs.hpp"
+#include "AIC_AICommon_classes.hpp"
 
 
 namespace SDK
@@ -26,7 +26,7 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_AIC_VM_Common_C;                    // 0x0780(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	struct FSAiConditions                         _K__;                                              // 0x0788(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	float                                         _____0;                                            // 0x0840(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_30E3[0x4];                                     // 0x0844(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3DCD[0x4];                                     // 0x0844(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTimerHandle                           ___b__h;                                           // 0x0848(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 	struct FSAiConditions                         ______h;                                           // 0x0850(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	struct FSAiConditions                         __P9_Minus;                                        // 0x0908(0x00B8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)

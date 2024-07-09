@@ -18,75 +18,77 @@ namespace SDK::Params
 {
 
 // Function KuroNetwork.KuroHttp.CompressAndPostDataAsync
-// 0x0090 (0x0090 - 0x0000)
+// 0x00A8 (0x00A8 - 0x0000)
 struct KuroHttp_CompressAndPostDataAsync final
 {
 public:
 	class FString                                 URL;                                               // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TMap<class FString, class FString>            HeaderParam;                                       // 0x0010(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
 	ECompressMethod                               CompressMethod;                                    // 0x0060(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1834[0x7];                                     // 0x0061(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_185D[0x7];                                     // 0x0061(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FArrayBuffer                           Buffer;                                            // 0x0068(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	TDelegate<void(bool Successed)>               PostHandle;                                        // 0x0078(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	float                                         InTimeout;                                         // 0x008C(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(bool Successed)>               PostHandle;                                        // 0x0078(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	float                                         InTimeout;                                         // 0x00A0(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_185E[0x4];                                     // 0x00A4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroHttp_CompressAndPostDataAsync) == 0x000008, "Wrong alignment on KuroHttp_CompressAndPostDataAsync");
-static_assert(sizeof(KuroHttp_CompressAndPostDataAsync) == 0x000090, "Wrong size on KuroHttp_CompressAndPostDataAsync");
+static_assert(sizeof(KuroHttp_CompressAndPostDataAsync) == 0x0000A8, "Wrong size on KuroHttp_CompressAndPostDataAsync");
 static_assert(offsetof(KuroHttp_CompressAndPostDataAsync, URL) == 0x000000, "Member 'KuroHttp_CompressAndPostDataAsync::URL' has a wrong offset!");
 static_assert(offsetof(KuroHttp_CompressAndPostDataAsync, HeaderParam) == 0x000010, "Member 'KuroHttp_CompressAndPostDataAsync::HeaderParam' has a wrong offset!");
 static_assert(offsetof(KuroHttp_CompressAndPostDataAsync, CompressMethod) == 0x000060, "Member 'KuroHttp_CompressAndPostDataAsync::CompressMethod' has a wrong offset!");
 static_assert(offsetof(KuroHttp_CompressAndPostDataAsync, Buffer) == 0x000068, "Member 'KuroHttp_CompressAndPostDataAsync::Buffer' has a wrong offset!");
 static_assert(offsetof(KuroHttp_CompressAndPostDataAsync, PostHandle) == 0x000078, "Member 'KuroHttp_CompressAndPostDataAsync::PostHandle' has a wrong offset!");
-static_assert(offsetof(KuroHttp_CompressAndPostDataAsync, InTimeout) == 0x00008C, "Member 'KuroHttp_CompressAndPostDataAsync::InTimeout' has a wrong offset!");
+static_assert(offsetof(KuroHttp_CompressAndPostDataAsync, InTimeout) == 0x0000A0, "Member 'KuroHttp_CompressAndPostDataAsync::InTimeout' has a wrong offset!");
 
 // Function KuroNetwork.KuroHttp.CompressDataAsync
-// 0x0028 (0x0028 - 0x0000)
+// 0x0040 (0x0040 - 0x0000)
 struct KuroHttp_CompressDataAsync final
 {
 public:
 	struct FArrayBuffer                           InBuffer;                                          // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	ECompressMethod                               CompressMethod;                                    // 0x0010(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1835[0x3];                                     // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(TArray<uint8>& Data, int32 SizeNeededForDecompress)> OnCompressed;                                      // 0x0014(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_185F[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(TArray<uint8>& Data, int32 SizeNeededForDecompress)> OnCompressed;                                      // 0x0018(0x0028)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(KuroHttp_CompressDataAsync) == 0x000008, "Wrong alignment on KuroHttp_CompressDataAsync");
-static_assert(sizeof(KuroHttp_CompressDataAsync) == 0x000028, "Wrong size on KuroHttp_CompressDataAsync");
+static_assert(sizeof(KuroHttp_CompressDataAsync) == 0x000040, "Wrong size on KuroHttp_CompressDataAsync");
 static_assert(offsetof(KuroHttp_CompressDataAsync, InBuffer) == 0x000000, "Member 'KuroHttp_CompressDataAsync::InBuffer' has a wrong offset!");
 static_assert(offsetof(KuroHttp_CompressDataAsync, CompressMethod) == 0x000010, "Member 'KuroHttp_CompressDataAsync::CompressMethod' has a wrong offset!");
-static_assert(offsetof(KuroHttp_CompressDataAsync, OnCompressed) == 0x000014, "Member 'KuroHttp_CompressDataAsync::OnCompressed' has a wrong offset!");
+static_assert(offsetof(KuroHttp_CompressDataAsync, OnCompressed) == 0x000018, "Member 'KuroHttp_CompressDataAsync::OnCompressed' has a wrong offset!");
 
 // Function KuroNetwork.KuroHttp.CompressStringAsync
-// 0x0028 (0x0028 - 0x0000)
+// 0x0040 (0x0040 - 0x0000)
 struct KuroHttp_CompressStringAsync final
 {
 public:
 	class FString                                 InString;                                          // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	ECompressMethod                               CompressMethod;                                    // 0x0010(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1836[0x3];                                     // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void(TArray<uint8>& Data, int32 SizeNeededForDecompress)> OnCompressed;                                      // 0x0014(0x0014)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1860[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(TArray<uint8>& Data, int32 SizeNeededForDecompress)> OnCompressed;                                      // 0x0018(0x0028)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(KuroHttp_CompressStringAsync) == 0x000008, "Wrong alignment on KuroHttp_CompressStringAsync");
-static_assert(sizeof(KuroHttp_CompressStringAsync) == 0x000028, "Wrong size on KuroHttp_CompressStringAsync");
+static_assert(sizeof(KuroHttp_CompressStringAsync) == 0x000040, "Wrong size on KuroHttp_CompressStringAsync");
 static_assert(offsetof(KuroHttp_CompressStringAsync, InString) == 0x000000, "Member 'KuroHttp_CompressStringAsync::InString' has a wrong offset!");
 static_assert(offsetof(KuroHttp_CompressStringAsync, CompressMethod) == 0x000010, "Member 'KuroHttp_CompressStringAsync::CompressMethod' has a wrong offset!");
-static_assert(offsetof(KuroHttp_CompressStringAsync, OnCompressed) == 0x000014, "Member 'KuroHttp_CompressStringAsync::OnCompressed' has a wrong offset!");
+static_assert(offsetof(KuroHttp_CompressStringAsync, OnCompressed) == 0x000018, "Member 'KuroHttp_CompressStringAsync::OnCompressed' has a wrong offset!");
 
 // Function KuroNetwork.KuroHttp.Get
-// 0x0078 (0x0078 - 0x0000)
+// 0x0090 (0x0090 - 0x0000)
 struct KuroHttp_Get final
 {
 public:
 	class FString                                 URL;                                               // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TMap<class FString, class FString>            HeaderParam;                                       // 0x0010(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-	TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle;                                            // 0x0060(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	float                                         InTimeout;                                         // 0x0074(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle;                                            // 0x0060(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	float                                         InTimeout;                                         // 0x0088(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1861[0x4];                                     // 0x008C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroHttp_Get) == 0x000008, "Wrong alignment on KuroHttp_Get");
-static_assert(sizeof(KuroHttp_Get) == 0x000078, "Wrong size on KuroHttp_Get");
+static_assert(sizeof(KuroHttp_Get) == 0x000090, "Wrong size on KuroHttp_Get");
 static_assert(offsetof(KuroHttp_Get, URL) == 0x000000, "Member 'KuroHttp_Get::URL' has a wrong offset!");
 static_assert(offsetof(KuroHttp_Get, HeaderParam) == 0x000010, "Member 'KuroHttp_Get::HeaderParam' has a wrong offset!");
 static_assert(offsetof(KuroHttp_Get, Handle) == 0x000060, "Member 'KuroHttp_Get::Handle' has a wrong offset!");
-static_assert(offsetof(KuroHttp_Get, InTimeout) == 0x000074, "Member 'KuroHttp_Get::InTimeout' has a wrong offset!");
+static_assert(offsetof(KuroHttp_Get, InTimeout) == 0x000088, "Member 'KuroHttp_Get::InTimeout' has a wrong offset!");
 
 // Function KuroNetwork.KuroHttp.GetDefaultHeader
 // 0x0050 (0x0050 - 0x0000)
@@ -100,76 +102,78 @@ static_assert(sizeof(KuroHttp_GetDefaultHeader) == 0x000050, "Wrong size on Kuro
 static_assert(offsetof(KuroHttp_GetDefaultHeader, ReturnValue) == 0x000000, "Member 'KuroHttp_GetDefaultHeader::ReturnValue' has a wrong offset!");
 
 // Function KuroNetwork.KuroHttp.Post
-// 0x0088 (0x0088 - 0x0000)
+// 0x00A0 (0x00A0 - 0x0000)
 struct KuroHttp_Post final
 {
 public:
 	class FString                                 URL;                                               // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TMap<class FString, class FString>            HeaderParam;                                       // 0x0010(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
 	class FString                                 Content;                                           // 0x0060(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle;                                            // 0x0070(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	float                                         InTimeout;                                         // 0x0084(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle;                                            // 0x0070(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	float                                         InTimeout;                                         // 0x0098(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1862[0x4];                                     // 0x009C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroHttp_Post) == 0x000008, "Wrong alignment on KuroHttp_Post");
-static_assert(sizeof(KuroHttp_Post) == 0x000088, "Wrong size on KuroHttp_Post");
+static_assert(sizeof(KuroHttp_Post) == 0x0000A0, "Wrong size on KuroHttp_Post");
 static_assert(offsetof(KuroHttp_Post, URL) == 0x000000, "Member 'KuroHttp_Post::URL' has a wrong offset!");
 static_assert(offsetof(KuroHttp_Post, HeaderParam) == 0x000010, "Member 'KuroHttp_Post::HeaderParam' has a wrong offset!");
 static_assert(offsetof(KuroHttp_Post, Content) == 0x000060, "Member 'KuroHttp_Post::Content' has a wrong offset!");
 static_assert(offsetof(KuroHttp_Post, Handle) == 0x000070, "Member 'KuroHttp_Post::Handle' has a wrong offset!");
-static_assert(offsetof(KuroHttp_Post, InTimeout) == 0x000084, "Member 'KuroHttp_Post::InTimeout' has a wrong offset!");
+static_assert(offsetof(KuroHttp_Post, InTimeout) == 0x000098, "Member 'KuroHttp_Post::InTimeout' has a wrong offset!");
 
 // Function KuroNetwork.KuroHttp.PostWithData
-// 0x0088 (0x0088 - 0x0000)
+// 0x00A0 (0x00A0 - 0x0000)
 struct KuroHttp_PostWithData final
 {
 public:
 	class FString                                 URL;                                               // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TMap<class FString, class FString>            HeaderParam;                                       // 0x0010(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
 	TArray<uint8>                                 Content;                                           // 0x0060(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
-	TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle;                                            // 0x0070(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	float                                         InTimeout;                                         // 0x0084(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle;                                            // 0x0070(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	float                                         InTimeout;                                         // 0x0098(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1863[0x4];                                     // 0x009C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroHttp_PostWithData) == 0x000008, "Wrong alignment on KuroHttp_PostWithData");
-static_assert(sizeof(KuroHttp_PostWithData) == 0x000088, "Wrong size on KuroHttp_PostWithData");
+static_assert(sizeof(KuroHttp_PostWithData) == 0x0000A0, "Wrong size on KuroHttp_PostWithData");
 static_assert(offsetof(KuroHttp_PostWithData, URL) == 0x000000, "Member 'KuroHttp_PostWithData::URL' has a wrong offset!");
 static_assert(offsetof(KuroHttp_PostWithData, HeaderParam) == 0x000010, "Member 'KuroHttp_PostWithData::HeaderParam' has a wrong offset!");
 static_assert(offsetof(KuroHttp_PostWithData, Content) == 0x000060, "Member 'KuroHttp_PostWithData::Content' has a wrong offset!");
 static_assert(offsetof(KuroHttp_PostWithData, Handle) == 0x000070, "Member 'KuroHttp_PostWithData::Handle' has a wrong offset!");
-static_assert(offsetof(KuroHttp_PostWithData, InTimeout) == 0x000084, "Member 'KuroHttp_PostWithData::InTimeout' has a wrong offset!");
+static_assert(offsetof(KuroHttp_PostWithData, InTimeout) == 0x000098, "Member 'KuroHttp_PostWithData::InTimeout' has a wrong offset!");
 
 // Function KuroNetwork.KuroHttp.PostWithFile
-// 0x0088 (0x0088 - 0x0000)
+// 0x00A0 (0x00A0 - 0x0000)
 struct KuroHttp_PostWithFile final
 {
 public:
 	class FString                                 URL;                                               // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TMap<class FString, class FString>            HeaderParam;                                       // 0x0010(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
 	class FString                                 FilePath;                                          // 0x0060(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle;                                            // 0x0070(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	float                                         InTimeout;                                         // 0x0084(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handle;                                            // 0x0070(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	float                                         InTimeout;                                         // 0x0098(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1864[0x4];                                     // 0x009C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroHttp_PostWithFile) == 0x000008, "Wrong alignment on KuroHttp_PostWithFile");
-static_assert(sizeof(KuroHttp_PostWithFile) == 0x000088, "Wrong size on KuroHttp_PostWithFile");
+static_assert(sizeof(KuroHttp_PostWithFile) == 0x0000A0, "Wrong size on KuroHttp_PostWithFile");
 static_assert(offsetof(KuroHttp_PostWithFile, URL) == 0x000000, "Member 'KuroHttp_PostWithFile::URL' has a wrong offset!");
 static_assert(offsetof(KuroHttp_PostWithFile, HeaderParam) == 0x000010, "Member 'KuroHttp_PostWithFile::HeaderParam' has a wrong offset!");
 static_assert(offsetof(KuroHttp_PostWithFile, FilePath) == 0x000060, "Member 'KuroHttp_PostWithFile::FilePath' has a wrong offset!");
 static_assert(offsetof(KuroHttp_PostWithFile, Handle) == 0x000070, "Member 'KuroHttp_PostWithFile::Handle' has a wrong offset!");
-static_assert(offsetof(KuroHttp_PostWithFile, InTimeout) == 0x000084, "Member 'KuroHttp_PostWithFile::InTimeout' has a wrong offset!");
+static_assert(offsetof(KuroHttp_PostWithFile, InTimeout) == 0x000098, "Member 'KuroHttp_PostWithFile::InTimeout' has a wrong offset!");
 
 // Function KuroNetwork.KuroHttp.UnCompressDataToStringAsync
-// 0x0030 (0x0030 - 0x0000)
+// 0x0040 (0x0040 - 0x0000)
 struct KuroHttp_UnCompressDataToStringAsync final
 {
 public:
 	TArray<uint8>                                 Data;                                              // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	ECompressMethod                               CompressMethod;                                    // 0x0010(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1837[0x3];                                     // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1865[0x3];                                     // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         PresumedUnCompressedSize;                          // 0x0014(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(const class FString& String)>  OnDecompressed;                                    // 0x0018(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1838[0x4];                                     // 0x002C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	TDelegate<void(const class FString& String)>  OnDecompressed;                                    // 0x0018(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(KuroHttp_UnCompressDataToStringAsync) == 0x000008, "Wrong alignment on KuroHttp_UnCompressDataToStringAsync");
-static_assert(sizeof(KuroHttp_UnCompressDataToStringAsync) == 0x000030, "Wrong size on KuroHttp_UnCompressDataToStringAsync");
+static_assert(sizeof(KuroHttp_UnCompressDataToStringAsync) == 0x000040, "Wrong size on KuroHttp_UnCompressDataToStringAsync");
 static_assert(offsetof(KuroHttp_UnCompressDataToStringAsync, Data) == 0x000000, "Member 'KuroHttp_UnCompressDataToStringAsync::Data' has a wrong offset!");
 static_assert(offsetof(KuroHttp_UnCompressDataToStringAsync, CompressMethod) == 0x000010, "Member 'KuroHttp_UnCompressDataToStringAsync::CompressMethod' has a wrong offset!");
 static_assert(offsetof(KuroHttp_UnCompressDataToStringAsync, PresumedUnCompressedSize) == 0x000014, "Member 'KuroHttp_UnCompressDataToStringAsync::PresumedUnCompressedSize' has a wrong offset!");
@@ -183,7 +187,7 @@ public:
 	class FString                                 Key;                                               // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TArray<class FString>                         OutHeader;                                         // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_183A[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1867[0x7];                                     // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroHttpServerRequestProxy_GetHeader) == 0x000008, "Wrong alignment on KuroHttpServerRequestProxy_GetHeader");
 static_assert(sizeof(KuroHttpServerRequestProxy_GetHeader) == 0x000028, "Wrong size on KuroHttpServerRequestProxy_GetHeader");
@@ -209,7 +213,7 @@ struct KuroHttpServerRequestProxy_Response final
 public:
 	class FString                                 Json;                                              // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bSuccess;                                          // 0x0010(0x0001)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_183B[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1868[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroHttpServerRequestProxy_Response) == 0x000008, "Wrong alignment on KuroHttpServerRequestProxy_Response");
 static_assert(sizeof(KuroHttpServerRequestProxy_Response) == 0x000018, "Wrong size on KuroHttpServerRequestProxy_Response");
@@ -244,7 +248,7 @@ struct KuroKcpClient_SetEnType final
 {
 public:
 	uint8                                         Type;                                              // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_183F[0x1];                                     // 0x0001(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_186C[0x1];                                     // 0x0001(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	int16                                         MsgId;                                             // 0x0002(0x0002)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(KuroKcpClient_SetEnType) == 0x000002, "Wrong alignment on KuroKcpClient_SetEnType");
@@ -258,10 +262,10 @@ struct KuroKcpClient_SetK final
 {
 public:
 	uint8                                         Type;                                              // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1840[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_186D[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FArrayBuffer                           KeyBuffer;                                         // 0x0008(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1841[0x7];                                     // 0x0019(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_186E[0x7];                                     // 0x0019(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(KuroKcpClient_SetK) == 0x000008, "Wrong alignment on KuroKcpClient_SetK");
 static_assert(sizeof(KuroKcpClient_SetK) == 0x000020, "Wrong size on KuroKcpClient_SetK");
@@ -361,7 +365,7 @@ struct SendHttpRequest_HttpRequest final
 public:
 	class FString                                 URL;                                               // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EHttpMethod                                   Method;                                            // 0x0010(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1844[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1871[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 PostBody;                                          // 0x0018(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class USendHttpRequest*                       ReturnValue;                                       // 0x0028(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
@@ -379,7 +383,7 @@ struct SendHttpRequest_HttpRequestEx final
 public:
 	class FString                                 URL;                                               // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EHttpMethod                                   Method;                                            // 0x0010(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1845[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1872[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 PostBody;                                          // 0x0018(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 HeaderParam;                                       // 0x0028(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class USendHttpRequest*                       ReturnValue;                                       // 0x0038(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)

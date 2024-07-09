@@ -164,7 +164,7 @@ bool UDownloaderProxy::HasComplete()
 // Function KuroHotPatch.DownloaderProxy.SetCompleteCallback
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// TDelegate<void(uint8 DownloadState, int32 HttpState)>InCb                                                   (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(uint8 DownloadState, int32 HttpState)>InCb                                                   (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void UDownloaderProxy::SetCompleteCallback(TDelegate<void(uint8 DownloadState, int32 HttpState)> InCb)
 {
@@ -189,7 +189,7 @@ void UDownloaderProxy::SetCompleteCallback(TDelegate<void(uint8 DownloadState, i
 // Function KuroHotPatch.DownloaderProxy.SetProgressCallback
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// TDelegate<void(int64 ThisTimeReceiveSize, int64 ReceivedSize, int64 SavedSize)>InCb                                                   (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int64 ThisTimeReceiveSize, int64 ReceivedSize, int64 SavedSize)>InCb                                                   (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void UDownloaderProxy::SetProgressCallback(TDelegate<void(int64 ThisTimeReceiveSize, int64 ReceivedSize, int64 SavedSize)> InCb)
 {
@@ -1210,6 +1210,38 @@ void UKuroLauncherLibrary::SetRestartApp(uint8 RestartType)
 	GetDefaultObj()->ProcessEvent(Func, &Parms);
 
 	Func->FunctionFlags = Flgs;
+}
+
+
+// Function KuroHotPatch.KuroPakMountStatic.MakePakPatch
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// class FString                           OldPakPath                                             (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           DiffPath                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           NewPatchPath                                           (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UKuroPakMountStatic::MakePakPatch(const class FString& OldPakPath, const class FString& DiffPath, const class FString& NewPatchPath)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("KuroPakMountStatic", "MakePakPatch");
+
+	Params::KuroPakMountStatic_MakePakPatch Parms{};
+
+	Parms.OldPakPath = std::move(OldPakPath);
+	Parms.DiffPath = std::move(DiffPath);
+	Parms.NewPatchPath = std::move(NewPatchPath);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
 }
 
 

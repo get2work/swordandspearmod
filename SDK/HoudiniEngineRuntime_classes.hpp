@@ -32,7 +32,7 @@ public:
 	bool                                          bAssetLimitedCommercial;                           // 0x0054(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bAssetNonCommercial;                               // 0x0055(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bAssetExpanded;                                    // 0x0056(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1D10[0x1];                                     // 0x0057(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D62[0x1];                                     // 0x0057(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -52,6 +52,112 @@ static_assert(offsetof(UHoudiniAsset, AssetBytesCount) == 0x000050, "Member 'UHo
 static_assert(offsetof(UHoudiniAsset, bAssetLimitedCommercial) == 0x000054, "Member 'UHoudiniAsset::bAssetLimitedCommercial' has a wrong offset!");
 static_assert(offsetof(UHoudiniAsset, bAssetNonCommercial) == 0x000055, "Member 'UHoudiniAsset::bAssetNonCommercial' has a wrong offset!");
 static_assert(offsetof(UHoudiniAsset, bAssetExpanded) == 0x000056, "Member 'UHoudiniAsset::bAssetExpanded' has a wrong offset!");
+
+// Class HoudiniEngineRuntime.HoudiniInputObject
+// 0x00D0 (0x0100 - 0x0030)
+#pragma pack(push, 0x1)
+class alignas(0x10) UHoudiniInputObject : public UObject
+{
+public:
+	TSoftObjectPtr<class UObject>                 InputObject;                                       // 0x0030(0x0030)(UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FTransform                             Transform;                                         // 0x0060(0x0030)(IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+	EHoudiniInputObjectType                       Type;                                              // 0x0090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1D63[0x3];                                     // 0x0091(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         InputNodeId;                                       // 0x0094(0x0004)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         InputObjectNodeId;                                 // 0x0098(0x0004)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FGuid                                  Guid;                                              // 0x009C(0x0010)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1D64[0x2C];                                    // 0x00AC(0x002C)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          bHasChanged;                                       // 0x00D8(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bNeedsToTriggerUpdate;                             // 0x00D9(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bTransformChanged;                                 // 0x00DA(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bImportAsReference;                                // 0x00DB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bImportAsReferenceRotScaleEnabled;                 // 0x00DC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bImportAsReferenceBboxEnabled;                     // 0x00DD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bImportAsReferenceMaterialEnabled;                 // 0x00DE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1D65[0x1];                                     // 0x00DF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class FString>                         MaterialReferences;                                // 0x00E0(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	bool                                          bCanDeleteHoudiniNodes;                            // 0x00F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1D66[0x7];                                     // 0x00F1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputObject">();
+	}
+	static class UHoudiniInputObject* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputObject>();
+	}
+};
+#pragma pack(pop)
+static_assert(alignof(UHoudiniInputObject) == 0x000010, "Wrong alignment on UHoudiniInputObject");
+static_assert(sizeof(UHoudiniInputObject) == 0x000100, "Wrong size on UHoudiniInputObject");
+static_assert(offsetof(UHoudiniInputObject, InputObject) == 0x000030, "Member 'UHoudiniInputObject::InputObject' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, Transform) == 0x000060, "Member 'UHoudiniInputObject::Transform' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, Type) == 0x000090, "Member 'UHoudiniInputObject::Type' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, InputNodeId) == 0x000094, "Member 'UHoudiniInputObject::InputNodeId' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, InputObjectNodeId) == 0x000098, "Member 'UHoudiniInputObject::InputObjectNodeId' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, Guid) == 0x00009C, "Member 'UHoudiniInputObject::Guid' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, bHasChanged) == 0x0000D8, "Member 'UHoudiniInputObject::bHasChanged' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, bNeedsToTriggerUpdate) == 0x0000D9, "Member 'UHoudiniInputObject::bNeedsToTriggerUpdate' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, bTransformChanged) == 0x0000DA, "Member 'UHoudiniInputObject::bTransformChanged' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, bImportAsReference) == 0x0000DB, "Member 'UHoudiniInputObject::bImportAsReference' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, bImportAsReferenceRotScaleEnabled) == 0x0000DC, "Member 'UHoudiniInputObject::bImportAsReferenceRotScaleEnabled' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, bImportAsReferenceBboxEnabled) == 0x0000DD, "Member 'UHoudiniInputObject::bImportAsReferenceBboxEnabled' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, bImportAsReferenceMaterialEnabled) == 0x0000DE, "Member 'UHoudiniInputObject::bImportAsReferenceMaterialEnabled' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, MaterialReferences) == 0x0000E0, "Member 'UHoudiniInputObject::MaterialReferences' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputObject, bCanDeleteHoudiniNodes) == 0x0000F0, "Member 'UHoudiniInputObject::bCanDeleteHoudiniNodes' has a wrong offset!");
+
+// Class HoudiniEngineRuntime.HoudiniInputActor
+// 0x0060 (0x0160 - 0x0100)
+class UHoudiniInputActor : public UHoudiniInputObject
+{
+public:
+	TArray<class UHoudiniInputSceneComponent*>    ActorComponents;                                   // 0x00F8(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TSet<TSoftObjectPtr<class UObject>>           ActorSceneComponents;                              // 0x0108(0x0050)(Protected, UObjectWrapper, NativeAccessSpecifierProtected)
+	int32                                         LastUpdateNumComponentsAdded;                      // 0x0158(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	int32                                         LastUpdateNumComponentsRemoved;                    // 0x015C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputActor">();
+	}
+	static class UHoudiniInputActor* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputActor>();
+	}
+};
+static_assert(alignof(UHoudiniInputActor) == 0x000010, "Wrong alignment on UHoudiniInputActor");
+static_assert(sizeof(UHoudiniInputActor) == 0x000160, "Wrong size on UHoudiniInputActor");
+static_assert(offsetof(UHoudiniInputActor, ActorComponents) == 0x0000F8, "Member 'UHoudiniInputActor::ActorComponents' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputActor, ActorSceneComponents) == 0x000108, "Member 'UHoudiniInputActor::ActorSceneComponents' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputActor, LastUpdateNumComponentsAdded) == 0x000158, "Member 'UHoudiniInputActor::LastUpdateNumComponentsAdded' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputActor, LastUpdateNumComponentsRemoved) == 0x00015C, "Member 'UHoudiniInputActor::LastUpdateNumComponentsRemoved' has a wrong offset!");
+
+// Class HoudiniEngineRuntime.HoudiniInputLandscape
+// 0x0040 (0x01A0 - 0x0160)
+class UHoudiniInputLandscape final : public UHoudiniInputActor
+{
+public:
+	struct FTransform                             CachedInputLandscapeTraqnsform;                    // 0x0160(0x0030)(IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+	int32                                         CachedNumLandscapeComponents;                      // 0x0190(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1D67[0xC];                                     // 0x0194(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputLandscape">();
+	}
+	static class UHoudiniInputLandscape* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputLandscape>();
+	}
+};
+static_assert(alignof(UHoudiniInputLandscape) == 0x000010, "Wrong alignment on UHoudiniInputLandscape");
+static_assert(sizeof(UHoudiniInputLandscape) == 0x0001A0, "Wrong size on UHoudiniInputLandscape");
+static_assert(offsetof(UHoudiniInputLandscape, CachedInputLandscapeTraqnsform) == 0x000160, "Member 'UHoudiniInputLandscape::CachedInputLandscapeTraqnsform' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputLandscape, CachedNumLandscapeComponents) == 0x000190, "Member 'UHoudiniInputLandscape::CachedNumLandscapeComponents' has a wrong offset!");
 
 // Class HoudiniEngineRuntime.HoudiniAssetActor
 // 0x0008 (0x02B0 - 0x02A8)
@@ -79,7 +185,7 @@ static_assert(offsetof(AHoudiniAssetActor, HoudiniAssetComponent) == 0x0002A8, "
 class UHoudiniAssetComponent : public UPrimitiveComponent
 {
 public:
-	uint8                                         Pad_1D11[0x8];                                     // 0x04E0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D68[0x8];                                     // 0x04E0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	class UHoudiniAsset*                          HoudiniAsset;                                      // 0x04E8(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bCookOnParameterChange;                            // 0x04F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bUploadTransformsToHoudiniEngine;                  // 0x04F1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -88,21 +194,21 @@ public:
 	bool                                          bOutputless;                                       // 0x04F4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bOutputTemplateGeos;                               // 0x04F5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bUseOutputNodes;                                   // 0x04F6(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D12[0x1];                                     // 0x04F7(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D69[0x1];                                     // 0x04F7(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FDirectoryPath                         TemporaryCookFolder;                               // 0x04F8(0x0010)(NativeAccessSpecifierPublic)
 	struct FDirectoryPath                         BakeFolder;                                        // 0x0508(0x0010)(NativeAccessSpecifierPublic)
 	EHoudiniStaticMeshMethod                      StaticMeshMethod;                                  // 0x0518(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D13[0x7];                                     // 0x0519(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D6A[0x7];                                     // 0x0519(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FHoudiniStaticMeshGenerationProperties StaticMeshGenerationProperties;                    // 0x0520(0x01B0)(Edit, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	struct FMeshBuildSettings                     StaticMeshBuildSettings;                           // 0x06D0(0x0030)(Edit, NoDestructor, NativeAccessSpecifierPublic)
 	bool                                          bOverrideGlobalProxyStaticMeshSettings;            // 0x0700(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableProxyStaticMeshOverride;                    // 0x0701(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableProxyStaticMeshRefinementByTimerOverride;   // 0x0702(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D14[0x1];                                     // 0x0703(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D6B[0x1];                                     // 0x0703(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         ProxyMeshAutoRefineTimeoutSecondsOverride;         // 0x0704(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableProxyStaticMeshRefinementOnPreSaveWorldOverride; // 0x0708(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableProxyStaticMeshRefinementOnPreBeginPIEOverride; // 0x0709(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D15[0x2];                                     // 0x070A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D6C[0x2];                                     // 0x070A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         AssetId;                                           // 0x070C(0x0004)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	TArray<int32>                                 NodeIdsToCook;                                     // 0x0710(0x0010)(ZeroConstructor, Transient, DuplicateTransient, Protected, NativeAccessSpecifierProtected)
 	TMap<int32, int32>                            OutputNodeCookCounts;                              // 0x0720(0x0050)(Transient, DuplicateTransient, Protected, NativeAccessSpecifierProtected)
@@ -113,7 +219,7 @@ public:
 	EHoudiniAssetState                            AssetState;                                        // 0x07F0(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	EHoudiniAssetState                            DebugLastAssetState;                               // 0x07F1(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	EHoudiniAssetStateResult                      AssetStateResult;                                  // 0x07F2(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D16[0xD];                                     // 0x07F3(0x000D)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D6D[0xD];                                     // 0x07F3(0x000D)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             LastComponentTransform;                            // 0x0800(0x0030)(DuplicateTransient, IsPlainOldData, NoDestructor, Protected, NativeAccessSpecifierProtected)
 	uint32                                        SubAssetIndex;                                     // 0x0830(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	int32                                         AssetCookCount;                                    // 0x0834(0x0004)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
@@ -128,7 +234,7 @@ public:
 	bool                                          bParameterDefinitionUpdateNeeded;                  // 0x0840(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bBlueprintStructureModified;                       // 0x0841(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bBlueprintModified;                                // 0x0842(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D17[0x5];                                     // 0x0843(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D6E[0x5];                                     // 0x0843(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UHoudiniParameter*>              Parameters;                                        // 0x0848(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
 	TArray<class UHoudiniInput*>                  Inputs;                                            // 0x0858(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
 	TArray<class UHoudiniOutput*>                 Outputs;                                           // 0x0868(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
@@ -137,22 +243,22 @@ public:
 	TArray<class UHoudiniHandleComponent*>        HandleComponents;                                  // 0x0898(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
 	bool                                          bHasComponentTransformChanged;                     // 0x08A8(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bFullyLoaded;                                      // 0x08A9(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D18[0x6];                                     // 0x08AA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D6F[0x6];                                     // 0x08AA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UHoudiniPDGAssetLink*                   PDGAssetLink;                                      // 0x08B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	struct FTimerHandle                           RefineMeshesTimer;                                 // 0x08B8(0x0008)(NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D19[0x18];                                    // 0x08C0(0x0018)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D70[0x18];                                    // 0x08C0(0x0018)(Fixing Size After Last Property [ Dumper-7 ])
 	bool                                          bNoProxyMeshNextCookRequested;                     // 0x08D8(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D1A[0x7];                                     // 0x08D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D71[0x7];                                     // 0x08D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TMap<class UObject*, int32>                   InputPresets;                                      // 0x08E0(0x0050)(Transient, DuplicateTransient, Protected, NativeAccessSpecifierProtected)
 	bool                                          bBakeAfterNextCook;                                // 0x0930(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D1B[0x77];                                    // 0x0931(0x0077)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D72[0x77];                                    // 0x0931(0x0077)(Fixing Size After Last Property [ Dumper-7 ])
 	bool                                          bCachedIsPreview;                                  // 0x09A8(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D1C[0xF];                                     // 0x09A9(0x000F)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D73[0xF];                                     // 0x09A9(0x000F)(Fixing Size After Last Property [ Dumper-7 ])
 	double                                        LastTickTime;                                      // 0x09B8(0x0008)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D1D[0x18];                                    // 0x09C0(0x0018)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D74[0x18];                                    // 0x09C0(0x0018)(Fixing Size After Last Property [ Dumper-7 ])
 	EHoudiniPCGToolType                           PCGToolType;                                       // 0x09D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bPCGToolGenerateMenuExpanded;                      // 0x09D9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D1E[0x6];                                     // 0x09DA(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D75[0x6];                                     // 0x09DA(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -232,17 +338,17 @@ static_assert(offsetof(UHoudiniAssetComponent, bPCGToolGenerateMenuExpanded) == 
 class UHoudiniAssetBlueprintComponent final : public UHoudiniAssetComponent
 {
 public:
-	uint8                                         Pad_1D1F[0x48];                                    // 0x09E0(0x0048)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D76[0x48];                                    // 0x09E0(0x0048)(Fixing Size After Last Property [ Dumper-7 ])
 	bool                                          FauxBPProperty;                                    // 0x0A28(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bHoudiniAssetChanged;                              // 0x0A29(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bUpdatedFromTemplate;                              // 0x0A2A(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bIsInBlueprintEditor;                              // 0x0A2B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bCanDeleteHoudiniNodes;                            // 0x0A2C(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bHasRegisteredComponentTemplate;                   // 0x0A2D(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D20[0xA];                                     // 0x0A2E(0x000A)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D77[0xA];                                     // 0x0A2E(0x000A)(Fixing Size After Last Property [ Dumper-7 ])
 	TMap<struct FHoudiniOutputObjectIdentifier, struct FGuid> CachedOutputNodes;                                 // 0x0A38(0x0050)(Protected, NativeAccessSpecifierProtected)
 	TMap<struct FGuid, struct FGuid>              CachedInputNodes;                                  // 0x0A88(0x0050)(Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D21[0x8];                                     // 0x0AD8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D78[0x8];                                     // 0x0AD8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	bool HasParameter(const class FString& Param_Name);
@@ -270,12 +376,35 @@ static_assert(offsetof(UHoudiniAssetBlueprintComponent, bHasRegisteredComponentT
 static_assert(offsetof(UHoudiniAssetBlueprintComponent, CachedOutputNodes) == 0x000A38, "Member 'UHoudiniAssetBlueprintComponent::CachedOutputNodes' has a wrong offset!");
 static_assert(offsetof(UHoudiniAssetBlueprintComponent, CachedInputNodes) == 0x000A88, "Member 'UHoudiniAssetBlueprintComponent::CachedInputNodes' has a wrong offset!");
 
+// Class HoudiniEngineRuntime.HoudiniInstancedActorComponent
+// 0x0010 (0x0230 - 0x0220)
+class UHoudiniInstancedActorComponent final : public USceneComponent
+{
+public:
+	class UObject*                                InstancedObject;                                   // 0x0218(0x0008)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class AActor*>                         InstancedActors;                                   // 0x0220(0x0010)(Edit, ZeroConstructor, DisableEditOnTemplate, EditConst, NativeAccessSpecifierPrivate)
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInstancedActorComponent">();
+	}
+	static class UHoudiniInstancedActorComponent* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInstancedActorComponent>();
+	}
+};
+static_assert(alignof(UHoudiniInstancedActorComponent) == 0x000010, "Wrong alignment on UHoudiniInstancedActorComponent");
+static_assert(sizeof(UHoudiniInstancedActorComponent) == 0x000230, "Wrong size on UHoudiniInstancedActorComponent");
+static_assert(offsetof(UHoudiniInstancedActorComponent, InstancedObject) == 0x000218, "Member 'UHoudiniInstancedActorComponent::InstancedObject' has a wrong offset!");
+static_assert(offsetof(UHoudiniInstancedActorComponent, InstancedActors) == 0x000220, "Member 'UHoudiniInstancedActorComponent::InstancedActors' has a wrong offset!");
+
 // Class HoudiniEngineRuntime.HoudiniAssetParameter
 // 0x0058 (0x0088 - 0x0030)
 class UHoudiniAssetParameter : public UObject
 {
 public:
-	uint8                                         Pad_1D24[0x58];                                    // 0x0030(0x0058)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D7B[0x58];                                    // 0x0030(0x0058)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -307,12 +436,117 @@ public:
 static_assert(alignof(UHoudiniAssetParameterButton) == 0x000008, "Wrong alignment on UHoudiniAssetParameterButton");
 static_assert(sizeof(UHoudiniAssetParameterButton) == 0x000088, "Wrong size on UHoudiniAssetParameterButton");
 
+// Class HoudiniEngineRuntime.HoudiniParameter
+// 0x00E0 (0x0110 - 0x0030)
+class UHoudiniParameter : public UObject
+{
+public:
+	class FString                                 Name_HoudiniParameter;                             // 0x0030(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	class FString                                 Label;                                             // 0x0040(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	EHoudiniParameterType                         ParmType;                                          // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1D7C[0x3];                                     // 0x0051(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint32                                        TupleSize;                                         // 0x0054(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	int32                                         NodeId;                                            // 0x0058(0x0004)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	int32                                         ParmId;                                            // 0x005C(0x0004)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	int32                                         ParentParmId;                                      // 0x0060(0x0004)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	int32                                         ChildIndex;                                        // 0x0064(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bIsVisible;                                        // 0x0068(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bIsParentFolderVisible;                            // 0x0069(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bIsDisabled;                                       // 0x006A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bHasChanged;                                       // 0x006B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bNeedsToTriggerUpdate;                             // 0x006C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bIsDefault;                                        // 0x006D(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bIsSpare;                                          // 0x006E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bJoinNext;                                         // 0x006F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bIsChildOfMultiParm;                               // 0x0070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bIsDirectChildOfMultiParm;                         // 0x0071(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bPendingRevertToDefault;                           // 0x0072(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1D7D[0x5];                                     // 0x0073(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<int32>                                 TuplePendingRevertToDefault;                       // 0x0078(0x0010)(ZeroConstructor, DuplicateTransient, Protected, NativeAccessSpecifierProtected)
+	class FString                                 Help;                                              // 0x0088(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint32                                        TagCount;                                          // 0x0098(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	int32                                         ValueIndex;                                        // 0x009C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bHasExpression;                                    // 0x00A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bShowExpression;                                   // 0x00A1(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1D7E[0x6];                                     // 0x00A2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 ParamExpression;                                   // 0x00A8(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TMap<class FString, class FString>            Tags;                                              // 0x00B8(0x0050)(Protected, NativeAccessSpecifierProtected)
+	bool                                          bAutoUpdate;                                       // 0x0108(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1D7F[0x7];                                     // 0x0109(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniParameter">();
+	}
+	static class UHoudiniParameter* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniParameter>();
+	}
+};
+static_assert(alignof(UHoudiniParameter) == 0x000008, "Wrong alignment on UHoudiniParameter");
+static_assert(sizeof(UHoudiniParameter) == 0x000110, "Wrong size on UHoudiniParameter");
+static_assert(offsetof(UHoudiniParameter, Name_HoudiniParameter) == 0x000030, "Member 'UHoudiniParameter::Name_HoudiniParameter' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, Label) == 0x000040, "Member 'UHoudiniParameter::Label' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, ParmType) == 0x000050, "Member 'UHoudiniParameter::ParmType' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, TupleSize) == 0x000054, "Member 'UHoudiniParameter::TupleSize' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, NodeId) == 0x000058, "Member 'UHoudiniParameter::NodeId' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, ParmId) == 0x00005C, "Member 'UHoudiniParameter::ParmId' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, ParentParmId) == 0x000060, "Member 'UHoudiniParameter::ParentParmId' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, ChildIndex) == 0x000064, "Member 'UHoudiniParameter::ChildIndex' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bIsVisible) == 0x000068, "Member 'UHoudiniParameter::bIsVisible' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bIsParentFolderVisible) == 0x000069, "Member 'UHoudiniParameter::bIsParentFolderVisible' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bIsDisabled) == 0x00006A, "Member 'UHoudiniParameter::bIsDisabled' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bHasChanged) == 0x00006B, "Member 'UHoudiniParameter::bHasChanged' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bNeedsToTriggerUpdate) == 0x00006C, "Member 'UHoudiniParameter::bNeedsToTriggerUpdate' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bIsDefault) == 0x00006D, "Member 'UHoudiniParameter::bIsDefault' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bIsSpare) == 0x00006E, "Member 'UHoudiniParameter::bIsSpare' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bJoinNext) == 0x00006F, "Member 'UHoudiniParameter::bJoinNext' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bIsChildOfMultiParm) == 0x000070, "Member 'UHoudiniParameter::bIsChildOfMultiParm' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bIsDirectChildOfMultiParm) == 0x000071, "Member 'UHoudiniParameter::bIsDirectChildOfMultiParm' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bPendingRevertToDefault) == 0x000072, "Member 'UHoudiniParameter::bPendingRevertToDefault' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, TuplePendingRevertToDefault) == 0x000078, "Member 'UHoudiniParameter::TuplePendingRevertToDefault' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, Help) == 0x000088, "Member 'UHoudiniParameter::Help' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, TagCount) == 0x000098, "Member 'UHoudiniParameter::TagCount' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, ValueIndex) == 0x00009C, "Member 'UHoudiniParameter::ValueIndex' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bHasExpression) == 0x0000A0, "Member 'UHoudiniParameter::bHasExpression' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bShowExpression) == 0x0000A1, "Member 'UHoudiniParameter::bShowExpression' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, ParamExpression) == 0x0000A8, "Member 'UHoudiniParameter::ParamExpression' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, Tags) == 0x0000B8, "Member 'UHoudiniParameter::Tags' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameter, bAutoUpdate) == 0x000108, "Member 'UHoudiniParameter::bAutoUpdate' has a wrong offset!");
+
+// Class HoudiniEngineRuntime.HoudiniParameterButtonStrip
+// 0x0028 (0x0138 - 0x0110)
+class UHoudiniParameterButtonStrip final : public UHoudiniParameter
+{
+public:
+	int32                                         Count;                                             // 0x0110(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1D80[0x4];                                     // 0x0114(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class FString>                         Labels;                                            // 0x0118(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<int32>                                 Values;                                            // 0x0128(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniParameterButtonStrip">();
+	}
+	static class UHoudiniParameterButtonStrip* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniParameterButtonStrip>();
+	}
+};
+static_assert(alignof(UHoudiniParameterButtonStrip) == 0x000008, "Wrong alignment on UHoudiniParameterButtonStrip");
+static_assert(sizeof(UHoudiniParameterButtonStrip) == 0x000138, "Wrong size on UHoudiniParameterButtonStrip");
+static_assert(offsetof(UHoudiniParameterButtonStrip, Count) == 0x000110, "Member 'UHoudiniParameterButtonStrip::Count' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterButtonStrip, Labels) == 0x000118, "Member 'UHoudiniParameterButtonStrip::Labels' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterButtonStrip, Values) == 0x000128, "Member 'UHoudiniParameterButtonStrip::Values' has a wrong offset!");
+
 // Class HoudiniEngineRuntime.HoudiniAssetParameterChoice
 // 0x0038 (0x00C0 - 0x0088)
 class UHoudiniAssetParameterChoice final : public UHoudiniAssetParameter
 {
 public:
-	uint8                                         Pad_1D25[0x38];                                    // 0x0088(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D81[0x38];                                    // 0x0088(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -332,7 +566,7 @@ static_assert(sizeof(UHoudiniAssetParameterChoice) == 0x0000C0, "Wrong size on U
 class UHoudiniAssetParameterColor final : public UHoudiniAssetParameter
 {
 public:
-	uint8                                         Pad_1D26[0x10];                                    // 0x0088(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D82[0x10];                                    // 0x0088(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -347,12 +581,29 @@ public:
 static_assert(alignof(UHoudiniAssetParameterColor) == 0x000008, "Wrong alignment on UHoudiniAssetParameterColor");
 static_assert(sizeof(UHoudiniAssetParameterColor) == 0x000098, "Wrong size on UHoudiniAssetParameterColor");
 
+// Class HoudiniEngineRuntime.HoudiniInputDataTable
+// 0x0000 (0x0100 - 0x0100)
+class UHoudiniInputDataTable final : public UHoudiniInputObject
+{
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputDataTable">();
+	}
+	static class UHoudiniInputDataTable* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputDataTable>();
+	}
+};
+static_assert(alignof(UHoudiniInputDataTable) == 0x000010, "Wrong alignment on UHoudiniInputDataTable");
+static_assert(sizeof(UHoudiniInputDataTable) == 0x000100, "Wrong size on UHoudiniInputDataTable");
+
 // Class HoudiniEngineRuntime.HoudiniAssetParameterFile
 // 0x0028 (0x00B0 - 0x0088)
 class UHoudiniAssetParameterFile final : public UHoudiniAssetParameter
 {
 public:
-	uint8                                         Pad_1D27[0x28];                                    // 0x0088(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D83[0x28];                                    // 0x0088(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -367,12 +618,35 @@ public:
 static_assert(alignof(UHoudiniAssetParameterFile) == 0x000008, "Wrong alignment on UHoudiniAssetParameterFile");
 static_assert(sizeof(UHoudiniAssetParameterFile) == 0x0000B0, "Wrong size on UHoudiniAssetParameterFile");
 
+// Class HoudiniEngineRuntime.HoudiniLandscapeEditLayer
+// 0x0040 (0x0070 - 0x0030)
+class UHoudiniLandscapeEditLayer final : public UObject
+{
+public:
+	TSoftObjectPtr<class ALandscapeProxy>         LandscapeSoftPtr;                                  // 0x0030(0x0030)(UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 LayerName;                                         // 0x0060(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniLandscapeEditLayer">();
+	}
+	static class UHoudiniLandscapeEditLayer* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniLandscapeEditLayer>();
+	}
+};
+static_assert(alignof(UHoudiniLandscapeEditLayer) == 0x000008, "Wrong alignment on UHoudiniLandscapeEditLayer");
+static_assert(sizeof(UHoudiniLandscapeEditLayer) == 0x000070, "Wrong size on UHoudiniLandscapeEditLayer");
+static_assert(offsetof(UHoudiniLandscapeEditLayer, LandscapeSoftPtr) == 0x000030, "Member 'UHoudiniLandscapeEditLayer::LandscapeSoftPtr' has a wrong offset!");
+static_assert(offsetof(UHoudiniLandscapeEditLayer, LayerName) == 0x000060, "Member 'UHoudiniLandscapeEditLayer::LayerName' has a wrong offset!");
+
 // Class HoudiniEngineRuntime.HoudiniAssetParameterFloat
 // 0x0038 (0x00C0 - 0x0088)
 class UHoudiniAssetParameterFloat final : public UHoudiniAssetParameter
 {
 public:
-	uint8                                         Pad_1D28[0x38];                                    // 0x0088(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D84[0x38];                                    // 0x0088(0x0038)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -421,12 +695,49 @@ public:
 static_assert(alignof(UHoudiniAssetParameterFolderList) == 0x000008, "Wrong alignment on UHoudiniAssetParameterFolderList");
 static_assert(sizeof(UHoudiniAssetParameterFolderList) == 0x000088, "Wrong size on UHoudiniAssetParameterFolderList");
 
+// Class HoudiniEngineRuntime.HoudiniParameterChoice
+// 0x0070 (0x0180 - 0x0110)
+class UHoudiniParameterChoice final : public UHoudiniParameter
+{
+public:
+	int32                                         IntValue;                                          // 0x0110(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	int32                                         DefaultIntValue;                                   // 0x0114(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	class FString                                 StringValue;                                       // 0x0118(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	class FString                                 DefaultStringValue;                                // 0x0128(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<class FString>                         StringChoiceValues;                                // 0x0138(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<class FString>                         StringChoiceLabels;                                // 0x0148(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1D85[0x10];                                    // 0x0158(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          bIsChildOfRamp;                                    // 0x0168(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1D86[0x7];                                     // 0x0169(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<int32>                                 IntValuesArray;                                    // 0x0170(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniParameterChoice">();
+	}
+	static class UHoudiniParameterChoice* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniParameterChoice>();
+	}
+};
+static_assert(alignof(UHoudiniParameterChoice) == 0x000008, "Wrong alignment on UHoudiniParameterChoice");
+static_assert(sizeof(UHoudiniParameterChoice) == 0x000180, "Wrong size on UHoudiniParameterChoice");
+static_assert(offsetof(UHoudiniParameterChoice, IntValue) == 0x000110, "Member 'UHoudiniParameterChoice::IntValue' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterChoice, DefaultIntValue) == 0x000114, "Member 'UHoudiniParameterChoice::DefaultIntValue' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterChoice, StringValue) == 0x000118, "Member 'UHoudiniParameterChoice::StringValue' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterChoice, DefaultStringValue) == 0x000128, "Member 'UHoudiniParameterChoice::DefaultStringValue' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterChoice, StringChoiceValues) == 0x000138, "Member 'UHoudiniParameterChoice::StringChoiceValues' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterChoice, StringChoiceLabels) == 0x000148, "Member 'UHoudiniParameterChoice::StringChoiceLabels' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterChoice, bIsChildOfRamp) == 0x000168, "Member 'UHoudiniParameterChoice::bIsChildOfRamp' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterChoice, IntValuesArray) == 0x000170, "Member 'UHoudiniParameterChoice::IntValuesArray' has a wrong offset!");
+
 // Class HoudiniEngineRuntime.HoudiniAssetParameterInt
 // 0x0030 (0x00B8 - 0x0088)
 class UHoudiniAssetParameterInt final : public UHoudiniAssetParameter
 {
 public:
-	uint8                                         Pad_1D29[0x30];                                    // 0x0088(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D87[0x30];                                    // 0x0088(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -458,12 +769,29 @@ public:
 static_assert(alignof(UHoudiniAssetParameterLabel) == 0x000008, "Wrong alignment on UHoudiniAssetParameterLabel");
 static_assert(sizeof(UHoudiniAssetParameterLabel) == 0x000088, "Wrong size on UHoudiniAssetParameterLabel");
 
+// Class HoudiniEngineRuntime.HoudiniInputStaticMesh
+// 0x0000 (0x0100 - 0x0100)
+class UHoudiniInputStaticMesh : public UHoudiniInputObject
+{
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputStaticMesh">();
+	}
+	static class UHoudiniInputStaticMesh* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputStaticMesh>();
+	}
+};
+static_assert(alignof(UHoudiniInputStaticMesh) == 0x000010, "Wrong alignment on UHoudiniInputStaticMesh");
+static_assert(sizeof(UHoudiniInputStaticMesh) == 0x000100, "Wrong size on UHoudiniInputStaticMesh");
+
 // Class HoudiniEngineRuntime.HoudiniAssetParameterMultiparm
 // 0x0008 (0x0090 - 0x0088)
 class UHoudiniAssetParameterMultiparm final : public UHoudiniAssetParameter
 {
 public:
-	uint8                                         Pad_1D2A[0x8];                                     // 0x0088(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D88[0x8];                                     // 0x0088(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -483,7 +811,7 @@ static_assert(sizeof(UHoudiniAssetParameterMultiparm) == 0x000090, "Wrong size o
 class UHoudiniAssetParameterRamp final : public UHoudiniAssetParameter
 {
 public:
-	uint8                                         Pad_1D2B[0x18];                                    // 0x0088(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D89[0x18];                                    // 0x0088(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -497,6 +825,58 @@ public:
 };
 static_assert(alignof(UHoudiniAssetParameterRamp) == 0x000008, "Wrong alignment on UHoudiniAssetParameterRamp");
 static_assert(sizeof(UHoudiniAssetParameterRamp) == 0x0000A0, "Wrong size on UHoudiniAssetParameterRamp");
+
+// Class HoudiniEngineRuntime.HoudiniInputSceneComponent
+// 0x0030 (0x0130 - 0x0100)
+class UHoudiniInputSceneComponent : public UHoudiniInputObject
+{
+public:
+	uint8                                         Pad_1D8A[0x8];                                     // 0x00F8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FTransform                             ActorTransform;                                    // 0x0100(0x0030)(IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputSceneComponent">();
+	}
+	static class UHoudiniInputSceneComponent* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputSceneComponent>();
+	}
+};
+static_assert(alignof(UHoudiniInputSceneComponent) == 0x000010, "Wrong alignment on UHoudiniInputSceneComponent");
+static_assert(sizeof(UHoudiniInputSceneComponent) == 0x000130, "Wrong size on UHoudiniInputSceneComponent");
+static_assert(offsetof(UHoudiniInputSceneComponent, ActorTransform) == 0x000100, "Member 'UHoudiniInputSceneComponent::ActorTransform' has a wrong offset!");
+
+// Class HoudiniEngineRuntime.HoudiniInputSplineComponent
+// 0x0020 (0x0150 - 0x0130)
+class UHoudiniInputSplineComponent final : public UHoudiniInputSceneComponent
+{
+public:
+	int32                                         NumberOfSplineControlPoints;                       // 0x0130(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SplineLength;                                      // 0x0134(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SplineResolution;                                  // 0x0138(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          SplineClosed;                                      // 0x013C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1D8B[0x3];                                     // 0x013D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FTransform>                     SplineControlPoints;                               // 0x0140(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputSplineComponent">();
+	}
+	static class UHoudiniInputSplineComponent* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputSplineComponent>();
+	}
+};
+static_assert(alignof(UHoudiniInputSplineComponent) == 0x000010, "Wrong alignment on UHoudiniInputSplineComponent");
+static_assert(sizeof(UHoudiniInputSplineComponent) == 0x000150, "Wrong size on UHoudiniInputSplineComponent");
+static_assert(offsetof(UHoudiniInputSplineComponent, NumberOfSplineControlPoints) == 0x000130, "Member 'UHoudiniInputSplineComponent::NumberOfSplineControlPoints' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputSplineComponent, SplineLength) == 0x000134, "Member 'UHoudiniInputSplineComponent::SplineLength' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputSplineComponent, SplineResolution) == 0x000138, "Member 'UHoudiniInputSplineComponent::SplineResolution' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputSplineComponent, SplineClosed) == 0x00013C, "Member 'UHoudiniInputSplineComponent::SplineClosed' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputSplineComponent, SplineControlPoints) == 0x000140, "Member 'UHoudiniInputSplineComponent::SplineControlPoints' has a wrong offset!");
 
 // Class HoudiniEngineRuntime.HoudiniAssetParameterSeparator
 // 0x0000 (0x0088 - 0x0088)
@@ -515,12 +895,61 @@ public:
 static_assert(alignof(UHoudiniAssetParameterSeparator) == 0x000008, "Wrong alignment on UHoudiniAssetParameterSeparator");
 static_assert(sizeof(UHoudiniAssetParameterSeparator) == 0x000088, "Wrong size on UHoudiniAssetParameterSeparator");
 
+// Class HoudiniEngineRuntime.HoudiniParameterFloat
+// 0x0050 (0x0160 - 0x0110)
+class UHoudiniParameterFloat final : public UHoudiniParameter
+{
+public:
+	TArray<float>                                 Values;                                            // 0x0110(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<float>                                 DefaultValues;                                     // 0x0120(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	class FString                                 Unit;                                              // 0x0130(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bNoSwap;                                           // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bHasMin;                                           // 0x0141(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bHasMax;                                           // 0x0142(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bHasUIMin;                                         // 0x0143(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bHasUIMax;                                         // 0x0144(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bIsLogarithmic;                                    // 0x0145(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1D8C[0x2];                                     // 0x0146(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         Min;                                               // 0x0148(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         Max;                                               // 0x014C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         UIMin;                                             // 0x0150(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	float                                         UIMax;                                             // 0x0154(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bIsChildOfRamp;                                    // 0x0158(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1D8D[0x7];                                     // 0x0159(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniParameterFloat">();
+	}
+	static class UHoudiniParameterFloat* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniParameterFloat>();
+	}
+};
+static_assert(alignof(UHoudiniParameterFloat) == 0x000008, "Wrong alignment on UHoudiniParameterFloat");
+static_assert(sizeof(UHoudiniParameterFloat) == 0x000160, "Wrong size on UHoudiniParameterFloat");
+static_assert(offsetof(UHoudiniParameterFloat, Values) == 0x000110, "Member 'UHoudiniParameterFloat::Values' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, DefaultValues) == 0x000120, "Member 'UHoudiniParameterFloat::DefaultValues' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, Unit) == 0x000130, "Member 'UHoudiniParameterFloat::Unit' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, bNoSwap) == 0x000140, "Member 'UHoudiniParameterFloat::bNoSwap' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, bHasMin) == 0x000141, "Member 'UHoudiniParameterFloat::bHasMin' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, bHasMax) == 0x000142, "Member 'UHoudiniParameterFloat::bHasMax' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, bHasUIMin) == 0x000143, "Member 'UHoudiniParameterFloat::bHasUIMin' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, bHasUIMax) == 0x000144, "Member 'UHoudiniParameterFloat::bHasUIMax' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, bIsLogarithmic) == 0x000145, "Member 'UHoudiniParameterFloat::bIsLogarithmic' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, Min) == 0x000148, "Member 'UHoudiniParameterFloat::Min' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, Max) == 0x00014C, "Member 'UHoudiniParameterFloat::Max' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, UIMin) == 0x000150, "Member 'UHoudiniParameterFloat::UIMin' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, UIMax) == 0x000154, "Member 'UHoudiniParameterFloat::UIMax' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFloat, bIsChildOfRamp) == 0x000158, "Member 'UHoudiniParameterFloat::bIsChildOfRamp' has a wrong offset!");
+
 // Class HoudiniEngineRuntime.HoudiniAssetParameterString
 // 0x0010 (0x0098 - 0x0088)
 class UHoudiniAssetParameterString final : public UHoudiniAssetParameter
 {
 public:
-	uint8                                         Pad_1D2C[0x10];                                    // 0x0088(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D8E[0x10];                                    // 0x0088(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -540,7 +969,7 @@ static_assert(sizeof(UHoudiniAssetParameterString) == 0x000098, "Wrong size on U
 class UHoudiniAssetParameterToggle final : public UHoudiniAssetParameter
 {
 public:
-	uint8                                         Pad_1D2D[0x10];                                    // 0x0088(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D8F[0x10];                                    // 0x0088(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -560,7 +989,7 @@ static_assert(sizeof(UHoudiniAssetParameterToggle) == 0x000098, "Wrong size on U
 class UHoudiniAssetComponentMaterials_V1 final : public UObject
 {
 public:
-	uint8                                         Pad_1D2E[0xA0];                                    // 0x0030(0x00A0)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D90[0xA0];                                    // 0x0030(0x00A0)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -580,7 +1009,7 @@ static_assert(sizeof(UHoudiniAssetComponentMaterials_V1) == 0x0000D0, "Wrong siz
 class UHoudiniHandleComponent_V1 final : public USceneComponent
 {
 public:
-	uint8                                         Pad_1D2F[0x98];                                    // 0x0218(0x0098)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D91[0x98];                                    // 0x0218(0x0098)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -600,7 +1029,7 @@ static_assert(sizeof(UHoudiniHandleComponent_V1) == 0x0002B0, "Wrong size on UHo
 class UHoudiniSplineComponent_V1 final : public USceneComponent
 {
 public:
-	uint8                                         Pad_1D30[0xF8];                                    // 0x0218(0x00F8)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D92[0xF8];                                    // 0x0218(0x00F8)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -615,12 +1044,29 @@ public:
 static_assert(alignof(UHoudiniSplineComponent_V1) == 0x000010, "Wrong alignment on UHoudiniSplineComponent_V1");
 static_assert(sizeof(UHoudiniSplineComponent_V1) == 0x000310, "Wrong size on UHoudiniSplineComponent_V1");
 
+// Class HoudiniEngineRuntime.HoudiniInputSkeletalMeshComponent
+// 0x0000 (0x0130 - 0x0130)
+class UHoudiniInputSkeletalMeshComponent final : public UHoudiniInputSceneComponent
+{
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputSkeletalMeshComponent">();
+	}
+	static class UHoudiniInputSkeletalMeshComponent* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputSkeletalMeshComponent>();
+	}
+};
+static_assert(alignof(UHoudiniInputSkeletalMeshComponent) == 0x000010, "Wrong alignment on UHoudiniInputSkeletalMeshComponent");
+static_assert(sizeof(UHoudiniInputSkeletalMeshComponent) == 0x000130, "Wrong size on UHoudiniInputSkeletalMeshComponent");
+
 // Class HoudiniEngineRuntime.HoudiniAssetInput
 // 0x0128 (0x01B0 - 0x0088)
 class UHoudiniAssetInput final : public UHoudiniAssetParameter
 {
 public:
-	uint8                                         Pad_1D31[0x128];                                   // 0x0088(0x0128)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D93[0x128];                                   // 0x0088(0x0128)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -635,12 +1081,38 @@ public:
 static_assert(alignof(UHoudiniAssetInput) == 0x000008, "Wrong alignment on UHoudiniAssetInput");
 static_assert(sizeof(UHoudiniAssetInput) == 0x0001B0, "Wrong size on UHoudiniAssetInput");
 
+// Class HoudiniEngineRuntime.HoudiniParameterFolderList
+// 0x0018 (0x0128 - 0x0110)
+class UHoudiniParameterFolderList final : public UHoudiniParameter
+{
+public:
+	bool                                          bIsTabMenu;                                        // 0x0110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bIsTabsShown;                                      // 0x0111(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1D94[0x6];                                     // 0x0112(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class UHoudiniParameterFolder*>        TabFolders;                                        // 0x0118(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniParameterFolderList">();
+	}
+	static class UHoudiniParameterFolderList* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniParameterFolderList>();
+	}
+};
+static_assert(alignof(UHoudiniParameterFolderList) == 0x000008, "Wrong alignment on UHoudiniParameterFolderList");
+static_assert(sizeof(UHoudiniParameterFolderList) == 0x000128, "Wrong size on UHoudiniParameterFolderList");
+static_assert(offsetof(UHoudiniParameterFolderList, bIsTabMenu) == 0x000110, "Member 'UHoudiniParameterFolderList::bIsTabMenu' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFolderList, bIsTabsShown) == 0x000111, "Member 'UHoudiniParameterFolderList::bIsTabsShown' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFolderList, TabFolders) == 0x000118, "Member 'UHoudiniParameterFolderList::TabFolders' has a wrong offset!");
+
 // Class HoudiniEngineRuntime.HoudiniAssetInstanceInput
 // 0x00E8 (0x0170 - 0x0088)
 class UHoudiniAssetInstanceInput final : public UHoudiniAssetParameter
 {
 public:
-	uint8                                         Pad_1D32[0xE8];                                    // 0x0088(0x00E8)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D95[0xE8];                                    // 0x0088(0x00E8)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -655,12 +1127,40 @@ public:
 static_assert(alignof(UHoudiniAssetInstanceInput) == 0x000008, "Wrong alignment on UHoudiniAssetInstanceInput");
 static_assert(sizeof(UHoudiniAssetInstanceInput) == 0x000170, "Wrong size on UHoudiniAssetInstanceInput");
 
+// Class HoudiniEngineRuntime.HoudiniInputBrush
+// 0x0020 (0x0180 - 0x0160)
+class UHoudiniInputBrush final : public UHoudiniInputActor
+{
+public:
+	TArray<struct FHoudiniBrushInfo>              BrushesInfo;                                       // 0x0160(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	class UModel*                                 CombinedModel;                                     // 0x0170(0x0008)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bIgnoreInputObject;                                // 0x0178(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	EBrushType                                    CachedInputBrushType;                              // 0x0179(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1D96[0x6];                                     // 0x017A(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputBrush">();
+	}
+	static class UHoudiniInputBrush* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputBrush>();
+	}
+};
+static_assert(alignof(UHoudiniInputBrush) == 0x000010, "Wrong alignment on UHoudiniInputBrush");
+static_assert(sizeof(UHoudiniInputBrush) == 0x000180, "Wrong size on UHoudiniInputBrush");
+static_assert(offsetof(UHoudiniInputBrush, BrushesInfo) == 0x000160, "Member 'UHoudiniInputBrush::BrushesInfo' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputBrush, CombinedModel) == 0x000170, "Member 'UHoudiniInputBrush::CombinedModel' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputBrush, bIgnoreInputObject) == 0x000178, "Member 'UHoudiniInputBrush::bIgnoreInputObject' has a wrong offset!");
+static_assert(offsetof(UHoudiniInputBrush, CachedInputBrushType) == 0x000179, "Member 'UHoudiniInputBrush::CachedInputBrushType' has a wrong offset!");
+
 // Class HoudiniEngineRuntime.HoudiniAssetInstanceInputField
 // 0x0160 (0x0190 - 0x0030)
 class UHoudiniAssetInstanceInputField final : public UObject
 {
 public:
-	uint8                                         Pad_1D33[0x160];                                   // 0x0030(0x0160)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D97[0x160];                                   // 0x0030(0x0160)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -681,23 +1181,23 @@ class UHoudiniAssetComponent_V1 final : public UPrimitiveComponent
 {
 public:
 	uint8                                         bGeneratedDoubleSidedGeometry : 1;                 // 0x04E0(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1D34[0x7];                                     // 0x04E1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D98[0x7];                                     // 0x04E1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UPhysicalMaterial*                      GeneratedPhysMaterial;                             // 0x04E8(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FBodyInstance                          DefaultBodyInstance;                               // 0x04F0(0x0160)(Edit, NativeAccessSpecifierPublic)
 	ECollisionTraceFlag                           GeneratedCollisionTraceFlag;                       // 0x0650(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D35[0x3];                                     // 0x0651(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D99[0x3];                                     // 0x0651(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         GeneratedLightMapResolution;                       // 0x0654(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         GeneratedDistanceFieldResolutionScale;             // 0x0658(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FWalkableSlopeOverride                 GeneratedWalkableSlopeOverride;                    // 0x065C(0x0010)(Edit, IsPlainOldData, NoDestructor, AdvancedDisplay, NativeAccessSpecifierPublic)
 	int32                                         GeneratedLightMapCoordinateIndex;                  // 0x066C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         bGeneratedUseMaximumStreamingTexelRatio : 1;       // 0x0670(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1D36[0x3];                                     // 0x0671(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D9A[0x3];                                     // 0x0671(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         GeneratedStreamingDistanceMultiplier;              // 0x0674(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UFoliageType_InstancedStaticMesh*       GeneratedFoliageDefaultSettings;                   // 0x0678(0x0008)(Edit, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, AdvancedDisplay, PersistentInstance, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TArray<class UAssetUserData*>                 GeneratedAssetUserData;                            // 0x0680(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, AdvancedDisplay, NativeAccessSpecifierPublic)
 	class FText                                   BakeFolder;                                        // 0x0690(0x0018)(NativeAccessSpecifierPublic)
 	class FText                                   TempCookFolder;                                    // 0x06A8(0x0018)(NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D37[0x340];                                   // 0x06C0(0x0340)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D9B[0x340];                                   // 0x06C0(0x0340)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -724,12 +1224,33 @@ static_assert(offsetof(UHoudiniAssetComponent_V1, GeneratedAssetUserData) == 0x0
 static_assert(offsetof(UHoudiniAssetComponent_V1, BakeFolder) == 0x000690, "Member 'UHoudiniAssetComponent_V1::BakeFolder' has a wrong offset!");
 static_assert(offsetof(UHoudiniAssetComponent_V1, TempCookFolder) == 0x0006A8, "Member 'UHoudiniAssetComponent_V1::TempCookFolder' has a wrong offset!");
 
+// Class HoudiniEngineRuntime.HoudiniInputMeshComponent
+// 0x0030 (0x0160 - 0x0130)
+class UHoudiniInputMeshComponent : public UHoudiniInputSceneComponent
+{
+public:
+	TSoftObjectPtr<class UStaticMesh>             StaticMesh;                                        // 0x0130(0x0030)(UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputMeshComponent">();
+	}
+	static class UHoudiniInputMeshComponent* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputMeshComponent>();
+	}
+};
+static_assert(alignof(UHoudiniInputMeshComponent) == 0x000010, "Wrong alignment on UHoudiniInputMeshComponent");
+static_assert(sizeof(UHoudiniInputMeshComponent) == 0x000160, "Wrong size on UHoudiniInputMeshComponent");
+static_assert(offsetof(UHoudiniInputMeshComponent, StaticMesh) == 0x000130, "Member 'UHoudiniInputMeshComponent::StaticMesh' has a wrong offset!");
+
 // Class HoudiniEngineRuntime.HoudiniInstancedActorComponent_V1
 // 0x0010 (0x0230 - 0x0220)
 class UHoudiniInstancedActorComponent_V1 final : public USceneComponent
 {
 public:
-	uint8                                         Pad_1D38[0x18];                                    // 0x0218(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D9C[0x18];                                    // 0x0218(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -744,12 +1265,34 @@ public:
 static_assert(alignof(UHoudiniInstancedActorComponent_V1) == 0x000010, "Wrong alignment on UHoudiniInstancedActorComponent_V1");
 static_assert(sizeof(UHoudiniInstancedActorComponent_V1) == 0x000230, "Wrong size on UHoudiniInstancedActorComponent_V1");
 
+// Class HoudiniEngineRuntime.HoudiniInputHoudiniAsset
+// 0x0000 (0x0100 - 0x0100)
+class UHoudiniInputHoudiniAsset final : public UHoudiniInputObject
+{
+public:
+	int32                                         AssetOutputIndex;                                  // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1D9D[0x4];                                     // 0x00FC(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputHoudiniAsset">();
+	}
+	static class UHoudiniInputHoudiniAsset* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputHoudiniAsset>();
+	}
+};
+static_assert(alignof(UHoudiniInputHoudiniAsset) == 0x000010, "Wrong alignment on UHoudiniInputHoudiniAsset");
+static_assert(sizeof(UHoudiniInputHoudiniAsset) == 0x000100, "Wrong size on UHoudiniInputHoudiniAsset");
+static_assert(offsetof(UHoudiniInputHoudiniAsset, AssetOutputIndex) == 0x0000F8, "Member 'UHoudiniInputHoudiniAsset::AssetOutputIndex' has a wrong offset!");
+
 // Class HoudiniEngineRuntime.HoudiniMeshSplitInstancerComponent_V1
 // 0x0020 (0x0240 - 0x0220)
 class UHoudiniMeshSplitInstancerComponent_V1 final : public USceneComponent
 {
 public:
-	uint8                                         Pad_1D39[0x28];                                    // 0x0218(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D9E[0x28];                                    // 0x0218(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -788,7 +1331,7 @@ class UHoudiniHandleParameter final : public UObject
 public:
 	class UHoudiniParameter*                      AssetParameter;                                    // 0x0030(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         TupleIndex;                                        // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D3A[0x4];                                     // 0x003C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1D9F[0x4];                                     // 0x003C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -805,6 +1348,23 @@ static_assert(sizeof(UHoudiniHandleParameter) == 0x000040, "Wrong size on UHoudi
 static_assert(offsetof(UHoudiniHandleParameter, AssetParameter) == 0x000030, "Member 'UHoudiniHandleParameter::AssetParameter' has a wrong offset!");
 static_assert(offsetof(UHoudiniHandleParameter, TupleIndex) == 0x000038, "Member 'UHoudiniHandleParameter::TupleIndex' has a wrong offset!");
 
+// Class HoudiniEngineRuntime.HoudiniInputFoliageType_InstancedStaticMesh
+// 0x0000 (0x0100 - 0x0100)
+class UHoudiniInputFoliageType_InstancedStaticMesh final : public UHoudiniInputStaticMesh
+{
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"HoudiniInputFoliageType_InstancedStaticMesh">();
+	}
+	static class UHoudiniInputFoliageType_InstancedStaticMesh* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniInputFoliageType_InstancedStaticMesh>();
+	}
+};
+static_assert(alignof(UHoudiniInputFoliageType_InstancedStaticMesh) == 0x000010, "Wrong alignment on UHoudiniInputFoliageType_InstancedStaticMesh");
+static_assert(sizeof(UHoudiniInputFoliageType_InstancedStaticMesh) == 0x000100, "Wrong size on UHoudiniInputFoliageType_InstancedStaticMesh");
+
 // Class HoudiniEngineRuntime.HoudiniHandleComponent
 // 0x0030 (0x0250 - 0x0220)
 class UHoudiniHandleComponent final : public USceneComponent
@@ -814,7 +1374,7 @@ public:
 	class UHoudiniHandleParameter*                RSTParm;                                           // 0x0228(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UHoudiniHandleParameter*                RotOrderParm;                                      // 0x0230(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EHoudiniHandleType                            HandleType;                                        // 0x0238(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1D3B[0x7];                                     // 0x0239(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DA0[0x7];                                     // 0x0239(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 HandleName;                                        // 0x0240(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 
 public:
@@ -844,17 +1404,17 @@ public:
 	class FString                                 Label;                                             // 0x0040(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	EHoudiniInputType                             Type;                                              // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	EHoudiniInputType                             PreviousType;                                      // 0x0051(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D3C[0x2];                                     // 0x0052(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DA1[0x2];                                     // 0x0052(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         AssetNodeId;                                       // 0x0054(0x0004)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	int32                                         InputNodeId;                                       // 0x0058(0x0004)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NonTransactional, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	int32                                         InputIndex;                                        // 0x005C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	int32                                         ParmId;                                            // 0x0060(0x0004)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NonTransactional, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bIsObjectPathParameter;                            // 0x0064(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D3D[0x3];                                     // 0x0065(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DA2[0x3];                                     // 0x0065(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<int32>                                 CreatedDataNodeIds;                                // 0x0068(0x0010)(ZeroConstructor, Transient, DuplicateTransient, NonTransactional, Protected, NativeAccessSpecifierProtected)
 	bool                                          bHasChanged;                                       // 0x0078(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bNeedsToTriggerUpdate;                             // 0x0079(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D3E[0x6];                                     // 0x007A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DA3[0x6];                                     // 0x007A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 Help;                                              // 0x0080(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	EHoudiniXformType                             KeepWorldTransform;                                // 0x0090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bPackBeforeMerge;                                  // 0x0091(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
@@ -866,26 +1426,26 @@ public:
 	bool                                          bExportSockets;                                    // 0x0097(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bExportColliders;                                  // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bCookOnCurveChanged;                               // 0x0099(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D3F[0x6];                                     // 0x009A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DA4[0x6];                                     // 0x009A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UHoudiniInputObject*>            GeometryInputObjects;                              // 0x00A0(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	bool                                          bStaticMeshChanged;                                // 0x00B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D40[0x7];                                     // 0x00B1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DA5[0x7];                                     // 0x00B1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UHoudiniInputObject*>            AssetInputObjects;                                 // 0x00B8(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	bool                                          bInputAssetConnectedInHoudini;                     // 0x00C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D41[0x7];                                     // 0x00C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DA6[0x7];                                     // 0x00C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UHoudiniInputObject*>            CurveInputObjects;                                 // 0x00D0(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	float                                         DefaultCurveOffset;                                // 0x00E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bAddRotAndScaleAttributesOnCurves;                 // 0x00E4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bUseLegacyInputCurves;                             // 0x00E5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D42[0x2];                                     // 0x00E6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DA7[0x2];                                     // 0x00E6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UHoudiniInputObject*>            LandscapeInputObjects;                             // 0x00E8(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	bool                                          bLandscapeHasExportTypeChanged;                    // 0x00F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D43[0x7];                                     // 0x00F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DA8[0x7];                                     // 0x00F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UHoudiniInputObject*>            WorldInputObjects;                                 // 0x0100(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	TArray<class AActor*>                         WorldInputBoundSelectorObjects;                    // 0x0110(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	bool                                          bIsWorldInputBoundSelector;                        // 0x0120(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bWorldInputBoundSelectorAutoUpdate;                // 0x0121(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D44[0x2];                                     // 0x0122(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DA9[0x2];                                     // 0x0122(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         UnrealSplineResolution;                            // 0x0124(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	TArray<class UHoudiniInputObject*>            SkeletalInputObjects;                              // 0x0128(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	TArray<class UHoudiniInputObject*>            GeometryCollectionInputObjects;                    // 0x0138(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
@@ -904,25 +1464,25 @@ public:
 	bool                                          bCanDeleteHoudiniNodes;                            // 0x0210(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIsWorldInputSelectByFolder;                       // 0x0211(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bIsOnlyInputStaticMesh;                            // 0x0212(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1D45[0x5];                                     // 0x0213(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DAA[0x5];                                     // 0x0213(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UObject*>                        WorldInputAssetSelectorObjects;                    // 0x0218(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	TArray<class FString>                         WorldInputTagSelectorObjects;                      // 0x0228(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	bool                                          bIsCustomStaticMeshInput;                          // 0x0238(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	struct FKuroHDAMeshInputConfig                MeshInputConfig;                                   // 0x0239(0x000E)(NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D46[0x1];                                     // 0x0247(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DAB[0x1];                                     // 0x0247(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	TMap<class AActor*, class FString>            KuroSplineJsonStrings;                             // 0x0248(0x0050)(NativeAccessSpecifierPrivate)
 	TArray<class FString>                         SelectedFolderCache;                               // 0x0298(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	bool                                          bIsInputWhiteBox;                                  // 0x02A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bIsInputStaticMesh;                                // 0x02A9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bIsInputLandscape;                                 // 0x02AA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bIsInputSpline;                                    // 0x02AB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1D47[0x4];                                     // 0x02AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DAC[0x4];                                     // 0x02AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 WhiteBoxTag;                                       // 0x02B0(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	class FString                                 LandscapeTag;                                      // 0x02C0(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	class FString                                 SplineTag;                                         // 0x02D0(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          OnlyInputHeightField;                              // 0x02E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	EHoudiniPCGSplineType                         InputSplineType;                                   // 0x02E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1D48[0x6];                                     // 0x02E2(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DAD[0x6];                                     // 0x02E2(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1007,77 +1567,54 @@ static_assert(offsetof(UHoudiniInput, SplineTag) == 0x0002D0, "Member 'UHoudiniI
 static_assert(offsetof(UHoudiniInput, OnlyInputHeightField) == 0x0002E0, "Member 'UHoudiniInput::OnlyInputHeightField' has a wrong offset!");
 static_assert(offsetof(UHoudiniInput, InputSplineType) == 0x0002E1, "Member 'UHoudiniInput::InputSplineType' has a wrong offset!");
 
-// Class HoudiniEngineRuntime.HoudiniInputObject
-// 0x00D0 (0x0100 - 0x0030)
-#pragma pack(push, 0x1)
-class alignas(0x10) UHoudiniInputObject : public UObject
+// Class HoudiniEngineRuntime.HoudiniOutput
+// 0x0188 (0x01B8 - 0x0030)
+class UHoudiniOutput final : public UObject
 {
 public:
-	TSoftObjectPtr<class UObject>                 InputObject;                                       // 0x0030(0x0030)(UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FTransform                             Transform;                                         // 0x0060(0x0030)(IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	EHoudiniInputObjectType                       Type;                                              // 0x0090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D49[0x3];                                     // 0x0091(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         InputNodeId;                                       // 0x0094(0x0004)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         InputObjectNodeId;                                 // 0x0098(0x0004)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FGuid                                  Guid;                                              // 0x009C(0x0010)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D4A[0x2C];                                    // 0x00AC(0x002C)(Fixing Size After Last Property [ Dumper-7 ])
-	bool                                          bHasChanged;                                       // 0x00D8(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bNeedsToTriggerUpdate;                             // 0x00D9(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bTransformChanged;                                 // 0x00DA(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bImportAsReference;                                // 0x00DB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bImportAsReferenceRotScaleEnabled;                 // 0x00DC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bImportAsReferenceBboxEnabled;                     // 0x00DD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bImportAsReferenceMaterialEnabled;                 // 0x00DE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D4B[0x1];                                     // 0x00DF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         MaterialReferences;                                // 0x00E0(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	bool                                          bCanDeleteHoudiniNodes;                            // 0x00F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D4C[0x7];                                     // 0x00F1(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	EHoudiniOutputType                            Type;                                              // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1DAE[0x7];                                     // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FHoudiniGeoPartObject>          HoudiniGeoPartObjects;                             // 0x0038(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TMap<struct FHoudiniOutputObjectIdentifier, struct FHoudiniOutputObject> OutputObjects;                                     // 0x0048(0x0050)(DuplicateTransient, Protected, NativeAccessSpecifierProtected)
+	TMap<struct FHoudiniOutputObjectIdentifier, struct FHoudiniInstancedOutput> InstancedOutputs;                                  // 0x0098(0x0050)(Protected, NativeAccessSpecifierProtected)
+	TMap<class FString, class UMaterialInterface*> AssignementMaterials;                              // 0x00E8(0x0050)(Protected, NativeAccessSpecifierProtected)
+	TMap<class FString, class UMaterialInterface*> ReplacementMaterials;                              // 0x0138(0x0050)(Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1DAF[0x4];                                     // 0x0188(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          bLandscapeWorldComposition;                        // 0x018C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1DB0[0x3];                                     // 0x018D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class AActor*>                         HoudiniCreatedSocketActors;                        // 0x0190(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<class AActor*>                         HoudiniAttachedSocketActors;                       // 0x01A0(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	bool                                          bIsEditableNode;                                   // 0x01B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	bool                                          bHasEditableNodeBuilt;                             // 0x01B1(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	bool                                          bIsUpdating;                                       // 0x01B2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	bool                                          bCanDeleteHoudiniNodes;                            // 0x01B3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_1DB1[0x4];                                     // 0x01B4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
 	{
-		return StaticClassImpl<"HoudiniInputObject">();
+		return StaticClassImpl<"HoudiniOutput">();
 	}
-	static class UHoudiniInputObject* GetDefaultObj()
+	static class UHoudiniOutput* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UHoudiniInputObject>();
+		return GetDefaultObjImpl<UHoudiniOutput>();
 	}
 };
-#pragma pack(pop)
-static_assert(alignof(UHoudiniInputObject) == 0x000010, "Wrong alignment on UHoudiniInputObject");
-static_assert(sizeof(UHoudiniInputObject) == 0x000100, "Wrong size on UHoudiniInputObject");
-static_assert(offsetof(UHoudiniInputObject, InputObject) == 0x000030, "Member 'UHoudiniInputObject::InputObject' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, Transform) == 0x000060, "Member 'UHoudiniInputObject::Transform' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, Type) == 0x000090, "Member 'UHoudiniInputObject::Type' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, InputNodeId) == 0x000094, "Member 'UHoudiniInputObject::InputNodeId' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, InputObjectNodeId) == 0x000098, "Member 'UHoudiniInputObject::InputObjectNodeId' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, Guid) == 0x00009C, "Member 'UHoudiniInputObject::Guid' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, bHasChanged) == 0x0000D8, "Member 'UHoudiniInputObject::bHasChanged' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, bNeedsToTriggerUpdate) == 0x0000D9, "Member 'UHoudiniInputObject::bNeedsToTriggerUpdate' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, bTransformChanged) == 0x0000DA, "Member 'UHoudiniInputObject::bTransformChanged' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, bImportAsReference) == 0x0000DB, "Member 'UHoudiniInputObject::bImportAsReference' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, bImportAsReferenceRotScaleEnabled) == 0x0000DC, "Member 'UHoudiniInputObject::bImportAsReferenceRotScaleEnabled' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, bImportAsReferenceBboxEnabled) == 0x0000DD, "Member 'UHoudiniInputObject::bImportAsReferenceBboxEnabled' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, bImportAsReferenceMaterialEnabled) == 0x0000DE, "Member 'UHoudiniInputObject::bImportAsReferenceMaterialEnabled' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, MaterialReferences) == 0x0000E0, "Member 'UHoudiniInputObject::MaterialReferences' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputObject, bCanDeleteHoudiniNodes) == 0x0000F0, "Member 'UHoudiniInputObject::bCanDeleteHoudiniNodes' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniInputStaticMesh
-// 0x0000 (0x0100 - 0x0100)
-class UHoudiniInputStaticMesh : public UHoudiniInputObject
-{
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInputStaticMesh">();
-	}
-	static class UHoudiniInputStaticMesh* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInputStaticMesh>();
-	}
-};
-static_assert(alignof(UHoudiniInputStaticMesh) == 0x000010, "Wrong alignment on UHoudiniInputStaticMesh");
-static_assert(sizeof(UHoudiniInputStaticMesh) == 0x000100, "Wrong size on UHoudiniInputStaticMesh");
+static_assert(alignof(UHoudiniOutput) == 0x000008, "Wrong alignment on UHoudiniOutput");
+static_assert(sizeof(UHoudiniOutput) == 0x0001B8, "Wrong size on UHoudiniOutput");
+static_assert(offsetof(UHoudiniOutput, Type) == 0x000030, "Member 'UHoudiniOutput::Type' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, HoudiniGeoPartObjects) == 0x000038, "Member 'UHoudiniOutput::HoudiniGeoPartObjects' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, OutputObjects) == 0x000048, "Member 'UHoudiniOutput::OutputObjects' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, InstancedOutputs) == 0x000098, "Member 'UHoudiniOutput::InstancedOutputs' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, AssignementMaterials) == 0x0000E8, "Member 'UHoudiniOutput::AssignementMaterials' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, ReplacementMaterials) == 0x000138, "Member 'UHoudiniOutput::ReplacementMaterials' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, bLandscapeWorldComposition) == 0x00018C, "Member 'UHoudiniOutput::bLandscapeWorldComposition' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, HoudiniCreatedSocketActors) == 0x000190, "Member 'UHoudiniOutput::HoudiniCreatedSocketActors' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, HoudiniAttachedSocketActors) == 0x0001A0, "Member 'UHoudiniOutput::HoudiniAttachedSocketActors' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, bIsEditableNode) == 0x0001B0, "Member 'UHoudiniOutput::bIsEditableNode' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, bHasEditableNodeBuilt) == 0x0001B1, "Member 'UHoudiniOutput::bHasEditableNodeBuilt' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, bIsUpdating) == 0x0001B2, "Member 'UHoudiniOutput::bIsUpdating' has a wrong offset!");
+static_assert(offsetof(UHoudiniOutput, bCanDeleteHoudiniNodes) == 0x0001B3, "Member 'UHoudiniOutput::bCanDeleteHoudiniNodes' has a wrong offset!");
 
 // Class HoudiniEngineRuntime.HoudiniInputSkeletalMesh
 // 0x0000 (0x0100 - 0x0100)
@@ -1113,87 +1650,6 @@ public:
 static_assert(alignof(UHoudiniInputGeometryCollection) == 0x000010, "Wrong alignment on UHoudiniInputGeometryCollection");
 static_assert(sizeof(UHoudiniInputGeometryCollection) == 0x000100, "Wrong size on UHoudiniInputGeometryCollection");
 
-// Class HoudiniEngineRuntime.HoudiniInputSceneComponent
-// 0x0030 (0x0130 - 0x0100)
-class UHoudiniInputSceneComponent : public UHoudiniInputObject
-{
-public:
-	uint8                                         Pad_1D4D[0x8];                                     // 0x00F8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FTransform                             ActorTransform;                                    // 0x0100(0x0030)(IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInputSceneComponent">();
-	}
-	static class UHoudiniInputSceneComponent* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInputSceneComponent>();
-	}
-};
-static_assert(alignof(UHoudiniInputSceneComponent) == 0x000010, "Wrong alignment on UHoudiniInputSceneComponent");
-static_assert(sizeof(UHoudiniInputSceneComponent) == 0x000130, "Wrong size on UHoudiniInputSceneComponent");
-static_assert(offsetof(UHoudiniInputSceneComponent, ActorTransform) == 0x000100, "Member 'UHoudiniInputSceneComponent::ActorTransform' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.TOPNetwork
-// 0x0070 (0x00A0 - 0x0030)
-class UTOPNetwork final : public UObject
-{
-public:
-	int32                                         NodeId;                                            // 0x0030(0x0004)(ZeroConstructor, Transient, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D4E[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 NodeName;                                          // 0x0038(0x0010)(ZeroConstructor, NonTransactional, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 NodePath;                                          // 0x0048(0x0010)(ZeroConstructor, NonTransactional, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UTOPNode*>                       AllTOPNodes;                                       // 0x0058(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
-	int32                                         SelectedTOPIndex;                                  // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D4F[0x4];                                     // 0x006C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 ParentName;                                        // 0x0070(0x0010)(ZeroConstructor, NonTransactional, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bShowResults;                                      // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bAutoLoadResults;                                  // 0x0081(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D50[0x1E];                                    // 0x0082(0x001E)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"TOPNetwork">();
-	}
-	static class UTOPNetwork* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UTOPNetwork>();
-	}
-};
-static_assert(alignof(UTOPNetwork) == 0x000008, "Wrong alignment on UTOPNetwork");
-static_assert(sizeof(UTOPNetwork) == 0x0000A0, "Wrong size on UTOPNetwork");
-static_assert(offsetof(UTOPNetwork, NodeId) == 0x000030, "Member 'UTOPNetwork::NodeId' has a wrong offset!");
-static_assert(offsetof(UTOPNetwork, NodeName) == 0x000038, "Member 'UTOPNetwork::NodeName' has a wrong offset!");
-static_assert(offsetof(UTOPNetwork, NodePath) == 0x000048, "Member 'UTOPNetwork::NodePath' has a wrong offset!");
-static_assert(offsetof(UTOPNetwork, AllTOPNodes) == 0x000058, "Member 'UTOPNetwork::AllTOPNodes' has a wrong offset!");
-static_assert(offsetof(UTOPNetwork, SelectedTOPIndex) == 0x000068, "Member 'UTOPNetwork::SelectedTOPIndex' has a wrong offset!");
-static_assert(offsetof(UTOPNetwork, ParentName) == 0x000070, "Member 'UTOPNetwork::ParentName' has a wrong offset!");
-static_assert(offsetof(UTOPNetwork, bShowResults) == 0x000080, "Member 'UTOPNetwork::bShowResults' has a wrong offset!");
-static_assert(offsetof(UTOPNetwork, bAutoLoadResults) == 0x000081, "Member 'UTOPNetwork::bAutoLoadResults' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniInputMeshComponent
-// 0x0030 (0x0160 - 0x0130)
-class UHoudiniInputMeshComponent : public UHoudiniInputSceneComponent
-{
-public:
-	TSoftObjectPtr<class UStaticMesh>             StaticMesh;                                        // 0x0130(0x0030)(UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInputMeshComponent">();
-	}
-	static class UHoudiniInputMeshComponent* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInputMeshComponent>();
-	}
-};
-static_assert(alignof(UHoudiniInputMeshComponent) == 0x000010, "Wrong alignment on UHoudiniInputMeshComponent");
-static_assert(sizeof(UHoudiniInputMeshComponent) == 0x000160, "Wrong size on UHoudiniInputMeshComponent");
-static_assert(offsetof(UHoudiniInputMeshComponent, StaticMesh) == 0x000130, "Member 'UHoudiniInputMeshComponent::StaticMesh' has a wrong offset!");
-
 // Class HoudiniEngineRuntime.HoudiniInputInstancedMeshComponent
 // 0x0010 (0x0170 - 0x0160)
 class UHoudiniInputInstancedMeshComponent final : public UHoudiniInputMeshComponent
@@ -1215,36 +1671,6 @@ static_assert(alignof(UHoudiniInputInstancedMeshComponent) == 0x000010, "Wrong a
 static_assert(sizeof(UHoudiniInputInstancedMeshComponent) == 0x000170, "Wrong size on UHoudiniInputInstancedMeshComponent");
 static_assert(offsetof(UHoudiniInputInstancedMeshComponent, InstanceTransforms) == 0x000160, "Member 'UHoudiniInputInstancedMeshComponent::InstanceTransforms' has a wrong offset!");
 
-// Class HoudiniEngineRuntime.HoudiniInputSplineComponent
-// 0x0020 (0x0150 - 0x0130)
-class UHoudiniInputSplineComponent final : public UHoudiniInputSceneComponent
-{
-public:
-	int32                                         NumberOfSplineControlPoints;                       // 0x0130(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SplineLength;                                      // 0x0134(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SplineResolution;                                  // 0x0138(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          SplineClosed;                                      // 0x013C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D51[0x3];                                     // 0x013D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FTransform>                     SplineControlPoints;                               // 0x0140(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInputSplineComponent">();
-	}
-	static class UHoudiniInputSplineComponent* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInputSplineComponent>();
-	}
-};
-static_assert(alignof(UHoudiniInputSplineComponent) == 0x000010, "Wrong alignment on UHoudiniInputSplineComponent");
-static_assert(sizeof(UHoudiniInputSplineComponent) == 0x000150, "Wrong size on UHoudiniInputSplineComponent");
-static_assert(offsetof(UHoudiniInputSplineComponent, NumberOfSplineControlPoints) == 0x000130, "Member 'UHoudiniInputSplineComponent::NumberOfSplineControlPoints' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputSplineComponent, SplineLength) == 0x000134, "Member 'UHoudiniInputSplineComponent::SplineLength' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputSplineComponent, SplineResolution) == 0x000138, "Member 'UHoudiniInputSplineComponent::SplineResolution' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputSplineComponent, SplineClosed) == 0x00013C, "Member 'UHoudiniInputSplineComponent::SplineClosed' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputSplineComponent, SplineControlPoints) == 0x000140, "Member 'UHoudiniInputSplineComponent::SplineControlPoints' has a wrong offset!");
-
 // Class HoudiniEngineRuntime.HoudiniInputGeometryCollectionComponent
 // 0x0000 (0x0130 - 0x0130)
 class UHoudiniInputGeometryCollectionComponent final : public UHoudiniInputSceneComponent
@@ -1262,23 +1688,6 @@ public:
 static_assert(alignof(UHoudiniInputGeometryCollectionComponent) == 0x000010, "Wrong alignment on UHoudiniInputGeometryCollectionComponent");
 static_assert(sizeof(UHoudiniInputGeometryCollectionComponent) == 0x000130, "Wrong size on UHoudiniInputGeometryCollectionComponent");
 
-// Class HoudiniEngineRuntime.HoudiniInputSkeletalMeshComponent
-// 0x0000 (0x0130 - 0x0130)
-class UHoudiniInputSkeletalMeshComponent final : public UHoudiniInputSceneComponent
-{
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInputSkeletalMeshComponent">();
-	}
-	static class UHoudiniInputSkeletalMeshComponent* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInputSkeletalMeshComponent>();
-	}
-};
-static_assert(alignof(UHoudiniInputSkeletalMeshComponent) == 0x000010, "Wrong alignment on UHoudiniInputSkeletalMeshComponent");
-static_assert(sizeof(UHoudiniInputSkeletalMeshComponent) == 0x000130, "Wrong size on UHoudiniInputSkeletalMeshComponent");
-
 // Class HoudiniEngineRuntime.HoudiniInputHoudiniSplineComponent
 // 0x0010 (0x0110 - 0x0100)
 class UHoudiniInputHoudiniSplineComponent final : public UHoudiniInputObject
@@ -1287,9 +1696,9 @@ public:
 	EHoudiniCurveType                             CurveType;                                         // 0x00F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EHoudiniCurveMethod                           CurveMethod;                                       // 0x00F9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          Reversed;                                          // 0x00FA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D52[0x5];                                     // 0x00FB(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DB2[0x5];                                     // 0x00FB(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
 	class UHoudiniSplineComponent*                CachedComponent;                                   // 0x0100(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, Protected, PersistentInstance, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D53[0x8];                                     // 0x0108(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DB3[0x8];                                     // 0x0108(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1316,11 +1725,11 @@ public:
 	float                                         FOV;                                               // 0x0130(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         AspectRatio;                                       // 0x0134(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIsOrthographic;                                   // 0x0138(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D54[0x3];                                     // 0x0139(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DB4[0x3];                                     // 0x0139(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         OrthoWidth;                                        // 0x013C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         OrthoNearClipPlane;                                // 0x0140(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         OrthoFarClipPlane;                                 // 0x0144(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D55[0x8];                                     // 0x0148(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DB5[0x8];                                     // 0x0148(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1340,251 +1749,6 @@ static_assert(offsetof(UHoudiniInputCameraComponent, bIsOrthographic) == 0x00013
 static_assert(offsetof(UHoudiniInputCameraComponent, OrthoWidth) == 0x00013C, "Member 'UHoudiniInputCameraComponent::OrthoWidth' has a wrong offset!");
 static_assert(offsetof(UHoudiniInputCameraComponent, OrthoNearClipPlane) == 0x000140, "Member 'UHoudiniInputCameraComponent::OrthoNearClipPlane' has a wrong offset!");
 static_assert(offsetof(UHoudiniInputCameraComponent, OrthoFarClipPlane) == 0x000144, "Member 'UHoudiniInputCameraComponent::OrthoFarClipPlane' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniParameter
-// 0x00E0 (0x0110 - 0x0030)
-class UHoudiniParameter : public UObject
-{
-public:
-	class FString                                 Name_HoudiniParameter;                             // 0x0030(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	class FString                                 Label;                                             // 0x0040(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	EHoudiniParameterType                         ParmType;                                          // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D56[0x3];                                     // 0x0051(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	uint32                                        TupleSize;                                         // 0x0054(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	int32                                         NodeId;                                            // 0x0058(0x0004)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	int32                                         ParmId;                                            // 0x005C(0x0004)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	int32                                         ParentParmId;                                      // 0x0060(0x0004)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	int32                                         ChildIndex;                                        // 0x0064(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bIsVisible;                                        // 0x0068(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bIsParentFolderVisible;                            // 0x0069(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bIsDisabled;                                       // 0x006A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bHasChanged;                                       // 0x006B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bNeedsToTriggerUpdate;                             // 0x006C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bIsDefault;                                        // 0x006D(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bIsSpare;                                          // 0x006E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bJoinNext;                                         // 0x006F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bIsChildOfMultiParm;                               // 0x0070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bIsDirectChildOfMultiParm;                         // 0x0071(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bPendingRevertToDefault;                           // 0x0072(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D57[0x5];                                     // 0x0073(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<int32>                                 TuplePendingRevertToDefault;                       // 0x0078(0x0010)(ZeroConstructor, DuplicateTransient, Protected, NativeAccessSpecifierProtected)
-	class FString                                 Help;                                              // 0x0088(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint32                                        TagCount;                                          // 0x0098(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	int32                                         ValueIndex;                                        // 0x009C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bHasExpression;                                    // 0x00A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bShowExpression;                                   // 0x00A1(0x0001)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D58[0x6];                                     // 0x00A2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 ParamExpression;                                   // 0x00A8(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TMap<class FString, class FString>            Tags;                                              // 0x00B8(0x0050)(Protected, NativeAccessSpecifierProtected)
-	bool                                          bAutoUpdate;                                       // 0x0108(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D59[0x7];                                     // 0x0109(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniParameter">();
-	}
-	static class UHoudiniParameter* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniParameter>();
-	}
-};
-static_assert(alignof(UHoudiniParameter) == 0x000008, "Wrong alignment on UHoudiniParameter");
-static_assert(sizeof(UHoudiniParameter) == 0x000110, "Wrong size on UHoudiniParameter");
-static_assert(offsetof(UHoudiniParameter, Name_HoudiniParameter) == 0x000030, "Member 'UHoudiniParameter::Name_HoudiniParameter' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, Label) == 0x000040, "Member 'UHoudiniParameter::Label' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, ParmType) == 0x000050, "Member 'UHoudiniParameter::ParmType' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, TupleSize) == 0x000054, "Member 'UHoudiniParameter::TupleSize' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, NodeId) == 0x000058, "Member 'UHoudiniParameter::NodeId' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, ParmId) == 0x00005C, "Member 'UHoudiniParameter::ParmId' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, ParentParmId) == 0x000060, "Member 'UHoudiniParameter::ParentParmId' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, ChildIndex) == 0x000064, "Member 'UHoudiniParameter::ChildIndex' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bIsVisible) == 0x000068, "Member 'UHoudiniParameter::bIsVisible' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bIsParentFolderVisible) == 0x000069, "Member 'UHoudiniParameter::bIsParentFolderVisible' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bIsDisabled) == 0x00006A, "Member 'UHoudiniParameter::bIsDisabled' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bHasChanged) == 0x00006B, "Member 'UHoudiniParameter::bHasChanged' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bNeedsToTriggerUpdate) == 0x00006C, "Member 'UHoudiniParameter::bNeedsToTriggerUpdate' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bIsDefault) == 0x00006D, "Member 'UHoudiniParameter::bIsDefault' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bIsSpare) == 0x00006E, "Member 'UHoudiniParameter::bIsSpare' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bJoinNext) == 0x00006F, "Member 'UHoudiniParameter::bJoinNext' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bIsChildOfMultiParm) == 0x000070, "Member 'UHoudiniParameter::bIsChildOfMultiParm' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bIsDirectChildOfMultiParm) == 0x000071, "Member 'UHoudiniParameter::bIsDirectChildOfMultiParm' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bPendingRevertToDefault) == 0x000072, "Member 'UHoudiniParameter::bPendingRevertToDefault' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, TuplePendingRevertToDefault) == 0x000078, "Member 'UHoudiniParameter::TuplePendingRevertToDefault' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, Help) == 0x000088, "Member 'UHoudiniParameter::Help' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, TagCount) == 0x000098, "Member 'UHoudiniParameter::TagCount' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, ValueIndex) == 0x00009C, "Member 'UHoudiniParameter::ValueIndex' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bHasExpression) == 0x0000A0, "Member 'UHoudiniParameter::bHasExpression' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bShowExpression) == 0x0000A1, "Member 'UHoudiniParameter::bShowExpression' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, ParamExpression) == 0x0000A8, "Member 'UHoudiniParameter::ParamExpression' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, Tags) == 0x0000B8, "Member 'UHoudiniParameter::Tags' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameter, bAutoUpdate) == 0x000108, "Member 'UHoudiniParameter::bAutoUpdate' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniParameterFolder
-// 0x0010 (0x0120 - 0x0110)
-class UHoudiniParameterFolder final : public UHoudiniParameter
-{
-public:
-	EHoudiniFolderParameterType                   FolderType;                                        // 0x0110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	bool                                          bExpanded;                                         // 0x0111(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	bool                                          bChosen;                                           // 0x0112(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1D5A[0x1];                                     // 0x0113(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         ChildCounter;                                      // 0x0114(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	bool                                          bIsContentShown;                                   // 0x0118(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1D5B[0x7];                                     // 0x0119(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniParameterFolder">();
-	}
-	static class UHoudiniParameterFolder* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniParameterFolder>();
-	}
-};
-static_assert(alignof(UHoudiniParameterFolder) == 0x000008, "Wrong alignment on UHoudiniParameterFolder");
-static_assert(sizeof(UHoudiniParameterFolder) == 0x000120, "Wrong size on UHoudiniParameterFolder");
-static_assert(offsetof(UHoudiniParameterFolder, FolderType) == 0x000110, "Member 'UHoudiniParameterFolder::FolderType' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFolder, bExpanded) == 0x000111, "Member 'UHoudiniParameterFolder::bExpanded' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFolder, bChosen) == 0x000112, "Member 'UHoudiniParameterFolder::bChosen' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFolder, ChildCounter) == 0x000114, "Member 'UHoudiniParameterFolder::ChildCounter' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFolder, bIsContentShown) == 0x000118, "Member 'UHoudiniParameterFolder::bIsContentShown' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniInputHoudiniAsset
-// 0x0000 (0x0100 - 0x0100)
-class UHoudiniInputHoudiniAsset final : public UHoudiniInputObject
-{
-public:
-	int32                                         AssetOutputIndex;                                  // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D5C[0x4];                                     // 0x00FC(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInputHoudiniAsset">();
-	}
-	static class UHoudiniInputHoudiniAsset* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInputHoudiniAsset>();
-	}
-};
-static_assert(alignof(UHoudiniInputHoudiniAsset) == 0x000010, "Wrong alignment on UHoudiniInputHoudiniAsset");
-static_assert(sizeof(UHoudiniInputHoudiniAsset) == 0x000100, "Wrong size on UHoudiniInputHoudiniAsset");
-static_assert(offsetof(UHoudiniInputHoudiniAsset, AssetOutputIndex) == 0x0000F8, "Member 'UHoudiniInputHoudiniAsset::AssetOutputIndex' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniInputActor
-// 0x0060 (0x0160 - 0x0100)
-class UHoudiniInputActor : public UHoudiniInputObject
-{
-public:
-	TArray<class UHoudiniInputSceneComponent*>    ActorComponents;                                   // 0x00F8(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	TSet<TSoftObjectPtr<class UObject>>           ActorSceneComponents;                              // 0x0108(0x0050)(Protected, UObjectWrapper, NativeAccessSpecifierProtected)
-	int32                                         LastUpdateNumComponentsAdded;                      // 0x0158(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	int32                                         LastUpdateNumComponentsRemoved;                    // 0x015C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInputActor">();
-	}
-	static class UHoudiniInputActor* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInputActor>();
-	}
-};
-static_assert(alignof(UHoudiniInputActor) == 0x000010, "Wrong alignment on UHoudiniInputActor");
-static_assert(sizeof(UHoudiniInputActor) == 0x000160, "Wrong size on UHoudiniInputActor");
-static_assert(offsetof(UHoudiniInputActor, ActorComponents) == 0x0000F8, "Member 'UHoudiniInputActor::ActorComponents' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputActor, ActorSceneComponents) == 0x000108, "Member 'UHoudiniInputActor::ActorSceneComponents' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputActor, LastUpdateNumComponentsAdded) == 0x000158, "Member 'UHoudiniInputActor::LastUpdateNumComponentsAdded' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputActor, LastUpdateNumComponentsRemoved) == 0x00015C, "Member 'UHoudiniInputActor::LastUpdateNumComponentsRemoved' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniInputLandscape
-// 0x0040 (0x01A0 - 0x0160)
-class UHoudiniInputLandscape final : public UHoudiniInputActor
-{
-public:
-	struct FTransform                             CachedInputLandscapeTraqnsform;                    // 0x0160(0x0030)(IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	int32                                         CachedNumLandscapeComponents;                      // 0x0190(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D5D[0xC];                                     // 0x0194(0x000C)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInputLandscape">();
-	}
-	static class UHoudiniInputLandscape* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInputLandscape>();
-	}
-};
-static_assert(alignof(UHoudiniInputLandscape) == 0x000010, "Wrong alignment on UHoudiniInputLandscape");
-static_assert(sizeof(UHoudiniInputLandscape) == 0x0001A0, "Wrong size on UHoudiniInputLandscape");
-static_assert(offsetof(UHoudiniInputLandscape, CachedInputLandscapeTraqnsform) == 0x000160, "Member 'UHoudiniInputLandscape::CachedInputLandscapeTraqnsform' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputLandscape, CachedNumLandscapeComponents) == 0x000190, "Member 'UHoudiniInputLandscape::CachedNumLandscapeComponents' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniInputBrush
-// 0x0020 (0x0180 - 0x0160)
-class UHoudiniInputBrush final : public UHoudiniInputActor
-{
-public:
-	TArray<struct FHoudiniBrushInfo>              BrushesInfo;                                       // 0x0160(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	class UModel*                                 CombinedModel;                                     // 0x0170(0x0008)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bIgnoreInputObject;                                // 0x0178(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	EBrushType                                    CachedInputBrushType;                              // 0x0179(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D5E[0x6];                                     // 0x017A(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInputBrush">();
-	}
-	static class UHoudiniInputBrush* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInputBrush>();
-	}
-};
-static_assert(alignof(UHoudiniInputBrush) == 0x000010, "Wrong alignment on UHoudiniInputBrush");
-static_assert(sizeof(UHoudiniInputBrush) == 0x000180, "Wrong size on UHoudiniInputBrush");
-static_assert(offsetof(UHoudiniInputBrush, BrushesInfo) == 0x000160, "Member 'UHoudiniInputBrush::BrushesInfo' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputBrush, CombinedModel) == 0x000170, "Member 'UHoudiniInputBrush::CombinedModel' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputBrush, bIgnoreInputObject) == 0x000178, "Member 'UHoudiniInputBrush::bIgnoreInputObject' has a wrong offset!");
-static_assert(offsetof(UHoudiniInputBrush, CachedInputBrushType) == 0x000179, "Member 'UHoudiniInputBrush::CachedInputBrushType' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniInputDataTable
-// 0x0000 (0x0100 - 0x0100)
-class UHoudiniInputDataTable final : public UHoudiniInputObject
-{
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInputDataTable">();
-	}
-	static class UHoudiniInputDataTable* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInputDataTable>();
-	}
-};
-static_assert(alignof(UHoudiniInputDataTable) == 0x000010, "Wrong alignment on UHoudiniInputDataTable");
-static_assert(sizeof(UHoudiniInputDataTable) == 0x000100, "Wrong size on UHoudiniInputDataTable");
-
-// Class HoudiniEngineRuntime.HoudiniInputFoliageType_InstancedStaticMesh
-// 0x0000 (0x0100 - 0x0100)
-class UHoudiniInputFoliageType_InstancedStaticMesh final : public UHoudiniInputStaticMesh
-{
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInputFoliageType_InstancedStaticMesh">();
-	}
-	static class UHoudiniInputFoliageType_InstancedStaticMesh* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInputFoliageType_InstancedStaticMesh>();
-	}
-};
-static_assert(alignof(UHoudiniInputFoliageType_InstancedStaticMesh) == 0x000010, "Wrong alignment on UHoudiniInputFoliageType_InstancedStaticMesh");
-static_assert(sizeof(UHoudiniInputFoliageType_InstancedStaticMesh) == 0x000100, "Wrong size on UHoudiniInputFoliageType_InstancedStaticMesh");
 
 // Class HoudiniEngineRuntime.HoudiniInputBlueprint
 // 0x0060 (0x0160 - 0x0100)
@@ -1612,29 +1776,6 @@ static_assert(offsetof(UHoudiniInputBlueprint, BPComponents) == 0x0000F8, "Membe
 static_assert(offsetof(UHoudiniInputBlueprint, BPSceneComponents) == 0x000108, "Member 'UHoudiniInputBlueprint::BPSceneComponents' has a wrong offset!");
 static_assert(offsetof(UHoudiniInputBlueprint, LastUpdateNumComponentsAdded) == 0x000158, "Member 'UHoudiniInputBlueprint::LastUpdateNumComponentsAdded' has a wrong offset!");
 static_assert(offsetof(UHoudiniInputBlueprint, LastUpdateNumComponentsRemoved) == 0x00015C, "Member 'UHoudiniInputBlueprint::LastUpdateNumComponentsRemoved' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniInstancedActorComponent
-// 0x0010 (0x0230 - 0x0220)
-class UHoudiniInstancedActorComponent final : public USceneComponent
-{
-public:
-	class UObject*                                InstancedObject;                                   // 0x0218(0x0008)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TArray<class AActor*>                         InstancedActors;                                   // 0x0220(0x0010)(Edit, ZeroConstructor, DisableEditOnTemplate, EditConst, NativeAccessSpecifierPrivate)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniInstancedActorComponent">();
-	}
-	static class UHoudiniInstancedActorComponent* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniInstancedActorComponent>();
-	}
-};
-static_assert(alignof(UHoudiniInstancedActorComponent) == 0x000010, "Wrong alignment on UHoudiniInstancedActorComponent");
-static_assert(sizeof(UHoudiniInstancedActorComponent) == 0x000230, "Wrong size on UHoudiniInstancedActorComponent");
-static_assert(offsetof(UHoudiniInstancedActorComponent, InstancedObject) == 0x000218, "Member 'UHoudiniInstancedActorComponent::InstancedObject' has a wrong offset!");
-static_assert(offsetof(UHoudiniInstancedActorComponent, InstancedActors) == 0x000220, "Member 'UHoudiniInstancedActorComponent::InstancedActors' has a wrong offset!");
 
 // Class HoudiniEngineRuntime.HoudiniMeshSplitInstancerComponent
 // 0x0020 (0x0240 - 0x0220)
@@ -1668,7 +1809,7 @@ class UHoudiniLandscapePtr final : public UObject
 public:
 	TSoftObjectPtr<class ALandscapeProxy>         LandscapeSoftPtr;                                  // 0x0030(0x0030)(UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EHoudiniLandscapeOutputBakeType               BakeType;                                          // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D5F[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DB6[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   EditLayerName;                                     // 0x0064(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 public:
@@ -1687,78 +1828,6 @@ static_assert(offsetof(UHoudiniLandscapePtr, LandscapeSoftPtr) == 0x000030, "Mem
 static_assert(offsetof(UHoudiniLandscapePtr, BakeType) == 0x000060, "Member 'UHoudiniLandscapePtr::BakeType' has a wrong offset!");
 static_assert(offsetof(UHoudiniLandscapePtr, EditLayerName) == 0x000064, "Member 'UHoudiniLandscapePtr::EditLayerName' has a wrong offset!");
 
-// Class HoudiniEngineRuntime.HoudiniLandscapeEditLayer
-// 0x0040 (0x0070 - 0x0030)
-class UHoudiniLandscapeEditLayer final : public UObject
-{
-public:
-	TSoftObjectPtr<class ALandscapeProxy>         LandscapeSoftPtr;                                  // 0x0030(0x0030)(UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 LayerName;                                         // 0x0060(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniLandscapeEditLayer">();
-	}
-	static class UHoudiniLandscapeEditLayer* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniLandscapeEditLayer>();
-	}
-};
-static_assert(alignof(UHoudiniLandscapeEditLayer) == 0x000008, "Wrong alignment on UHoudiniLandscapeEditLayer");
-static_assert(sizeof(UHoudiniLandscapeEditLayer) == 0x000070, "Wrong size on UHoudiniLandscapeEditLayer");
-static_assert(offsetof(UHoudiniLandscapeEditLayer, LandscapeSoftPtr) == 0x000030, "Member 'UHoudiniLandscapeEditLayer::LandscapeSoftPtr' has a wrong offset!");
-static_assert(offsetof(UHoudiniLandscapeEditLayer, LayerName) == 0x000060, "Member 'UHoudiniLandscapeEditLayer::LayerName' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniOutput
-// 0x0188 (0x01B8 - 0x0030)
-class UHoudiniOutput final : public UObject
-{
-public:
-	EHoudiniOutputType                            Type;                                              // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D60[0x7];                                     // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FHoudiniGeoPartObject>          HoudiniGeoPartObjects;                             // 0x0038(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	TMap<struct FHoudiniOutputObjectIdentifier, struct FHoudiniOutputObject> OutputObjects;                                     // 0x0048(0x0050)(DuplicateTransient, Protected, NativeAccessSpecifierProtected)
-	TMap<struct FHoudiniOutputObjectIdentifier, struct FHoudiniInstancedOutput> InstancedOutputs;                                  // 0x0098(0x0050)(Protected, NativeAccessSpecifierProtected)
-	TMap<class FString, class UMaterialInterface*> AssignementMaterials;                              // 0x00E8(0x0050)(Protected, NativeAccessSpecifierProtected)
-	TMap<class FString, class UMaterialInterface*> ReplacementMaterials;                              // 0x0138(0x0050)(Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D61[0x4];                                     // 0x0188(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	bool                                          bLandscapeWorldComposition;                        // 0x018C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D62[0x3];                                     // 0x018D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         HoudiniCreatedSocketActors;                        // 0x0190(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	TArray<class AActor*>                         HoudiniAttachedSocketActors;                       // 0x01A0(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	bool                                          bIsEditableNode;                                   // 0x01B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	bool                                          bHasEditableNodeBuilt;                             // 0x01B1(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	bool                                          bIsUpdating;                                       // 0x01B2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	bool                                          bCanDeleteHoudiniNodes;                            // 0x01B3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1D63[0x4];                                     // 0x01B4(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniOutput">();
-	}
-	static class UHoudiniOutput* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniOutput>();
-	}
-};
-static_assert(alignof(UHoudiniOutput) == 0x000008, "Wrong alignment on UHoudiniOutput");
-static_assert(sizeof(UHoudiniOutput) == 0x0001B8, "Wrong size on UHoudiniOutput");
-static_assert(offsetof(UHoudiniOutput, Type) == 0x000030, "Member 'UHoudiniOutput::Type' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, HoudiniGeoPartObjects) == 0x000038, "Member 'UHoudiniOutput::HoudiniGeoPartObjects' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, OutputObjects) == 0x000048, "Member 'UHoudiniOutput::OutputObjects' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, InstancedOutputs) == 0x000098, "Member 'UHoudiniOutput::InstancedOutputs' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, AssignementMaterials) == 0x0000E8, "Member 'UHoudiniOutput::AssignementMaterials' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, ReplacementMaterials) == 0x000138, "Member 'UHoudiniOutput::ReplacementMaterials' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, bLandscapeWorldComposition) == 0x00018C, "Member 'UHoudiniOutput::bLandscapeWorldComposition' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, HoudiniCreatedSocketActors) == 0x000190, "Member 'UHoudiniOutput::HoudiniCreatedSocketActors' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, HoudiniAttachedSocketActors) == 0x0001A0, "Member 'UHoudiniOutput::HoudiniAttachedSocketActors' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, bIsEditableNode) == 0x0001B0, "Member 'UHoudiniOutput::bIsEditableNode' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, bHasEditableNodeBuilt) == 0x0001B1, "Member 'UHoudiniOutput::bHasEditableNodeBuilt' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, bIsUpdating) == 0x0001B2, "Member 'UHoudiniOutput::bIsUpdating' has a wrong offset!");
-static_assert(offsetof(UHoudiniOutput, bCanDeleteHoudiniNodes) == 0x0001B3, "Member 'UHoudiniOutput::bCanDeleteHoudiniNodes' has a wrong offset!");
-
 // Class HoudiniEngineRuntime.HoudiniParameterButton
 // 0x0000 (0x0110 - 0x0110)
 class UHoudiniParameterButton final : public UHoudiniParameter
@@ -1776,69 +1845,6 @@ public:
 static_assert(alignof(UHoudiniParameterButton) == 0x000008, "Wrong alignment on UHoudiniParameterButton");
 static_assert(sizeof(UHoudiniParameterButton) == 0x000110, "Wrong size on UHoudiniParameterButton");
 
-// Class HoudiniEngineRuntime.HoudiniParameterButtonStrip
-// 0x0028 (0x0138 - 0x0110)
-class UHoudiniParameterButtonStrip final : public UHoudiniParameter
-{
-public:
-	int32                                         Count;                                             // 0x0110(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D64[0x4];                                     // 0x0114(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         Labels;                                            // 0x0118(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
-	TArray<int32>                                 Values;                                            // 0x0128(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniParameterButtonStrip">();
-	}
-	static class UHoudiniParameterButtonStrip* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniParameterButtonStrip>();
-	}
-};
-static_assert(alignof(UHoudiniParameterButtonStrip) == 0x000008, "Wrong alignment on UHoudiniParameterButtonStrip");
-static_assert(sizeof(UHoudiniParameterButtonStrip) == 0x000138, "Wrong size on UHoudiniParameterButtonStrip");
-static_assert(offsetof(UHoudiniParameterButtonStrip, Count) == 0x000110, "Member 'UHoudiniParameterButtonStrip::Count' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterButtonStrip, Labels) == 0x000118, "Member 'UHoudiniParameterButtonStrip::Labels' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterButtonStrip, Values) == 0x000128, "Member 'UHoudiniParameterButtonStrip::Values' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniParameterChoice
-// 0x0070 (0x0180 - 0x0110)
-class UHoudiniParameterChoice final : public UHoudiniParameter
-{
-public:
-	int32                                         IntValue;                                          // 0x0110(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	int32                                         DefaultIntValue;                                   // 0x0114(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	class FString                                 StringValue;                                       // 0x0118(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	class FString                                 DefaultStringValue;                                // 0x0128(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TArray<class FString>                         StringChoiceValues;                                // 0x0138(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	TArray<class FString>                         StringChoiceLabels;                                // 0x0148(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D65[0x10];                                    // 0x0158(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
-	bool                                          bIsChildOfRamp;                                    // 0x0168(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D66[0x7];                                     // 0x0169(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<int32>                                 IntValuesArray;                                    // 0x0170(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniParameterChoice">();
-	}
-	static class UHoudiniParameterChoice* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniParameterChoice>();
-	}
-};
-static_assert(alignof(UHoudiniParameterChoice) == 0x000008, "Wrong alignment on UHoudiniParameterChoice");
-static_assert(sizeof(UHoudiniParameterChoice) == 0x000180, "Wrong size on UHoudiniParameterChoice");
-static_assert(offsetof(UHoudiniParameterChoice, IntValue) == 0x000110, "Member 'UHoudiniParameterChoice::IntValue' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterChoice, DefaultIntValue) == 0x000114, "Member 'UHoudiniParameterChoice::DefaultIntValue' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterChoice, StringValue) == 0x000118, "Member 'UHoudiniParameterChoice::StringValue' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterChoice, DefaultStringValue) == 0x000128, "Member 'UHoudiniParameterChoice::DefaultStringValue' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterChoice, StringChoiceValues) == 0x000138, "Member 'UHoudiniParameterChoice::StringChoiceValues' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterChoice, StringChoiceLabels) == 0x000148, "Member 'UHoudiniParameterChoice::StringChoiceLabels' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterChoice, bIsChildOfRamp) == 0x000168, "Member 'UHoudiniParameterChoice::bIsChildOfRamp' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterChoice, IntValuesArray) == 0x000170, "Member 'UHoudiniParameterChoice::IntValuesArray' has a wrong offset!");
-
 // Class HoudiniEngineRuntime.HoudiniParameterColor
 // 0x0028 (0x0138 - 0x0110)
 class UHoudiniParameterColor final : public UHoudiniParameter
@@ -1847,7 +1853,7 @@ public:
 	struct FLinearColor                           Color;                                             // 0x0110(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	struct FLinearColor                           DefaultColor;                                      // 0x0120(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bIsChildOfRamp;                                    // 0x0130(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D67[0x7];                                     // 0x0131(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DB7[0x7];                                     // 0x0131(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1874,7 +1880,7 @@ public:
 	TArray<class FString>                         DefaultValues;                                     // 0x0120(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	class FString                                 Filters;                                           // 0x0130(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bIsReadOnly;                                       // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D68[0x7];                                     // 0x0141(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DB8[0x7];                                     // 0x0141(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1893,80 +1899,36 @@ static_assert(offsetof(UHoudiniParameterFile, DefaultValues) == 0x000120, "Membe
 static_assert(offsetof(UHoudiniParameterFile, Filters) == 0x000130, "Member 'UHoudiniParameterFile::Filters' has a wrong offset!");
 static_assert(offsetof(UHoudiniParameterFile, bIsReadOnly) == 0x000140, "Member 'UHoudiniParameterFile::bIsReadOnly' has a wrong offset!");
 
-// Class HoudiniEngineRuntime.HoudiniParameterFloat
-// 0x0050 (0x0160 - 0x0110)
-class UHoudiniParameterFloat final : public UHoudiniParameter
+// Class HoudiniEngineRuntime.HoudiniParameterFolder
+// 0x0010 (0x0120 - 0x0110)
+class UHoudiniParameterFolder final : public UHoudiniParameter
 {
 public:
-	TArray<float>                                 Values;                                            // 0x0110(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	TArray<float>                                 DefaultValues;                                     // 0x0120(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
-	class FString                                 Unit;                                              // 0x0130(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bNoSwap;                                           // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bHasMin;                                           // 0x0141(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bHasMax;                                           // 0x0142(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bHasUIMin;                                         // 0x0143(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bHasUIMax;                                         // 0x0144(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bIsLogarithmic;                                    // 0x0145(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D69[0x2];                                     // 0x0146(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         Min;                                               // 0x0148(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	float                                         Max;                                               // 0x014C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	float                                         UIMin;                                             // 0x0150(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	float                                         UIMax;                                             // 0x0154(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bIsChildOfRamp;                                    // 0x0158(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D6A[0x7];                                     // 0x0159(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	EHoudiniFolderParameterType                   FolderType;                                        // 0x0110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	bool                                          bExpanded;                                         // 0x0111(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	bool                                          bChosen;                                           // 0x0112(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_1DB9[0x1];                                     // 0x0113(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         ChildCounter;                                      // 0x0114(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	bool                                          bIsContentShown;                                   // 0x0118(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_1DBA[0x7];                                     // 0x0119(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
 	{
-		return StaticClassImpl<"HoudiniParameterFloat">();
+		return StaticClassImpl<"HoudiniParameterFolder">();
 	}
-	static class UHoudiniParameterFloat* GetDefaultObj()
+	static class UHoudiniParameterFolder* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UHoudiniParameterFloat>();
+		return GetDefaultObjImpl<UHoudiniParameterFolder>();
 	}
 };
-static_assert(alignof(UHoudiniParameterFloat) == 0x000008, "Wrong alignment on UHoudiniParameterFloat");
-static_assert(sizeof(UHoudiniParameterFloat) == 0x000160, "Wrong size on UHoudiniParameterFloat");
-static_assert(offsetof(UHoudiniParameterFloat, Values) == 0x000110, "Member 'UHoudiniParameterFloat::Values' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, DefaultValues) == 0x000120, "Member 'UHoudiniParameterFloat::DefaultValues' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, Unit) == 0x000130, "Member 'UHoudiniParameterFloat::Unit' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, bNoSwap) == 0x000140, "Member 'UHoudiniParameterFloat::bNoSwap' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, bHasMin) == 0x000141, "Member 'UHoudiniParameterFloat::bHasMin' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, bHasMax) == 0x000142, "Member 'UHoudiniParameterFloat::bHasMax' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, bHasUIMin) == 0x000143, "Member 'UHoudiniParameterFloat::bHasUIMin' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, bHasUIMax) == 0x000144, "Member 'UHoudiniParameterFloat::bHasUIMax' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, bIsLogarithmic) == 0x000145, "Member 'UHoudiniParameterFloat::bIsLogarithmic' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, Min) == 0x000148, "Member 'UHoudiniParameterFloat::Min' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, Max) == 0x00014C, "Member 'UHoudiniParameterFloat::Max' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, UIMin) == 0x000150, "Member 'UHoudiniParameterFloat::UIMin' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, UIMax) == 0x000154, "Member 'UHoudiniParameterFloat::UIMax' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFloat, bIsChildOfRamp) == 0x000158, "Member 'UHoudiniParameterFloat::bIsChildOfRamp' has a wrong offset!");
-
-// Class HoudiniEngineRuntime.HoudiniParameterFolderList
-// 0x0018 (0x0128 - 0x0110)
-class UHoudiniParameterFolderList final : public UHoudiniParameter
-{
-public:
-	bool                                          bIsTabMenu;                                        // 0x0110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bIsTabsShown;                                      // 0x0111(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D6B[0x6];                                     // 0x0112(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UHoudiniParameterFolder*>        TabFolders;                                        // 0x0118(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
-
-public:
-	static class UClass* StaticClass()
-	{
-		return StaticClassImpl<"HoudiniParameterFolderList">();
-	}
-	static class UHoudiniParameterFolderList* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniParameterFolderList>();
-	}
-};
-static_assert(alignof(UHoudiniParameterFolderList) == 0x000008, "Wrong alignment on UHoudiniParameterFolderList");
-static_assert(sizeof(UHoudiniParameterFolderList) == 0x000128, "Wrong size on UHoudiniParameterFolderList");
-static_assert(offsetof(UHoudiniParameterFolderList, bIsTabMenu) == 0x000110, "Member 'UHoudiniParameterFolderList::bIsTabMenu' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFolderList, bIsTabsShown) == 0x000111, "Member 'UHoudiniParameterFolderList::bIsTabsShown' has a wrong offset!");
-static_assert(offsetof(UHoudiniParameterFolderList, TabFolders) == 0x000118, "Member 'UHoudiniParameterFolderList::TabFolders' has a wrong offset!");
+static_assert(alignof(UHoudiniParameterFolder) == 0x000008, "Wrong alignment on UHoudiniParameterFolder");
+static_assert(sizeof(UHoudiniParameterFolder) == 0x000120, "Wrong size on UHoudiniParameterFolder");
+static_assert(offsetof(UHoudiniParameterFolder, FolderType) == 0x000110, "Member 'UHoudiniParameterFolder::FolderType' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFolder, bExpanded) == 0x000111, "Member 'UHoudiniParameterFolder::bExpanded' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFolder, bChosen) == 0x000112, "Member 'UHoudiniParameterFolder::bChosen' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFolder, ChildCounter) == 0x000114, "Member 'UHoudiniParameterFolder::ChildCounter' has a wrong offset!");
+static_assert(offsetof(UHoudiniParameterFolder, bIsContentShown) == 0x000118, "Member 'UHoudiniParameterFolder::bIsContentShown' has a wrong offset!");
 
 // Class HoudiniEngineRuntime.HoudiniParameterInt
 // 0x0048 (0x0158 - 0x0110)
@@ -1981,7 +1943,7 @@ public:
 	bool                                          bHasUIMin;                                         // 0x0142(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bHasUIMax;                                         // 0x0143(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bIsLogarithmic;                                    // 0x0144(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D6C[0x3];                                     // 0x0145(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DBB[0x3];                                     // 0x0145(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Min;                                               // 0x0148(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	int32                                         Max;                                               // 0x014C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	int32                                         UIMin;                                             // 0x0150(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
@@ -2039,7 +2001,7 @@ class UHoudiniParameterMultiParm : public UHoudiniParameter
 {
 public:
 	bool                                          bIsShown;                                          // 0x0110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D6D[0x3];                                     // 0x0111(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DBC[0x3];                                     // 0x0111(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Value;                                             // 0x0114(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 TemplateName;                                      // 0x0118(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         MultiparmValue;                                    // 0x0128(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -2047,10 +2009,10 @@ public:
 	uint32                                        MultiParmInstanceLength;                           // 0x0130(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint32                                        MultiParmInstanceCount;                            // 0x0134(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint32                                        InstanceStartOffset;                               // 0x0138(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D6E[0x4];                                     // 0x013C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DBD[0x4];                                     // 0x013C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<EHoudiniMultiParmModificationType>     MultiParmInstanceLastModifyArray;                  // 0x0140(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	int32                                         DefaultInstanceCount;                              // 0x0150(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D6F[0x4];                                     // 0x0154(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DBE[0x4];                                     // 0x0154(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -2103,13 +2065,13 @@ class UHoudiniParameterRampModificationEvent final : public UObject
 public:
 	bool                                          bIsInsertEvent;                                    // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bIsFloatRamp;                                      // 0x0031(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1D70[0x2];                                     // 0x0032(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DBF[0x2];                                     // 0x0032(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         DeleteInstanceIndex;                               // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         InsertPosition;                                    // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         InsertFloat;                                       // 0x003C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FLinearColor                           InsertColor;                                       // 0x0040(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EHoudiniRampInterpolationType                 InsertInterpolation;                               // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D71[0x7];                                     // 0x0051(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DC0[0x7];                                     // 0x0051(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -2139,7 +2101,7 @@ public:
 	float                                         Position;                                          // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         Value;                                             // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EHoudiniRampInterpolationType                 Interpolation;                                     // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D72[0x3];                                     // 0x0039(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DC1[0x3];                                     // 0x0039(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         InstanceIndex;                                     // 0x003C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UHoudiniParameterFloat*                 PositionParentParm;                                // 0x0040(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UHoudiniParameterFloat*                 ValueParentParm;                                   // 0x0048(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -2173,9 +2135,9 @@ public:
 	float                                         Position;                                          // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FLinearColor                           Value;                                             // 0x0034(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EHoudiniRampInterpolationType                 Interpolation;                                     // 0x0044(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D73[0x3];                                     // 0x0045(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DC2[0x3];                                     // 0x0045(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         InstanceIndex;                                     // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D74[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DC3[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UHoudiniParameterFloat*                 PositionParentParm;                                // 0x0050(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UHoudiniParameterColor*                 ValueParentParm;                                   // 0x0058(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UHoudiniParameterChoice*                InterpolationParentParm;                           // 0x0060(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -2212,7 +2174,7 @@ public:
 	TArray<int32>                                 DefaultChoices;                                    // 0x0198(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	int32                                         NumDefaultPoints;                                  // 0x01A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bCaching;                                          // 0x01AC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D75[0x3];                                     // 0x01AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DC4[0x3];                                     // 0x01AD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UHoudiniParameterRampModificationEvent*> ModificationEvents;                                // 0x01B0(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 
 public:
@@ -2243,13 +2205,13 @@ class UHoudiniParameterRampColor final : public UHoudiniParameterMultiParm
 public:
 	TArray<class UHoudiniParameterRampColorPoint*> Points;                                            // 0x0158(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	bool                                          bCaching;                                          // 0x0168(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D76[0x7];                                     // 0x0169(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DC5[0x7];                                     // 0x0169(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UHoudiniParameterRampColorPoint*> CachedPoints;                                      // 0x0170(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	TArray<float>                                 DefaultPositions;                                  // 0x0180(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	TArray<struct FLinearColor>                   DefaultValues;                                     // 0x0190(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	TArray<int32>                                 DefaultChoices;                                    // 0x01A0(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	int32                                         NumDefaultPoints;                                  // 0x01B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D77[0x4];                                     // 0x01B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DC6[0x4];                                     // 0x01B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UHoudiniParameterRampModificationEvent*> ModificationEvents;                                // 0x01B8(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 
 public:
@@ -2299,7 +2261,7 @@ public:
 	TArray<class FString>                         DefaultValues;                                     // 0x0120(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	TArray<class UObject*>                        ChosenAssets;                                      // 0x0130(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	bool                                          bIsAssetRef;                                       // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D78[0x7];                                     // 0x0141(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DC7[0x7];                                     // 0x0141(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -2347,7 +2309,7 @@ class alignas(0x10) UTOPNode final : public UObject
 {
 public:
 	int32                                         NodeId;                                            // 0x0030(0x0004)(ZeroConstructor, Transient, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D79[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DC8[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 NodeName;                                          // 0x0038(0x0010)(ZeroConstructor, NonTransactional, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 NodePath;                                          // 0x0048(0x0010)(ZeroConstructor, NonTransactional, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 ParentName;                                        // 0x0058(0x0010)(ZeroConstructor, NonTransactional, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -2359,16 +2321,16 @@ public:
 	bool                                          bCachedHaveNotLoadedWorkResults;                   // 0x0083(0x0001)(ZeroConstructor, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bCachedHaveLoadedWorkResults;                      // 0x0084(0x0001)(ZeroConstructor, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bHasChildNodes;                                    // 0x0085(0x0001)(ZeroConstructor, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D7A[0x2];                                     // 0x0086(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DC9[0x2];                                     // 0x0086(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	TSet<class FString>                           ClearedLandscapeLayers;                            // 0x0088(0x0050)(NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D7B[0x88];                                    // 0x00D8(0x0088)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DCA[0x88];                                    // 0x00D8(0x0088)(Fixing Size After Last Property [ Dumper-7 ])
 	bool                                          bShow;                                             // 0x0160(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D7C[0x7];                                     // 0x0161(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DCB[0x7];                                     // 0x0161(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TMap<class FString, struct FHoudiniPDGWorkResultObjectBakedOutput> BakedWorkResultObjectOutputs;                      // 0x0168(0x0050)(Protected, NativeAccessSpecifierProtected)
 	struct FWorkItemTally                         WorkItemTally;                                     // 0x01B8(0x0238)(Transient, NonTransactional, Protected, NativeAccessSpecifierProtected)
 	struct FAggregatedWorkItemTally               AggregatedWorkItemTally;                           // 0x03F0(0x0028)(Transient, NonTransactional, Protected, NativeAccessSpecifierProtected)
 	bool                                          bHasReceivedCookCompleteEvent;                     // 0x0418(0x0001)(ZeroConstructor, Transient, IsPlainOldData, NonTransactional, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D7D[0x7];                                     // 0x0419(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DCC[0x7];                                     // 0x0419(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FOutputActorOwner                      OutputActorOwner;                                  // 0x0420(0x0010)(NativeAccessSpecifierPrivate)
 
 public:
@@ -2403,6 +2365,44 @@ static_assert(offsetof(UTOPNode, AggregatedWorkItemTally) == 0x0003F0, "Member '
 static_assert(offsetof(UTOPNode, bHasReceivedCookCompleteEvent) == 0x000418, "Member 'UTOPNode::bHasReceivedCookCompleteEvent' has a wrong offset!");
 static_assert(offsetof(UTOPNode, OutputActorOwner) == 0x000420, "Member 'UTOPNode::OutputActorOwner' has a wrong offset!");
 
+// Class HoudiniEngineRuntime.TOPNetwork
+// 0x0070 (0x00A0 - 0x0030)
+class UTOPNetwork final : public UObject
+{
+public:
+	int32                                         NodeId;                                            // 0x0030(0x0004)(ZeroConstructor, Transient, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1DCD[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 NodeName;                                          // 0x0038(0x0010)(ZeroConstructor, NonTransactional, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 NodePath;                                          // 0x0048(0x0010)(ZeroConstructor, NonTransactional, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class UTOPNode*>                       AllTOPNodes;                                       // 0x0058(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+	int32                                         SelectedTOPIndex;                                  // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1DCE[0x4];                                     // 0x006C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 ParentName;                                        // 0x0070(0x0010)(ZeroConstructor, NonTransactional, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bShowResults;                                      // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bAutoLoadResults;                                  // 0x0081(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1DCF[0x1E];                                    // 0x0082(0x001E)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		return StaticClassImpl<"TOPNetwork">();
+	}
+	static class UTOPNetwork* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UTOPNetwork>();
+	}
+};
+static_assert(alignof(UTOPNetwork) == 0x000008, "Wrong alignment on UTOPNetwork");
+static_assert(sizeof(UTOPNetwork) == 0x0000A0, "Wrong size on UTOPNetwork");
+static_assert(offsetof(UTOPNetwork, NodeId) == 0x000030, "Member 'UTOPNetwork::NodeId' has a wrong offset!");
+static_assert(offsetof(UTOPNetwork, NodeName) == 0x000038, "Member 'UTOPNetwork::NodeName' has a wrong offset!");
+static_assert(offsetof(UTOPNetwork, NodePath) == 0x000048, "Member 'UTOPNetwork::NodePath' has a wrong offset!");
+static_assert(offsetof(UTOPNetwork, AllTOPNodes) == 0x000058, "Member 'UTOPNetwork::AllTOPNodes' has a wrong offset!");
+static_assert(offsetof(UTOPNetwork, SelectedTOPIndex) == 0x000068, "Member 'UTOPNetwork::SelectedTOPIndex' has a wrong offset!");
+static_assert(offsetof(UTOPNetwork, ParentName) == 0x000070, "Member 'UTOPNetwork::ParentName' has a wrong offset!");
+static_assert(offsetof(UTOPNetwork, bShowResults) == 0x000080, "Member 'UTOPNetwork::bShowResults' has a wrong offset!");
+static_assert(offsetof(UTOPNetwork, bAutoLoadResults) == 0x000081, "Member 'UTOPNetwork::bAutoLoadResults' has a wrong offset!");
+
 // Class HoudiniEngineRuntime.HoudiniPDGAssetLink
 // 0x0108 (0x0138 - 0x0030)
 class UHoudiniPDGAssetLink final : public UObject
@@ -2411,7 +2411,7 @@ public:
 	class FString                                 AssetName;                                         // 0x0030(0x0010)(ZeroConstructor, DuplicateTransient, NonTransactional, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 AssetNodePath;                                     // 0x0040(0x0010)(ZeroConstructor, DuplicateTransient, NonTransactional, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         AssetID;                                           // 0x0050(0x0004)(ZeroConstructor, DuplicateTransient, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D7E[0x4];                                     // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DD0[0x4];                                     // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class UTOPNetwork*>                    AllTOPNetworks;                                    // 0x0058(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	int32                                         SelectedTOPNetworkIndex;                           // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EPDGLinkState                                 LinkState;                                         // 0x006C(0x0001)(ZeroConstructor, Transient, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -2421,14 +2421,14 @@ public:
 	class FString                                 TOPNodeFilter;                                     // 0x0070(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 TOPOutputFilter;                                   // 0x0080(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         NumWorkItems;                                      // 0x0090(0x0004)(ZeroConstructor, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D7F[0x4];                                     // 0x0094(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DD1[0x4];                                     // 0x0094(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FAggregatedWorkItemTally               WorkItemTally;                                     // 0x0098(0x0028)(Transient, NonTransactional, NativeAccessSpecifierPublic)
 	class FString                                 OutputCachePath;                                   // 0x00C0(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bNeedsUIRefresh;                                   // 0x00D0(0x0001)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D80[0x7];                                     // 0x00D1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DD2[0x7];                                     // 0x00D1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 OutputParentActor;                                 // 0x00D8(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FDirectoryPath                         BakeFolder;                                        // 0x00E0(0x0010)(NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D81[0x48];                                    // 0x00F0(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DD3[0x48];                                    // 0x00F0(0x0048)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -2466,13 +2466,13 @@ class UHoudiniRuntimeSettings final : public UObject
 {
 public:
 	EHoudiniRuntimeSettingsSessionType            SessionType;                                       // 0x0030(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D82[0x7];                                     // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DD4[0x7];                                     // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 ServerHost;                                        // 0x0038(0x0010)(Edit, ZeroConstructor, Config, GlobalConfig, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         ServerPort;                                        // 0x0048(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D83[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DD5[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 ServerPipeName;                                    // 0x0050(0x0010)(Edit, ZeroConstructor, Config, GlobalConfig, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bStartAutomaticServer;                             // 0x0060(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D84[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DD6[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         AutomaticServerTimeout;                            // 0x0064(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bSyncWithHoudiniCook;                              // 0x0068(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bCookUsingHoudiniTime;                             // 0x0069(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -2483,7 +2483,7 @@ public:
 	bool                                          bPreferHdaMemoryCopyOverHdaSourceFile;             // 0x006E(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bPauseCookingOnStart;                              // 0x006F(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bDisplaySlateCookingNotifications;                 // 0x0070(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D85[0x7];                                     // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DD7[0x7];                                     // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 DefaultTemporaryCookFolder;                        // 0x0078(0x0010)(Edit, ZeroConstructor, Config, GlobalConfig, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 DefaultBakeFolder;                                 // 0x0088(0x0010)(Edit, ZeroConstructor, Config, GlobalConfig, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableTheReferenceCountedInputSystem;             // 0x0098(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -2494,35 +2494,35 @@ public:
 	float                                         MarshallingLandscapesForcedMaxValue;               // 0x00A0(0x0004)(Edit, ZeroConstructor, Config, EditConst, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bAddRotAndScaleAttributesOnCurves;                 // 0x00A4(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bUseLegacyInputCurves;                             // 0x00A5(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D86[0x2];                                     // 0x00A6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DD8[0x2];                                     // 0x00A6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         MarshallingSplineResolution;                       // 0x00A8(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableProxyStaticMesh;                            // 0x00AC(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bShowDefaultMesh;                                  // 0x00AD(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableProxyStaticMeshRefinementByTimer;           // 0x00AE(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D87[0x1];                                     // 0x00AF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DD9[0x1];                                     // 0x00AF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         ProxyMeshAutoRefineTimeoutSeconds;                 // 0x00B0(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableProxyStaticMeshRefinementOnPreSaveWorld;    // 0x00B4(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bEnableProxyStaticMeshRefinementOnPreBeginPIE;     // 0x00B5(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D88[0x2];                                     // 0x00B6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DDA[0x2];                                     // 0x00B6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	uint8                                         bDoubleSidedGeometry : 1;                          // 0x00B8(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, Config, GlobalConfig, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1D89[0x7];                                     // 0x00B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DDB[0x7];                                     // 0x00B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UPhysicalMaterial*                      PhysMaterial;                                      // 0x00C0(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FBodyInstance                          DefaultBodyInstance;                               // 0x00C8(0x0160)(Edit, Config, GlobalConfig, NativeAccessSpecifierPublic)
 	ECollisionTraceFlag                           CollisionTraceFlag;                                // 0x0228(0x0001)(Edit, ZeroConstructor, Config, DisableEditOnInstance, EditConst, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D8A[0x3];                                     // 0x0229(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DDC[0x3];                                     // 0x0229(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         LightMapResolution;                                // 0x022C(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         LpvBiasMultiplier;                                 // 0x0230(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         GeneratedDistanceFieldResolutionScale;             // 0x0234(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FWalkableSlopeOverride                 WalkableSlopeOverride;                             // 0x0238(0x0010)(Edit, Config, GlobalConfig, IsPlainOldData, NoDestructor, AdvancedDisplay, NativeAccessSpecifierPublic)
 	int32                                         LightMapCoordinateIndex;                           // 0x0248(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         bUseMaximumStreamingTexelRatio : 1;                // 0x024C(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, Config, GlobalConfig, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1D8B[0x3];                                     // 0x024D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DDD[0x3];                                     // 0x024D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         StreamingDistanceMultiplier;                       // 0x0250(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D8C[0x4];                                     // 0x0254(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DDE[0x4];                                     // 0x0254(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UFoliageType_InstancedStaticMesh*       FoliageDefaultSettings;                            // 0x0258(0x0008)(Edit, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, AdvancedDisplay, PersistentInstance, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TArray<class UAssetUserData*>                 AssetUserData;                                     // 0x0260(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, AdvancedDisplay, NativeAccessSpecifierPublic)
 	bool                                          bUseFullPrecisionUVs;                              // 0x0270(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D8D[0x3];                                     // 0x0271(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DDF[0x3];                                     // 0x0271(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         SrcLightmapIndex;                                  // 0x0274(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         DstLightmapIndex;                                  // 0x0278(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         MinLightmapResolution;                             // 0x027C(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -2535,7 +2535,7 @@ public:
 	uint8                                         bComputeWeightedNormals : 1;                       // 0x0286(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bBuildReversedIndexBuffer : 1;                     // 0x0286(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bUseHighPrecisionTangentBasis : 1;                 // 0x0286(0x0001)(BitIndex: 0x02, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_1D8E[0x1];                                     // 0x0287(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DE0[0x1];                                     // 0x0287(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         DistanceFieldResolutionScale;                      // 0x0288(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         bGenerateDistanceFieldAsIfTwoSided : 1;            // 0x028C(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
 	uint8                                         bSupportFaceRemap : 1;                             // 0x028C(0x0001)(BitIndex: 0x01, PropSize: 0x0001 (Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
@@ -2543,10 +2543,10 @@ public:
 	bool                                          bEnableBackwardCompatibility;                      // 0x028E(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bAutomaticLegacyHDARebuild;                        // 0x028F(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bUseCustomHoudiniLocation;                         // 0x0290(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D8F[0x7];                                     // 0x0291(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DE1[0x7];                                     // 0x0291(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FDirectoryPath                         CustomHoudiniLocation;                             // 0x0298(0x0010)(Edit, Config, GlobalConfig, NativeAccessSpecifierPublic)
 	EHoudiniExecutableType                        HoudiniExecutable;                                 // 0x02A8(0x0001)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D90[0x3];                                     // 0x02A9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DE2[0x3];                                     // 0x02A9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CookingThreadStackSize;                            // 0x02AC(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 HoudiniEnvironmentFiles;                           // 0x02B0(0x0010)(Edit, ZeroConstructor, Config, GlobalConfig, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 OtlSearchPath;                                     // 0x02C0(0x0010)(Edit, ZeroConstructor, Config, GlobalConfig, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -2638,14 +2638,14 @@ static_assert(offsetof(UHoudiniRuntimeSettings, AudioDsoSearchPath) == 0x0002F0,
 class UHoudiniSplineComponent final : public USceneComponent
 {
 public:
-	uint8                                         Pad_1D91[0x8];                                     // 0x0218(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DE3[0x8];                                     // 0x0218(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FTransform>                     CurvePoints;                                       // 0x0220(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	TArray<struct FVector>                        DisplayPoints;                                     // 0x0230(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	TArray<int32>                                 DisplayPointIndexDivider;                          // 0x0240(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	class FString                                 HoudiniSplineName;                                 // 0x0250(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bClosed;                                           // 0x0260(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bReversed;                                         // 0x0261(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D92[0x2];                                     // 0x0262(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DE4[0x2];                                     // 0x0262(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CurveOrder;                                        // 0x0264(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIsHoudiniSplineVisible;                           // 0x0268(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	EHoudiniCurveType                             CurveType;                                         // 0x0269(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -2654,14 +2654,14 @@ public:
 	bool                                          bIsOutputCurve;                                    // 0x026C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bCookOnCurveChanged;                               // 0x026D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          bIsLegacyInputCurve;                               // 0x026E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D93[0x231];                                   // 0x026F(0x0231)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DE5[0x231];                                   // 0x026F(0x0231)(Fixing Size After Last Property [ Dumper-7 ])
 	bool                                          bHasChanged;                                       // 0x04A0(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bNeedsToTriggerUpdate;                             // 0x04A1(0x0001)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bIsInputCurve;                                     // 0x04A2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bIsEditableOutputCurve;                            // 0x04A3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	int32                                         NodeId;                                            // 0x04A4(0x0004)(ZeroConstructor, Transient, DuplicateTransient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	class FString                                 PartName;                                          // 0x04A8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1D94[0x8];                                     // 0x04B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DE6[0x8];                                     // 0x04B8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -2704,10 +2704,10 @@ public:
 	bool                                          bHasNormals;                                       // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bHasTangents;                                      // 0x0031(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bHasColors;                                        // 0x0032(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D95[0x1];                                     // 0x0033(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DE7[0x1];                                     // 0x0033(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	uint32                                        NumUVLayers;                                       // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bHasPerFaceMaterials;                              // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D96[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DE8[0x7];                                     // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FVector>                        VertexPositions;                                   // 0x0040(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	TArray<struct FIntVector>                     TriangleIndices;                                   // 0x0050(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	TArray<struct FColor>                         VertexInstanceColors;                              // 0x0060(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
@@ -2798,7 +2798,7 @@ public:
 	class UHoudiniStaticMesh*                     Mesh;                                              // 0x0508(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	struct FBox                                   LocalBounds;                                       // 0x0510(0x001C)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, NativeAccessSpecifierProtected)
 	bool                                          bHoudiniIconVisible;                               // 0x052C(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1D9F[0x3];                                     // 0x052D(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1DF1[0x3];                                     // 0x052D(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UHoudiniStaticMesh* GetMesh();

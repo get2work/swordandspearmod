@@ -4,7 +4,7 @@
 class c_misc
 {
 public:
-	auto run() -> void;
+	auto run() -> bool;
 
 	auto fps_hack() -> void;
 
@@ -15,6 +15,7 @@ public:
 private:
 	bool b_reset_fly = false;
 	bool b_reset_speedhack = false;
+	bool b_reset_timedilation = false;
 	int tick_count = false;
 	float old_fps = -1.f;
 };

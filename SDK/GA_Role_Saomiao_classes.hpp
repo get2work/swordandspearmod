@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "GA_Base_classes.hpp"
 #include "Engine_structs.hpp"
 #include "AkAudio_structs.hpp"
-#include "GA_Base_classes.hpp"
 
 
 namespace SDK

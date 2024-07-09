@@ -20,7 +20,7 @@ namespace SDK
 // Function TASdkPlugin.ThinkingAnalytics.CalibrateTime
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(int32 Index)>            OnTimeCalibrated                                       (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int32 Index)>            OnTimeCalibrated                                       (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // int32                                   Param_Index                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UThinkingAnalytics::CalibrateTime(const TDelegate<void(int32 Index)>& OnTimeCalibrated, int32 Param_Index)
@@ -69,6 +69,31 @@ bool UThinkingAnalytics::CreateSimpleInstance(const struct FCreateInstanceParam&
 	Func->FunctionFlags = Flgs;
 
 	return Parms.ReturnValue;
+}
+
+
+// Function TASdkPlugin.ThinkingAnalytics.DestroyAllInstance
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// bool                                    Param_Flush                                            (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UThinkingAnalytics::DestroyAllInstance(const bool Param_Flush)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("ThinkingAnalytics", "DestroyAllInstance");
+
+	Params::ThinkingAnalytics_DestroyAllInstance Parms{};
+
+	Parms.Param_Flush = Param_Flush;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
 }
 
 
@@ -259,6 +284,34 @@ void UThinkingAnalytics::Flush(int32 Param_Index)
 }
 
 
+// Function TASdkPlugin.ThinkingAnalytics.GetAppId
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// int32                                   Param_Index                                            (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class FString UThinkingAnalytics::GetAppId(const int32 Param_Index)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("ThinkingAnalytics", "GetAppId");
+
+	Params::ThinkingAnalytics_GetAppId Parms{};
+
+	Parms.Param_Index = Param_Index;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function TASdkPlugin.ThinkingAnalytics.GetCurrentCPUSampledAvgFrequency
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
@@ -418,6 +471,34 @@ class FString UThinkingAnalytics::GetPresetProperties(int32 Param_Index)
 }
 
 
+// Function TASdkPlugin.ThinkingAnalytics.GetServerUrl
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// int32                                   Param_Index                                            (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// class FString                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+class FString UThinkingAnalytics::GetServerUrl(const int32 Param_Index)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("ThinkingAnalytics", "GetServerUrl");
+
+	Params::ThinkingAnalytics_GetServerUrl Parms{};
+
+	Parms.Param_Index = Param_Index;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
 // Function TASdkPlugin.ThinkingAnalytics.GetSuperProperties
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
@@ -557,10 +638,9 @@ void UThinkingAnalytics::Identify(const class FString& DistinctId, int32 Param_I
 // Function TASdkPlugin.ThinkingAnalytics.Initialize
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
-// bool                                    bUseUtf8                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool UThinkingAnalytics::Initialize(bool bUseUtf8)
+bool UThinkingAnalytics::Initialize()
 {
 	static class UFunction* Func = nullptr;
 
@@ -568,8 +648,6 @@ bool UThinkingAnalytics::Initialize(bool bUseUtf8)
 		Func = StaticClass()->GetFunction("ThinkingAnalytics", "Initialize");
 
 	Params::ThinkingAnalytics_Initialize Parms{};
-
-	Parms.bUseUtf8 = bUseUtf8;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -587,10 +665,15 @@ bool UThinkingAnalytics::Initialize(bool bUseUtf8)
 // Parameters:
 // class FString                           ServerURL                                              (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // class FString                           Appid                                                  (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    bUseUtf8                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   ExitWaitTime                                           (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   MaxPendingLog                                          (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   SendHttpTimeout                                        (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    bExitFlush                                             (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   CalibrateIntervalTime                                  (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    bCalibratedStopTimer                                   (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-bool UThinkingAnalytics::InitializeDefaultInsWithURL_Appid(const class FString& ServerURL, const class FString& Appid, bool bUseUtf8)
+bool UThinkingAnalytics::InitializeDefaultInsWithURL_Appid(const class FString& ServerURL, const class FString& Appid, const float ExitWaitTime, const int32 MaxPendingLog, const float SendHttpTimeout, const bool bExitFlush, const float CalibrateIntervalTime, const bool bCalibratedStopTimer)
 {
 	static class UFunction* Func = nullptr;
 
@@ -601,7 +684,12 @@ bool UThinkingAnalytics::InitializeDefaultInsWithURL_Appid(const class FString& 
 
 	Parms.ServerURL = std::move(ServerURL);
 	Parms.Appid = std::move(Appid);
-	Parms.bUseUtf8 = bUseUtf8;
+	Parms.ExitWaitTime = ExitWaitTime;
+	Parms.MaxPendingLog = MaxPendingLog;
+	Parms.SendHttpTimeout = SendHttpTimeout;
+	Parms.bExitFlush = bExitFlush;
+	Parms.CalibrateIntervalTime = CalibrateIntervalTime;
+	Parms.bCalibratedStopTimer = bCalibratedStopTimer;
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;

@@ -54,16 +54,33 @@ enum class EKuroAudioVolumeChannel : uint8
 	EKuroAudioVolumeChannel_MAX              = 3,
 };
 
-// ScriptStruct KuroAudio.KuroAudioDefaultStateEventSettings
-// 0x0050 (0x0050 - 0x0000)
-struct FKuroAudioDefaultStateEventSettings final
+// ScriptStruct KuroAudio.KuroAudioEnvironmentInfo
+// 0x0018 (0x0018 - 0x0000)
+struct FKuroAudioEnvironmentInfo final
 {
 public:
-	TMap<EKuroAudioVolumeChannel, TSoftObjectPtr<class UAkAudioEvent>> DefaultStateEventMap;                              // 0x0000(0x0050)(Edit, UObjectWrapper, NativeAccessSpecifierPublic)
+	class FString                                 StateEvent;                                        // 0x0000(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bEnableDynamicReverb;                              // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17AE[0x7];                                     // 0x0011(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
-static_assert(alignof(FKuroAudioDefaultStateEventSettings) == 0x000008, "Wrong alignment on FKuroAudioDefaultStateEventSettings");
-static_assert(sizeof(FKuroAudioDefaultStateEventSettings) == 0x000050, "Wrong size on FKuroAudioDefaultStateEventSettings");
-static_assert(offsetof(FKuroAudioDefaultStateEventSettings, DefaultStateEventMap) == 0x000000, "Member 'FKuroAudioDefaultStateEventSettings::DefaultStateEventMap' has a wrong offset!");
+static_assert(alignof(FKuroAudioEnvironmentInfo) == 0x000008, "Wrong alignment on FKuroAudioEnvironmentInfo");
+static_assert(sizeof(FKuroAudioEnvironmentInfo) == 0x000018, "Wrong size on FKuroAudioEnvironmentInfo");
+static_assert(offsetof(FKuroAudioEnvironmentInfo, StateEvent) == 0x000000, "Member 'FKuroAudioEnvironmentInfo::StateEvent' has a wrong offset!");
+static_assert(offsetof(FKuroAudioEnvironmentInfo, bEnableDynamicReverb) == 0x000010, "Member 'FKuroAudioEnvironmentInfo::bEnableDynamicReverb' has a wrong offset!");
+
+// ScriptStruct KuroAudio.KuroDynamicReverbParam
+// 0x0008 (0x0008 - 0x0000)
+struct FKuroDynamicReverbParam final
+{
+public:
+	uint8                                         HorizontalHitCount;                                // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17AF[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         VerticalHitDistance;                               // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+static_assert(alignof(FKuroDynamicReverbParam) == 0x000004, "Wrong alignment on FKuroDynamicReverbParam");
+static_assert(sizeof(FKuroDynamicReverbParam) == 0x000008, "Wrong size on FKuroDynamicReverbParam");
+static_assert(offsetof(FKuroDynamicReverbParam, HorizontalHitCount) == 0x000000, "Member 'FKuroDynamicReverbParam::HorizontalHitCount' has a wrong offset!");
+static_assert(offsetof(FKuroDynamicReverbParam, VerticalHitDistance) == 0x000004, "Member 'FKuroDynamicReverbParam::VerticalHitDistance' has a wrong offset!");
 
 // ScriptStruct KuroAudio.MovieSceneKuroAudioEventTemplate
 // 0x0008 (0x0028 - 0x0020)

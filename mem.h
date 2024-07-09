@@ -19,6 +19,10 @@ public:
 
 	auto find_pattern(std::string input_pattern, int extra, std::vector<int> offsets, bool relative)->uintptr_t;
 
+	int print_error_and_exit(std::string fn_name);
+
+	auto find_function(const wchar_t* modname, const wchar_t* funcname) -> DWORD;
+
 	HANDLE proc_handle;
 	uintptr_t exe_base = 0x0;
 	uintptr_t exe_size = 0x0;
@@ -37,6 +41,8 @@ public:
 	int sendgameplay_notify = 0;
 	int counteratk_notifybegin = 0;
 	int counteratk_notifyend = 0;
+
+	long long last_checktime = 0;
 private:
 
 };

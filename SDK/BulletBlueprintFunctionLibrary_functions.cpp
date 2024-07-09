@@ -872,86 +872,6 @@ void UBulletBlueprintFunctionLibrary_C::DestroyAllBullet(bool SummonChild, class
 }
 
 
-// Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CreateBullet
-// (Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ATsBaseCharacter_C*               Owner                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class FString                           bulletRowName                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-// struct FTransform                       InitialTransform                                       (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
-// class FString                           SkillId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-// bool                                    NeedSync                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// struct FVector                          TargetLocation                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-int32 UBulletBlueprintFunctionLibrary_C::CreateBullet(class ATsBaseCharacter_C* Owner, const class FString& bulletRowName, const struct FTransform& InitialTransform, const class FString& SkillId, bool NeedSync, const struct FVector& TargetLocation, class UObject* __WorldContext)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("BulletBlueprintFunctionLibrary_C", "CreateBullet");
-
-	Params::BulletBlueprintFunctionLibrary_C_CreateBullet Parms{};
-
-	Parms.Owner = Owner;
-	Parms.bulletRowName = std::move(bulletRowName);
-	Parms.InitialTransform = std::move(InitialTransform);
-	Parms.SkillId = std::move(SkillId);
-	Parms.NeedSync = NeedSync;
-	Parms.TargetLocation = std::move(TargetLocation);
-	Parms.__WorldContext = __WorldContext;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CreateBulletFromAN
-// (Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ATsBaseCharacter_C*               Owner                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class FString                           bulletRowName                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-// struct FTransform                       InitialTransform                                       (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
-// class FString                           SkillId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-// bool                                    NeedSync                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// struct FVector                          TargetLocation                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-int32 UBulletBlueprintFunctionLibrary_C::CreateBulletFromAN(class ATsBaseCharacter_C* Owner, const class FString& bulletRowName, const struct FTransform& InitialTransform, const class FString& SkillId, bool NeedSync, const struct FVector& TargetLocation, class UObject* __WorldContext)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("BulletBlueprintFunctionLibrary_C", "CreateBulletFromAN");
-
-	Params::BulletBlueprintFunctionLibrary_C_CreateBulletFromAN Parms{};
-
-	Parms.Owner = Owner;
-	Parms.bulletRowName = std::move(bulletRowName);
-	Parms.InitialTransform = std::move(InitialTransform);
-	Parms.SkillId = std::move(SkillId);
-	Parms.NeedSync = NeedSync;
-	Parms.TargetLocation = std::move(TargetLocation);
-	Parms.__WorldContext = __WorldContext;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
 // Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CreateBulletFromGA
 // (Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -979,6 +899,70 @@ int32 UBulletBlueprintFunctionLibrary_C::CreateBulletFromGA(class ATsBaseCharact
 	Parms.SkillId = std::move(SkillId);
 	Parms.NeedSync = NeedSync;
 	Parms.TargetLocation = std::move(TargetLocation);
+	Parms.__WorldContext = __WorldContext;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CreateBulletForDebug
+// (Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ATsBaseCharacter_C*               Owner                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class FString                           bulletRowName                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+// class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+float UBulletBlueprintFunctionLibrary_C::CreateBulletForDebug(class ATsBaseCharacter_C* Owner, const class FString& bulletRowName, class UObject* __WorldContext)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("BulletBlueprintFunctionLibrary_C", "CreateBulletForDebug");
+
+	Params::BulletBlueprintFunctionLibrary_C_CreateBulletForDebug Parms{};
+
+	Parms.Owner = Owner;
+	Parms.bulletRowName = std::move(bulletRowName);
+	Parms.__WorldContext = __WorldContext;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	GetDefaultObj()->ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.GetSpecialBulletToSkillId
+// (Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class FString                           bulletRowName                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+// class FString                           SkillId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+// class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class FString                           ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash)
+
+class FString UBulletBlueprintFunctionLibrary_C::GetSpecialBulletToSkillId(const class FString& bulletRowName, const class FString& SkillId, class UObject* __WorldContext)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = StaticClass()->GetFunction("BulletBlueprintFunctionLibrary_C", "GetSpecialBulletToSkillId");
+
+	Params::BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId Parms{};
+
+	Parms.bulletRowName = std::move(bulletRowName);
+	Parms.SkillId = std::move(SkillId);
 	Parms.__WorldContext = __WorldContext;
 
 	auto Flgs = Func->FunctionFlags;

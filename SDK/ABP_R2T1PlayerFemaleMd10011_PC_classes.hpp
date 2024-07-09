@@ -24,13 +24,13 @@ namespace SDK
 class UABP_R2T1PlayerFemaleMd10011_PC_C final : public UAnimInstance
 {
 public:
-	uint8                                         Pad_2BAC[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3B79[0x8];                                     // 0x0378(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0380(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	struct FAnimNode_Root                         AnimGraphNode_Root_1;                              // 0x0388(0x0038)()
 	struct FAnimNode_LinkedInputPose              AnimGraphNode_LinkedInputPose;                     // 0x03C0(0x0138)()
 	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace;               // 0x04F8(0x0020)()
 	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace;               // 0x0518(0x0020)()
-	uint8                                         Pad_2BAD[0x8];                                     // 0x0538(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3B7A[0x8];                                     // 0x0538(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FAnimNode_MountBuffer                  AnimGraphNode_MountBuffer;                         // 0x0540(0x01D0)()
 	struct FAnimNode_KawaiiPhysicsGroup           AnimGraphNode_KawaiiPhysicsGroup_8;                // 0x0710(0x0270)()
 	struct FAnimNode_KawaiiPhysicsGroup           AnimGraphNode_KawaiiPhysicsGroup_7;                // 0x0980(0x0270)()
@@ -46,7 +46,7 @@ public:
 	struct FAnimNode_LinkedAnimLayer              AnimGraphNode_LinkedAnimLayer;                     // 0x1DE0(0x00C0)()
 	struct FAnimNode_LinkedAnimGraph              AnimGraphNode_LinkedAnimGraph;                     // 0x1EA0(0x00A8)()
 	bool                                          PhysicsClothSimulateEnable;                        // 0x1F48(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2BAE[0x3];                                     // 0x1F49(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3B7B[0x3];                                     // 0x1F49(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         PhysicsClothSimulateScale;                         // 0x1F4C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

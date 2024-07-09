@@ -21,7 +21,7 @@ namespace SDK
 class UKuroLensflareRenderingSystem final : public UEngineSubsystem
 {
 public:
-	uint8                                         Pad_19F2[0x10];                                    // 0x0038(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1A2D[0x10];                                    // 0x0038(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static float GetKuroLensflareSceneSampleResult();

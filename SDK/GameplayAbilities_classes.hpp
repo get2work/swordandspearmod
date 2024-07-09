@@ -2425,7 +2425,7 @@ static_assert(alignof(UGameplayCueTranslator_Test) == 0x000008, "Wrong alignment
 static_assert(sizeof(UGameplayCueTranslator_Test) == 0x000030, "Wrong size on UGameplayCueTranslator_Test");
 
 // Class GameplayAbilities.GameplayEffect
-// 0x08C8 (0x08F8 - 0x0030)
+// 0x08E8 (0x0918 - 0x0030)
 class UGameplayEffect final : public UObject
 {
 public:
@@ -2467,21 +2467,21 @@ public:
 	struct FGameplayTagRequirements               RemovalTagRequirements;                            // 0x0528(0x0048)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, NativeAccessSpecifierPublic)
 	struct FInheritedTagContainer                 RemoveGameplayEffectsWithTags;                     // 0x0570(0x0060)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, NativeAccessSpecifierPublic)
 	struct FGameplayTagRequirements               GrantedApplicationImmunityTags;                    // 0x05D0(0x0048)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, NativeAccessSpecifierPublic)
-	struct FGameplayEffectQuery                   GrantedApplicationImmunityQuery;                   // 0x0618(0x0158)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, ContainsInstancedReference, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1054[0x8];                                     // 0x0770(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayEffectQuery                   RemoveGameplayEffectQuery;                         // 0x0778(0x0158)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, ContainsInstancedReference, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1055[0x1];                                     // 0x08D0(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	EGameplayEffectStackingType                   StackingType;                                      // 0x08D1(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1056[0x2];                                     // 0x08D2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         StackLimitCount;                                   // 0x08D4(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         StackAppendCount;                                  // 0x08D8(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EGameplayEffectStackingDurationPolicy         StackDurationRefreshPolicy;                        // 0x08DC(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EGameplayEffectStackingPeriodPolicy           StackPeriodResetPolicy;                            // 0x08DD(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EGameplayEffectStackingExpirationPolicy       StackExpirationPolicy;                             // 0x08DE(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1057[0x1];                                     // 0x08DF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         StackExpirationRemoveNumber;                       // 0x08E0(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1058[0x4];                                     // 0x08E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FGameplayAbilitySpecDef>        GrantedAbilities;                                  // 0x08E8(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, NativeAccessSpecifierPublic)
+	struct FGameplayEffectQuery                   GrantedApplicationImmunityQuery;                   // 0x0618(0x0168)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, ContainsInstancedReference, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1054[0x8];                                     // 0x0780(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FGameplayEffectQuery                   RemoveGameplayEffectQuery;                         // 0x0788(0x0168)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, ContainsInstancedReference, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1055[0x1];                                     // 0x08F0(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	EGameplayEffectStackingType                   StackingType;                                      // 0x08F1(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1056[0x2];                                     // 0x08F2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         StackLimitCount;                                   // 0x08F4(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         StackAppendCount;                                  // 0x08F8(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EGameplayEffectStackingDurationPolicy         StackDurationRefreshPolicy;                        // 0x08FC(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EGameplayEffectStackingPeriodPolicy           StackPeriodResetPolicy;                            // 0x08FD(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EGameplayEffectStackingExpirationPolicy       StackExpirationPolicy;                             // 0x08FE(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1057[0x1];                                     // 0x08FF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         StackExpirationRemoveNumber;                       // 0x0900(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1058[0x4];                                     // 0x0904(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FGameplayAbilitySpecDef>        GrantedAbilities;                                  // 0x0908(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -2494,7 +2494,7 @@ public:
 	}
 };
 static_assert(alignof(UGameplayEffect) == 0x000008, "Wrong alignment on UGameplayEffect");
-static_assert(sizeof(UGameplayEffect) == 0x0008F8, "Wrong size on UGameplayEffect");
+static_assert(sizeof(UGameplayEffect) == 0x000918, "Wrong size on UGameplayEffect");
 static_assert(offsetof(UGameplayEffect, GameplayEffectId) == 0x000038, "Member 'UGameplayEffect::GameplayEffectId' has a wrong offset!");
 static_assert(offsetof(UGameplayEffect, OverflowEffectIds) == 0x000040, "Member 'UGameplayEffect::OverflowEffectIds' has a wrong offset!");
 static_assert(offsetof(UGameplayEffect, PrematureExpirationEffectClassIds) == 0x000050, "Member 'UGameplayEffect::PrematureExpirationEffectClassIds' has a wrong offset!");
@@ -2529,15 +2529,15 @@ static_assert(offsetof(UGameplayEffect, RemovalTagRequirements) == 0x000528, "Me
 static_assert(offsetof(UGameplayEffect, RemoveGameplayEffectsWithTags) == 0x000570, "Member 'UGameplayEffect::RemoveGameplayEffectsWithTags' has a wrong offset!");
 static_assert(offsetof(UGameplayEffect, GrantedApplicationImmunityTags) == 0x0005D0, "Member 'UGameplayEffect::GrantedApplicationImmunityTags' has a wrong offset!");
 static_assert(offsetof(UGameplayEffect, GrantedApplicationImmunityQuery) == 0x000618, "Member 'UGameplayEffect::GrantedApplicationImmunityQuery' has a wrong offset!");
-static_assert(offsetof(UGameplayEffect, RemoveGameplayEffectQuery) == 0x000778, "Member 'UGameplayEffect::RemoveGameplayEffectQuery' has a wrong offset!");
-static_assert(offsetof(UGameplayEffect, StackingType) == 0x0008D1, "Member 'UGameplayEffect::StackingType' has a wrong offset!");
-static_assert(offsetof(UGameplayEffect, StackLimitCount) == 0x0008D4, "Member 'UGameplayEffect::StackLimitCount' has a wrong offset!");
-static_assert(offsetof(UGameplayEffect, StackAppendCount) == 0x0008D8, "Member 'UGameplayEffect::StackAppendCount' has a wrong offset!");
-static_assert(offsetof(UGameplayEffect, StackDurationRefreshPolicy) == 0x0008DC, "Member 'UGameplayEffect::StackDurationRefreshPolicy' has a wrong offset!");
-static_assert(offsetof(UGameplayEffect, StackPeriodResetPolicy) == 0x0008DD, "Member 'UGameplayEffect::StackPeriodResetPolicy' has a wrong offset!");
-static_assert(offsetof(UGameplayEffect, StackExpirationPolicy) == 0x0008DE, "Member 'UGameplayEffect::StackExpirationPolicy' has a wrong offset!");
-static_assert(offsetof(UGameplayEffect, StackExpirationRemoveNumber) == 0x0008E0, "Member 'UGameplayEffect::StackExpirationRemoveNumber' has a wrong offset!");
-static_assert(offsetof(UGameplayEffect, GrantedAbilities) == 0x0008E8, "Member 'UGameplayEffect::GrantedAbilities' has a wrong offset!");
+static_assert(offsetof(UGameplayEffect, RemoveGameplayEffectQuery) == 0x000788, "Member 'UGameplayEffect::RemoveGameplayEffectQuery' has a wrong offset!");
+static_assert(offsetof(UGameplayEffect, StackingType) == 0x0008F1, "Member 'UGameplayEffect::StackingType' has a wrong offset!");
+static_assert(offsetof(UGameplayEffect, StackLimitCount) == 0x0008F4, "Member 'UGameplayEffect::StackLimitCount' has a wrong offset!");
+static_assert(offsetof(UGameplayEffect, StackAppendCount) == 0x0008F8, "Member 'UGameplayEffect::StackAppendCount' has a wrong offset!");
+static_assert(offsetof(UGameplayEffect, StackDurationRefreshPolicy) == 0x0008FC, "Member 'UGameplayEffect::StackDurationRefreshPolicy' has a wrong offset!");
+static_assert(offsetof(UGameplayEffect, StackPeriodResetPolicy) == 0x0008FD, "Member 'UGameplayEffect::StackPeriodResetPolicy' has a wrong offset!");
+static_assert(offsetof(UGameplayEffect, StackExpirationPolicy) == 0x0008FE, "Member 'UGameplayEffect::StackExpirationPolicy' has a wrong offset!");
+static_assert(offsetof(UGameplayEffect, StackExpirationRemoveNumber) == 0x000900, "Member 'UGameplayEffect::StackExpirationRemoveNumber' has a wrong offset!");
+static_assert(offsetof(UGameplayEffect, GrantedAbilities) == 0x000908, "Member 'UGameplayEffect::GrantedAbilities' has a wrong offset!");
 
 // Class GameplayAbilities.GameplayEffectCalculation
 // 0x0010 (0x0040 - 0x0030)
@@ -2663,12 +2663,12 @@ static_assert(sizeof(UGameplayModMagnitudeCalculation) == 0x000048, "Wrong size 
 static_assert(offsetof(UGameplayModMagnitudeCalculation, bAllowNonNetAuthorityDependencyRegistration) == 0x000040, "Member 'UGameplayModMagnitudeCalculation::bAllowNonNetAuthorityDependencyRegistration' has a wrong offset!");
 
 // Class GameplayAbilities.GameplayTagReponseTable
-// 0x01C0 (0x01F8 - 0x0038)
+// 0x01D0 (0x0208 - 0x0038)
 class UGameplayTagReponseTable final : public UDataAsset
 {
 public:
 	TArray<struct FGameplayTagResponseTableEntry> Entries;                                           // 0x0038(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_105C[0x1B0];                                   // 0x0048(0x01B0)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_105C[0x1C0];                                   // 0x0048(0x01C0)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void TagResponseEvent(const struct FGameplayTag& Tag, int32 NewCount, class UAbilitySystemComponent* ASC, int32 Idx);
@@ -2684,7 +2684,7 @@ public:
 	}
 };
 static_assert(alignof(UGameplayTagReponseTable) == 0x000008, "Wrong alignment on UGameplayTagReponseTable");
-static_assert(sizeof(UGameplayTagReponseTable) == 0x0001F8, "Wrong size on UGameplayTagReponseTable");
+static_assert(sizeof(UGameplayTagReponseTable) == 0x000208, "Wrong size on UGameplayTagReponseTable");
 static_assert(offsetof(UGameplayTagReponseTable, Entries) == 0x000038, "Member 'UGameplayTagReponseTable::Entries' has a wrong offset!");
 
 // Class GameplayAbilities.TickableAttributeSetInterface

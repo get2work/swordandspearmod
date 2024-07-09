@@ -62,7 +62,7 @@ void UGA_Passive_Bailian_Rogue_C::____Minus(class ATsBaseCharacter_C* _r, const 
 // Function GA_Passive_Bailian_Rogue.GA_Passive_Bailian_Rogue_C.'ÛP9
 // (BlueprintCallable, BlueprintEvent)
 
-void UGA_Passive_Bailian_Rogue_C::__P9()
+void UGA_Passive_Bailian_Rogue_C::Func___P9()
 {
 	static class UFunction* Func = nullptr;
 
@@ -135,19 +135,39 @@ void UGA_Passive_Bailian_Rogue_C::OnFinish_24EB8B844D21D066CA74859F896AA054()
 }
 
 
-// Function GA_Passive_Bailian_Rogue.GA_Passive_Bailian_Rogue_C.EventReceived_18B59F5945020DB23C42FD885280A0D0
+// Function GA_Passive_Bailian_Rogue.GA_Passive_Bailian_Rogue_C.EventReceived_18B59F5945020DB23C42FD887802422F
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
 // struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
 
-void UGA_Passive_Bailian_Rogue_C::EventReceived_18B59F5945020DB23C42FD885280A0D0(const struct FGameplayEventData& Payload)
+void UGA_Passive_Bailian_Rogue_C::EventReceived_18B59F5945020DB23C42FD887802422F(const struct FGameplayEventData& Payload)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Passive_Bailian_Rogue_C", "EventReceived_18B59F5945020DB23C42FD885280A0D0");
+		Func = Class->GetFunction("GA_Passive_Bailian_Rogue_C", "EventReceived_18B59F5945020DB23C42FD887802422F");
 
-	Params::GA_Passive_Bailian_Rogue_C_EventReceived_18B59F5945020DB23C42FD885280A0D0 Parms{};
+	Params::GA_Passive_Bailian_Rogue_C_EventReceived_18B59F5945020DB23C42FD887802422F Parms{};
+
+	Parms.Payload = std::move(Payload);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function GA_Passive_Bailian_Rogue.GA_Passive_Bailian_Rogue_C.EventReceived_18B59F5945020DB23C42FD88764B4BC3
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UGA_Passive_Bailian_Rogue_C::EventReceived_18B59F5945020DB23C42FD88764B4BC3(const struct FGameplayEventData& Payload)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Passive_Bailian_Rogue_C", "EventReceived_18B59F5945020DB23C42FD88764B4BC3");
+
+	Params::GA_Passive_Bailian_Rogue_C_EventReceived_18B59F5945020DB23C42FD88764B4BC3 Parms{};
 
 	Parms.Payload = std::move(Payload);
 
@@ -180,6 +200,46 @@ void UGA_Passive_Bailian_Rogue_C::OnFinish_704CBA004A3FA84A92CA06919C4280A9()
 		Func = Class->GetFunction("GA_Passive_Bailian_Rogue_C", "OnFinish_704CBA004A3FA84A92CA06919C4280A9");
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function GA_Passive_Bailian_Rogue.GA_Passive_Bailian_Rogue_C.EventReceived_18B59F5945020DB23C42FD883DA72164
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UGA_Passive_Bailian_Rogue_C::EventReceived_18B59F5945020DB23C42FD883DA72164(const struct FGameplayEventData& Payload)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Passive_Bailian_Rogue_C", "EventReceived_18B59F5945020DB23C42FD883DA72164");
+
+	Params::GA_Passive_Bailian_Rogue_C_EventReceived_18B59F5945020DB23C42FD883DA72164 Parms{};
+
+	Parms.Payload = std::move(Payload);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function GA_Passive_Bailian_Rogue.GA_Passive_Bailian_Rogue_C.EventReceived_18B59F5945020DB23C42FD885280A0D0
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UGA_Passive_Bailian_Rogue_C::EventReceived_18B59F5945020DB23C42FD885280A0D0(const struct FGameplayEventData& Payload)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("GA_Passive_Bailian_Rogue_C", "EventReceived_18B59F5945020DB23C42FD885280A0D0");
+
+	Params::GA_Passive_Bailian_Rogue_C_EventReceived_18B59F5945020DB23C42FD885280A0D0 Parms{};
+
+	Parms.Payload = std::move(Payload);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -223,63 +283,31 @@ void UGA_Passive_Bailian_Rogue_C::EventReceived_18B59F5945020DB23C42FD8859D1CA2E
 }
 
 
-// Function GA_Passive_Bailian_Rogue.GA_Passive_Bailian_Rogue_C.EventReceived_18B59F5945020DB23C42FD887802422F
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+// Function GA_Passive_Bailian_Rogue.GA_Passive_Bailian_Rogue_C. ÄnP9
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void UGA_Passive_Bailian_Rogue_C::EventReceived_18B59F5945020DB23C42FD887802422F(const struct FGameplayEventData& Payload)
+void UGA_Passive_Bailian_Rogue_C::____n_P9()
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Passive_Bailian_Rogue_C", "EventReceived_18B59F5945020DB23C42FD887802422F");
+		Func = Class->GetFunction("GA_Passive_Bailian_Rogue_C", " ÄnP9");
 
-	Params::GA_Passive_Bailian_Rogue_C_EventReceived_18B59F5945020DB23C42FD887802422F Parms{};
-
-	Parms.Payload = std::move(Payload);
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function GA_Passive_Bailian_Rogue.GA_Passive_Bailian_Rogue_C.EventReceived_18B59F5945020DB23C42FD883DA72164
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+// Function GA_Passive_Bailian_Rogue.GA_Passive_Bailian_Rogue_C. Ä'ÛP9
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void UGA_Passive_Bailian_Rogue_C::EventReceived_18B59F5945020DB23C42FD883DA72164(const struct FGameplayEventData& Payload)
+void UGA_Passive_Bailian_Rogue_C::______P9()
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Passive_Bailian_Rogue_C", "EventReceived_18B59F5945020DB23C42FD883DA72164");
+		Func = Class->GetFunction("GA_Passive_Bailian_Rogue_C", " Ä'ÛP9");
 
-	Params::GA_Passive_Bailian_Rogue_C_EventReceived_18B59F5945020DB23C42FD883DA72164 Parms{};
-
-	Parms.Payload = std::move(Payload);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function GA_Passive_Bailian_Rogue.GA_Passive_Bailian_Rogue_C.EventReceived_18B59F5945020DB23C42FD88764B4BC3
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FGameplayEventData               Payload                                                (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UGA_Passive_Bailian_Rogue_C::EventReceived_18B59F5945020DB23C42FD88764B4BC3(const struct FGameplayEventData& Payload)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Passive_Bailian_Rogue_C", "EventReceived_18B59F5945020DB23C42FD88764B4BC3");
-
-	Params::GA_Passive_Bailian_Rogue_C_EventReceived_18B59F5945020DB23C42FD88764B4BC3 Parms{};
-
-	Parms.Payload = std::move(Payload);
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 }

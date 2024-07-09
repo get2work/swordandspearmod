@@ -23,7 +23,7 @@ struct BulletBlueprintFunctionLibrary_C_GetBulletActorById final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_3144[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DDB[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -40,7 +40,7 @@ struct BulletBlueprintFunctionLibrary_C_DestroyBullet final
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 	bool                                          IsSummonChildBullet;                               // 0x0004(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3145[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DDC[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ReturnValue;                                       // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 };
@@ -59,7 +59,7 @@ public:
 	class ATsBaseCharacter_C*                     Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 bulletDataName;                                    // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	float                                         Time;                                              // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3146[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DDD[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BulletBlueprintFunctionLibrary_C_FrozenBulletTimeByBulletName) == 0x000008, "Wrong alignment on BulletBlueprintFunctionLibrary_C_FrozenBulletTimeByBulletName");
@@ -75,10 +75,10 @@ struct BulletBlueprintFunctionLibrary_C_SetEntityIdByCustomKey final
 {
 public:
 	int32                                         AttackerId;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3147[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DDE[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CustomKey;                                         // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	int32                                         TargetId;                                          // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3148[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DDF[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BulletBlueprintFunctionLibrary_C_SetEntityIdByCustomKey) == 0x000008, "Wrong alignment on BulletBlueprintFunctionLibrary_C_SetEntityIdByCustomKey");
@@ -107,7 +107,7 @@ struct BulletBlueprintFunctionLibrary_C_DebugShowBulletTrace final
 {
 public:
 	bool                                          IsShow;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3149[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DE0[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         EntityId1;                                         // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -123,7 +123,7 @@ struct BulletBlueprintFunctionLibrary_C_GetCharacterLaunchedBulletIds final
 {
 public:
 	int32                                         CharacterId;                                       // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_314A[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DE1[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TArray<int32>                                 ReturnValue;                                       // 0x0010(0x0010)(Parm, OutParm, ReturnParm)
 };
@@ -139,7 +139,7 @@ struct BulletBlueprintFunctionLibrary_C_GetBulletTransform final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_314B[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DE2[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FTransform                             ReturnValue;                                       // 0x0010(0x0030)(Parm, OutParm, ReturnParm, IsPlainOldData, NoDestructor)
 };
@@ -155,7 +155,7 @@ struct BulletBlueprintFunctionLibrary_C_GetBulletAttacker final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_314C[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DE3[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class ATsBaseCharacter_C*                     ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -171,7 +171,7 @@ struct BulletBlueprintFunctionLibrary_C_GetBulletCollision final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_314D[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DE4[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UPrimitiveComponent*                    ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -187,7 +187,7 @@ struct BulletBlueprintFunctionLibrary_C_GetBulletName final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_314E[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DE5[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 ReturnValue;                                       // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash)
 };
@@ -203,7 +203,7 @@ struct BulletBlueprintFunctionLibrary_C_SetBulletStopHitTrue final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_314F[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DE6[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BulletBlueprintFunctionLibrary_C_SetBulletStopHitTrue) == 0x000008, "Wrong alignment on BulletBlueprintFunctionLibrary_C_SetBulletStopHitTrue");
@@ -217,7 +217,7 @@ struct BulletBlueprintFunctionLibrary_C_SetBulletTarget final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_3150[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DE7[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     Character;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -233,7 +233,7 @@ struct BulletBlueprintFunctionLibrary_C_SetBulletSummon final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_3151[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DE8[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BulletBlueprintFunctionLibrary_C_SetBulletSummon) == 0x000008, "Wrong alignment on BulletBlueprintFunctionLibrary_C_SetBulletSummon");
@@ -247,7 +247,7 @@ struct BulletBlueprintFunctionLibrary_C_SetBulletTransform final
 {
 public:
 	int32                                         Id;                                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_3152[0xC];                                     // 0x0004(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DE9[0xC];                                     // 0x0004(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             NewTransform;                                      // 0x0010(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 	class UObject*                                __WorldContext;                                    // 0x0040(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -278,7 +278,7 @@ struct BulletBlueprintFunctionLibrary_C_DebugShowBulletCollision final
 {
 public:
 	bool                                          IsShow;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3153[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DEA[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         EntityId;                                          // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -294,7 +294,7 @@ struct BulletBlueprintFunctionLibrary_C_GetIsShowBulletTrace final
 {
 public:
 	int32                                         EntityId;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_3154[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DEB[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ReturnValue;                                       // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 };
@@ -310,7 +310,7 @@ struct BulletBlueprintFunctionLibrary_C_GetIsShowBulletCollision final
 {
 public:
 	int32                                         EntityId;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_3155[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DEC[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ReturnValue;                                       // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 };
@@ -332,7 +332,7 @@ public:
 	float                                         InsideRadius;                                      // 0x0028(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Height;                                            // 0x002C(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         SectionNum;                                        // 0x0030(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_3156[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DED[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FVector>                        OutVerticesRef;                                    // 0x0038(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 	TArray<int32>                                 OutTrianglesRef;                                   // 0x0048(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0058(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -362,7 +362,7 @@ public:
 	float                                         Radius;                                            // 0x0028(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Height;                                            // 0x002C(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         SectionNum;                                        // 0x0030(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash)
-	uint8                                         Pad_3157[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DEE[0x4];                                     // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<struct FVector>                        VerticesArrayRef;                                  // 0x0038(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 	TArray<int32>                                 TrianglesArrayRef;                                 // 0x0048(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0058(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -381,107 +381,107 @@ static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcSector, TrianglesArr
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcSector, __WorldContext) == 0x000058, "Member 'BulletBlueprintFunctionLibrary_C_CalcSector::__WorldContext' has a wrong offset!");
 
 // Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CalcBulletInitLocation
-// 0x0740 (0x0740 - 0x0000)
+// 0x0750 (0x0750 - 0x0000)
 struct BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation final
 {
 public:
-	struct FSReBulletDataMain                     DataMain;                                          // 0x0000(0x06E8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-	class AActor*                                 Attacker;                                          // 0x06E8(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FTransform                             Target;                                            // 0x06F0(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
-	class UObject*                                __WorldContext;                                    // 0x0720(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                ReturnValue;                                       // 0x0728(0x000C)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSReBulletDataMain                     DataMain;                                          // 0x0000(0x06F8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	class AActor*                                 Attacker;                                          // 0x06F8(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FTransform                             Target;                                            // 0x0700(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
+	class UObject*                                __WorldContext;                                    // 0x0730(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                ReturnValue;                                       // 0x0738(0x000C)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation) == 0x000010, "Wrong alignment on BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation");
-static_assert(sizeof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation) == 0x000740, "Wrong size on BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation");
+static_assert(sizeof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation) == 0x000750, "Wrong size on BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation");
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation, DataMain) == 0x000000, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation::DataMain' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation, Attacker) == 0x0006E8, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation::Attacker' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation, Target) == 0x0006F0, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation::Target' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation, __WorldContext) == 0x000720, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation::__WorldContext' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation, ReturnValue) == 0x000728, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation::ReturnValue' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation, Attacker) == 0x0006F8, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation::Attacker' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation, Target) == 0x000700, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation::Target' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation, __WorldContext) == 0x000730, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation::__WorldContext' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation, ReturnValue) == 0x000738, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitLocation::ReturnValue' has a wrong offset!");
 
 // Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.AttachToBone
-// 0x0700 (0x0700 - 0x0000)
+// 0x0710 (0x0710 - 0x0000)
 struct BulletBlueprintFunctionLibrary_C_AttachToBone final
 {
 public:
 	class USkeletalMeshComponent*                 MeshComp;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 bulletActor;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FSReBulletDataMain                     DataMain;                                          // 0x0010(0x06E8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-	class UObject*                                __WorldContext;                                    // 0x06F8(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSReBulletDataMain                     DataMain;                                          // 0x0010(0x06F8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	class UObject*                                __WorldContext;                                    // 0x0708(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BulletBlueprintFunctionLibrary_C_AttachToBone) == 0x000008, "Wrong alignment on BulletBlueprintFunctionLibrary_C_AttachToBone");
-static_assert(sizeof(BulletBlueprintFunctionLibrary_C_AttachToBone) == 0x000700, "Wrong size on BulletBlueprintFunctionLibrary_C_AttachToBone");
+static_assert(sizeof(BulletBlueprintFunctionLibrary_C_AttachToBone) == 0x000710, "Wrong size on BulletBlueprintFunctionLibrary_C_AttachToBone");
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_AttachToBone, MeshComp) == 0x000000, "Member 'BulletBlueprintFunctionLibrary_C_AttachToBone::MeshComp' has a wrong offset!");
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_AttachToBone, bulletActor) == 0x000008, "Member 'BulletBlueprintFunctionLibrary_C_AttachToBone::bulletActor' has a wrong offset!");
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_AttachToBone, DataMain) == 0x000010, "Member 'BulletBlueprintFunctionLibrary_C_AttachToBone::DataMain' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_AttachToBone, __WorldContext) == 0x0006F8, "Member 'BulletBlueprintFunctionLibrary_C_AttachToBone::__WorldContext' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_AttachToBone, __WorldContext) == 0x000708, "Member 'BulletBlueprintFunctionLibrary_C_AttachToBone::__WorldContext' has a wrong offset!");
 
 // Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CalcBulletInitRotator
-// 0x0750 (0x0750 - 0x0000)
+// 0x0760 (0x0760 - 0x0000)
 struct BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator final
 {
 public:
-	struct FSReBulletDataMain                     DataMain;                                          // 0x0000(0x06E8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-	class AActor*                                 bulletActor;                                       // 0x06E8(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 Attacker;                                          // 0x06F0(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3158[0x8];                                     // 0x06F8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FTransform                             Target;                                            // 0x0700(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
-	class AActor*                                 ParentBulletActor;                                 // 0x0730(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UObject*                                __WorldContext;                                    // 0x0738(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               ReturnValue;                                       // 0x0740(0x000C)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
+	struct FSReBulletDataMain                     DataMain;                                          // 0x0000(0x06F8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	class AActor*                                 bulletActor;                                       // 0x06F8(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 Attacker;                                          // 0x0700(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2DEF[0x8];                                     // 0x0708(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FTransform                             Target;                                            // 0x0710(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
+	class AActor*                                 ParentBulletActor;                                 // 0x0740(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UObject*                                __WorldContext;                                    // 0x0748(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               ReturnValue;                                       // 0x0750(0x000C)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator) == 0x000010, "Wrong alignment on BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator");
-static_assert(sizeof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator) == 0x000750, "Wrong size on BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator");
+static_assert(sizeof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator) == 0x000760, "Wrong size on BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator");
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, DataMain) == 0x000000, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::DataMain' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, bulletActor) == 0x0006E8, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::bulletActor' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, Attacker) == 0x0006F0, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::Attacker' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, Target) == 0x000700, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::Target' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, ParentBulletActor) == 0x000730, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::ParentBulletActor' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, __WorldContext) == 0x000738, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::__WorldContext' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, ReturnValue) == 0x000740, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::ReturnValue' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, bulletActor) == 0x0006F8, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::bulletActor' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, Attacker) == 0x000700, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::Attacker' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, Target) == 0x000710, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::Target' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, ParentBulletActor) == 0x000740, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::ParentBulletActor' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, __WorldContext) == 0x000748, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::__WorldContext' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator, ReturnValue) == 0x000750, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletInitRotator::ReturnValue' has a wrong offset!");
 
 // Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CalcBulletRotator
-// 0x0720 (0x0720 - 0x0000)
+// 0x0730 (0x0730 - 0x0000)
 struct BulletBlueprintFunctionLibrary_C_CalcBulletRotator final
 {
 public:
-	struct FSReBulletDataMain                     DataMain;                                          // 0x0000(0x06E8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-	class AActor*                                 bulletActor;                                       // 0x06E8(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 Attacker;                                          // 0x06F0(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                Target;                                            // 0x06F8(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Delta;                                             // 0x0704(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UObject*                                __WorldContext;                                    // 0x0708(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               ReturnValue;                                       // 0x0710(0x000C)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
+	struct FSReBulletDataMain                     DataMain;                                          // 0x0000(0x06F8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	class AActor*                                 bulletActor;                                       // 0x06F8(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 Attacker;                                          // 0x0700(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                Target;                                            // 0x0708(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Delta;                                             // 0x0714(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UObject*                                __WorldContext;                                    // 0x0718(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               ReturnValue;                                       // 0x0720(0x000C)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator) == 0x000008, "Wrong alignment on BulletBlueprintFunctionLibrary_C_CalcBulletRotator");
-static_assert(sizeof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator) == 0x000720, "Wrong size on BulletBlueprintFunctionLibrary_C_CalcBulletRotator");
+static_assert(sizeof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator) == 0x000730, "Wrong size on BulletBlueprintFunctionLibrary_C_CalcBulletRotator");
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, DataMain) == 0x000000, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::DataMain' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, bulletActor) == 0x0006E8, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::bulletActor' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, Attacker) == 0x0006F0, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::Attacker' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, Target) == 0x0006F8, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::Target' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, Delta) == 0x000704, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::Delta' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, __WorldContext) == 0x000708, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::__WorldContext' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, ReturnValue) == 0x000710, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::ReturnValue' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, bulletActor) == 0x0006F8, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::bulletActor' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, Attacker) == 0x000700, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::Attacker' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, Target) == 0x000708, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::Target' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, Delta) == 0x000714, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::Delta' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, __WorldContext) == 0x000718, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::__WorldContext' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletRotator, ReturnValue) == 0x000720, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletRotator::ReturnValue' has a wrong offset!");
 
 // Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CalcBulletLocation
-// 0x0710 (0x0710 - 0x0000)
+// 0x0720 (0x0720 - 0x0000)
 struct BulletBlueprintFunctionLibrary_C_CalcBulletLocation final
 {
 public:
-	struct FSReBulletDataMain                     DataMain;                                          // 0x0000(0x06E8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-	class AActor*                                 bulletActor;                                       // 0x06E8(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Delta;                                             // 0x06F0(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3159[0x4];                                     // 0x06F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UObject*                                __WorldContext;                                    // 0x06F8(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                ReturnValue;                                       // 0x0700(0x000C)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FSReBulletDataMain                     DataMain;                                          // 0x0000(0x06F8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	class AActor*                                 bulletActor;                                       // 0x06F8(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Delta;                                             // 0x0700(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2DF0[0x4];                                     // 0x0704(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UObject*                                __WorldContext;                                    // 0x0708(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                ReturnValue;                                       // 0x0710(0x000C)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation) == 0x000008, "Wrong alignment on BulletBlueprintFunctionLibrary_C_CalcBulletLocation");
-static_assert(sizeof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation) == 0x000710, "Wrong size on BulletBlueprintFunctionLibrary_C_CalcBulletLocation");
+static_assert(sizeof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation) == 0x000720, "Wrong size on BulletBlueprintFunctionLibrary_C_CalcBulletLocation");
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation, DataMain) == 0x000000, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletLocation::DataMain' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation, bulletActor) == 0x0006E8, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletLocation::bulletActor' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation, Delta) == 0x0006F0, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletLocation::Delta' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation, __WorldContext) == 0x0006F8, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletLocation::__WorldContext' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation, ReturnValue) == 0x000700, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletLocation::ReturnValue' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation, bulletActor) == 0x0006F8, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletLocation::bulletActor' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation, Delta) == 0x000700, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletLocation::Delta' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation, __WorldContext) == 0x000708, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletLocation::__WorldContext' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CalcBulletLocation, ReturnValue) == 0x000710, "Member 'BulletBlueprintFunctionLibrary_C_CalcBulletLocation::ReturnValue' has a wrong offset!");
 
 // Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.DestroyAllBullet
 // 0x0010 (0x0010 - 0x0000)
@@ -489,67 +489,13 @@ struct BulletBlueprintFunctionLibrary_C_DestroyAllBullet final
 {
 public:
 	bool                                          SummonChild;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_315A[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DF1[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BulletBlueprintFunctionLibrary_C_DestroyAllBullet) == 0x000008, "Wrong alignment on BulletBlueprintFunctionLibrary_C_DestroyAllBullet");
 static_assert(sizeof(BulletBlueprintFunctionLibrary_C_DestroyAllBullet) == 0x000010, "Wrong size on BulletBlueprintFunctionLibrary_C_DestroyAllBullet");
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_DestroyAllBullet, SummonChild) == 0x000000, "Member 'BulletBlueprintFunctionLibrary_C_DestroyAllBullet::SummonChild' has a wrong offset!");
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_DestroyAllBullet, __WorldContext) == 0x000008, "Member 'BulletBlueprintFunctionLibrary_C_DestroyAllBullet::__WorldContext' has a wrong offset!");
-
-// Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CreateBullet
-// 0x0080 (0x0080 - 0x0000)
-struct BulletBlueprintFunctionLibrary_C_CreateBullet final
-{
-public:
-	class ATsBaseCharacter_C*                     Owner;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 bulletRowName;                                     // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	uint8                                         Pad_315B[0x8];                                     // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FTransform                             InitialTransform;                                  // 0x0020(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
-	class FString                                 SkillId;                                           // 0x0050(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	bool                                          NeedSync;                                          // 0x0060(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_315C[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector                                TargetLocation;                                    // 0x0064(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UObject*                                __WorldContext;                                    // 0x0070(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         ReturnValue;                                       // 0x0078(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-static_assert(alignof(BulletBlueprintFunctionLibrary_C_CreateBullet) == 0x000010, "Wrong alignment on BulletBlueprintFunctionLibrary_C_CreateBullet");
-static_assert(sizeof(BulletBlueprintFunctionLibrary_C_CreateBullet) == 0x000080, "Wrong size on BulletBlueprintFunctionLibrary_C_CreateBullet");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBullet, Owner) == 0x000000, "Member 'BulletBlueprintFunctionLibrary_C_CreateBullet::Owner' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBullet, bulletRowName) == 0x000008, "Member 'BulletBlueprintFunctionLibrary_C_CreateBullet::bulletRowName' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBullet, InitialTransform) == 0x000020, "Member 'BulletBlueprintFunctionLibrary_C_CreateBullet::InitialTransform' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBullet, SkillId) == 0x000050, "Member 'BulletBlueprintFunctionLibrary_C_CreateBullet::SkillId' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBullet, NeedSync) == 0x000060, "Member 'BulletBlueprintFunctionLibrary_C_CreateBullet::NeedSync' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBullet, TargetLocation) == 0x000064, "Member 'BulletBlueprintFunctionLibrary_C_CreateBullet::TargetLocation' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBullet, __WorldContext) == 0x000070, "Member 'BulletBlueprintFunctionLibrary_C_CreateBullet::__WorldContext' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBullet, ReturnValue) == 0x000078, "Member 'BulletBlueprintFunctionLibrary_C_CreateBullet::ReturnValue' has a wrong offset!");
-
-// Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CreateBulletFromAN
-// 0x0080 (0x0080 - 0x0000)
-struct BulletBlueprintFunctionLibrary_C_CreateBulletFromAN final
-{
-public:
-	class ATsBaseCharacter_C*                     Owner;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 bulletRowName;                                     // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	uint8                                         Pad_315D[0x8];                                     // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FTransform                             InitialTransform;                                  // 0x0020(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
-	class FString                                 SkillId;                                           // 0x0050(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	bool                                          NeedSync;                                          // 0x0060(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_315E[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector                                TargetLocation;                                    // 0x0064(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UObject*                                __WorldContext;                                    // 0x0070(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         ReturnValue;                                       // 0x0078(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-static_assert(alignof(BulletBlueprintFunctionLibrary_C_CreateBulletFromAN) == 0x000010, "Wrong alignment on BulletBlueprintFunctionLibrary_C_CreateBulletFromAN");
-static_assert(sizeof(BulletBlueprintFunctionLibrary_C_CreateBulletFromAN) == 0x000080, "Wrong size on BulletBlueprintFunctionLibrary_C_CreateBulletFromAN");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromAN, Owner) == 0x000000, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletFromAN::Owner' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromAN, bulletRowName) == 0x000008, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletFromAN::bulletRowName' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromAN, InitialTransform) == 0x000020, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletFromAN::InitialTransform' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromAN, SkillId) == 0x000050, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletFromAN::SkillId' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromAN, NeedSync) == 0x000060, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletFromAN::NeedSync' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromAN, TargetLocation) == 0x000064, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletFromAN::TargetLocation' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromAN, __WorldContext) == 0x000070, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletFromAN::__WorldContext' has a wrong offset!");
-static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromAN, ReturnValue) == 0x000078, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletFromAN::ReturnValue' has a wrong offset!");
 
 // Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CreateBulletFromGA
 // 0x0080 (0x0080 - 0x0000)
@@ -558,11 +504,11 @@ struct BulletBlueprintFunctionLibrary_C_CreateBulletFromGA final
 public:
 	class ATsBaseCharacter_C*                     Owner;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 bulletRowName;                                     // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	uint8                                         Pad_315F[0x8];                                     // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DF2[0x8];                                     // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             InitialTransform;                                  // 0x0020(0x0030)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 	class FString                                 SkillId;                                           // 0x0050(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	bool                                          NeedSync;                                          // 0x0060(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3160[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2DF3[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                TargetLocation;                                    // 0x0064(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0070(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ReturnValue;                                       // 0x0078(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -577,6 +523,40 @@ static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromGA, Need
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromGA, TargetLocation) == 0x000064, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletFromGA::TargetLocation' has a wrong offset!");
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromGA, __WorldContext) == 0x000070, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletFromGA::__WorldContext' has a wrong offset!");
 static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletFromGA, ReturnValue) == 0x000078, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletFromGA::ReturnValue' has a wrong offset!");
+
+// Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.CreateBulletForDebug
+// 0x0028 (0x0028 - 0x0000)
+struct BulletBlueprintFunctionLibrary_C_CreateBulletForDebug final
+{
+public:
+	class ATsBaseCharacter_C*                     Owner;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 bulletRowName;                                     // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         ReturnValue;                                       // 0x0020(0x0004)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+static_assert(alignof(BulletBlueprintFunctionLibrary_C_CreateBulletForDebug) == 0x000008, "Wrong alignment on BulletBlueprintFunctionLibrary_C_CreateBulletForDebug");
+static_assert(sizeof(BulletBlueprintFunctionLibrary_C_CreateBulletForDebug) == 0x000028, "Wrong size on BulletBlueprintFunctionLibrary_C_CreateBulletForDebug");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletForDebug, Owner) == 0x000000, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletForDebug::Owner' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletForDebug, bulletRowName) == 0x000008, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletForDebug::bulletRowName' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletForDebug, __WorldContext) == 0x000018, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletForDebug::__WorldContext' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_CreateBulletForDebug, ReturnValue) == 0x000020, "Member 'BulletBlueprintFunctionLibrary_C_CreateBulletForDebug::ReturnValue' has a wrong offset!");
+
+// Function BulletBlueprintFunctionLibrary.BulletBlueprintFunctionLibrary_C.GetSpecialBulletToSkillId
+// 0x0038 (0x0038 - 0x0000)
+struct BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId final
+{
+public:
+	class FString                                 bulletRowName;                                     // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 SkillId;                                           // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 ReturnValue;                                       // 0x0028(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash)
+};
+static_assert(alignof(BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId) == 0x000008, "Wrong alignment on BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId");
+static_assert(sizeof(BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId) == 0x000038, "Wrong size on BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId, bulletRowName) == 0x000000, "Member 'BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId::bulletRowName' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId, SkillId) == 0x000010, "Member 'BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId::SkillId' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId, __WorldContext) == 0x000020, "Member 'BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId::__WorldContext' has a wrong offset!");
+static_assert(offsetof(BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId, ReturnValue) == 0x000028, "Member 'BulletBlueprintFunctionLibrary_C_GetSpecialBulletToSkillId::ReturnValue' has a wrong offset!");
 
 }
 

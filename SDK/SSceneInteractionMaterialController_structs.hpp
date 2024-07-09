@@ -22,7 +22,7 @@ public:
 	TArray<class AActor*>                         Actors_51_687ABCC0441F5CD4AECFAD9D7EA2B413;        // 0x0000(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate)
 	class UItemMaterialControllerActorData_C*     Data_55_25C967394C0663A8A0A26D867C5575EA;          // 0x0010(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TailIndex_67_F69EDDA44B55D01837AE0391BAA320F5;     // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2D8A[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_34EC[0x4];                                     // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInstance*                      Materials_71_69904A7246FD86B4B936138898883802;     // 0x0020(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(FSSceneInteractionMaterialController) == 0x000008, "Wrong alignment on FSSceneInteractionMaterialController");

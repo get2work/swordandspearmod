@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
+#include "ESkillType_structs.hpp"
+#include "KuroGAS_classes.hpp"
 #include "SSkillInfo_structs.hpp"
 #include "Engine_structs.hpp"
-#include "KuroGAS_classes.hpp"
-#include "EPawnChannel_structs.hpp"
 #include "EAimViewState_structs.hpp"
-#include "ESkillType_structs.hpp"
+#include "EPawnChannel_structs.hpp"
 
 
 namespace SDK
@@ -49,7 +49,7 @@ public:
 	void _n_6__(const struct FVector& Param___);
 	void _n_S_____(class UPrimitiveComponent* Param___, ECollisionChannel Channel, ECollisionResponse NewResponse);
 	void __Tag_d__Buff(const struct FGameplayTag& Tag);
-	void ___ID__a__Buff(class ATsBaseCharacter_C* Buff_a, int64 BuffId);
+	void ___ID__a__Buff(class ATsBaseCharacter_C* Buff_a, int64 BuffId, int32 BuffBp);
 	void __Base___(class ATsBaseCharacter_C* Param___, int32 __id, float* ___);
 	void __Current___(class ATsBaseCharacter_C* Param___, int32 __id, float* ___);
 	void ___ID_d__Buff(int64 BuffId, int32 _dBp, class ATsBaseCharacter_C* Param___);
@@ -120,7 +120,7 @@ public:
 	void RemoveBuff(int64 buffId);
 	void RemoveTag(const struct FGameplayTag& Tag);
 	void AddTag(const struct FGameplayTag& Tag);
-	void ApplyBuffWithLevel(int64 buffId);
+	void Apply_Buff_with_Level(int64 buffId);
 
 	bool K2_CanActivateAbility(const struct FGameplayAbilityActorInfo& ActorInfo, struct FGameplayTagContainer* RelevantTags) const;
 

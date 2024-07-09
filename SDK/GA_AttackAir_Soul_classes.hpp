@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
 #include "GA_Base_classes.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 namespace SDK
@@ -25,10 +25,10 @@ class UGA_AttackAir_Soul_C final : public UGA_Base_C
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_GA_AttackAir_Soul_C;                // 0x0530(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	bool                                          _0__;                                              // 0x0538(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3D67[0x3];                                     // 0x0539(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_35BE[0x3];                                     // 0x0539(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         _______;                                           // 0x053C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                ____;                                              // 0x0540(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3D68[0x4];                                     // 0x054C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_35BF[0x4];                                     // 0x054C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class ATsBaseCharacter_C*                     __;                                                // 0x0550(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

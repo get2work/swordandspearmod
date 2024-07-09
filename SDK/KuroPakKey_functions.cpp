@@ -120,7 +120,7 @@ bool UKuroPakKeyLibrary::NeedExtPakKeys()
 // Function KuroPakKey.KuroPakKeyLibrary.SetCompleteCallback
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
-// TDelegate<void(bool Success)>           Callback                                               (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(bool Success)>           Callback                                               (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void UKuroPakKeyLibrary::SetCompleteCallback(TDelegate<void(bool Success)> Callback)
 {

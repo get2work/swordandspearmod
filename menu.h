@@ -39,23 +39,61 @@ public:
 
 	auto update_combo(bool force_update = false) -> void;
 
+	auto draw_line(ImColor color) -> void;
+
 	inline auto get_u32(SDK::FColor _color) -> ImU32
 	{
 		return ((_color.A & 0xff) << 24) + ((_color.B & 0xff) << 16) + ((_color.G & 0xff) << 8)
 			+ (_color.R & 0xff);
 	}
 
+	auto draw_console() -> void;
+
+	inline auto add_log(const std::string& log) -> void
+	{
+		if (m_logs.size() >= m_max_logs)
+		{
+			m_logs.erase(m_logs.begin());
+		}
+		m_logs.push_back(log);
+	}
+
+	inline auto clear_logs() -> void
+	{
+		m_logs.clear();
+	}
+
+	inline auto scroll_to_bottom() -> void
+	{
+		_scroll_to_bottom = true;
+	}
+
+	inline auto get_scroll_value() -> float
+	{
+		return fabsf(_scroll_value-_scroll_max);
+	}
+
 private:
+	ImVec2 m_consolesize = ImVec2(400, 200);
+
+	size_t m_max_logs = 160;
+	char m_inputbuf[256] = { NULL };
+	std::vector<std::string> m_logs;
+
 	auto setup_style() -> void;
 	auto setup_colors() -> void;
-
 
 	ImGuiStyle        _style;
 	ImVec4			  background = ImVec4(0.02f, 0.f, 0.05f, 0.4f);
 	ImVec4			  accent = ImVec4(0.f, 0.6f, 1.0f, 1.f);
-	bool              _visible = true;
+
 	bool old_menu_visible = false;
 	bool _hidingcursor = false;
+	bool _visible = true;
+	bool _scroll_to_bottom = true;
+	float _scroll_value = 1.f;
+	float _scroll_max = 1.f;
+	bool _initialized_console = false;
 
 	std::vector<std::string> config_names;
 	std::vector<std::string> item_ids;

@@ -24,6 +24,7 @@ class UStreamlineLibraryDLSSG final : public UBlueprintFunctionLibrary
 public:
 	static EUStreamlineDLSSGMode GetDefaultDLSSGMode();
 	static int32 GetDLSSGFrames();
+	static void GetDLSSGFrameTiming(float* FrameRateInHertz, int32* FramesPresented);
 	static void GetDLSSGMinimumDriverVersion(int32* MinDriverVersionMajor, int32* MinDriverVersionMinor);
 	static EUStreamlineDLSSGMode GetDLSSGMode();
 	static void GetDLSSGSupportedFramesRange(int32* MinFrames, int32* MaxFrames);

@@ -26,7 +26,7 @@ public:
 	class FString                                 DataName;                                          // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          IsFind;                                            // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32F7[0x7];                                     // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3129[0x7];                                     // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSBulletDataMain                       BulletData;                                        // 0x0020(0x02C0)(Parm, OutParm, HasGetValueTypeHash)
 };
 static_assert(alignof(OnlyData_C_GetCommonBulletData) == 0x000008, "Wrong alignment on OnlyData_C_GetCommonBulletData");
@@ -44,7 +44,7 @@ public:
 	class FString                                 DataName;                                          // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          IsFind;                                            // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32F8[0x3];                                     // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_312A[0x3];                                     // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSHitEffect                            HitData;                                           // 0x001C(0x00A0)(Parm, OutParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x00BC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSHitEffect                            CallFunc_GetDataTableRowFromName_OutRow;           // 0x00C8(0x00A0)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -61,29 +61,29 @@ static_assert(offsetof(OnlyData_C_GetCommonHitData, CallFunc_GetDataTableRowFrom
 static_assert(offsetof(OnlyData_C_GetCommonHitData, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000168, "Member 'OnlyData_C_GetCommonHitData::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
 
 // Function OnlyData.OnlyData_C.GetCommonNewBulletData
-// 0x0E08 (0x0E08 - 0x0000)
+// 0x0E28 (0x0E28 - 0x0000)
 struct OnlyData_C_GetCommonNewBulletData final
 {
 public:
 	class FString                                 DataName;                                          // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          IsFind;                                            // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32F9[0x7];                                     // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSReBulletDataMain                     BulletData;                                        // 0x0020(0x06E8)(Parm, OutParm, HasGetValueTypeHash)
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0708(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_32FA[0x4];                                     // 0x0714(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSReBulletDataMain                     CallFunc_GetDataTableRowFromName_OutRow;           // 0x0718(0x06E8)(HasGetValueTypeHash)
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0E00(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_312B[0x7];                                     // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSReBulletDataMain                     BulletData;                                        // 0x0020(0x06F8)(Parm, OutParm, HasGetValueTypeHash)
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0718(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_312C[0x4];                                     // 0x0724(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSReBulletDataMain                     CallFunc_GetDataTableRowFromName_OutRow;           // 0x0728(0x06F8)(HasGetValueTypeHash)
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0E20(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(OnlyData_C_GetCommonNewBulletData) == 0x000008, "Wrong alignment on OnlyData_C_GetCommonNewBulletData");
-static_assert(sizeof(OnlyData_C_GetCommonNewBulletData) == 0x000E08, "Wrong size on OnlyData_C_GetCommonNewBulletData");
+static_assert(sizeof(OnlyData_C_GetCommonNewBulletData) == 0x000E28, "Wrong size on OnlyData_C_GetCommonNewBulletData");
 static_assert(offsetof(OnlyData_C_GetCommonNewBulletData, DataName) == 0x000000, "Member 'OnlyData_C_GetCommonNewBulletData::DataName' has a wrong offset!");
 static_assert(offsetof(OnlyData_C_GetCommonNewBulletData, __WorldContext) == 0x000010, "Member 'OnlyData_C_GetCommonNewBulletData::__WorldContext' has a wrong offset!");
 static_assert(offsetof(OnlyData_C_GetCommonNewBulletData, IsFind) == 0x000018, "Member 'OnlyData_C_GetCommonNewBulletData::IsFind' has a wrong offset!");
 static_assert(offsetof(OnlyData_C_GetCommonNewBulletData, BulletData) == 0x000020, "Member 'OnlyData_C_GetCommonNewBulletData::BulletData' has a wrong offset!");
-static_assert(offsetof(OnlyData_C_GetCommonNewBulletData, CallFunc_Conv_StringToName_ReturnValue) == 0x000708, "Member 'OnlyData_C_GetCommonNewBulletData::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
-static_assert(offsetof(OnlyData_C_GetCommonNewBulletData, CallFunc_GetDataTableRowFromName_OutRow) == 0x000718, "Member 'OnlyData_C_GetCommonNewBulletData::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
-static_assert(offsetof(OnlyData_C_GetCommonNewBulletData, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000E00, "Member 'OnlyData_C_GetCommonNewBulletData::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(OnlyData_C_GetCommonNewBulletData, CallFunc_Conv_StringToName_ReturnValue) == 0x000718, "Member 'OnlyData_C_GetCommonNewBulletData::CallFunc_Conv_StringToName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(OnlyData_C_GetCommonNewBulletData, CallFunc_GetDataTableRowFromName_OutRow) == 0x000728, "Member 'OnlyData_C_GetCommonNewBulletData::CallFunc_GetDataTableRowFromName_OutRow' has a wrong offset!");
+static_assert(offsetof(OnlyData_C_GetCommonNewBulletData, CallFunc_GetDataTableRowFromName_ReturnValue) == 0x000E20, "Member 'OnlyData_C_GetCommonNewBulletData::CallFunc_GetDataTableRowFromName_ReturnValue' has a wrong offset!");
 
 }
 

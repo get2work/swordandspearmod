@@ -37,27 +37,17 @@ void UGA_Role_FixHook_C::ExecuteUbergraph_GA_Role_FixHook(int32 EntryPoint)
 }
 
 
-// Function GA_Role_FixHook.GA_Role_FixHook_C.MovementModeChange
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class ACharacter*                       Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// EMovementMode                           PrevMovementMode                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// uint8                                   PreviousCustomMode                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// Function GA_Role_FixHook.GA_Role_FixHook_C.K2_ActivateAbility
+// (Event, Protected, BlueprintEvent)
 
-void UGA_Role_FixHook_C::MovementModeChange(class ACharacter* Character, EMovementMode PrevMovementMode, uint8 PreviousCustomMode)
+void UGA_Role_FixHook_C::K2_ActivateAbility()
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Role_FixHook_C", "MovementModeChange");
+		Func = Class->GetFunction("GA_Role_FixHook_C", "K2_ActivateAbility");
 
-	Params::GA_Role_FixHook_C_MovementModeChange Parms{};
-
-	Parms.Character = Character;
-	Parms.PrevMovementMode = PrevMovementMode;
-	Parms.PreviousCustomMode = PreviousCustomMode;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -81,87 +71,27 @@ void UGA_Role_FixHook_C::K2_OnEndAbility(bool bWasCancelled)
 }
 
 
-// Function GA_Role_FixHook.GA_Role_FixHook_C.K2_ActivateAbility
-// (Event, Protected, BlueprintEvent)
-
-void UGA_Role_FixHook_C::K2_ActivateAbility()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Role_FixHook_C", "K2_ActivateAbility");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function GA_Role_FixHook.GA_Role_FixHook_C.OnCompleted_5D118C384AE61F1C80292E816508B9E5
+// Function GA_Role_FixHook.GA_Role_FixHook_C.MovementModeChange
 // (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class ACharacter*                       Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EMovementMode                           PrevMovementMode                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// uint8                                   PreviousCustomMode                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UGA_Role_FixHook_C::OnCompleted_5D118C384AE61F1C80292E816508B9E5()
+void UGA_Role_FixHook_C::MovementModeChange(class ACharacter* Character, EMovementMode PrevMovementMode, uint8 PreviousCustomMode)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Role_FixHook_C", "OnCompleted_5D118C384AE61F1C80292E816508B9E5");
+		Func = Class->GetFunction("GA_Role_FixHook_C", "MovementModeChange");
 
-	UObject::ProcessEvent(Func, nullptr);
-}
+	Params::GA_Role_FixHook_C_MovementModeChange Parms{};
 
+	Parms.Character = Character;
+	Parms.PrevMovementMode = PrevMovementMode;
+	Parms.PreviousCustomMode = PreviousCustomMode;
 
-// Function GA_Role_FixHook.GA_Role_FixHook_C.OnBlendOut_5D118C384AE61F1C80292E816508B9E5
-// (BlueprintCallable, BlueprintEvent)
-
-void UGA_Role_FixHook_C::OnBlendOut_5D118C384AE61F1C80292E816508B9E5()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Role_FixHook_C", "OnBlendOut_5D118C384AE61F1C80292E816508B9E5");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function GA_Role_FixHook.GA_Role_FixHook_C.OnInterrupted_5D118C384AE61F1C80292E816508B9E5
-// (BlueprintCallable, BlueprintEvent)
-
-void UGA_Role_FixHook_C::OnInterrupted_5D118C384AE61F1C80292E816508B9E5()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Role_FixHook_C", "OnInterrupted_5D118C384AE61F1C80292E816508B9E5");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function GA_Role_FixHook.GA_Role_FixHook_C.OnCancelled_5D118C384AE61F1C80292E816508B9E5
-// (BlueprintCallable, BlueprintEvent)
-
-void UGA_Role_FixHook_C::OnCancelled_5D118C384AE61F1C80292E816508B9E5()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Role_FixHook_C", "OnCancelled_5D118C384AE61F1C80292E816508B9E5");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function GA_Role_FixHook.GA_Role_FixHook_C.OnTick_5D118C384AE61F1C80292E816508B9E5
-// (BlueprintCallable, BlueprintEvent)
-
-void UGA_Role_FixHook_C::OnTick_5D118C384AE61F1C80292E816508B9E5()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("GA_Role_FixHook_C", "OnTick_5D118C384AE61F1C80292E816508B9E5");
-
-	UObject::ProcessEvent(Func, nullptr);
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

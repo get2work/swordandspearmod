@@ -38,23 +38,23 @@ public:
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x00A0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_TestSceneLoadServerIp_ReturnValue;        // 0x00B0(0x0010)(ZeroConstructor, UObjectWrapper, HasGetValueTypeHash)
 	bool                                          CallFunc_IsEmpty_ReturnValue;                      // 0x00C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_310E[0x7];                                     // 0x00C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3672[0x7];                                     // 0x00C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_GetCommandLine_ReturnValue;               // 0x00C8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	TArray<class FString>                         CallFunc_ParseIntoArray_ReturnValue;               // 0x00D8(0x0010)(ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_310F[0x4];                                     // 0x00EC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3673[0x4];                                     // 0x00EC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Array_Get_Item;                           // 0x00F0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0100(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_EqualEqual_StrStr_ReturnValue;            // 0x0101(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Array_IsValidIndex_ReturnValue;           // 0x0102(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3110[0x1];                                     // 0x0103(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3674[0x1];                                     // 0x0103(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Conv_StringToInt_ReturnValue;             // 0x0104(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x0108(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_2;                 // 0x0118(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3111[0x4];                                     // 0x011C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3675[0x4];                                     // 0x011C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Conv_IntToString_ReturnValue_1;           // 0x0120(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsNumeric_ReturnValue;                    // 0x0130(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3112[0x3];                                     // 0x0131(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3676[0x3];                                     // 0x0131(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0134(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x0138(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
@@ -109,7 +109,7 @@ struct BP_TestGameMode_C_StreamingCompleted final
 public:
 	class UWorldPartitionSubsystem*               CallFunc_GetWorldSubsystem_ReturnValue;            // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3113[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3677[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTimerHandle                           CallFunc_K2_SetTimer_ReturnValue;                  // 0x0010(0x0008)(NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_TestGameMode_C_StreamingCompleted) == 0x000008, "Wrong alignment on BP_TestGameMode_C_StreamingCompleted");
@@ -124,11 +124,11 @@ struct BP_TestGameMode_C_Get_Player_Starts final
 {
 public:
 	bool                                          Exist;                                             // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3114[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3678[0x7];                                     // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class APlayerStart*>                   Param_PlayerStarts;                                // 0x0008(0x0010)(Parm, OutParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x001C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3115[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3679[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	TArray<class APlayerStart*>                   CallFunc_GetAllActorsOfClass_OutActors;            // 0x0020(0x0010)(ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue_1;          // 0x0034(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -144,56 +144,56 @@ static_assert(offsetof(BP_TestGameMode_C_Get_Player_Starts, CallFunc_Array_Lengt
 static_assert(offsetof(BP_TestGameMode_C_Get_Player_Starts, CallFunc_EqualEqual_IntInt_ReturnValue_1) == 0x000034, "Member 'BP_TestGameMode_C_Get_Player_Starts::CallFunc_EqualEqual_IntInt_ReturnValue_1' has a wrong offset!");
 
 // Function BP_TestGameMode.BP_TestGameMode_C.CheckStreamingHandler
-// 0x0100 (0x0100 - 0x0000)
+// 0x0150 (0x0150 - 0x0000)
 struct BP_TestGameMode_C_CheckStreamingHandler final
 {
 public:
 	struct FVector                                Location;                                          // 0x0000(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3116[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_367A[0x4];                                     // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x0010(0x0030)(IsPlainOldData, NoDestructor)
 	class AActor*                                 CallFunc_SpawnActorFromClass_ReturnValue;          // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UWorldPartitionSubsystem*               CallFunc_GetWorldSubsystem_ReturnValue;            // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FWorldPartitionStreamingQuerySource    K2Node_MakeStruct_WorldPartitionStreamingQuerySource; // 0x0050(0x0030)()
-	int32                                         CallFunc_IsStreamingCompleted_CellNum;             // 0x0080(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_IsStreamingCompleted_MatchCellNum;        // 0x0084(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsStreamingCompleted_ReturnValue;         // 0x0088(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3117[0x7];                                     // 0x0089(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FWorldPartitionStreamingQuerySource> K2Node_MakeArray_Array;                            // 0x0090(0x0010)(ReferenceParm)
-	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x00A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3118[0x7];                                     // 0x00A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APlayerStart*                           CallFunc_Array_Get_Item;                           // 0x00A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UWorldPartitionStreamingSourceComponent* CallFunc_AddComponentByClass_ReturnValue;          // 0x00B0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class USceneComponent*                        CallFunc_K2_GetRootComponent_ReturnValue;          // 0x00B8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_K2_GetComponentLocation_ReturnValue;      // 0x00C0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3119[0x4];                                     // 0x00CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class USceneComponent*                        CallFunc_AddComponentByClass_ReturnValue_1;        // 0x00D0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x00D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Get_Player_Starts_Exist;                  // 0x00D9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_311A[0x6];                                     // 0x00DA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class APlayerStart*>                   CallFunc_Get_Player_Starts_PlayerStarts;           // 0x00E0(0x0010)(ReferenceParm)
-	bool                                          CallFunc_Not_PreBool_ReturnValue_1;                // 0x00F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FWorldPartitionStreamingQuerySource    K2Node_MakeStruct_WorldPartitionStreamingQuerySource; // 0x0050(0x0080)()
+	int32                                         CallFunc_IsStreamingCompleted_CellNum;             // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_IsStreamingCompleted_MatchCellNum;        // 0x00D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsStreamingCompleted_ReturnValue;         // 0x00D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_367B[0x7];                                     // 0x00D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FWorldPartitionStreamingQuerySource> K2Node_MakeArray_Array;                            // 0x00E0(0x0010)(ReferenceParm)
+	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x00F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_367C[0x7];                                     // 0x00F1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APlayerStart*                           CallFunc_Array_Get_Item;                           // 0x00F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UWorldPartitionStreamingSourceComponent* CallFunc_AddComponentByClass_ReturnValue;          // 0x0100(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USceneComponent*                        CallFunc_K2_GetRootComponent_ReturnValue;          // 0x0108(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_K2_GetComponentLocation_ReturnValue;      // 0x0110(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_367D[0x4];                                     // 0x011C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class USceneComponent*                        CallFunc_AddComponentByClass_ReturnValue_1;        // 0x0120(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0128(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Get_Player_Starts_Exist;                  // 0x0129(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_367E[0x6];                                     // 0x012A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class APlayerStart*>                   CallFunc_Get_Player_Starts_PlayerStarts;           // 0x0130(0x0010)(ReferenceParm)
+	bool                                          CallFunc_Not_PreBool_ReturnValue_1;                // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 static_assert(alignof(BP_TestGameMode_C_CheckStreamingHandler) == 0x000010, "Wrong alignment on BP_TestGameMode_C_CheckStreamingHandler");
-static_assert(sizeof(BP_TestGameMode_C_CheckStreamingHandler) == 0x000100, "Wrong size on BP_TestGameMode_C_CheckStreamingHandler");
+static_assert(sizeof(BP_TestGameMode_C_CheckStreamingHandler) == 0x000150, "Wrong size on BP_TestGameMode_C_CheckStreamingHandler");
 static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, Location) == 0x000000, "Member 'BP_TestGameMode_C_CheckStreamingHandler::Location' has a wrong offset!");
 static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_MakeTransform_ReturnValue) == 0x000010, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_MakeTransform_ReturnValue' has a wrong offset!");
 static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_SpawnActorFromClass_ReturnValue) == 0x000040, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_SpawnActorFromClass_ReturnValue' has a wrong offset!");
 static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_GetWorldSubsystem_ReturnValue) == 0x000048, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_GetWorldSubsystem_ReturnValue' has a wrong offset!");
 static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, K2Node_MakeStruct_WorldPartitionStreamingQuerySource) == 0x000050, "Member 'BP_TestGameMode_C_CheckStreamingHandler::K2Node_MakeStruct_WorldPartitionStreamingQuerySource' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_IsStreamingCompleted_CellNum) == 0x000080, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_IsStreamingCompleted_CellNum' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_IsStreamingCompleted_MatchCellNum) == 0x000084, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_IsStreamingCompleted_MatchCellNum' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_IsStreamingCompleted_ReturnValue) == 0x000088, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_IsStreamingCompleted_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, K2Node_MakeArray_Array) == 0x000090, "Member 'BP_TestGameMode_C_CheckStreamingHandler::K2Node_MakeArray_Array' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_Not_PreBool_ReturnValue) == 0x0000A0, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_Not_PreBool_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_Array_Get_Item) == 0x0000A8, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_Array_Get_Item' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_AddComponentByClass_ReturnValue) == 0x0000B0, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_AddComponentByClass_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_K2_GetRootComponent_ReturnValue) == 0x0000B8, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_K2_GetRootComponent_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_K2_GetComponentLocation_ReturnValue) == 0x0000C0, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_K2_GetComponentLocation_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_AddComponentByClass_ReturnValue_1) == 0x0000D0, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_AddComponentByClass_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_IsValid_ReturnValue) == 0x0000D8, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_Get_Player_Starts_Exist) == 0x0000D9, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_Get_Player_Starts_Exist' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_Get_Player_Starts_PlayerStarts) == 0x0000E0, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_Get_Player_Starts_PlayerStarts' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_Not_PreBool_ReturnValue_1) == 0x0000F0, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_Not_PreBool_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_IsStreamingCompleted_CellNum) == 0x0000D0, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_IsStreamingCompleted_CellNum' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_IsStreamingCompleted_MatchCellNum) == 0x0000D4, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_IsStreamingCompleted_MatchCellNum' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_IsStreamingCompleted_ReturnValue) == 0x0000D8, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_IsStreamingCompleted_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, K2Node_MakeArray_Array) == 0x0000E0, "Member 'BP_TestGameMode_C_CheckStreamingHandler::K2Node_MakeArray_Array' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_Not_PreBool_ReturnValue) == 0x0000F0, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_Not_PreBool_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_Array_Get_Item) == 0x0000F8, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_Array_Get_Item' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_AddComponentByClass_ReturnValue) == 0x000100, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_AddComponentByClass_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_K2_GetRootComponent_ReturnValue) == 0x000108, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_K2_GetRootComponent_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_K2_GetComponentLocation_ReturnValue) == 0x000110, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_K2_GetComponentLocation_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_AddComponentByClass_ReturnValue_1) == 0x000120, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_AddComponentByClass_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_IsValid_ReturnValue) == 0x000128, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_IsValid_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_Get_Player_Starts_Exist) == 0x000129, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_Get_Player_Starts_Exist' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_Get_Player_Starts_PlayerStarts) == 0x000130, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_Get_Player_Starts_PlayerStarts' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_CheckStreamingHandler, CallFunc_Not_PreBool_ReturnValue_1) == 0x000140, "Member 'BP_TestGameMode_C_CheckStreamingHandler::CallFunc_Not_PreBool_ReturnValue_1' has a wrong offset!");
 
 // Function BP_TestGameMode.BP_TestGameMode_C.Check
 // 0x0018 (0x0018 - 0x0000)
@@ -202,7 +202,7 @@ struct BP_TestGameMode_C_Check final
 public:
 	class UWorldPartitionSubsystem*               CallFunc_GetWorldSubsystem_ReturnValue;            // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_311B[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_367F[0x7];                                     // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTimerHandle                           CallFunc_K2_SetTimer_ReturnValue;                  // 0x0010(0x0008)(NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_TestGameMode_C_Check) == 0x000008, "Wrong alignment on BP_TestGameMode_C_Check");
@@ -228,7 +228,7 @@ struct BP_TestGameMode_C_LoginServerStatusResponse final
 {
 public:
 	bool                                          Success;                                           // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_311C[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3680[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Code;                                              // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 Data;                                              // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 };
@@ -244,7 +244,7 @@ struct BP_TestGameMode_C_ApiServereStatusResponse final
 {
 public:
 	bool                                          Success;                                           // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_311D[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3681[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Code;                                              // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 Data;                                              // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 };
@@ -255,171 +255,171 @@ static_assert(offsetof(BP_TestGameMode_C_ApiServereStatusResponse, Code) == 0x00
 static_assert(offsetof(BP_TestGameMode_C_ApiServereStatusResponse, Data) == 0x000008, "Member 'BP_TestGameMode_C_ApiServereStatusResponse::Data' has a wrong offset!");
 
 // Function BP_TestGameMode.BP_TestGameMode_C.ExecuteUbergraph_BP_TestGameMode
-// 0x03C0 (0x03C0 - 0x0000)
+// 0x03E8 (0x03E8 - 0x0000)
 struct BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(bool Success, int32 Code, const class FString& Data)> K2Node_CreateDelegate_OutputDelegate;              // 0x0004(0x0014)(ZeroConstructor, NoDestructor)
-	TDelegate<void(bool Success, int32 Code, const class FString& Data)> K2Node_CreateDelegate_OutputDelegate_1;            // 0x0018(0x0014)(ZeroConstructor, NoDestructor)
-	uint8                                         Pad_311E[0x4];                                     // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UGameInstance*                          CallFunc_GetGameInstance_ReturnValue;              // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UGameInstance*                          CallFunc_GetGameInstance_ReturnValue_1;            // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UBP_MainGameInstance_C*                 K2Node_DynamicCast_AsBP_Main_Game_Instance;        // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_311F[0x7];                                     // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UBP_MainGameInstance_C*                 K2Node_DynamicCast_AsBP_Main_Game_Instance_1;      // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x0058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_TestSceneLoadNetMode_ReturnValue;         // 0x0059(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3120[0x6];                                     // 0x005A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class ATsEntityBase_C*>                CallFunc_GetAllActorsOfClass_OutActors;            // 0x0060(0x0010)(ReferenceParm)
-	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3121[0x4];                                     // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_GetCurrentLevelName_ReturnValue;          // 0x0078(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class APlayerStart*>                   CallFunc_GetAllActorsOfClass_OutActors_1;          // 0x0088(0x0010)(ReferenceParm)
-	class UGameInstance*                          CallFunc_GetGameInstance_ReturnValue_2;            // 0x0098(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UGameInstance*                          CallFunc_GetGameInstance_ReturnValue_3;            // 0x00A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UGameInstance*                          CallFunc_GetGameInstance_ReturnValue_4;            // 0x00A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         K2Node_Event_DeltaSeconds;                         // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3122[0x4];                                     // 0x00B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UBP_MainGameInstance_C*                 K2Node_DynamicCast_AsBP_Main_Game_Instance_2;      // 0x00B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_2;                     // 0x00C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_GetCameraLocation_Success;                // 0x00C1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3123[0x2];                                     // 0x00C2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector                                CallFunc_GetCameraLocation_Location;               // 0x00C4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FHitResult                             CallFunc_K2_SetActorLocation_SweepHitResult;       // 0x00D0(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
-	bool                                          CallFunc_K2_SetActorLocation_ReturnValue;          // 0x0164(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsGameInited_ReturnValue;                 // 0x0165(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsGameInited_ReturnValue_1;               // 0x0166(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3124[0x1];                                     // 0x0167(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_GetServerIpAndPort_ServerIp;              // 0x0168(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_GetServerIpAndPort_ApiServerPort;         // 0x0178(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_GetServerIpAndPort_LoginServerPort;       // 0x0188(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TMap<class FString, class FString>            CallFunc_GetDefaultHeader_ReturnValue;             // 0x0198(0x0050)()
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x01E8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x01F8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_Success_1;                      // 0x0208(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3125[0x3];                                     // 0x0209(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         K2Node_CustomEvent_Code_1;                         // 0x020C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 K2Node_CustomEvent_Data_1;                         // 0x0210(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_2;              // 0x0220(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_3;              // 0x0230(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_4;              // 0x0240(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_5;              // 0x0250(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Contains_ReturnValue;                     // 0x0260(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0261(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3126[0x2];                                     // 0x0262(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         ___int_Array_Index_Variable;                       // 0x0264(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class ATsEntityBase_C*                        CallFunc_Array_Get_Item;                           // 0x0268(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class APlayerStart*                           CallFunc_Array_Get_Item_1;                         // 0x0270(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class USceneComponent*                        CallFunc_K2_GetRootComponent_ReturnValue;          // 0x0278(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0280(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_K2_GetComponentLocation_ReturnValue;      // 0x0284(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0290(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3127[0x7];                                     // 0x0291(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_GetServerIpAndPort_ServerIp_1;            // 0x0298(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_GetServerIpAndPort_ApiServerPort_1;       // 0x02A8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_GetServerIpAndPort_LoginServerPort_1;     // 0x02B8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TMap<class FString, class FString>            CallFunc_GetDefaultHeader_ReturnValue_1;           // 0x02C8(0x0050)()
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_6;              // 0x0318(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_7;              // 0x0328(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          K2Node_CustomEvent_Success;                        // 0x0338(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3128[0x3];                                     // 0x0339(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         K2Node_CustomEvent_Code;                           // 0x033C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 K2Node_CustomEvent_Data;                           // 0x0340(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_8;              // 0x0350(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_9;              // 0x0360(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_10;             // 0x0370(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Contains_ReturnValue_1;                   // 0x0380(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3129[0x7];                                     // 0x0381(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_11;             // 0x0388(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_12;             // 0x0398(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Contains_ReturnValue_2;                   // 0x03A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue_1;          // 0x03A9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_BoolBool_ReturnValue;          // 0x03AA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_BoolBool_ReturnValue_1;        // 0x03AB(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x03AC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_BoolBool_ReturnValue_2;        // 0x03AD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_312A[0x2];                                     // 0x03AE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         ___int_Loop_Counter_Variable;                      // 0x03B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x03B4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_312B[0x3];                                     // 0x03B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x03B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3682[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void(bool Success, int32 Code, const class FString& Data)> K2Node_CreateDelegate_OutputDelegate;              // 0x0008(0x0028)(ZeroConstructor)
+	TDelegate<void(bool Success, int32 Code, const class FString& Data)> K2Node_CreateDelegate_OutputDelegate_1;            // 0x0030(0x0028)(ZeroConstructor)
+	class UGameInstance*                          CallFunc_GetGameInstance_ReturnValue;              // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UGameInstance*                          CallFunc_GetGameInstance_ReturnValue_1;            // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UBP_MainGameInstance_C*                 K2Node_DynamicCast_AsBP_Main_Game_Instance;        // 0x0068(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3683[0x7];                                     // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UBP_MainGameInstance_C*                 K2Node_DynamicCast_AsBP_Main_Game_Instance_1;      // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_TestSceneLoadNetMode_ReturnValue;         // 0x0081(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3684[0x6];                                     // 0x0082(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class ATsEntityBase_C*>                CallFunc_GetAllActorsOfClass_OutActors;            // 0x0088(0x0010)(ReferenceParm)
+	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0098(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3685[0x4];                                     // 0x009C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_GetCurrentLevelName_ReturnValue;          // 0x00A0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	TArray<class APlayerStart*>                   CallFunc_GetAllActorsOfClass_OutActors_1;          // 0x00B0(0x0010)(ReferenceParm)
+	class UGameInstance*                          CallFunc_GetGameInstance_ReturnValue_2;            // 0x00C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UGameInstance*                          CallFunc_GetGameInstance_ReturnValue_3;            // 0x00C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UGameInstance*                          CallFunc_GetGameInstance_ReturnValue_4;            // 0x00D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         K2Node_Event_DeltaSeconds;                         // 0x00D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3686[0x4];                                     // 0x00DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UBP_MainGameInstance_C*                 K2Node_DynamicCast_AsBP_Main_Game_Instance_2;      // 0x00E0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_2;                     // 0x00E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_GetCameraLocation_Success;                // 0x00E9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3687[0x2];                                     // 0x00EA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FVector                                CallFunc_GetCameraLocation_Location;               // 0x00EC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FHitResult                             CallFunc_K2_SetActorLocation_SweepHitResult;       // 0x00F8(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
+	bool                                          CallFunc_K2_SetActorLocation_ReturnValue;          // 0x018C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsGameInited_ReturnValue;                 // 0x018D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsGameInited_ReturnValue_1;               // 0x018E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3688[0x1];                                     // 0x018F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_GetServerIpAndPort_ServerIp;              // 0x0190(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_GetServerIpAndPort_ApiServerPort;         // 0x01A0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_GetServerIpAndPort_LoginServerPort;       // 0x01B0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	TMap<class FString, class FString>            CallFunc_GetDefaultHeader_ReturnValue;             // 0x01C0(0x0050)()
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0210(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x0220(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_Success_1;                      // 0x0230(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3689[0x3];                                     // 0x0231(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         K2Node_CustomEvent_Code_1;                         // 0x0234(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 K2Node_CustomEvent_Data_1;                         // 0x0238(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_2;              // 0x0248(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_3;              // 0x0258(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_4;              // 0x0268(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_5;              // 0x0278(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Contains_ReturnValue;                     // 0x0288(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0289(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_368A[0x2];                                     // 0x028A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         ___int_Array_Index_Variable;                       // 0x028C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class ATsEntityBase_C*                        CallFunc_Array_Get_Item;                           // 0x0290(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APlayerStart*                           CallFunc_Array_Get_Item_1;                         // 0x0298(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USceneComponent*                        CallFunc_K2_GetRootComponent_ReturnValue;          // 0x02A0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x02A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_K2_GetComponentLocation_ReturnValue;      // 0x02AC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x02B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_368B[0x7];                                     // 0x02B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_GetServerIpAndPort_ServerIp_1;            // 0x02C0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_GetServerIpAndPort_ApiServerPort_1;       // 0x02D0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_GetServerIpAndPort_LoginServerPort_1;     // 0x02E0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	TMap<class FString, class FString>            CallFunc_GetDefaultHeader_ReturnValue_1;           // 0x02F0(0x0050)()
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_6;              // 0x0340(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_7;              // 0x0350(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	bool                                          K2Node_CustomEvent_Success;                        // 0x0360(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_368C[0x3];                                     // 0x0361(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         K2Node_CustomEvent_Code;                           // 0x0364(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 K2Node_CustomEvent_Data;                           // 0x0368(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_8;              // 0x0378(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_9;              // 0x0388(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_10;             // 0x0398(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Contains_ReturnValue_1;                   // 0x03A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_368D[0x7];                                     // 0x03A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_11;             // 0x03B0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_12;             // 0x03C0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Contains_ReturnValue_2;                   // 0x03D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue_1;          // 0x03D1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_BoolBool_ReturnValue;          // 0x03D2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_BoolBool_ReturnValue_1;        // 0x03D3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x03D4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_BoolBool_ReturnValue_2;        // 0x03D5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_368E[0x2];                                     // 0x03D6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         ___int_Loop_Counter_Variable;                      // 0x03D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x03DC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_368F[0x3];                                     // 0x03DD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x03E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode) == 0x000008, "Wrong alignment on BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode");
-static_assert(sizeof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode) == 0x0003C0, "Wrong size on BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode");
+static_assert(sizeof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode) == 0x0003E8, "Wrong size on BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode");
 static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, EntryPoint) == 0x000000, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::EntryPoint' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CreateDelegate_OutputDelegate) == 0x000004, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CreateDelegate_OutputDelegate' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CreateDelegate_OutputDelegate_1) == 0x000018, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CreateDelegate_OutputDelegate_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetGameInstance_ReturnValue) == 0x000030, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetGameInstance_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetGameInstance_ReturnValue_1) == 0x000038, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetGameInstance_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_AsBP_Main_Game_Instance) == 0x000040, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_AsBP_Main_Game_Instance' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_bSuccess) == 0x000048, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_bSuccess' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_AsBP_Main_Game_Instance_1) == 0x000050, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_AsBP_Main_Game_Instance_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_bSuccess_1) == 0x000058, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_bSuccess_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_TestSceneLoadNetMode_ReturnValue) == 0x000059, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_TestSceneLoadNetMode_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetAllActorsOfClass_OutActors) == 0x000060, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetAllActorsOfClass_OutActors' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Array_Length_ReturnValue) == 0x000070, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Array_Length_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetCurrentLevelName_ReturnValue) == 0x000078, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetCurrentLevelName_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetAllActorsOfClass_OutActors_1) == 0x000088, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetAllActorsOfClass_OutActors_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetGameInstance_ReturnValue_2) == 0x000098, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetGameInstance_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetGameInstance_ReturnValue_3) == 0x0000A0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetGameInstance_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetGameInstance_ReturnValue_4) == 0x0000A8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetGameInstance_ReturnValue_4' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_Event_DeltaSeconds) == 0x0000B0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_Event_DeltaSeconds' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_AsBP_Main_Game_Instance_2) == 0x0000B8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_AsBP_Main_Game_Instance_2' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_bSuccess_2) == 0x0000C0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_bSuccess_2' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetCameraLocation_Success) == 0x0000C1, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetCameraLocation_Success' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetCameraLocation_Location) == 0x0000C4, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetCameraLocation_Location' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_K2_SetActorLocation_SweepHitResult) == 0x0000D0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_K2_SetActorLocation_SweepHitResult' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_K2_SetActorLocation_ReturnValue) == 0x000164, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_K2_SetActorLocation_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_IsGameInited_ReturnValue) == 0x000165, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_IsGameInited_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_IsGameInited_ReturnValue_1) == 0x000166, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_IsGameInited_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_ServerIp) == 0x000168, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_ServerIp' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_ApiServerPort) == 0x000178, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_ApiServerPort' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_LoginServerPort) == 0x000188, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_LoginServerPort' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetDefaultHeader_ReturnValue) == 0x000198, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetDefaultHeader_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue) == 0x0001E8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_1) == 0x0001F8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Success_1) == 0x000208, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Success_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Code_1) == 0x00020C, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Code_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Data_1) == 0x000210, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Data_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_2) == 0x000220, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_3) == 0x000230, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_3' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_4) == 0x000240, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_4' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_5) == 0x000250, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_5' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Contains_ReturnValue) == 0x000260, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Contains_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_EqualEqual_IntInt_ReturnValue) == 0x000261, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_EqualEqual_IntInt_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, ___int_Array_Index_Variable) == 0x000264, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::___int_Array_Index_Variable' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Array_Get_Item) == 0x000268, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Array_Get_Item' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Array_Get_Item_1) == 0x000270, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Array_Get_Item_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_K2_GetRootComponent_ReturnValue) == 0x000278, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_K2_GetRootComponent_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Array_Length_ReturnValue_1) == 0x000280, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Array_Length_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_K2_GetComponentLocation_ReturnValue) == 0x000284, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_K2_GetComponentLocation_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Greater_IntInt_ReturnValue) == 0x000290, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Greater_IntInt_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_ServerIp_1) == 0x000298, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_ServerIp_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_ApiServerPort_1) == 0x0002A8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_ApiServerPort_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_LoginServerPort_1) == 0x0002B8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_LoginServerPort_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetDefaultHeader_ReturnValue_1) == 0x0002C8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetDefaultHeader_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_6) == 0x000318, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_6' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_7) == 0x000328, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_7' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Success) == 0x000338, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Success' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Code) == 0x00033C, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Code' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Data) == 0x000340, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Data' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_8) == 0x000350, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_8' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_9) == 0x000360, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_9' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_10) == 0x000370, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_10' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Contains_ReturnValue_1) == 0x000380, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Contains_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_11) == 0x000388, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_11' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_12) == 0x000398, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_12' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Contains_ReturnValue_2) == 0x0003A8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Contains_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_EqualEqual_IntInt_ReturnValue_1) == 0x0003A9, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_EqualEqual_IntInt_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_EqualEqual_BoolBool_ReturnValue) == 0x0003AA, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_EqualEqual_BoolBool_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_EqualEqual_BoolBool_ReturnValue_1) == 0x0003AB, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_EqualEqual_BoolBool_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_BooleanAND_ReturnValue) == 0x0003AC, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_BooleanAND_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_EqualEqual_BoolBool_ReturnValue_2) == 0x0003AD, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_EqualEqual_BoolBool_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, ___int_Loop_Counter_Variable) == 0x0003B0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::___int_Loop_Counter_Variable' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Less_IntInt_ReturnValue) == 0x0003B4, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Less_IntInt_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Add_IntInt_ReturnValue) == 0x0003B8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Add_IntInt_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CreateDelegate_OutputDelegate) == 0x000008, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CreateDelegate_OutputDelegate' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CreateDelegate_OutputDelegate_1) == 0x000030, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CreateDelegate_OutputDelegate_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetGameInstance_ReturnValue) == 0x000058, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetGameInstance_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetGameInstance_ReturnValue_1) == 0x000060, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetGameInstance_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_AsBP_Main_Game_Instance) == 0x000068, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_AsBP_Main_Game_Instance' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_bSuccess) == 0x000070, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_bSuccess' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_AsBP_Main_Game_Instance_1) == 0x000078, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_AsBP_Main_Game_Instance_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_bSuccess_1) == 0x000080, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_bSuccess_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_TestSceneLoadNetMode_ReturnValue) == 0x000081, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_TestSceneLoadNetMode_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetAllActorsOfClass_OutActors) == 0x000088, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetAllActorsOfClass_OutActors' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Array_Length_ReturnValue) == 0x000098, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Array_Length_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetCurrentLevelName_ReturnValue) == 0x0000A0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetCurrentLevelName_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetAllActorsOfClass_OutActors_1) == 0x0000B0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetAllActorsOfClass_OutActors_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetGameInstance_ReturnValue_2) == 0x0000C0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetGameInstance_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetGameInstance_ReturnValue_3) == 0x0000C8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetGameInstance_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetGameInstance_ReturnValue_4) == 0x0000D0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetGameInstance_ReturnValue_4' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_Event_DeltaSeconds) == 0x0000D8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_Event_DeltaSeconds' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_AsBP_Main_Game_Instance_2) == 0x0000E0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_AsBP_Main_Game_Instance_2' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_DynamicCast_bSuccess_2) == 0x0000E8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_DynamicCast_bSuccess_2' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetCameraLocation_Success) == 0x0000E9, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetCameraLocation_Success' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetCameraLocation_Location) == 0x0000EC, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetCameraLocation_Location' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_K2_SetActorLocation_SweepHitResult) == 0x0000F8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_K2_SetActorLocation_SweepHitResult' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_K2_SetActorLocation_ReturnValue) == 0x00018C, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_K2_SetActorLocation_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_IsGameInited_ReturnValue) == 0x00018D, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_IsGameInited_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_IsGameInited_ReturnValue_1) == 0x00018E, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_IsGameInited_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_ServerIp) == 0x000190, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_ServerIp' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_ApiServerPort) == 0x0001A0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_ApiServerPort' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_LoginServerPort) == 0x0001B0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_LoginServerPort' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetDefaultHeader_ReturnValue) == 0x0001C0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetDefaultHeader_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue) == 0x000210, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_1) == 0x000220, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Success_1) == 0x000230, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Success_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Code_1) == 0x000234, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Code_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Data_1) == 0x000238, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Data_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_2) == 0x000248, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_3) == 0x000258, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_3' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_4) == 0x000268, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_4' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_5) == 0x000278, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_5' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Contains_ReturnValue) == 0x000288, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Contains_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_EqualEqual_IntInt_ReturnValue) == 0x000289, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_EqualEqual_IntInt_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, ___int_Array_Index_Variable) == 0x00028C, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::___int_Array_Index_Variable' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Array_Get_Item) == 0x000290, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Array_Get_Item' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Array_Get_Item_1) == 0x000298, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Array_Get_Item_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_K2_GetRootComponent_ReturnValue) == 0x0002A0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_K2_GetRootComponent_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Array_Length_ReturnValue_1) == 0x0002A8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Array_Length_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_K2_GetComponentLocation_ReturnValue) == 0x0002AC, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_K2_GetComponentLocation_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Greater_IntInt_ReturnValue) == 0x0002B8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Greater_IntInt_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_ServerIp_1) == 0x0002C0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_ServerIp_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_ApiServerPort_1) == 0x0002D0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_ApiServerPort_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetServerIpAndPort_LoginServerPort_1) == 0x0002E0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetServerIpAndPort_LoginServerPort_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_GetDefaultHeader_ReturnValue_1) == 0x0002F0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_GetDefaultHeader_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_6) == 0x000340, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_6' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_7) == 0x000350, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_7' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Success) == 0x000360, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Success' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Code) == 0x000364, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Code' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, K2Node_CustomEvent_Data) == 0x000368, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::K2Node_CustomEvent_Data' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_8) == 0x000378, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_8' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_9) == 0x000388, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_9' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_10) == 0x000398, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_10' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Contains_ReturnValue_1) == 0x0003A8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Contains_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_11) == 0x0003B0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_11' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Concat_StrStr_ReturnValue_12) == 0x0003C0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Concat_StrStr_ReturnValue_12' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Contains_ReturnValue_2) == 0x0003D0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Contains_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_EqualEqual_IntInt_ReturnValue_1) == 0x0003D1, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_EqualEqual_IntInt_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_EqualEqual_BoolBool_ReturnValue) == 0x0003D2, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_EqualEqual_BoolBool_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_EqualEqual_BoolBool_ReturnValue_1) == 0x0003D3, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_EqualEqual_BoolBool_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_BooleanAND_ReturnValue) == 0x0003D4, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_BooleanAND_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_EqualEqual_BoolBool_ReturnValue_2) == 0x0003D5, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_EqualEqual_BoolBool_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, ___int_Loop_Counter_Variable) == 0x0003D8, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::___int_Loop_Counter_Variable' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Less_IntInt_ReturnValue) == 0x0003DC, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Less_IntInt_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode, CallFunc_Add_IntInt_ReturnValue) == 0x0003E0, "Member 'BP_TestGameMode_C_ExecuteUbergraph_BP_TestGameMode::CallFunc_Add_IntInt_ReturnValue' has a wrong offset!");
 
 }
 

@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "SGIData_structs.hpp"
 #include "SPOICloudParameters_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
+#include "SGIData_structs.hpp"
 #include "SAnomaliesParameters_structs.hpp"
 #include "SCloudParameters_structs.hpp"
 
@@ -27,14 +27,14 @@ struct BP_CloudPrefab_C_ExecuteUbergraph_BP_CloudPrefab final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_29FE[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2967[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTimerHandle                           CallFunc_K2_SetTimer_ReturnValue;                  // 0x0008(0x0008)(NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_29FF[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2968[0x7];                                     // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 CallFunc_GetParentActor_ReturnValue;               // 0x0018(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class ABP_Clouds_C*                           K2Node_DynamicCast_AsBP_Clouds;                    // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A00[0x3];                                     // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2969[0x3];                                     // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_SelectFloat_ReturnValue;                  // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         K2Node_Event_DeltaSeconds_1;                       // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         K2Node_Event_DeltaSeconds;                         // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -42,19 +42,19 @@ public:
 	class UMaterialInstanceDynamic*               CallFunc_Array_Get_Item_1;                         // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x0049(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A01[0x6];                                     // 0x004A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_296A[0x6];                                     // 0x004A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInstanceDynamic*               CallFunc_Array_Get_Item_2;                         // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInstanceDynamic*               CallFunc_Array_Get_Item_3;                         // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue_3;                    // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue_4;                    // 0x0061(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A02[0x6];                                     // 0x0062(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_296B[0x6];                                     // 0x0062(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInstanceDynamic*               CallFunc_Array_Get_Item_4;                         // 0x0068(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Timer_time;                               // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Timer_Stop;                               // 0x0074(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A03[0x3];                                     // 0x0075(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_296C[0x3];                                     // 0x0075(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0078(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x007C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A04[0x3];                                     // 0x007D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_296D[0x3];                                     // 0x007D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_MultiplyMultiply_FloatFloat_ReturnValue;  // 0x0080(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_CloudPrefab_C_ExecuteUbergraph_BP_CloudPrefab) == 0x000008, "Wrong alignment on BP_CloudPrefab_C_ExecuteUbergraph_BP_CloudPrefab");
@@ -115,27 +115,26 @@ public:
 	TArray<class UStaticMeshComponent*>           CallFunc_K2_GetComponentsByClass_ReturnValue;      // 0x0008(0x0010)(ReferenceParm, ContainsInstancedReference)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x001C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A05[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_RandomFloatInRange_ReturnValue;           // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2A06[0x4];                                     // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInstanceDynamic*>       K2Node_MakeArray_Array;                            // 0x0028(0x0010)(ReferenceParm)
-	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x003C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A07[0x3];                                     // 0x003D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UStaticMeshComponent*>           K2Node_MakeArray_Array_1;                          // 0x0040(0x0010)(ReferenceParm, ContainsInstancedReference)
-	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue_1;          // 0x0054(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0055(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A08[0x2];                                     // 0x0056(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	class UMaterialInstanceDynamic*               CallFunc_CreateDMI_DMI;                            // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x0061(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A09[0x6];                                     // 0x0062(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class UMaterialInstanceDynamic*               CallFunc_CreateDMI_DMI_1;                          // 0x0068(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UMaterialInstanceDynamic*               CallFunc_CreateDMI_DMI_2;                          // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         ___int_Array_Index_Variable;                       // 0x0078(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2A0A[0x4];                                     // 0x007C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UStaticMeshComponent*                   CallFunc_Array_Get_Item;                           // 0x0080(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_296E[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class UMaterialInstanceDynamic*>       K2Node_MakeArray_Array;                            // 0x0020(0x0010)(ReferenceParm)
+	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0034(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_296F[0x3];                                     // 0x0035(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class UStaticMeshComponent*>           K2Node_MakeArray_Array_1;                          // 0x0038(0x0010)(ReferenceParm, ContainsInstancedReference)
+	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue_1;          // 0x004C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2970[0x3];                                     // 0x004D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         ___int_Array_Index_Variable;                       // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_2971[0x4];                                     // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UStaticMeshComponent*                   CallFunc_Array_Get_Item;                           // 0x0058(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0061(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2972[0x6];                                     // 0x0062(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class UMaterialInstanceDynamic*               CallFunc_CreateDMI_DMI;                            // 0x0068(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UMaterialInstanceDynamic*               CallFunc_CreateDMI_DMI_1;                          // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x0078(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2973[0x7];                                     // 0x0079(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UMaterialInstanceDynamic*               CallFunc_CreateDMI_DMI_2;                          // 0x0080(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_CloudPrefab_C_UserConstructionScript) == 0x000008, "Wrong alignment on BP_CloudPrefab_C_UserConstructionScript");
 static_assert(sizeof(BP_CloudPrefab_C_UserConstructionScript) == 0x000088, "Wrong size on BP_CloudPrefab_C_UserConstructionScript");
@@ -144,21 +143,20 @@ static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_Add_Int
 static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_K2_GetComponentsByClass_ReturnValue) == 0x000008, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_K2_GetComponentsByClass_ReturnValue' has a wrong offset!");
 static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_Array_Length_ReturnValue) == 0x000018, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_Array_Length_ReturnValue' has a wrong offset!");
 static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_Less_IntInt_ReturnValue) == 0x00001C, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_Less_IntInt_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_RandomFloatInRange_ReturnValue) == 0x000020, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_RandomFloatInRange_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, K2Node_MakeArray_Array) == 0x000028, "Member 'BP_CloudPrefab_C_UserConstructionScript::K2Node_MakeArray_Array' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_Array_Length_ReturnValue_1) == 0x000038, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_Array_Length_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_EqualEqual_IntInt_ReturnValue) == 0x00003C, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_EqualEqual_IntInt_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, K2Node_MakeArray_Array_1) == 0x000040, "Member 'BP_CloudPrefab_C_UserConstructionScript::K2Node_MakeArray_Array_1' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_Array_Length_ReturnValue_2) == 0x000050, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_Array_Length_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_EqualEqual_IntInt_ReturnValue_1) == 0x000054, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_EqualEqual_IntInt_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_IsValid_ReturnValue) == 0x000055, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_CreateDMI_DMI) == 0x000058, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_CreateDMI_DMI' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_IsValid_ReturnValue_1) == 0x000060, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_IsValid_ReturnValue_2) == 0x000061, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_IsValid_ReturnValue_2' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_CreateDMI_DMI_1) == 0x000068, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_CreateDMI_DMI_1' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_CreateDMI_DMI_2) == 0x000070, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_CreateDMI_DMI_2' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, ___int_Array_Index_Variable) == 0x000078, "Member 'BP_CloudPrefab_C_UserConstructionScript::___int_Array_Index_Variable' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_Array_Get_Item) == 0x000080, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_Array_Get_Item' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, K2Node_MakeArray_Array) == 0x000020, "Member 'BP_CloudPrefab_C_UserConstructionScript::K2Node_MakeArray_Array' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_Array_Length_ReturnValue_1) == 0x000030, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_Array_Length_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_EqualEqual_IntInt_ReturnValue) == 0x000034, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_EqualEqual_IntInt_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, K2Node_MakeArray_Array_1) == 0x000038, "Member 'BP_CloudPrefab_C_UserConstructionScript::K2Node_MakeArray_Array_1' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_Array_Length_ReturnValue_2) == 0x000048, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_Array_Length_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_EqualEqual_IntInt_ReturnValue_1) == 0x00004C, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_EqualEqual_IntInt_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, ___int_Array_Index_Variable) == 0x000050, "Member 'BP_CloudPrefab_C_UserConstructionScript::___int_Array_Index_Variable' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_Array_Get_Item) == 0x000058, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_Array_Get_Item' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_IsValid_ReturnValue) == 0x000060, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_IsValid_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_IsValid_ReturnValue_1) == 0x000061, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_CreateDMI_DMI) == 0x000068, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_CreateDMI_DMI' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_CreateDMI_DMI_1) == 0x000070, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_CreateDMI_DMI_1' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_IsValid_ReturnValue_2) == 0x000078, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_IsValid_ReturnValue_2' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_UserConstructionScript, CallFunc_CreateDMI_DMI_2) == 0x000080, "Member 'BP_CloudPrefab_C_UserConstructionScript::CallFunc_CreateDMI_DMI_2' has a wrong offset!");
 
 // Function BP_CloudPrefab.BP_CloudPrefab_C.AddCloudRotation
 // 0x01F4 (0x01F4 - 0x0000)
@@ -167,7 +165,7 @@ struct BP_CloudPrefab_C_AddCloudRotation final
 public:
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue;          // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A0B[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2974[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FRotator                               CallFunc_MakeRotator_ReturnValue;                  // 0x0008(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	struct FHitResult                             CallFunc_K2_AddRelativeRotation_SweepHitResult;    // 0x0014(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_1;        // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -176,7 +174,7 @@ public:
 	struct FRotator                               CallFunc_MakeRotator_ReturnValue_2;                // 0x00BC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x00C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x00C9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A0C[0x2];                                     // 0x00CA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2975[0x2];                                     // 0x00CA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FHitResult                             CallFunc_K2_AddRelativeRotation_SweepHitResult_1;  // 0x00CC(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
 	struct FHitResult                             CallFunc_K2_AddRelativeRotation_SweepHitResult_2;  // 0x0160(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
 };
@@ -201,17 +199,17 @@ struct BP_CloudPrefab_C_Timer final
 {
 public:
 	bool                                          Forward;                                           // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A0D[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2976[0x3];                                     // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         DeltaTime;                                         // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Speed;                                             // 0x0008(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Param_Time;                                        // 0x000C(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Param_Stop;                                        // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          Stoping;                                           // 0x0011(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A0E[0x2];                                     // 0x0012(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2977[0x2];                                     // 0x0012(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue;          // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GreaterEqual_FloatFloat_ReturnValue;      // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_LessEqual_FloatFloat_ReturnValue;         // 0x0019(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A0F[0x2];                                     // 0x001A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2978[0x2];                                     // 0x001A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue;          // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -237,34 +235,34 @@ public:
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Get_Item;                           // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A10[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2979[0x3];                                     // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Get_Item_1;                         // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Get_Item_2;                         // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Get_Item_3;                         // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetScalarParameterValue_ReturnValue;      // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_FloatFloat_ReturnValue;              // 0x001C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A11[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_297A[0x3];                                     // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInstanceDynamic*               CallFunc_Array_Get_Item_4;                         // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInstanceDynamic*               CallFunc_Array_Get_Item_5;                         // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInstanceDynamic*               CallFunc_Array_Get_Item_6;                         // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetScalarParameterValue_ReturnValue_1;    // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2A12[0x4];                                     // 0x003C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_297B[0x4];                                     // 0x003C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UStaticMeshComponent*                   CallFunc_Array_Get_Item_7;                         // 0x0040(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_2A13[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_297C[0x4];                                     // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UStaticMeshComponent*                   CallFunc_Array_Get_Item_8;                         // 0x0050(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FRotator                               CallFunc_MakeRotator_ReturnValue;                  // 0x0058(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A14[0x4];                                     // 0x0064(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_297D[0x4];                                     // 0x0064(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInstanceDynamic*               CallFunc_CreateDMI_DMI;                            // 0x0068(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FHitResult                             CallFunc_K2_SetWorldRotation_SweepHitResult;       // 0x0070(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
-	uint8                                         Pad_2A15[0x4];                                     // 0x0104(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_297E[0x4];                                     // 0x0104(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UStaticMeshComponent*                   CallFunc_Array_Get_Item_9;                         // 0x0108(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UStaticMeshComponent*                   CallFunc_Array_Get_Item_10;                        // 0x0110(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UStaticMeshComponent*                   CallFunc_Array_Get_Item_11;                        // 0x0118(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetScalarParameterValue_ReturnValue_2;    // 0x0120(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0124(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_FloatFloat_ReturnValue_1;            // 0x0128(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A16[0x3];                                     // 0x0129(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_297F[0x3];                                     // 0x0129(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x012C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_2;                 // 0x0130(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_3;                 // 0x0134(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -304,7 +302,7 @@ static_assert(offsetof(BP_CloudPrefab_C_CloudInitial, CallFunc_IsValid_ReturnVal
 static_assert(offsetof(BP_CloudPrefab_C_CloudInitial, CallFunc_EqualEqual_ObjectObject_ReturnValue) == 0x000139, "Member 'BP_CloudPrefab_C_CloudInitial::CallFunc_EqualEqual_ObjectObject_ReturnValue' has a wrong offset!");
 
 // Function BP_CloudPrefab.BP_CloudPrefab_C.Single Cloud Parameters Initial
-// 0x01A8 (0x01A8 - 0x0000)
+// 0x01A0 (0x01A0 - 0x0000)
 struct BP_CloudPrefab_C_Single_Cloud_Parameters_Initial final
 {
 public:
@@ -312,42 +310,36 @@ public:
 	class UStaticMeshComponent*                   Mesh;                                              // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FSCloudParameters                      CloudStructParameter;                              // 0x0010(0x00C8)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
 	int32                                         Param_TransSortNumber;                             // 0x00D8(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Conv_BoolToFloat_ReturnValue;             // 0x00DC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_SelectFloat_ReturnValue;                  // 0x00E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Conv_IntToFloat_ReturnValue;              // 0x00E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x00E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A17[0x3];                                     // 0x00E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_Conv_BoolToFloat_ReturnValue_1;           // 0x00EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x00F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A18[0x3];                                     // 0x00F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetScalarParameterValue_ReturnValue;      // 0x00F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_GetScalarParameterValue_ReturnValue_1;    // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_FloatFloat_ReturnValue;              // 0x00FC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A19[0x3];                                     // 0x00FD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x0100(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Add_FloatFloat_ReturnValue_1;             // 0x0104(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               CallFunc_MakeRotator_ReturnValue;                  // 0x0108(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	struct FHitResult                             CallFunc_K2_SetWorldRotation_SweepHitResult;       // 0x0114(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
+	float                                         CallFunc_GetScalarParameterValue_ReturnValue;      // 0x00DC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_FloatFloat_ReturnValue;              // 0x00E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2980[0x3];                                     // 0x00E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_Conv_BoolToFloat_ReturnValue;             // 0x00E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               CallFunc_MakeRotator_ReturnValue;                  // 0x00E8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	float                                         CallFunc_Conv_IntToFloat_ReturnValue;              // 0x00F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FHitResult                             CallFunc_K2_SetWorldRotation_SweepHitResult;       // 0x00F8(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
+	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x018C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2981[0x3];                                     // 0x018D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_Conv_BoolToFloat_ReturnValue_1;           // 0x0190(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0194(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2982[0x3];                                     // 0x0195(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetScalarParameterValue_ReturnValue_1;    // 0x0198(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial) == 0x000008, "Wrong alignment on BP_CloudPrefab_C_Single_Cloud_Parameters_Initial");
-static_assert(sizeof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial) == 0x0001A8, "Wrong size on BP_CloudPrefab_C_Single_Cloud_Parameters_Initial");
+static_assert(sizeof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial) == 0x0001A0, "Wrong size on BP_CloudPrefab_C_Single_Cloud_Parameters_Initial");
 static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, Param_DMI) == 0x000000, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::Param_DMI' has a wrong offset!");
 static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, Mesh) == 0x000008, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::Mesh' has a wrong offset!");
 static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CloudStructParameter) == 0x000010, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CloudStructParameter' has a wrong offset!");
 static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, Param_TransSortNumber) == 0x0000D8, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::Param_TransSortNumber' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Conv_BoolToFloat_ReturnValue) == 0x0000DC, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Conv_BoolToFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_SelectFloat_ReturnValue) == 0x0000E0, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_SelectFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Conv_IntToFloat_ReturnValue) == 0x0000E4, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Conv_IntToFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Not_PreBool_ReturnValue) == 0x0000E8, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Not_PreBool_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Conv_BoolToFloat_ReturnValue_1) == 0x0000EC, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Conv_BoolToFloat_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_IsValid_ReturnValue) == 0x0000F0, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_GetScalarParameterValue_ReturnValue) == 0x0000F4, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_GetScalarParameterValue_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_GetScalarParameterValue_ReturnValue_1) == 0x0000F8, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_GetScalarParameterValue_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Less_FloatFloat_ReturnValue) == 0x0000FC, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Less_FloatFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Add_FloatFloat_ReturnValue) == 0x000100, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Add_FloatFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Add_FloatFloat_ReturnValue_1) == 0x000104, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Add_FloatFloat_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_MakeRotator_ReturnValue) == 0x000108, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_MakeRotator_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_K2_SetWorldRotation_SweepHitResult) == 0x000114, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_K2_SetWorldRotation_SweepHitResult' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_GetScalarParameterValue_ReturnValue) == 0x0000DC, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_GetScalarParameterValue_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Less_FloatFloat_ReturnValue) == 0x0000E0, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Less_FloatFloat_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Conv_BoolToFloat_ReturnValue) == 0x0000E4, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Conv_BoolToFloat_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_MakeRotator_ReturnValue) == 0x0000E8, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_MakeRotator_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Conv_IntToFloat_ReturnValue) == 0x0000F4, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Conv_IntToFloat_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_K2_SetWorldRotation_SweepHitResult) == 0x0000F8, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_K2_SetWorldRotation_SweepHitResult' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Not_PreBool_ReturnValue) == 0x00018C, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Not_PreBool_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_Conv_BoolToFloat_ReturnValue_1) == 0x000190, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_Conv_BoolToFloat_ReturnValue_1' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_IsValid_ReturnValue) == 0x000194, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_IsValid_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Cloud_Parameters_Initial, CallFunc_GetScalarParameterValue_ReturnValue_1) == 0x000198, "Member 'BP_CloudPrefab_C_Single_Cloud_Parameters_Initial::CallFunc_GetScalarParameterValue_ReturnValue_1' has a wrong offset!");
 
 // Function BP_CloudPrefab.BP_CloudPrefab_C.CreateDMI
 // 0x0030 (0x0030 - 0x0000)
@@ -358,7 +350,7 @@ public:
 	class UMaterialInstanceDynamic*               Param_DMI;                                         // 0x0008(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInterface*                     CallFunc_GetMaterial_ReturnValue;                  // 0x0010(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A1A[0x7];                                     // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2983[0x7];                                     // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInstanceDynamic*               CallFunc_CreateDynamicMaterialInstance_ReturnValue; // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
@@ -372,7 +364,7 @@ static_assert(offsetof(BP_CloudPrefab_C_CreateDMI, CallFunc_CreateDynamicMateria
 static_assert(offsetof(BP_CloudPrefab_C_CreateDMI, CallFunc_IsValid_ReturnValue_1) == 0x000028, "Member 'BP_CloudPrefab_C_CreateDMI::CallFunc_IsValid_ReturnValue_1' has a wrong offset!");
 
 // Function BP_CloudPrefab.BP_CloudPrefab_C.Single Building Parameters Initial
-// 0x0108 (0x0108 - 0x0000)
+// 0x0100 (0x0100 - 0x0000)
 struct BP_CloudPrefab_C_Single_Building_Parameters_Initial final
 {
 public:
@@ -383,17 +375,15 @@ public:
 	float                                         CallFunc_GetScalarParameterValue_ReturnValue;      // 0x004C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_FloatFloat_ReturnValue;              // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_SetStaticMesh_ReturnValue;                // 0x0051(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0052(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A1B[0x1];                                     // 0x0053(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetScalarParameterValue_ReturnValue_1;    // 0x0054(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_SelectFloat_ReturnValue;                  // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x005C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Add_FloatFloat_ReturnValue_1;             // 0x0060(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               CallFunc_MakeRotator_ReturnValue;                  // 0x0064(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	struct FHitResult                             CallFunc_K2_SetWorldRotation_SweepHitResult;       // 0x0070(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
+	uint8                                         Pad_2984[0x2];                                     // 0x0052(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FRotator                               CallFunc_MakeRotator_ReturnValue;                  // 0x0054(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FHitResult                             CallFunc_K2_SetWorldRotation_SweepHitResult;       // 0x0060(0x0094)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x00F4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2985[0x3];                                     // 0x00F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetScalarParameterValue_ReturnValue_1;    // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_CloudPrefab_C_Single_Building_Parameters_Initial) == 0x000008, "Wrong alignment on BP_CloudPrefab_C_Single_Building_Parameters_Initial");
-static_assert(sizeof(BP_CloudPrefab_C_Single_Building_Parameters_Initial) == 0x000108, "Wrong size on BP_CloudPrefab_C_Single_Building_Parameters_Initial");
+static_assert(sizeof(BP_CloudPrefab_C_Single_Building_Parameters_Initial) == 0x000100, "Wrong size on BP_CloudPrefab_C_Single_Building_Parameters_Initial");
 static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, Param_DMI) == 0x000000, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::Param_DMI' has a wrong offset!");
 static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, Mesh) == 0x000008, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::Mesh' has a wrong offset!");
 static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CloudStructParameter) == 0x000010, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CloudStructParameter' has a wrong offset!");
@@ -401,13 +391,10 @@ static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, Para
 static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_GetScalarParameterValue_ReturnValue) == 0x00004C, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_GetScalarParameterValue_ReturnValue' has a wrong offset!");
 static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_Less_FloatFloat_ReturnValue) == 0x000050, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_Less_FloatFloat_ReturnValue' has a wrong offset!");
 static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_SetStaticMesh_ReturnValue) == 0x000051, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_SetStaticMesh_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_IsValid_ReturnValue) == 0x000052, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_IsValid_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_GetScalarParameterValue_ReturnValue_1) == 0x000054, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_GetScalarParameterValue_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_SelectFloat_ReturnValue) == 0x000058, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_SelectFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_Add_FloatFloat_ReturnValue) == 0x00005C, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_Add_FloatFloat_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_Add_FloatFloat_ReturnValue_1) == 0x000060, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_Add_FloatFloat_ReturnValue_1' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_MakeRotator_ReturnValue) == 0x000064, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_MakeRotator_ReturnValue' has a wrong offset!");
-static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_K2_SetWorldRotation_SweepHitResult) == 0x000070, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_K2_SetWorldRotation_SweepHitResult' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_MakeRotator_ReturnValue) == 0x000054, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_MakeRotator_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_K2_SetWorldRotation_SweepHitResult) == 0x000060, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_K2_SetWorldRotation_SweepHitResult' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_IsValid_ReturnValue) == 0x0000F4, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_IsValid_ReturnValue' has a wrong offset!");
+static_assert(offsetof(BP_CloudPrefab_C_Single_Building_Parameters_Initial, CallFunc_GetScalarParameterValue_ReturnValue_1) == 0x0000F8, "Member 'BP_CloudPrefab_C_Single_Building_Parameters_Initial::CallFunc_GetScalarParameterValue_ReturnValue_1' has a wrong offset!");
 
 // Function BP_CloudPrefab.BP_CloudPrefab_C.SetGIParams
 // 0x000C (0x000C - 0x0000)
@@ -416,7 +403,7 @@ struct BP_CloudPrefab_C_SetGIParams final
 public:
 	struct FSGIData                               GIParams;                                          // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A1C[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2986[0x3];                                     // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_GetValue_Float_ReturnValue;               // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 static_assert(alignof(BP_CloudPrefab_C_SetGIParams) == 0x000004, "Wrong alignment on BP_CloudPrefab_C_SetGIParams");
@@ -436,18 +423,18 @@ public:
 	int32                                         Param_TransSortNumber;                             // 0x0058(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Conv_BoolToFloat_ReturnValue;             // 0x005C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_SetStaticMesh_ReturnValue;                // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A1D[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2987[0x3];                                     // 0x0061(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_SelectFloat_ReturnValue;                  // 0x0064(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Conv_IntToFloat_ReturnValue;              // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x006C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A1E[0x3];                                     // 0x006D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2988[0x3];                                     // 0x006D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_Conv_BoolToFloat_ReturnValue_1;           // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0074(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A1F[0x3];                                     // 0x0075(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2989[0x3];                                     // 0x0075(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_GetScalarParameterValue_ReturnValue;      // 0x0078(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetScalarParameterValue_ReturnValue_1;    // 0x007C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_FloatFloat_ReturnValue;              // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A20[0x3];                                     // 0x0081(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_298A[0x3];                                     // 0x0081(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x0084(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Add_FloatFloat_ReturnValue_1;             // 0x0088(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FRotator                               CallFunc_MakeRotator_ReturnValue;                  // 0x008C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)

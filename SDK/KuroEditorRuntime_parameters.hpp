@@ -54,7 +54,7 @@ struct EditorRuntimeOperations_IsPortInUse final
 public:
 	int32                                         Port;                                              // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0004(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1798[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17D4[0x3];                                     // 0x0005(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(EditorRuntimeOperations_IsPortInUse) == 0x000004, "Wrong alignment on EditorRuntimeOperations_IsPortInUse");
 static_assert(sizeof(EditorRuntimeOperations_IsPortInUse) == 0x000008, "Wrong size on EditorRuntimeOperations_IsPortInUse");
@@ -62,7 +62,7 @@ static_assert(offsetof(EditorRuntimeOperations_IsPortInUse, Port) == 0x000000, "
 static_assert(offsetof(EditorRuntimeOperations_IsPortInUse, ReturnValue) == 0x000004, "Member 'EditorRuntimeOperations_IsPortInUse::ReturnValue' has a wrong offset!");
 
 // Function KuroEditorRuntime.EditorRuntimeOperations.SendHttpRequest
-// 0x0098 (0x0098 - 0x0000)
+// 0x00A8 (0x00A8 - 0x0000)
 struct EditorRuntimeOperations_SendHttpRequest final
 {
 public:
@@ -70,11 +70,10 @@ public:
 	class FString                                 Url;                                               // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	TMap<class FString, class FString>            HeaderParam;                                       // 0x0020(0x0050)(ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
 	class FString                                 Content;                                           // 0x0070(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handler;                                           // 0x0080(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1799[0x4];                                     // 0x0094(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	TDelegate<void(bool Success, int32 Code, const class FString& Data)> Handler;                                           // 0x0080(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(EditorRuntimeOperations_SendHttpRequest) == 0x000008, "Wrong alignment on EditorRuntimeOperations_SendHttpRequest");
-static_assert(sizeof(EditorRuntimeOperations_SendHttpRequest) == 0x000098, "Wrong size on EditorRuntimeOperations_SendHttpRequest");
+static_assert(sizeof(EditorRuntimeOperations_SendHttpRequest) == 0x0000A8, "Wrong size on EditorRuntimeOperations_SendHttpRequest");
 static_assert(offsetof(EditorRuntimeOperations_SendHttpRequest, Method) == 0x000000, "Member 'EditorRuntimeOperations_SendHttpRequest::Method' has a wrong offset!");
 static_assert(offsetof(EditorRuntimeOperations_SendHttpRequest, Url) == 0x000010, "Member 'EditorRuntimeOperations_SendHttpRequest::Url' has a wrong offset!");
 static_assert(offsetof(EditorRuntimeOperations_SendHttpRequest, HeaderParam) == 0x000020, "Member 'EditorRuntimeOperations_SendHttpRequest::HeaderParam' has a wrong offset!");
@@ -90,7 +89,7 @@ public:
 	class FString                                 Ip;                                                // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         Port;                                              // 0x0020(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0024(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_179A[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_17D5[0x3];                                     // 0x0025(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(EditorRuntimeOperations_SendMessage) == 0x000008, "Wrong alignment on EditorRuntimeOperations_SendMessage");
 static_assert(sizeof(EditorRuntimeOperations_SendMessage) == 0x000028, "Wrong size on EditorRuntimeOperations_SendMessage");

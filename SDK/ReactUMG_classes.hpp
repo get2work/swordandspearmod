@@ -10,19 +10,19 @@
 
 #include "Basic.hpp"
 
-#include "UMG_classes.hpp"
 #include "Engine_classes.hpp"
+#include "UMG_classes.hpp"
 
 
 namespace SDK
 {
 
 // Class ReactUMG.ReactWidget
-// 0x0008 (0x0298 - 0x0290)
+// 0x0008 (0x0300 - 0x02F8)
 class UReactWidget final : public UUserWidget
 {
 public:
-	uint8                                         Pad_22F9[0x8];                                     // 0x0290(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2343[0x8];                                     // 0x02F8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	class UPanelSlot* AddChild(class UWidget* Content);
@@ -39,7 +39,7 @@ public:
 	}
 };
 static_assert(alignof(UReactWidget) == 0x000008, "Wrong alignment on UReactWidget");
-static_assert(sizeof(UReactWidget) == 0x000298, "Wrong size on UReactWidget");
+static_assert(sizeof(UReactWidget) == 0x000300, "Wrong size on UReactWidget");
 
 // Class ReactUMG.UMGManager
 // 0x0000 (0x0030 - 0x0030)

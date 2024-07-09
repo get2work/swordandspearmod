@@ -1,6 +1,8 @@
 #pragma once
 #include <Windows.h>
+#include <winternl.h>
 #include <WinUser.h>
+#include <TlHelp32.h>
 #include <iostream>
 #include <chrono>
 #include <fstream>

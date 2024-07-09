@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Engine_classes.hpp"
 #include "ActorSequence_structs.hpp"
 #include "MovieScene_structs.hpp"
 #include "MovieScene_classes.hpp"
+#include "Engine_classes.hpp"
 
 
 namespace SDK
@@ -48,7 +48,7 @@ class UActorSequenceComponent final : public UActorComponent
 {
 public:
 	struct FMovieSceneSequencePlaybackSettings    PlaybackSettings;                                  // 0x00C0(0x0014)(Edit, NoDestructor, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1C8A[0x4];                                     // 0x00D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1CDD[0x4];                                     // 0x00D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UActorSequence*                         Sequence;                                          // 0x00D8(0x0008)(Edit, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, Protected, PersistentInstance, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	class UActorSequencePlayer*                   SequencePlayer;                                    // 0x00E0(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 
@@ -69,7 +69,7 @@ static_assert(offsetof(UActorSequenceComponent, Sequence) == 0x0000D8, "Member '
 static_assert(offsetof(UActorSequenceComponent, SequencePlayer) == 0x0000E0, "Member 'UActorSequenceComponent::SequencePlayer' has a wrong offset!");
 
 // Class ActorSequence.ActorSequencePlayer
-// 0x0000 (0x06E8 - 0x06E8)
+// 0x0000 (0x06F0 - 0x06F0)
 class UActorSequencePlayer final : public UMovieSceneSequencePlayer
 {
 public:
@@ -83,7 +83,7 @@ public:
 	}
 };
 static_assert(alignof(UActorSequencePlayer) == 0x000008, "Wrong alignment on UActorSequencePlayer");
-static_assert(sizeof(UActorSequencePlayer) == 0x0006E8, "Wrong size on UActorSequencePlayer");
+static_assert(sizeof(UActorSequencePlayer) == 0x0006F0, "Wrong size on UActorSequencePlayer");
 
 }
 

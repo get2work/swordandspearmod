@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_classes.hpp"
-#include "CoreUObject_classes.hpp"
 #include "KuroNetwork_structs.hpp"
+#include "CoreUObject_classes.hpp"
 #include "JsEnv_structs.hpp"
 
 
@@ -52,7 +52,7 @@ static_assert(sizeof(UKuroHttp) == 0x000030, "Wrong size on UKuroHttp");
 class UKuroHttpServerRequestProxy final : public UObject
 {
 public:
-	uint8                                         Pad_1839[0x80];                                    // 0x0030(0x0080)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1866[0x80];                                    // 0x0030(0x0080)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	bool GetHeader(const class FString& Key, TArray<class FString>* OutHeader);
@@ -73,12 +73,12 @@ static_assert(alignof(UKuroHttpServerRequestProxy) == 0x000008, "Wrong alignment
 static_assert(sizeof(UKuroHttpServerRequestProxy) == 0x0000B0, "Wrong size on UKuroHttpServerRequestProxy");
 
 // Class KuroNetwork.KuroHttpServerRouterProxy
-// 0x0078 (0x00A8 - 0x0030)
+// 0x0088 (0x00B8 - 0x0030)
 class UKuroHttpServerRouterProxy final : public UObject
 {
 public:
-	TDelegate<void(const class FString& ModuleName, class UKuroHttpServerRequestProxy* RequestProxy)> HttpRequestDelegate;                               // 0x0030(0x0014)(ZeroConstructor, InstancedReference, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_183C[0x64];                                    // 0x0044(0x0064)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	TDelegate<void(const class FString& ModuleName, class UKuroHttpServerRequestProxy* RequestProxy)> HttpRequestDelegate;                               // 0x0030(0x0028)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1869[0x60];                                    // 0x0058(0x0060)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void BindRoute(const class FString& ModuleName);
@@ -96,23 +96,24 @@ public:
 	}
 };
 static_assert(alignof(UKuroHttpServerRouterProxy) == 0x000008, "Wrong alignment on UKuroHttpServerRouterProxy");
-static_assert(sizeof(UKuroHttpServerRouterProxy) == 0x0000A8, "Wrong size on UKuroHttpServerRouterProxy");
+static_assert(sizeof(UKuroHttpServerRouterProxy) == 0x0000B8, "Wrong size on UKuroHttpServerRouterProxy");
 static_assert(offsetof(UKuroHttpServerRouterProxy, HttpRequestDelegate) == 0x000030, "Member 'UKuroHttpServerRouterProxy::HttpRequestDelegate' has a wrong offset!");
 
 // Class KuroNetwork.KuroKcpClient
-// 0x01D8 (0x0208 - 0x0030)
+// 0x0228 (0x0258 - 0x0030)
 class UKuroKcpClient final : public UObject
 {
 public:
-	uint8                                         Pad_183D[0x8];                                     // 0x0030(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_186A[0x8];                                     // 0x0030(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	FMulticastInlineDelegateProperty_             OnConnectSuccess;                                  // 0x0038(0x0010)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPublic)
-	TDelegate<void(int32 SeqNo, int16 RpdId, uint16 MessageId, const struct FArrayBuffer& MessageBuffer)> OnRecResp;                                         // 0x0048(0x0014)(ZeroConstructor, InstancedReference, NoDestructor, NativeAccessSpecifierPublic)
-	TDelegate<void(int32 SeqNo, int16 RpdId, uint32 ErrorCode, const struct FArrayBuffer& StringBuffer)> OnRecException;                                    // 0x005C(0x0014)(ZeroConstructor, InstancedReference, NoDestructor, NativeAccessSpecifierPublic)
-	TDelegate<void(int32 SeqNo, uint16 MessageId, const struct FArrayBuffer& MessageBuffer)> OnRecPush;                                         // 0x0070(0x0014)(ZeroConstructor, InstancedReference, NoDestructor, NativeAccessSpecifierPublic)
-	TDelegate<void(int32 Code1, int32 Code2, int32 Code3, int32 Code4, int32 Code5)> OnError;                                           // 0x0084(0x0014)(ZeroConstructor, InstancedReference, NoDestructor, NativeAccessSpecifierPublic)
-	bool                                          IsMultiThreaded;                                   // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          IsTickDrivenOutside;                               // 0x0099(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_183E[0x16E];                                   // 0x009A(0x016E)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	TDelegate<void(int32 SeqNo, int16 RpdId, uint16 MessageId, const struct FArrayBuffer& MessageBuffer)> OnRecResp;                                         // 0x0048(0x0028)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPublic)
+	TDelegate<void(int32 SeqNo, int16 RpdId, uint32 ErrorCode, const struct FArrayBuffer& StringBuffer)> OnRecException;                                    // 0x0070(0x0028)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPublic)
+	TDelegate<void(int32 SeqNo, uint16 MessageId, const struct FArrayBuffer& MessageBuffer)> OnRecPush;                                         // 0x0098(0x0028)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPublic)
+	TDelegate<void(int32 Code1, int32 Code2, int32 Code3, int32 Code4, int32 Code5)> OnError;                                           // 0x00C0(0x0028)(ZeroConstructor, InstancedReference, NativeAccessSpecifierPublic)
+	bool                                          UseNewResolveIp;                                   // 0x00E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          IsMultiThreaded;                                   // 0x00E9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          IsTickDrivenOutside;                               // 0x00EA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_186B[0x16D];                                   // 0x00EB(0x016D)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void SetEnType(uint8 Type, int16 MsgId);
@@ -135,14 +136,15 @@ public:
 	}
 };
 static_assert(alignof(UKuroKcpClient) == 0x000008, "Wrong alignment on UKuroKcpClient");
-static_assert(sizeof(UKuroKcpClient) == 0x000208, "Wrong size on UKuroKcpClient");
+static_assert(sizeof(UKuroKcpClient) == 0x000258, "Wrong size on UKuroKcpClient");
 static_assert(offsetof(UKuroKcpClient, OnConnectSuccess) == 0x000038, "Member 'UKuroKcpClient::OnConnectSuccess' has a wrong offset!");
 static_assert(offsetof(UKuroKcpClient, OnRecResp) == 0x000048, "Member 'UKuroKcpClient::OnRecResp' has a wrong offset!");
-static_assert(offsetof(UKuroKcpClient, OnRecException) == 0x00005C, "Member 'UKuroKcpClient::OnRecException' has a wrong offset!");
-static_assert(offsetof(UKuroKcpClient, OnRecPush) == 0x000070, "Member 'UKuroKcpClient::OnRecPush' has a wrong offset!");
-static_assert(offsetof(UKuroKcpClient, OnError) == 0x000084, "Member 'UKuroKcpClient::OnError' has a wrong offset!");
-static_assert(offsetof(UKuroKcpClient, IsMultiThreaded) == 0x000098, "Member 'UKuroKcpClient::IsMultiThreaded' has a wrong offset!");
-static_assert(offsetof(UKuroKcpClient, IsTickDrivenOutside) == 0x000099, "Member 'UKuroKcpClient::IsTickDrivenOutside' has a wrong offset!");
+static_assert(offsetof(UKuroKcpClient, OnRecException) == 0x000070, "Member 'UKuroKcpClient::OnRecException' has a wrong offset!");
+static_assert(offsetof(UKuroKcpClient, OnRecPush) == 0x000098, "Member 'UKuroKcpClient::OnRecPush' has a wrong offset!");
+static_assert(offsetof(UKuroKcpClient, OnError) == 0x0000C0, "Member 'UKuroKcpClient::OnError' has a wrong offset!");
+static_assert(offsetof(UKuroKcpClient, UseNewResolveIp) == 0x0000E8, "Member 'UKuroKcpClient::UseNewResolveIp' has a wrong offset!");
+static_assert(offsetof(UKuroKcpClient, IsMultiThreaded) == 0x0000E9, "Member 'UKuroKcpClient::IsMultiThreaded' has a wrong offset!");
+static_assert(offsetof(UKuroKcpClient, IsTickDrivenOutside) == 0x0000EA, "Member 'UKuroKcpClient::IsTickDrivenOutside' has a wrong offset!");
 
 // Class KuroNetwork.KuroNetworkChange
 // 0x0020 (0x0050 - 0x0030)
@@ -150,7 +152,7 @@ class UKuroNetworkChange final : public UObject
 {
 public:
 	FMulticastInlineDelegateProperty_             NetworkChangeDelegate;                             // 0x0030(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1842[0x10];                                    // 0x0040(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_186F[0x10];                                    // 0x0040(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	uint8 GetNetworkType();
@@ -177,7 +179,7 @@ public:
 	struct FKuroPublicKey                         ServerPublicKey;                                   // 0x0030(0x0020)(Edit, Config, AdvancedDisplay, NativeAccessSpecifierPublic)
 	struct FKuroPrivateKey                        ClientPrivateKey;                                  // 0x0050(0x0030)(Edit, Config, AdvancedDisplay, NativeAccessSpecifierPublic)
 	bool                                          EnableDump;                                        // 0x0080(0x0001)(Edit, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1843[0x7];                                     // 0x0081(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1870[0x7];                                     // 0x0081(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()

@@ -166,7 +166,7 @@ void ULTweenBPLibrary::ArrayKillIfIsTweening(class UObject* WorldContextObject, 
 // (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(struct FColor& Value)>   Setter                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(struct FColor& Value)>   Setter                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FColor                           StartValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // struct FColor                           EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -207,7 +207,7 @@ class ULTweener* ULTweenBPLibrary::ColorTo(class UObject* WorldContextObject, TD
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   DelayTime                                              (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void()>                       DelayComplete                                          (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       DelayComplete                                          (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class ULTweener* ULTweenBPLibrary::DelayCall(class UObject* WorldContextObject, float DelayTime, TDelegate<void()> DelayComplete)
@@ -239,7 +239,7 @@ class ULTweener* ULTweenBPLibrary::DelayCall(class UObject* WorldContextObject, 
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   FrameCount                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void()>                       DelayComplete                                          (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       DelayComplete                                          (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class ULTweener* ULTweenBPLibrary::DelayFrameCall(class UObject* WorldContextObject, int32 FrameCount, TDelegate<void()> DelayComplete)
@@ -270,7 +270,7 @@ class ULTweener* ULTweenBPLibrary::DelayFrameCall(class UObject* WorldContextObj
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(float Value)>            Setter                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(float Value)>            Setter                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // float                                   StartValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -310,7 +310,7 @@ class ULTweener* ULTweenBPLibrary::FloatTo(class UObject* WorldContextObject, TD
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(int32 Value)>            Setter                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(int32 Value)>            Setter                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // int32                                   StartValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -409,7 +409,7 @@ void ULTweenBPLibrary::KillIfIsTweening(class UObject* WorldContextObject, class
 // (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(struct FLinearColor& Value)>Setter                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(struct FLinearColor& Value)>Setter                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FLinearColor                     StartValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // struct FLinearColor                     EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1205,7 +1205,7 @@ class ULTweener* ULTweenBPLibrary::MeshMaterialVectorParameterTo(class UMeshComp
 // (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(struct FQuat& Value)>    Setter                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(struct FQuat& Value)>    Setter                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FQuat                            StartValue                                             (Parm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 // struct FQuat                            EndValue                                               (Parm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 // float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1245,7 +1245,7 @@ class ULTweener* ULTweenBPLibrary::QuaternionTo(class UObject* WorldContextObjec
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(float InProgress)>       Update                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(float InProgress)>       Update                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLTweenDelegateHandleWrapper     ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FLTweenDelegateHandleWrapper ULTweenBPLibrary::RegisterUpdateEvent(class UObject* WorldContextObject, const TDelegate<void(float InProgress)>& Update)
@@ -1275,7 +1275,7 @@ struct FLTweenDelegateHandleWrapper ULTweenBPLibrary::RegisterUpdateEvent(class 
 // (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(struct FRotator& Value)> Setter                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(struct FRotator& Value)> Setter                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FRotator                         StartValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 // struct FRotator                         EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
 // float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1342,7 +1342,7 @@ void ULTweenBPLibrary::UnregisterUpdateEvent(class UObject* WorldContextObject, 
 // (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(struct FVector2D& Value)>Setter                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(struct FVector2D& Value)>Setter                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FVector2D                        StartValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // struct FVector2D                        EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1382,7 +1382,7 @@ class ULTweener* ULTweenBPLibrary::Vector2To(class UObject* WorldContextObject, 
 // (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(struct FVector& Value)>  Setter                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(struct FVector& Value)>  Setter                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FVector                          StartValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // struct FVector                          EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1422,7 +1422,7 @@ class ULTweener* ULTweenBPLibrary::Vector3To(class UObject* WorldContextObject, 
 // (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void(struct FVector4& Value)> Setter                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(struct FVector4& Value)> Setter                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // struct FVector4                         StartValue                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // struct FVector4                         EndValue                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1464,9 +1464,9 @@ class ULTweener* ULTweenBPLibrary::Vector4To(class UObject* WorldContextObject, 
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Delay                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TDelegate<void()>                       Start                                                  (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-// TDelegate<void(float InProgress)>       Update                                                 (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-// TDelegate<void()>                       Complete                                               (Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       Start                                                  (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+// TDelegate<void(float InProgress)>       Update                                                 (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       Complete                                               (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class ULTweener* ULTweenBPLibrary::VirtualCall(class UObject* WorldContextObject, float Duration, float Delay, TDelegate<void()> Start, TDelegate<void(float InProgress)> Update, TDelegate<void()> Complete)
@@ -2132,7 +2132,7 @@ void ULTweener::Kill(bool CallComplete)
 // Function LTween.LTweener.OnComplete
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void()>                       NewComplete                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       NewComplete                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class ULTweener* ULTweener::OnComplete(const TDelegate<void()>& NewComplete)
@@ -2160,7 +2160,7 @@ class ULTweener* ULTweener::OnComplete(const TDelegate<void()>& NewComplete)
 // Function LTween.LTweener.OnCycleComplete
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void()>                       NewCycleComplete                                       (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       NewCycleComplete                                       (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class ULTweener* ULTweener::OnCycleComplete(const TDelegate<void()>& NewCycleComplete)
@@ -2188,7 +2188,7 @@ class ULTweener* ULTweener::OnCycleComplete(const TDelegate<void()>& NewCycleCom
 // Function LTween.LTweener.OnStart
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void()>                       NewStart                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void()>                       NewStart                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class ULTweener* ULTweener::OnStart(const TDelegate<void()>& NewStart)
@@ -2216,7 +2216,7 @@ class ULTweener* ULTweener::OnStart(const TDelegate<void()>& NewStart)
 // Function LTween.LTweener.OnUpdate
 // (Final, Native, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// TDelegate<void(float InProgress)>       NewUpdate                                              (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// TDelegate<void(float InProgress)>       NewUpdate                                              (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class ULTweener*                        ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class ULTweener* ULTweener::OnUpdate(const TDelegate<void(float InProgress)>& NewUpdate)

@@ -42,10 +42,10 @@ struct MobileInstalledContent_Mount final
 {
 public:
 	int32                                         PakOrder;                                          // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2664[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_2639[0x4];                                     // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 MountPoint;                                        // 0x0008(0x0010)(Parm, ZeroConstructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	bool                                          ReturnValue;                                       // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2665[0x7];                                     // 0x0019(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_263A[0x7];                                     // 0x0019(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 static_assert(alignof(MobileInstalledContent_Mount) == 0x000008, "Wrong alignment on MobileInstalledContent_Mount");
 static_assert(sizeof(MobileInstalledContent_Mount) == 0x000020, "Wrong size on MobileInstalledContent_Mount");
@@ -120,17 +120,17 @@ static_assert(sizeof(MobilePendingContent_GetTotalDownloadedSize) == 0x000004, "
 static_assert(offsetof(MobilePendingContent_GetTotalDownloadedSize, ReturnValue) == 0x000000, "Member 'MobilePendingContent_GetTotalDownloadedSize::ReturnValue' has a wrong offset!");
 
 // Function MobilePatchingUtils.MobilePendingContent.StartInstall
-// 0x0028 (0x0028 - 0x0000)
+// 0x0050 (0x0050 - 0x0000)
 struct MobilePendingContent_StartInstall final
 {
 public:
-	TDelegate<void()>                             OnSucceeded;                                       // 0x0000(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	TDelegate<void(class FText ErrorText, int32 ErrorCode)> OnFailed;                                          // 0x0014(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+	TDelegate<void()>                             OnSucceeded;                                       // 0x0000(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	TDelegate<void(class FText ErrorText, int32 ErrorCode)> OnFailed;                                          // 0x0028(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(MobilePendingContent_StartInstall) == 0x000004, "Wrong alignment on MobilePendingContent_StartInstall");
-static_assert(sizeof(MobilePendingContent_StartInstall) == 0x000028, "Wrong size on MobilePendingContent_StartInstall");
+static_assert(sizeof(MobilePendingContent_StartInstall) == 0x000050, "Wrong size on MobilePendingContent_StartInstall");
 static_assert(offsetof(MobilePendingContent_StartInstall, OnSucceeded) == 0x000000, "Member 'MobilePendingContent_StartInstall::OnSucceeded' has a wrong offset!");
-static_assert(offsetof(MobilePendingContent_StartInstall, OnFailed) == 0x000014, "Member 'MobilePendingContent_StartInstall::OnFailed' has a wrong offset!");
+static_assert(offsetof(MobilePendingContent_StartInstall, OnFailed) == 0x000028, "Member 'MobilePendingContent_StartInstall::OnFailed' has a wrong offset!");
 
 // Function MobilePatchingUtils.MobilePatchingLibrary.GetActiveDeviceProfileName
 // 0x0010 (0x0010 - 0x0000)
@@ -179,23 +179,23 @@ static_assert(sizeof(MobilePatchingLibrary_HasActiveWiFiConnection) == 0x000001,
 static_assert(offsetof(MobilePatchingLibrary_HasActiveWiFiConnection, ReturnValue) == 0x000000, "Member 'MobilePatchingLibrary_HasActiveWiFiConnection::ReturnValue' has a wrong offset!");
 
 // Function MobilePatchingUtils.MobilePatchingLibrary.RequestContent
-// 0x0058 (0x0058 - 0x0000)
+// 0x0080 (0x0080 - 0x0000)
 struct MobilePatchingLibrary_RequestContent final
 {
 public:
 	class FString                                 RemoteManifestURL;                                 // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 CloudURL;                                          // 0x0010(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 InstallDirectory;                                  // 0x0020(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TDelegate<void(class UMobilePendingContent* MobilePendingContent)> OnSucceeded;                                       // 0x0030(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
-	TDelegate<void(class FText ErrorText, int32 ErrorCode)> OnFailed;                                          // 0x0044(0x0014)(Parm, ZeroConstructor, NoDestructor, NativeAccessSpecifierPublic)
+	TDelegate<void(class UMobilePendingContent* MobilePendingContent)> OnSucceeded;                                       // 0x0030(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
+	TDelegate<void(class FText ErrorText, int32 ErrorCode)> OnFailed;                                          // 0x0058(0x0028)(Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 static_assert(alignof(MobilePatchingLibrary_RequestContent) == 0x000008, "Wrong alignment on MobilePatchingLibrary_RequestContent");
-static_assert(sizeof(MobilePatchingLibrary_RequestContent) == 0x000058, "Wrong size on MobilePatchingLibrary_RequestContent");
+static_assert(sizeof(MobilePatchingLibrary_RequestContent) == 0x000080, "Wrong size on MobilePatchingLibrary_RequestContent");
 static_assert(offsetof(MobilePatchingLibrary_RequestContent, RemoteManifestURL) == 0x000000, "Member 'MobilePatchingLibrary_RequestContent::RemoteManifestURL' has a wrong offset!");
 static_assert(offsetof(MobilePatchingLibrary_RequestContent, CloudURL) == 0x000010, "Member 'MobilePatchingLibrary_RequestContent::CloudURL' has a wrong offset!");
 static_assert(offsetof(MobilePatchingLibrary_RequestContent, InstallDirectory) == 0x000020, "Member 'MobilePatchingLibrary_RequestContent::InstallDirectory' has a wrong offset!");
 static_assert(offsetof(MobilePatchingLibrary_RequestContent, OnSucceeded) == 0x000030, "Member 'MobilePatchingLibrary_RequestContent::OnSucceeded' has a wrong offset!");
-static_assert(offsetof(MobilePatchingLibrary_RequestContent, OnFailed) == 0x000044, "Member 'MobilePatchingLibrary_RequestContent::OnFailed' has a wrong offset!");
+static_assert(offsetof(MobilePatchingLibrary_RequestContent, OnFailed) == 0x000058, "Member 'MobilePatchingLibrary_RequestContent::OnFailed' has a wrong offset!");
 
 }
 

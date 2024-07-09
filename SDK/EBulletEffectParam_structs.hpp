@@ -15,11 +15,15 @@ namespace SDK
 {
 
 // UserDefinedEnum EBulletEffectParam.EBulletEffectParam
-// NumValues: 0x0002
+// NumValues: 0x0006
 enum class EBulletEffectParam : uint8
 {
-	NewEnumerator0                           = 0,
-	EBulletEffectParam_MAX                   = 1,
+	NewEnumerator1                           = 0,
+	NewEnumerator0                           = 1,
+	NewEnumerator2                           = 2,
+	NewEnumerator3                           = 3,
+	NewEnumerator4                           = 4,
+	EBulletEffectParam_MAX                   = 5,
 };
 
 }
