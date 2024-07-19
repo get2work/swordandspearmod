@@ -39,7 +39,6 @@ auto hk_proc_event(const SDK::UObject* this_, SDK::UFunction* func, void* params
 
 		auto mesh_comp = c_params->MeshComp;
 
-
 		const auto& animation = c_params->Animation;
 		auto anim_name = animation->GetFullName();
 
@@ -52,12 +51,14 @@ auto hk_proc_event(const SDK::UObject* this_, SDK::UFunction* func, void* params
 
 		if (echo_attack || (local_attack && anim_is_atk)) {
 			if (g_globals.menu.pc_dmgmultenable) {
+				g_globals.print("[+] multiplying hits by: %d\n", g_globals.menu.pc_dmgmultnum);
 				for (int i = 1; i < g_globals.menu.pc_dmgmultnum; i++) {
 					g_hk.o_proc_event(this_, func, params);
 				}
 			}
 		} //enemy attacking
 		else if (!local_attack && anim_is_atk && g_globals.menu.pc_godmode) {
+			g_globals.print("[+] god mode: blocking hit\n");
 			c_params->ReturnValue = false;
 			return (void*)false;
 		}
@@ -80,6 +81,7 @@ auto hk_proc_event(const SDK::UObject* this_, SDK::UFunction* func, void* params
 		if (!c_params)
 			return g_hk.o_proc_event(this_, func, params);
 
+		g_globals.print("[+] god mode: blocking hit\n");
 		c_params->ReturnValue = true;
 		return (void*)true;
 	}

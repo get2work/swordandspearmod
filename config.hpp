@@ -58,10 +58,37 @@ public:
 		const auto result = doc.load_file(file_path.c_str());
 
 		if (result.status == pugi::xml_parse_status::status_ok) {
-			auto username_node = doc.child("loader");
-			return username_node.attribute("username").as_string();
+			auto loader_node = doc.child("loader");
+			get_val(&g_globals.cur_config, loader_node, "default_cfg");
+			return loader_node.attribute("username").as_string();
 		}
 		return "";
+	}
+	inline auto update_default_cfg(const std::string& new_cfg) -> bool {
+		const auto& file_path = get_documents_folder() + "\\crksoftware\\loader.xml";
+
+		pugi::xml_document doc;
+		const auto& result = doc.load_file(file_path.c_str());
+
+		if (result.status == pugi::xml_parse_status::status_ok) {
+			auto loader_node = doc.child("loader");
+
+			//Update default_cfg attribute in loader_node
+
+			if (!loader_node.attribute("default_cfg").set_value(new_cfg.c_str())) {
+				loader_node.append_attribute("default_cfg") = new_cfg.c_str();
+			}
+
+			const auto& new_result = doc.save_file(file_path.c_str());
+
+			if (new_result)
+				g_globals.print("updated default cfg to: %s\n", file_path.c_str());
+			else
+				g_globals.print("failed updating default cfg to: %s\n", file_path.c_str());
+
+			return new_result;
+		}
+		return false;
 	}
 	inline auto update(std::vector<std::string> * config_names) -> void {
 		const auto& file_path = get_documents_folder() + "\\crksoftware\\configs\\";
@@ -139,45 +166,45 @@ public:
 		world_node.append_attribute("gamedilationamount") = g_globals.menu.world_gamedilationamount;
 
 		auto color_node = doc.append_child("colors");
-		color_node.append_attribute("menuaccent_r") = g_globals.menu.color_menuaccent.R;
-		color_node.append_attribute("menuaccent_g") = g_globals.menu.color_menuaccent.G;
-		color_node.append_attribute("menuaccent_b") = g_globals.menu.color_menuaccent.B;
-		color_node.append_attribute("menuaccent_a") = g_globals.menu.color_menuaccent.A;
+		color_node.append_attribute("menuaccent_r") = g_globals.menu.clr_m_accent.R;
+		color_node.append_attribute("menuaccent_g") = g_globals.menu.clr_m_accent.G;
+		color_node.append_attribute("menuaccent_b") = g_globals.menu.clr_m_accent.B;
+		color_node.append_attribute("menuaccent_a") = g_globals.menu.clr_m_accent.A;
 
-		color_node.append_attribute("item_collect_r") = g_globals.menu.color_item_collect.R;
-		color_node.append_attribute("item_collect_g") = g_globals.menu.color_item_collect.G;
-		color_node.append_attribute("item_collect_b") = g_globals.menu.color_item_collect.B;
-		color_node.append_attribute("item_collect_a") = g_globals.menu.color_item_collect.A;
+		color_node.append_attribute("item_collect_r") = g_globals.menu.clr_item_collect.R;
+		color_node.append_attribute("item_collect_g") = g_globals.menu.clr_item_collect.G;
+		color_node.append_attribute("item_collect_b") = g_globals.menu.clr_item_collect.B;
+		color_node.append_attribute("item_collect_a") = g_globals.menu.clr_item_collect.A;
 
-		color_node.append_attribute("item_treasure_r") = g_globals.menu.color_item_treasure.R;
-		color_node.append_attribute("item_treasure_g") = g_globals.menu.color_item_treasure.G;
-		color_node.append_attribute("item_treasure_b") = g_globals.menu.color_item_treasure.B;
-		color_node.append_attribute("item_treasure_a") = g_globals.menu.color_item_treasure.A;
+		color_node.append_attribute("item_treasure_r") = g_globals.menu.clr_item_treasure.R;
+		color_node.append_attribute("item_treasure_g") = g_globals.menu.clr_item_treasure.G;
+		color_node.append_attribute("item_treasure_b") = g_globals.menu.clr_item_treasure.B;
+		color_node.append_attribute("item_treasure_a") = g_globals.menu.clr_item_treasure.A;
 
-		color_node.append_attribute("item_gameplay_r") = g_globals.menu.color_item_gameplay.R;
-		color_node.append_attribute("item_gameplay_g") = g_globals.menu.color_item_gameplay.G;
-		color_node.append_attribute("item_gameplay_b") = g_globals.menu.color_item_gameplay.B;
-		color_node.append_attribute("item_gameplay_a") = g_globals.menu.color_item_gameplay.A;
+		color_node.append_attribute("item_gameplay_r") = g_globals.menu.clr_item_gameplay.R;
+		color_node.append_attribute("item_gameplay_g") = g_globals.menu.clr_item_gameplay.G;
+		color_node.append_attribute("item_gameplay_b") = g_globals.menu.clr_item_gameplay.B;
+		color_node.append_attribute("item_gameplay_a") = g_globals.menu.clr_item_gameplay.A;
 
-		color_node.append_attribute("item_animal_r") = g_globals.menu.color_item_animal.R;
-		color_node.append_attribute("item_animal_g") = g_globals.menu.color_item_animal.G;
-		color_node.append_attribute("item_animal_b") = g_globals.menu.color_item_animal.B;
-		color_node.append_attribute("item_animal_a") = g_globals.menu.color_item_animal.A;
+		color_node.append_attribute("item_animal_r") = g_globals.menu.clr_item_animal.R;
+		color_node.append_attribute("item_animal_g") = g_globals.menu.clr_item_animal.G;
+		color_node.append_attribute("item_animal_b") = g_globals.menu.clr_item_animal.B;
+		color_node.append_attribute("item_animal_a") = g_globals.menu.clr_item_animal.A;
 
-		color_node.append_attribute("item_sceneobj_r") = g_globals.menu.color_item_sceneobj.R;
-		color_node.append_attribute("item_sceneobj_g") = g_globals.menu.color_item_sceneobj.G;
-		color_node.append_attribute("item_sceneobj_b") = g_globals.menu.color_item_sceneobj.B;
-		color_node.append_attribute("item_sceneobj_a") = g_globals.menu.color_item_sceneobj.A;
+		color_node.append_attribute("item_sceneobj_r") = g_globals.menu.clr_item_sceneobj.R;
+		color_node.append_attribute("item_sceneobj_g") = g_globals.menu.clr_item_sceneobj.G;
+		color_node.append_attribute("item_sceneobj_b") = g_globals.menu.clr_item_sceneobj.B;
+		color_node.append_attribute("item_sceneobj_a") = g_globals.menu.clr_item_sceneobj.A;
 
-		color_node.append_attribute("item_teleport_r") = g_globals.menu.color_item_teleport.R;
-		color_node.append_attribute("item_teleport_g") = g_globals.menu.color_item_teleport.G;
-		color_node.append_attribute("item_teleport_b") = g_globals.menu.color_item_teleport.B;
-		color_node.append_attribute("item_teleport_a") = g_globals.menu.color_item_teleport.A;
+		color_node.append_attribute("item_teleport_r") = g_globals.menu.clr_item_teleport.R;
+		color_node.append_attribute("item_teleport_g") = g_globals.menu.clr_item_teleport.G;
+		color_node.append_attribute("item_teleport_b") = g_globals.menu.clr_item_teleport.B;
+		color_node.append_attribute("item_teleport_a") = g_globals.menu.clr_item_teleport.A;
 
-		color_node.append_attribute("critter_name_r") = g_globals.menu.color_critter_name.R;
-		color_node.append_attribute("critter_name_g") = g_globals.menu.color_critter_name.G;
-		color_node.append_attribute("critter_name_b") = g_globals.menu.color_critter_name.B;
-		color_node.append_attribute("critter_name_a") = g_globals.menu.color_critter_name.A;
+		color_node.append_attribute("critter_name_r") = g_globals.menu.clr_critter_name.R;
+		color_node.append_attribute("critter_name_g") = g_globals.menu.clr_critter_name.G;
+		color_node.append_attribute("critter_name_b") = g_globals.menu.clr_critter_name.B;
+		color_node.append_attribute("critter_name_a") = g_globals.menu.clr_critter_name.A;
 
 		const auto& result = doc.save_file(file_path.c_str());
 		if (result)
@@ -244,48 +271,51 @@ public:
 			get_val(&g_globals.menu.world_gamedilationamount, world_node, "gamedilationamount");
 
 			const auto& color_node = doc.child("colors");
-			get_val(&g_globals.menu.color_menuaccent.R,	color_node, "menuaccent_r");
-			get_val(&g_globals.menu.color_menuaccent.G,	color_node, "menuaccent_g");
-			get_val(&g_globals.menu.color_menuaccent.B,	color_node, "menuaccent_b");
-			get_val(&g_globals.menu.color_menuaccent.A,	color_node, "menuaccent_a");
+			get_val(&g_globals.menu.clr_m_accent.R,	color_node, "menuaccent_r");
+			get_val(&g_globals.menu.clr_m_accent.G,	color_node, "menuaccent_g");
+			get_val(&g_globals.menu.clr_m_accent.B,	color_node, "menuaccent_b");
+			get_val(&g_globals.menu.clr_m_accent.A,	color_node, "menuaccent_a");
 
-			get_val(&g_globals.menu.color_item_collect.R, color_node, "item_collect_r");
-			get_val(&g_globals.menu.color_item_collect.G, color_node, "item_collect_g");
-			get_val(&g_globals.menu.color_item_collect.B, color_node, "item_collect_b");
-			get_val(&g_globals.menu.color_item_collect.A, color_node, "item_collect_a");
+			get_val(&g_globals.menu.clr_item_collect.R, color_node, "item_collect_r");
+			get_val(&g_globals.menu.clr_item_collect.G, color_node, "item_collect_g");
+			get_val(&g_globals.menu.clr_item_collect.B, color_node, "item_collect_b");
+			get_val(&g_globals.menu.clr_item_collect.A, color_node, "item_collect_a");
 
-			get_val(&g_globals.menu.color_item_treasure.R, color_node, "item_treasure_r");
-			get_val(&g_globals.menu.color_item_treasure.G, color_node, "item_treasure_g");
-			get_val(&g_globals.menu.color_item_treasure.B, color_node, "item_treasure_b");
-			get_val(&g_globals.menu.color_item_treasure.A, color_node, "item_treasure_a");
+			get_val(&g_globals.menu.clr_item_treasure.R, color_node, "item_treasure_r");
+			get_val(&g_globals.menu.clr_item_treasure.G, color_node, "item_treasure_g");
+			get_val(&g_globals.menu.clr_item_treasure.B, color_node, "item_treasure_b");
+			get_val(&g_globals.menu.clr_item_treasure.A, color_node, "item_treasure_a");
 
-			get_val(&g_globals.menu.color_item_gameplay.R, color_node, "item_gameplay_r");
-			get_val(&g_globals.menu.color_item_gameplay.G, color_node, "item_gameplay_g");
-			get_val(&g_globals.menu.color_item_gameplay.B, color_node, "item_gameplay_b");
-			get_val(&g_globals.menu.color_item_gameplay.A, color_node, "item_gameplay_a");
+			get_val(&g_globals.menu.clr_item_gameplay.R, color_node, "item_gameplay_r");
+			get_val(&g_globals.menu.clr_item_gameplay.G, color_node, "item_gameplay_g");
+			get_val(&g_globals.menu.clr_item_gameplay.B, color_node, "item_gameplay_b");
+			get_val(&g_globals.menu.clr_item_gameplay.A, color_node, "item_gameplay_a");
 
-			get_val(&g_globals.menu.color_item_animal.R, color_node, "item_animal_r");
-			get_val(&g_globals.menu.color_item_animal.G, color_node, "item_animal_g");
-			get_val(&g_globals.menu.color_item_animal.B, color_node, "item_animal_b");
-			get_val(&g_globals.menu.color_item_animal.A, color_node, "item_animal_a");
+			get_val(&g_globals.menu.clr_item_animal.R, color_node, "item_animal_r");
+			get_val(&g_globals.menu.clr_item_animal.G, color_node, "item_animal_g");
+			get_val(&g_globals.menu.clr_item_animal.B, color_node, "item_animal_b");
+			get_val(&g_globals.menu.clr_item_animal.A, color_node, "item_animal_a");
 
-			get_val(&g_globals.menu.color_item_sceneobj.R, color_node, "item_sceneobj_r");
-			get_val(&g_globals.menu.color_item_sceneobj.G, color_node, "item_sceneobj_g");
-			get_val(&g_globals.menu.color_item_sceneobj.B, color_node, "item_sceneobj_b");
-			get_val(&g_globals.menu.color_item_sceneobj.A, color_node, "item_sceneobj_a");
+			get_val(&g_globals.menu.clr_item_sceneobj.R, color_node, "item_sceneobj_r");
+			get_val(&g_globals.menu.clr_item_sceneobj.G, color_node, "item_sceneobj_g");
+			get_val(&g_globals.menu.clr_item_sceneobj.B, color_node, "item_sceneobj_b");
+			get_val(&g_globals.menu.clr_item_sceneobj.A, color_node, "item_sceneobj_a");
 	
-			get_val(&g_globals.menu.color_item_teleport.R, color_node, "item_teleport_r");
-			get_val(&g_globals.menu.color_item_teleport.G, color_node, "item_teleport_g");
-			get_val(&g_globals.menu.color_item_teleport.B, color_node, "item_teleport_b");
-			get_val(&g_globals.menu.color_item_teleport.A, color_node, "item_teleport_a");
+			get_val(&g_globals.menu.clr_item_teleport.R, color_node, "item_teleport_r");
+			get_val(&g_globals.menu.clr_item_teleport.G, color_node, "item_teleport_g");
+			get_val(&g_globals.menu.clr_item_teleport.B, color_node, "item_teleport_b");
+			get_val(&g_globals.menu.clr_item_teleport.A, color_node, "item_teleport_a");
 
-			get_val(&g_globals.menu.color_critter_name.R, color_node, "critter_name_r");
-			get_val(&g_globals.menu.color_critter_name.G, color_node, "critter_name_g");
-			get_val(&g_globals.menu.color_critter_name.B, color_node, "critter_name_b");
-			get_val(&g_globals.menu.color_critter_name.A, color_node, "critter_name_a");
+			get_val(&g_globals.menu.clr_critter_name.R, color_node, "critter_name_r");
+			get_val(&g_globals.menu.clr_critter_name.G, color_node, "critter_name_g");
+			get_val(&g_globals.menu.clr_critter_name.B, color_node, "critter_name_b");
+			get_val(&g_globals.menu.clr_critter_name.A, color_node, "critter_name_a");
 			
+			g_globals.cur_config = file_name;
+			g_globals.print("loaded cfg from: %s\n", file_path.c_str());
 			return true;
 		}
+		g_globals.print("failed loading cfg from: %s\n", file_path.c_str());
 		return false;
 	}
 	inline auto get_val(bool* dst, const pugi::xml_node node, const char* attribute_name) -> void {

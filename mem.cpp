@@ -151,7 +151,8 @@ auto c_mem::find_game_functions() -> bool {
 			}
 		}
 		else {
-			g_globals.print("[!] TsAnimNotifyStateCounterAttack_C not found err\n");
+			//Let's not scatre our users with an expected error message
+			//g_globals.print("[!] TsAnimNotifyStateCounterAttack_C not found err\n");
 			return false;
 		}
 	}
@@ -240,6 +241,30 @@ auto c_mem::find_pattern(std::string input_pattern, int extra, std::vector<int> 
 	return result;
 }
 
+auto c_mem::find_pattern(uintptr_t address, int extra, std::vector<int> offsets, bool relative) ->uintptr_t {
+	//Scan for the pattern
+	auto result = address;
+
+	//first offset is relative to pattern location, different than FindDMAAddy, you must add offset first, then RPM
+	if (!offsets.empty()) {
+		for (auto o : offsets) {
+			result = *(uintptr_t*)(result + o);
+		}
+	}
+
+	//offset into the resulting address, if necessary
+	if (extra) {
+		result = result + extra;
+	}
+
+	//if a relative offset, get the relative offset
+	if (relative) {
+		result = result - exe_base;
+	}
+
+	return result;
+}
+	
 int c_mem::print_error_and_exit(std::string fn_name) {
 	g_globals.print("[!] %s failed! Error code : %#08x\n", fn_name.c_str(), uintptr_t(GetLastError()));
 	system("pause");

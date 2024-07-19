@@ -17,7 +17,9 @@ public:
 
 	auto find_pattern(std::string input_pattern)->uintptr_t;
 
-	auto find_pattern(std::string input_pattern, int extra, std::vector<int> offsets, bool relative)->uintptr_t;
+	auto find_pattern(std::string input_pattern, int extra, std::vector<int> offsets, bool relative = false)->uintptr_t;
+
+	auto find_pattern(uintptr_t address, int extra, std::vector<int> offsets, bool relative = false) -> uintptr_t;
 
 	int print_error_and_exit(std::string fn_name);
 

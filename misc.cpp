@@ -3,7 +3,6 @@
 #include "menu.h"
 
 #include "SDK/KuroAnim_structs.hpp"
-#include "custom_sdk.h"
 
 #define M_PI 3.14159265358979323846F
 
@@ -64,6 +63,8 @@ auto c_misc::run() -> bool {
 		return false;
 	}
 
+	fps_hack();
+
 	g_globals.gameplay_statics = SDK::UGameplayStatics::GetDefaultObj();
 
 	if (g_globals.gameplay_statics) {
@@ -101,15 +102,11 @@ auto c_misc::run() -> bool {
 }
 
 auto c_misc::fps_hack() -> void {
+	if (!g_mem.offset_fps)
+		return;
+
 	if (old_fps != g_globals.menu.misc_max_fps) {
-		auto game_data = (c_game_data*)g_mem.offset_fps;
-
-		if (game_data) {
-			auto frame_data = game_data->frame_data;
-
-			if (frame_data)
-				frame_data->fps = g_globals.menu.misc_max_fps;
-		}
+		*(float*)g_mem.offset_fps = g_globals.menu.misc_max_fps;
 		old_fps = g_globals.menu.misc_max_fps;
 	}
 }

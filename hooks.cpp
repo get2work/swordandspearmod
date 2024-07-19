@@ -10,13 +10,33 @@ auto c_hooks::hook() -> BOOL
 {
 	MH_Initialize();
 
-	/*
-		auto h_ntdll = GetModuleHandleW(L"ntdll.dll");
+#ifdef _DEBUG
+	auto h_ntdll = GetModuleHandleW(L"ntdll.dll");
 
 	if (h_ntdll) {
 		p_ldrloaddll = (LPVOID)GetProcAddress(h_ntdll, "LdrLoadDll");
 		CloseHandle(h_ntdll);
 	}
+	/*
+	if (p_ldrloaddll) {
+		if (MH_CreateHook(p_ldrloaddll, &hk_ldr_load_dll, (LPVOID*)(&o_ldr_load_dll)) == MH_OK)
+		{
+			MH_STATUS stat = MH_EnableHook(p_ldrloaddll);
+			g_globals.print("LdrLoadDll Hook enabled\n");
+		}
+		else
+		{
+			g_globals.print("Failed to hook LdrLoadDll\n");
+			return FALSE;
+		}
+	}
+	else
+	{
+		g_globals.print("Failed to get address of LdrLoadDll\n");
+		return FALSE;
+	}
+	*/
+	
 
 	auto h_kernel32 = GetModuleHandleW(L"kernel32.dll");
 
@@ -33,7 +53,6 @@ auto c_hooks::hook() -> BOOL
 		if (MH_CreateHook(p_loadlibraryw, &hk_load_libraryw, (LPVOID*)(&o_load_libraryw)) == MH_OK)
 		{
 			MH_STATUS stat = MH_EnableHook(p_loadlibraryw);
-			g_globals.print("Status: %d\n", stat);
 			g_globals.print("LoadLibraryW Hook enabled\n");
 		}
 		else
@@ -52,7 +71,6 @@ auto c_hooks::hook() -> BOOL
 		if (MH_CreateHook(p_loadlibraryexw, &hk_loadlibraryexw, (LPVOID*)(&o_loadlibraryexw)) == MH_OK)
 		{
 			MH_STATUS stat = MH_EnableHook(p_loadlibraryexw);
-			g_globals.print("Status: %d\n", stat);
 			g_globals.print("LoadLibraryExW Hook enabled\n");
 		}
 		else
@@ -71,7 +89,6 @@ auto c_hooks::hook() -> BOOL
 		if (MH_CreateHook(p_createprocessw, &hk_createprocessw, (LPVOID*)(&o_create_processw)) == MH_OK)
 		{
 			MH_STATUS stat = MH_EnableHook(p_createprocessw);
-			g_globals.print("Status: %d\n", stat);
 			g_globals.print("CreateProcessW Hook enabled\n");
 		}
 		else
@@ -90,7 +107,6 @@ auto c_hooks::hook() -> BOOL
 		if (MH_CreateHook(p_getprocaddress, &hk_get_proc_address, (LPVOID*)(&o_get_proc_address)) == MH_OK)
 		{
 			MH_STATUS stat = MH_EnableHook(p_getprocaddress);
-			g_globals.print("Status: %d\n", stat);
 			g_globals.print("GetProcAddress Hook enabled\n");
 		}
 		else
@@ -105,8 +121,7 @@ auto c_hooks::hook() -> BOOL
 		return FALSE;
 	}
 
-	*/
-
+#endif
 
 	g_globals.print("[?] Finding DirectX11 Device..\n");
 	if (rd11.DummyDeviceGetPresent())
@@ -184,42 +199,54 @@ auto c_hooks::hook() -> BOOL
 		g_globals.print("[!] Failed to hook NewString\n");
 		return FALSE;
 	}
+
 	return TRUE;
 }
 
 auto c_hooks::unhook() -> BOOL
 {
+
+#ifdef _DEBUG
+
 	/*
-	if (auto res = MH_DisableHook(p_ldrloaddll) != MH_OK) {
-		g_globals.print("Failed to disable ldrloaddll hook: %d\n", res);
-		system("pause");
-		return FALSE;
-	}
+	auto debug_res = MH_DisableHook(p_ldrloaddll);
 
-	if (auto res = MH_DisableHook(p_loadlibraryw) != MH_OK) {
-		g_globals.print("Failed to disable loadlibraryw hook: %d\n", res);
-		system("pause");
-		return FALSE;
-	}
-
-	if (auto res = MH_DisableHook(p_loadlibraryexw) != MH_OK) {
-		g_globals.print("Failed to disable loadlibraryexw hook: %d\n", res);
-		system("pause");
-		return FALSE;
-	}
-
-	if (auto res = MH_DisableHook(p_createprocessw) != MH_OK) {
-		g_globals.print("Failed to disable createprocessw hook: %d\n", res);
-		system("pause");
-		return FALSE;
-	}
-
-	if (auto res = MH_DisableHook(p_getprocaddress) != MH_OK) {
-		g_globals.print("Failed to disable getprocaddress hook: %d\n", res);
+	if (debug_res != MH_OK) {
+		g_globals.print("Failed to disable ldrloaddll hook: %d\n", debug_res);
 		system("pause");
 		return FALSE;
 	}
 	*/
+	
+
+	auto debug_res = MH_DisableHook(p_loadlibraryw);
+	if (debug_res != MH_OK) {
+		g_globals.print("Failed to disable loadlibraryw hook: %d\n", debug_res);
+		system("pause");
+		return FALSE;
+	}
+
+	debug_res = MH_DisableHook(p_loadlibraryexw);
+	if (debug_res != MH_OK) {
+		g_globals.print("Failed to disable loadlibraryexw hook: %d\n", debug_res);
+		system("pause");
+		return FALSE;
+	}
+
+	debug_res = MH_DisableHook(p_createprocessw);
+	if (debug_res != MH_OK) {
+		g_globals.print("Failed to disable createprocessw hook: %d\n", debug_res);
+		system("pause");
+		return FALSE;
+	}
+
+	debug_res = MH_DisableHook(p_getprocaddress);
+	if (debug_res != MH_OK) {
+		g_globals.print("Failed to disable getprocaddress hook: %d\n", debug_res);
+		system("pause");
+		return FALSE;
+	}
+#endif
 
 	auto res = MH_DisableHook(p_procevent);
 	if (res != MH_OK) {

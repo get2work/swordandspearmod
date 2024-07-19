@@ -110,25 +110,25 @@ auto c_esp::update() -> void
 				auto new_item = draw_item{};
 
 				if (bpname.find("Collect") != std::string::npos && g_globals.menu.esp_item_collect) {
-					new_item.color = get_u32(g_globals.menu.color_item_collect);
+					new_item.color = get_u32(g_globals.menu.clr_item_collect);
 				}
 				else if (bpname.find("Treasure") != std::string::npos && g_globals.menu.esp_item_treasure) {
-					new_item.color = get_u32(g_globals.menu.color_item_treasure);
+					new_item.color = get_u32(g_globals.menu.clr_item_treasure);
 				}
 				else if (bpname.find("Gameplay") != std::string::npos && g_globals.menu.esp_item_gameplay) {
-					new_item.color = get_u32(g_globals.menu.color_item_gameplay);
+					new_item.color = get_u32(g_globals.menu.clr_item_gameplay);
 				}
 				else if (bpname.find("nimal") != std::string::npos && g_globals.menu.esp_item_animal) {
-					new_item.color = get_u32(g_globals.menu.color_item_animal);
+					new_item.color = get_u32(g_globals.menu.clr_item_animal);
 				}
 				else if (bpname.find("SceneObj") != std::string::npos && g_globals.menu.esp_item_sceneobj) {
-					new_item.color = get_u32(g_globals.menu.color_item_sceneobj);
+					new_item.color = get_u32(g_globals.menu.clr_item_sceneobj);
 				}
 				else if (bpname.find("Teleport") != std::string::npos && g_globals.menu.esp_item_sceneobj) {
-					new_item.color = get_u32(g_globals.menu.color_item_teleport);
+					new_item.color = get_u32(g_globals.menu.clr_item_teleport);
 				}
 				else {
-					new_item.color = get_u32(g_globals.menu.color_item_gameplay);
+					new_item.color = get_u32(g_globals.menu.clr_item_gameplay);
 				}
 
 				new_item.actor = actor;
@@ -220,7 +220,7 @@ auto c_esp::main() -> void
 	}
 
 	if (g_globals.menu.esp_critter_enabled) {
-		const auto name_color = get_u32(g_globals.menu.color_critter_name);
+		const auto name_color = get_u32(g_globals.menu.clr_critter_name);
 		std::array<draw_creature, 100>* s_creature_array = nullptr;
 		this->lock(&s_creature_array);
 
@@ -266,23 +266,23 @@ auto c_esp::get_name(std::string key) -> std::string
 
 auto c_esp::get_color(std::string name) -> ImU32 {
 	if (name.find("Collect") != std::string::npos) {
-		return get_u32(g_globals.menu.color_item_collect);
+		return get_u32(g_globals.menu.clr_item_collect);
 	}
 	else if (name.find("Treasure") != std::string::npos) {
-		return get_u32(g_globals.menu.color_item_treasure);
+		return get_u32(g_globals.menu.clr_item_treasure);
 	}
 	else if (name.find("Gameplay") != std::string::npos) {
-		return get_u32(g_globals.menu.color_item_gameplay);
+		return get_u32(g_globals.menu.clr_item_gameplay);
 	}
 	else if (name.find("nimal") != std::string::npos) {
-		return get_u32(g_globals.menu.color_item_animal);
+		return get_u32(g_globals.menu.clr_item_animal);
 	}
 	else if (name.find("SceneObj") != std::string::npos) {
-		return get_u32(g_globals.menu.color_item_sceneobj);
+		return get_u32(g_globals.menu.clr_item_sceneobj);
 	}
 	else if (name.find("Teleport") != std::string::npos) {
-		return get_u32(g_globals.menu.color_item_teleport);
+		return get_u32(g_globals.menu.clr_item_teleport);
 	}
 
-	return get_u32(g_globals.menu.color_item_gameplay);
+	return get_u32(g_globals.menu.clr_item_gameplay);
 }

@@ -3,12 +3,6 @@
 #include "hooks.h"
 #include "globals.h"
 
-long WINAPI hk_ldr_load_dll(PWSTR search_path OPTIONAL, PULONG dll_characteristics OPTIONAL, PUNICODE_STRING dll_name, PVOID* base_address)
-{
-    auto status = g_hk.o_ldr_load_dll(search_path, dll_characteristics, dll_name, base_address);
-
-    return status;
-}
 
 static BOOL is_anticheat_dll(const char* str)
 {
@@ -26,6 +20,8 @@ static BOOL is_anticheat_dll(const char* str)
         "ACE-Trace.dll",
         "ACE-Safe.dll",
         "SGuardAgent64.dll"
+        "ace-trace.dll",
+        "ACE-Tips64.dll",
     };
 
     for (const char* dll : anticheat_dlls) {
@@ -52,7 +48,9 @@ static BOOL is_anticheat_dll(const wchar_t* str)
         L"ACE-IDS64.dll",
         L"ACE-Trace.dll",
         L"ACE-Safe.dll",
-        L"SGuardAgent64.dll"
+        L"SGuardAgent64.dll",
+        L"ace-trace.dll",
+        L"ACE-Tips64.dll",
     };
 
     for (const wchar_t* dll : anticheat_dlls) {
@@ -64,11 +62,25 @@ static BOOL is_anticheat_dll(const wchar_t* str)
     return FALSE;
 }
 
+//Anticheat closes game
+long WINAPI hk_ldr_load_dll(PWSTR search_path OPTIONAL, PULONG dll_characteristics OPTIONAL, PUNICODE_STRING dll_name, PVOID* base_address)
+{
+    if (is_anticheat_dll(dll_name->Buffer)) {
+        g_globals.print("Blocked ACE DLL: %ws\n", dll_name->Buffer);
+        return NULL;
+    }
+
+    auto status = g_hk.o_ldr_load_dll(search_path, dll_characteristics, dll_name, base_address);
+
+    return status;
+}
+
+
 HMODULE WINAPI hk_load_libraryw(LPCWSTR lplib_filename)
 {
     if (is_anticheat_dll(lplib_filename)) {
-        g_globals.print("Allowed ACE DLL: %ws\n", lplib_filename);
-        //return NULL;
+        g_globals.print("Blocked ACE DLL: %ws\n", lplib_filename);
+        return NULL;
     }
 
     return g_hk.o_load_libraryw(lplib_filename);
@@ -77,8 +89,8 @@ HMODULE WINAPI hk_load_libraryw(LPCWSTR lplib_filename)
 HMODULE WINAPI hk_loadlibraryexw(LPCWSTR lpLibFileName, HANDLE hFile, DWORD dwFlags)
 {
     if (is_anticheat_dll(lpLibFileName)) {
-        g_globals.print("Allowed ACE DLL: %ws\n", lpLibFileName);
-        //return NULL;
+        g_globals.print("Blocked ACE DLL: %ws\n", lpLibFileName);
+        return NULL;
     }
 
     return g_hk.o_loadlibraryexw(lpLibFileName, hFile, dwFlags);
@@ -113,8 +125,8 @@ BOOL WINAPI hk_createprocessw(LPCWSTR lpApplicationName, LPWSTR lpCommandLine, L
 {
 
     if (is_anticheat_exe(lpApplicationName) || is_anticheat_exe(lpCommandLine) || (lpCommandLine && wcsstr(lpCommandLine, L"Client-Win64-Shipping.exe"))) {
-        g_globals.print("Allowed ACE EXE: %ws\n", lpApplicationName);
-       // return TRUE;
+        g_globals.print("BLOCKED ACE EXE: %ws\n", lpApplicationName);
+       return TRUE;
     }
 
     auto status = g_hk.o_create_processw(lpApplicationName, lpCommandLine, lpProcessAttributes, lpThreadAttributes, bInheritHandles, dwCreationFlags, lpEnvironment, lpCurrentDirectory, lpStartupInfo, lpProcessInformation);
@@ -131,12 +143,12 @@ DWORD WINAPI hk_get_proc_address(HMODULE hModule, LPCSTR lpProcName)
             auto initace = strstr(lpProcName, "InitAceClient");
 
             if (initace) {
-                g_globals.print("Allowed InitAceClient:\n\t[-] ProcName: %s\n\t[-] FileName: %ws\n", lpProcName, file_name);
-                //return 1;
+                g_globals.print("Blocked InitAceClient:\n\t[-] ProcName: %s\n\t[-] FileName: %ws\n", lpProcName, file_name);
+                return 1;
             }
 
-            g_globals.print("Allowed ACE ProcAddress:\n\t[-] ProcName: %s\n\t[-] FileName: %ws\n", lpProcName, file_name);
-            //return DWORD(g_mem.exe_base + uintptr_t((rand() % 200 + 10)));
+            g_globals.print("Blocked ACE ProcAddress:\n\t[-] ProcName: %s\n\t[-] FileName: %ws\n", lpProcName, file_name);
+            return NULL;
         }
     }
 

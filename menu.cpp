@@ -10,14 +10,21 @@
 #include <array>
 
 #define IMGUI_DEFINE_MATH_OPERATORS
-#include "imgui/imgui_internal.h"
 #include "imgui/imgui_impl_dx11.h"
 #include "imgui/imgui_impl_win32.h"
 #include "render.h"
 #include "config.hpp"
 
+
 namespace ImGuiEx
 {
+	static auto TextCentered(std::string text) -> void {
+		auto window_width = ImGui::GetWindowSize().x;
+		auto text_width = ImGui::CalcTextSize(text.c_str()).x;
+
+		ImGui::SetCursorPosX((window_width - text_width) * 0.5f);
+		ImGui::Text(text.c_str());
+	}
 	inline auto ColorEdit4(const char* label, SDK::FColor* v, ImVec2 WindowSize, bool show_alpha = true) -> bool
 	{
 		bool returnval = false;
@@ -65,7 +72,7 @@ namespace ImGuiEx
 		if (!in_line)
 			ImGui::Text(label);
 
-		ImGui::SameLine(WindowSize.x / 2 - 40);
+		ImGui::SameLine(WindowSize.x / 2 - 26);
 		ImGui::Hotkey(label, key, keymode);
 	}
 }
@@ -77,11 +84,17 @@ auto c_menu::initialize() -> void
 {
 	setup_style();
 
-	_visible = true;
+	verdana_14 = ImGui::GetIO().Fonts->AddFontFromFileTTF("C:\\Windows\\Fonts\\verdana.ttf", 14.f);
+
+	verdanab_14 = ImGui::GetIO().Fonts->AddFontFromFileTTF("C:\\Windows\\Fonts\\verdanab.ttf", 14.f);
+
 
 	g_config.update(&config_names);
 	g_config.load_items();
 	g_globals.username = g_config.load_username();
+
+	if (!g_globals.cur_config.empty())
+		g_config.load(g_globals.cur_config);
 }
 
 auto c_menu::shutdown() -> void
@@ -136,7 +149,7 @@ void c_menu::setup_style()
 	auto& style = ImGui::GetStyle();
 
 	style.WindowBorderSize = 1.f;
-	ImGui::SetColorEditOptions(ImGuiColorEditFlags_HEX);
+	ImGui::SetColorEditOptions(ImGuiColorEditFlags_DisplayHex);
 	style.FrameRounding = 1.f;
 	style.FrameBorderSize = 1.f;
 	style.WindowRounding = 1.f;
@@ -173,7 +186,7 @@ void c_menu::setup_colors() {
 	style.Colors[ImGuiCol_Header] = background;
 	style.Colors[ImGuiCol_HeaderActive] = background;
 	style.Colors[ImGuiCol_HeaderHovered] = background;
-	style.Colors[ImGuiCol_NavHighlight] = ImVec4(1.f, 1.f, 1.f, 1.f);;
+	style.Colors[ImGuiCol_NavHighlight] = accent;
 	style.Colors[ImGuiCol_FrameBg] = ImVec4(0.02f, 0.f, 0.05f, 1.f);
 	style.Colors[ImGuiCol_FrameBgActive] = ImVec4(0.02f, 0.f, 0.05f, 1.f);
 	style.Colors[ImGuiCol_FrameBgHovered] = ImVec4(0.02f, 0.f, 0.05f, 1.f);
@@ -183,10 +196,10 @@ void c_menu::setup_colors() {
 	style.Colors[ImGuiCol_TitleBgCollapsed] = background;
 	style.Colors[ImGuiCol_PopupBg] = ImVec4(0.02f, 0.f, 0.05f, 1.f);
 	style.Colors[ImGuiCol_Button] = background;
-	style.Colors[ImGuiCol_ButtonActive] = background;
+	style.Colors[ImGuiCol_ButtonActive] = background + ImVec4(0.1f, 0.1f, 0.1f, 0.1f);
+	style.Colors[ImGuiCol_ButtonHovered] = background + ImVec4(0.1f, 0.1f, 0.1f, 0.1f);
 	style.Colors[ImGuiCol_ModalWindowDimBg] = ImVec4(0.05f, 0.05f, 0.05f, 0.2f);
 	//style.Colors[ImGuiCol_ModalWindowDimBg] = ImVec4(0.05f, 0.05f, 0.05f, 0.2f);
-	style.Colors[ImGuiCol_ButtonHovered] = background;
 }
 
 auto c_menu::draw_console() -> void
@@ -196,11 +209,13 @@ auto c_menu::draw_console() -> void
 	ImGui::SetNextWindowSize(m_consolesize, ImGuiCond_Once);
 	ImGui::SetNextWindowBgAlpha(0.7F);
 
-	g_menu.setup_style();
+	ImGui::PushFont(verdanab_14);
 	style.Colors[ImGuiCol_Text] = accent;
 	ImGui::Begin("crackhack - console", & _visible, ImGuiWindowFlags_NoCollapse |
 		ImGuiWindowFlags_NoFocusOnAppearing | ImGuiWindowFlags_NoBringToFrontOnFocus);
 	{
+		ImGui::PopFont();
+		ImGui::PushFont(verdana_14);
 		g_menu.draw_line(accent);
 		ImVec2 window = ImGui::GetWindowSize();
 
@@ -250,7 +265,14 @@ auto c_menu::draw_console() -> void
 			memset(m_inputbuf, 0, sizeof(m_inputbuf));
 		}
 	}
+	ImGui::PopFont();
 	ImGui::End();
+}
+
+template <typename T>
+inline T RandomRange(T min, T max) {
+	T scale = rand() / (T)RAND_MAX;
+	return min + scale * (max - min);
 }
 
 void c_menu::render()
@@ -277,42 +299,78 @@ void c_menu::render()
 		}
 	}
 
+	auto g = ImGui::GetCurrentContext();
+
+	auto display_size = ImVec2((float)g->IO.DisplaySize.x, (float)g->IO.DisplaySize.y);
+
+	ImGuiStyle& style = ImGui::GetStyle();
+
+	const auto& macolor = g_globals.menu.clr_m_accent;
+	const auto& menucolor = ImVec4(macolor.R / 255.f, macolor.G / 255.f, macolor.B / 255.f, macolor.A / 255.f);
+	accent = menucolor;
+
+	setup_colors();
+	ImGui::SetNextWindowPos(ImVec2(display_size.x - 205, 10), ImGuiCond_Once);
+	style.WindowMinSize = ImVec2(190.f, 10.f);
+	ImGui::SetNextWindowSize(ImVec2(195.f, 48.f), ImGuiCond_Once);
+	ImGui::SetNextWindowBgAlpha(0.7F);
+
+	//Ignore imgui mouse input when not _visible
+
+	auto watermarkflags = ImGuiWindowFlags_NoScrollbar | ImGuiWindowFlags_NoCollapse;
+
+	if (!_visible)
+		watermarkflags |= ImGuiWindowFlags_NoMouseInputs;
+
+	ImGui::PushFont(verdanab_14);
+	ImGui::Begin((g_globals.username + "'s crackpipe").c_str(), &g_globals.menu.m_watermark, watermarkflags);
+	{
+		draw_line(accent);
+		ImGui::PopFont();
+		ImGui::PushFont(verdana_14);
+
+		ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.f, 1.f, 1.f, 1.f));
+		ImGui::Text("config: %s | avg fps: %d", g_globals.cur_config.empty() ? "none" : g_globals.cur_config.c_str(), (int)ImGui::GetIO().Framerate);
+		ImGui::PopStyleColor();
+	}
+	ImGui::PopFont();
+	ImGui::End();
+
 	if (!_visible)
 		return;
 
-	ImGuiStyle& style = ImGui::GetStyle();
+	setup_style();
+
 	static e_tab active_tab = e_tab::PLAYER;
 
 	ImGui::SetNextWindowPos(ImVec2{ 300, 200 }, ImGuiCond_Once);
-		
-	SDK::FColor macolor = g_globals.menu.color_menuaccent;
-	ImVec4 menucolor = ImVec4(macolor.R / 255.f, macolor.G / 255.f, macolor.B / 255.f, macolor.A / 255.f);
-	accent = menucolor;
-	setup_colors();
 
 	ImGui::SetNextWindowSize(g_globals.menusize, ImGuiCond_Once);
 	ImGui::SetNextWindowBgAlpha(0.7F);
 
+	ImGui::PushFont(verdanab_14);
 	ImGui::Begin(("crackhack - feel the crackpipe | user: " + g_globals.username).c_str(), &_visible, ImGuiWindowFlags_NoCollapse |
 		ImGuiWindowFlags_NoFocusOnAppearing | ImGuiWindowFlags_NoBringToFrontOnFocus);
 	{
+		auto window = ImGui::GetWindowSize();
+
 		//Draw the tabs
 		draw_line(accent);
-		ImVec2 window = ImGui::GetWindowSize();
 
-		style.Colors[ImGuiCol_Text] = active_tab == e_tab::PLAYER ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+
+		style.Colors[ImGuiCol_Text] = active_tab == e_tab::PLAYER ? accent : ImVec4(0.8f, 0.8f, 0.8f, 1.f);
 		if (ImGui::Button("Player", ImVec2(window.x / 4 - 10, window.y / 12))) active_tab = e_tab::PLAYER;
 		ImGui::SameLine();
 
-		style.Colors[ImGuiCol_Text] = active_tab == e_tab::ESP ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+		style.Colors[ImGuiCol_Text] = active_tab == e_tab::ESP ? accent : ImVec4(0.8f, 0.8f, 0.8f, 1.f);
 		if (ImGui::Button("Visuals", ImVec2(window.x / 4 - 10, window.y / 12))) active_tab = e_tab::ESP;
 		ImGui::SameLine();
 
-		style.Colors[ImGuiCol_Text] = active_tab == e_tab::WORLD ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+		style.Colors[ImGuiCol_Text] = active_tab == e_tab::WORLD ? accent : ImVec4(0.8f, 0.8f, 0.8f, 1.f);
 		if (ImGui::Button("World", ImVec2(window.x / 4 - 10, window.y / 12))) active_tab = e_tab::WORLD;
 		ImGui::SameLine();
 
-		style.Colors[ImGuiCol_Text] = active_tab == e_tab::MISC ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+		style.Colors[ImGuiCol_Text] = active_tab == e_tab::MISC ? accent : ImVec4(0.8f, 0.8f, 0.8f, 1.f);
 		if (ImGui::Button("Misc", ImVec2(window.x / 4 - 10, window.y / 12))) active_tab = e_tab::MISC;
 
 		style.Colors[ImGuiCol_Text] = ImVec4(1.f, 1.f, 1.f, 1.f);
@@ -322,6 +380,7 @@ void c_menu::render()
 
 		window.y = window.y * 11 / 12 - 50; //Compensate for the space taken up by tabs
 
+
 		static int active_subtab = 0;
 		//Inside the tabs
 		switch (active_tab) {
@@ -329,21 +388,26 @@ void c_menu::render()
 			window.y -= 3;
 			ImGui::BeginChild("Feature Selection", ImVec2(window.x - 16.f, window.y / 9.f), true);
 			{
-				style.Colors[ImGuiCol_Text] = active_subtab == 0 ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+				style.Colors[ImGuiCol_Text] = active_subtab == 0 ? accent : ImVec4(0.8f, 0.8f, 0.8f, 1.f);
 				if (ImGui::Button("Combat", ImVec2((window.x - 16.0f) / 3.0f - 10.5f, window.y / 9.0f - 16.0f))) active_subtab = 0;
 				ImGui::SameLine();
 
-				style.Colors[ImGuiCol_Text] = active_subtab == 1 ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+				style.Colors[ImGuiCol_Text] = active_subtab == 1 ? accent : ImVec4(0.8f, 0.8f, 0.8f, 1.f);
 				if (ImGui::Button("Movement", ImVec2((window.x - 16.f) / 3.f - 10.5f, window.y / 9.f - 16.f))) active_subtab = 1;
 				ImGui::SameLine();
 
-				style.Colors[ImGuiCol_Text] = active_subtab == 2 ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+				style.Colors[ImGuiCol_Text] = active_subtab == 2 ? accent : ImVec4(0.8f, 0.8f, 0.8f, 1.f);
 				if (ImGui::Button("Enemies", ImVec2((window.x - 16.f) / 3.f - 10.5f, window.y / 9.f - 16.f))) active_subtab = 2;
+			
+				style.Colors[ImGuiCol_Text] = ImVec4(1.f, 1.f, 1.f, 1.f);
 			}
 			ImGui::EndChild();
 			window.y = window.y * 8 / 9;
+			ImGui::PopFont();
+			ImGui::PushFont(verdana_14);
 			switch (active_subtab) {
 			case (int)e_subptab::COMBAT:
+
 				ImGui::BeginChild("Rage 1", ImVec2(window.x / 2 - 12, window.y), true);
 				{
 					if (!g_globals.loaded_scripts) {
@@ -402,25 +466,25 @@ void c_menu::render()
 				ImGui::EndChild();
 				break;
 			}
-
 			break;
 		case e_tab::ESP:
 			ImGui::BeginChild("Esp type selection", ImVec2(window.x - 16, window.y / 13), true);
 			{
-				style.Colors[ImGuiCol_Text] = g_globals.menu.esp_subtab == e_esp::items ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+				style.Colors[ImGuiCol_Text] = g_globals.menu.esp_subtab == e_esp::items ? accent : ImVec4(0.8f, 0.8f, 0.8f, 1.f);
 				if (ImGui::Button("Items", ImVec2((window.x - 16.f) / 3.f - 11.f, window.y / 13.f - 16.f))) g_globals.menu.esp_subtab = e_esp::items;
 				ImGui::SameLine();
 
-				style.Colors[ImGuiCol_Text] = g_globals.menu.esp_subtab == e_esp::critters ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+				style.Colors[ImGuiCol_Text] = g_globals.menu.esp_subtab == e_esp::critters ? accent : ImVec4(0.8f, 0.8f, 0.8f, 1.f);
 				if (ImGui::Button("Critters", ImVec2((window.x - 16.f) / 3.f - 11.f, window.y / 13.f - 16.f))) g_globals.menu.esp_subtab = e_esp::critters;
 				ImGui::SameLine();
 
-				style.Colors[ImGuiCol_Text] = g_globals.menu.esp_subtab == e_esp::custom ? accent : ImVec4(1.f, 1.f, 1.f, 1.f);
+				style.Colors[ImGuiCol_Text] = g_globals.menu.esp_subtab == e_esp::custom ? accent : ImVec4(0.8f, 0.8f, 0.8f, 1.f);
 				if (ImGui::Button("Custom esp", ImVec2((window.x - 16.f) / 3.f - 11.f, window.y / 13.f - 16.f))) g_globals.menu.esp_subtab = e_esp::custom;
 				ImGui::SameLine();
 
 				style.Colors[ImGuiCol_Text] = ImVec4(1.f, 1.f, 1.f, 1.f);
 			}
+
 
 			ImGui::EndChild();
 			window.y = window.y * 12 / 13;
@@ -430,6 +494,8 @@ void c_menu::render()
 				{
 				case e_esp::items:
 					ImGui::Text("Esp settings");
+					ImGui::PopFont();
+					ImGui::PushFont(verdana_14);
 					ImGui::Separator();
 					ImGui::Checkbox("Enabled##Itemesp", &g_globals.menu.esp_item_enabled);
 					ImGui::Checkbox("Show name##Itemesp", &g_globals.menu.esp_item_name);
@@ -441,26 +507,46 @@ void c_menu::render()
 					break;
 				case e_esp::critters:
 					ImGui::Text("Esp settings");
+					ImGui::PopFont();
+					ImGui::PushFont(verdana_14);
 					ImGui::Separator();
 					ImGui::Checkbox("Enabled##Critteresp", &g_globals.menu.esp_critter_enabled);
 					ImGui::Checkbox("Show name##Critteresp", &g_globals.menu.esp_critter_name);
-					ImGuiEx::ColorEdit4("##CritterNameColor", &g_globals.menu.color_critter_name, window, true);
+					ImGuiEx::ColorEdit4("##CritterNameColor", &g_globals.menu.clr_critter_name, window, true);
 					ImGui::Checkbox("Show distance##Critteresp", &g_globals.menu.esp_critter_dist);
 					break;
 				case e_esp::custom:
 					ImGui::Text("Item Codes");
+					ImGui::PopFont();
+					ImGui::PushFont(verdana_14);
 					ImGui::Separator();
 					ImGui::BeginListBox("##ItemCodes", ImVec2(window.x / 2.f - 28.f, window.y - 78.f));
 					ImGui::Text("Select an item and enter its name");
 					int item_idx = 0;
 					for (auto& item : g_globals.custom_items) {
-						if (ImGui::Selectable((std::to_string(item_idx+1) + ". " + item.first).c_str(), selected_item_idx == item_idx)) {
+
+						const auto& is_selected = selected_item_idx == item_idx;
+
+						if (is_selected) {
+							//set text color to active
+							ImGui::PushStyleColor(ImGuiCol_Text, ImGui::GetColorU32(ImGuiCol_CheckMark));
+						}
+
+						if (ImGui::Selectable((std::to_string(item_idx+1) + ". " + item.first).c_str(), is_selected)) {
 							selected_item_idx = item_idx;
 						}
+
+						if (is_selected) {
+							ImGui::PopStyleColor();
+							ImGui::SetItemDefaultFocus();
+						}
+
 						item_idx++;
 					}
 					ImGui::EndListBox();
 
+					ImGui::PopFont();
+					ImGui::PushFont(verdanab_14);
 					if (ImGui::Button("Save item list", ImVec2(window.x / 2.f - 28.f, 35))) {
 						const auto& result = g_config.save_items();
 
@@ -468,39 +554,49 @@ void c_menu::render()
 
 						ImGui::OpenPopup("ConfigurationSystem");
 					}
+					ImGui::PopFont();
+					ImGui::PushFont(verdana_14);
 					call_popup();
 					break;
 				}
 			}
 			ImGui::EndChild();
 			ImGui::SameLine();
+			ImGui::PopFont();
+			ImGui::PushFont(verdanab_14);
 			ImGui::BeginChild("ESP 2", ImVec2(window.x / 2 - 12, window.y), true);
 			{
 				switch (g_globals.menu.esp_subtab)
 				{
 				case e_esp::items:
 					ImGui::Text("Item Filtering");
+					ImGui::PopFont();
+					ImGui::PushFont(verdana_14);
 					ImGui::Separator();
 					ImGui::Checkbox("Collectables##Itemesp", &g_globals.menu.esp_item_collect);
-					ImGuiEx::ColorEdit4("##ItemCollectColor", &g_globals.menu.color_item_collect, window, true);
+					ImGuiEx::ColorEdit4("##ItemCollectColor", &g_globals.menu.clr_item_collect, window, true);
 					ImGui::Checkbox("Animals##Itemesp", &g_globals.menu.esp_item_animal);
-					ImGuiEx::ColorEdit4("##ItemAnimalColor", &g_globals.menu.color_item_animal, window, true);
+					ImGuiEx::ColorEdit4("##ItemAnimalColor", &g_globals.menu.clr_item_animal, window, true);
 					ImGui::Checkbox("Gameplay items##Itemesp", &g_globals.menu.esp_item_gameplay);
-					ImGuiEx::ColorEdit4("##ItemGameplayColor", &g_globals.menu.color_item_gameplay, window, true);
+					ImGuiEx::ColorEdit4("##ItemGameplayColor", &g_globals.menu.clr_item_gameplay, window, true);
 					ImGui::Checkbox("Scene objects##Itemesp", &g_globals.menu.esp_item_sceneobj);
-					ImGuiEx::ColorEdit4("##ItemSceneobjColor", &g_globals.menu.color_item_sceneobj, window, true);
+					ImGuiEx::ColorEdit4("##ItemSceneobjColor", &g_globals.menu.clr_item_sceneobj, window, true);
 					ImGui::Checkbox("Teleports##Itemesp", &g_globals.menu.esp_item_teleport);
-					ImGuiEx::ColorEdit4("##ItemTeleportColor", &g_globals.menu.color_item_teleport, window, true);
+					ImGuiEx::ColorEdit4("##ItemTeleportColor", &g_globals.menu.clr_item_teleport, window, true);
 					ImGui::Checkbox("Treasure##Itemesp", &g_globals.menu.esp_item_treasure);
-					ImGuiEx::ColorEdit4("##ItemTreasureColor", &g_globals.menu.color_item_treasure, window, true);
+					ImGuiEx::ColorEdit4("##ItemTreasureColor", &g_globals.menu.clr_item_treasure, window, true);
 
 					break;
 				case e_esp::critters:
 					ImGui::Text("Item Filtering");
+					ImGui::PopFont();
+					ImGui::PushFont(verdana_14);
 					ImGui::Separator();
 					break;
 				case e_esp::custom:
 					ImGui::Text("Real item names");
+					ImGui::PopFont();
+					ImGui::PushFont(verdana_14);
 					ImGui::Separator();
 					ImGui::BeginListBox("##ItemNames", ImVec2(window.x/ 2.f - 28.f, window.y - 78.f));
 					if (ImGui::InputText("##itemnameinput", cur_item_name, ARRAYSIZE(cur_item_name), ImGuiInputTextFlags_EnterReturnsTrue)) {
@@ -518,6 +614,8 @@ void c_menu::render()
 					}
 					ImGui::SameLine();
 					
+					ImGui::PopFont();
+					ImGui::PushFont(verdanab_14);
 					if (ImGui::Button("ENTER")) {
 						const auto& key = item_ids[selected_item_idx];
 						auto value = std::string(cur_item_name);
@@ -531,6 +629,8 @@ void c_menu::render()
 						update_combo();
 						selected_item_idx = -1;
 					}
+					ImGui::PopFont();
+					ImGui::PushFont(verdana_14);
 
 					int item_idx = 1;
 					for (auto& item : g_globals.custom_items) {
@@ -538,6 +638,9 @@ void c_menu::render()
 							item_idx++;
 					}
 					ImGui::EndListBox();
+
+					ImGui::PopFont();
+					ImGui::PushFont(verdanab_14);
 					if (ImGui::Button("Load item list", ImVec2(window.x / 2.f - 28.f, 35))) {
 						const auto& result = g_config.load_items();
 
@@ -545,6 +648,8 @@ void c_menu::render()
 
 						ImGui::OpenPopup("ConfigurationSystem");
 					}
+					ImGui::PopFont();
+					ImGui::PushFont(verdana_14);
 
 					call_popup();
 					break;
@@ -557,13 +662,19 @@ void c_menu::render()
 			{
 				ImGui::Text("Crack Vision");
 				ImGui::Separator();
-				
+				ImGui::PopFont();
+				ImGui::PushFont(verdana_14);
+
 			}
 			ImGui::EndChild();
+			ImGui::PopFont();
+			ImGui::PushFont(verdanab_14);
 			ImGui::SameLine();
 			ImGui::BeginChild("WORLD 2", ImVec2(window.x / 2 - 12, window.y), true);
 			{
 				ImGui::Text("Crack World");
+				ImGui::PopFont();
+				ImGui::PushFont(verdana_14);
 				ImGui::Separator();
 				ImGui::Checkbox("Speedup Dialogue##World", &g_globals.menu.world_gamedilation);
 				ImGuiEx::Hotkey("##World Speed Key", &g_globals.menu.world_gamedilationkey, &g_globals.menu.world_gamedilationkeymode, true, window);
@@ -576,6 +687,8 @@ void c_menu::render()
 			ImGui::BeginChild("MISC 1", ImVec2(window.x / 2 - 12, window.y), true);
 			{
 				ImGui::Text("Cracked-out Miscellaneous");
+				ImGui::PopFont();
+				ImGui::PushFont(verdana_14);
 				ImGui::Separator();
 				ImGui::Text("FOV");
 				ImGui::SliderFloat("##FOV", &g_globals.menu.misc_fov, 0.f, 120.f, "%.f");
@@ -583,26 +696,37 @@ void c_menu::render()
 				ImGui::SliderFloat("##Custom FPS", &g_globals.menu.misc_max_fps, 30.f, 360.f, "%.f");
 			}
 			ImGui::EndChild();
+			ImGui::PopFont();
+			ImGui::PushFont(verdanab_14);
 			ImGui::SameLine();
 			ImGui::BeginChild("MISC 2", ImVec2(window.x / 2 - 12, window.y), true);
 			{
 				ImGui::Text("Cracked-out Settings");
+				ImGui::PopFont();
+				ImGui::PushFont(verdana_14);
 				ImGui::Separator();
 				ImGui::Text("Menu Accent");
-				ImGuiEx::ColorEdit4("##MenuAccent", &g_globals.menu.color_menuaccent, window, true);
+				ImGuiEx::ColorEdit4("##MenuAccent", &g_globals.menu.clr_m_accent, window, true);
 				ImGui::Text("Config");
 				ImGui::PushItemWidth(window.x / 2 - 28);
 				ImGui::InputText("Config name", cur_cfg_text, ARRAYSIZE(cur_cfg_text), ImGuiInputTextFlags_CharsNoBlank);
+				
+				ImGui::PopFont();
+				ImGui::PushFont(verdanab_14);
 				if (ImGui::Button("Create Config", ImVec2(window.x / 2 - 28, 25))) {
 					g_config.create(cur_cfg_text);
 					config_names.push_back(std::string(cur_cfg_text));
 
 					cfg_popup_txt = "Config created!";
-
-					call_popup();
+					ImGui::OpenPopup("ConfigurationSystem");
 				}
+
+				ImGui::PopFont();
+				ImGui::PushFont(verdana_14);
 				ImGui::Combo("##ConfigSelection", &g_globals.menu.misc_config, config_names);
 
+				ImGui::PopFont();
+				ImGui::PushFont(verdanab_14);
 				if (ImGui::Button("Save", ImVec2(window.x / 2 - 28, 25))) {
 					g_config.save(config_names[g_globals.menu.misc_config]);
 
@@ -619,10 +743,14 @@ void c_menu::render()
 
 					ImGui::OpenPopup("ConfigurationSystem");
 				}
+				if (ImGui::Button("Set as default cfg", ImVec2(window.x / 2 - 28, 25))) {
+					const auto& result = g_config.update_default_cfg(config_names[g_globals.menu.misc_config]);
 
-				call_popup();
+					cfg_popup_txt = result ? "Default cfg updated!" : "Failed!";
 
-				if (ImGui::Button("Update", ImVec2(window.x / 2 - 28, 25))) {
+					ImGui::OpenPopup("ConfigurationSystem");
+				}
+				if (ImGui::Button("Update config list", ImVec2(window.x / 2 - 28, 25))) {
 					g_config.update(&config_names);
 				}
 				if (ImGui::Button("Uninject", ImVec2(window.x / 2 - 28, 25)))
@@ -630,28 +758,38 @@ void c_menu::render()
 				if (ImGui::Button("Remove UID", ImVec2(window.x / 2 - 28, 25))) {
 					run_custom_script();
 				}
+
+				ImGui::PopFont();
+				ImGui::PushFont(verdana_14);
+
+				call_popup();
+				
 				ImGui::PopItemWidth();
 			}
 			ImGui::EndChild();
 			break;
 		}
 	}
+	ImGui::PopFont();
 	ImGui::End();
 
 	draw_console();
 
-	ImGui::RenderMouseCursor(ImGui::GetForegroundDrawList(), ImGui::GetMousePos(),
+	ImGui::RenderMouseCursor(ImGui::GetMousePos(),
 		1.f, ImGui::GetMouseCursor(),
-		get_u32(g_globals.menu.color_menuaccent), color_black, color_mouse_shadow);
+		get_u32(g_globals.menu.clr_m_accent), color_black, color_mouse_shadow);
 }
 
 auto c_menu::call_popup() -> void {
 	if (ImGui::BeginPopup("ConfigurationSystem")) {
-		ImGui::Text("Configuration system");
+		ImGui::PopFont();
+		ImGui::PushFont(verdanab_14);
+		ImGuiEx::TextCentered("Configuration system");
 		ImGui::Separator();
 		ImGui::Spacing();
-		ImGui::Indent();
-		ImGui::Text(cfg_popup_txt.c_str());
+		ImGui::PopFont();
+		ImGui::PushFont(verdana_14);
+		ImGuiEx::TextCentered(cfg_popup_txt);
 		ImGui::Spacing();
 		ImGui::EndPopup();
 	}
@@ -692,8 +830,7 @@ auto c_menu::update_combo(bool force_update) -> void {
 
 	item_ids.clear();
 	for (const auto& [key, value] : g_globals.custom_items) {
-		if (value.empty())
-			item_ids.push_back(key);
+		item_ids.push_back(key);
 	}
 
 	old_custom_item_size = g_globals.custom_items.size();

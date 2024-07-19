@@ -1,6 +1,7 @@
 #pragma once
 #include "pch.h"
-#include "imgui/imgui.h"
+#include <imgui.h>
+#include <imgui_internal.h>
 #include "SDK/Engine_classes.hpp"
 
 enum class e_tab {
@@ -84,12 +85,15 @@ private:
 	auto setup_colors() -> void;
 
 	ImGuiStyle        _style;
-	ImVec4			  background = ImVec4(0.02f, 0.f, 0.05f, 0.4f);
+	ImVec4			  background = ImVec4(0.02f, 0.f, 0.05f, 0.7f);
 	ImVec4			  accent = ImVec4(0.f, 0.6f, 1.0f, 1.f);
+
+	ImFont* verdana_14 = nullptr;
+	ImFont* verdanab_14 = nullptr;
 
 	bool old_menu_visible = false;
 	bool _hidingcursor = false;
-	bool _visible = true;
+	bool _visible = false;
 	bool _scroll_to_bottom = true;
 	float _scroll_value = 1.f;
 	float _scroll_max = 1.f;

@@ -21,26 +21,27 @@ c_globals g_globals;
 bool initialized_hooks = false;
 bool ent_list_thread_gone = false;
 
-DWORD WINAPI UnloadHack(HMODULE h_mod) {
+static auto __stdcall unload_hack(HMODULE h_mod) -> uint32_t {
     g_menu.shutdown();
     g_hk.unhook();
     g_mem.shutdown();
 
-    FreeLibraryAndExitThread(h_mod, NULL);
-
-    return TRUE;
+    _endthreadex(0);
+    return 0;
 }
 
 int dismissed_threads = 0;
 
-DWORD MainThread(HMODULE h_mod) {
+static auto __stdcall main_thread(void* args) -> uint32_t {
+
+    auto h_mod = (HMODULE)args;
 
     if (!g_hk.hook()) {
 
         g_globals.print("[!] Failed to hook exiting\n");
         std::this_thread::sleep_for(std::chrono::milliseconds(5000));
 
-        return UnloadHack(h_mod);
+        return unload_hack(h_mod);
     }
 
     initialized_hooks = true;
@@ -50,10 +51,10 @@ DWORD MainThread(HMODULE h_mod) {
         std::this_thread::sleep_for(std::chrono::milliseconds(1000));
     }
 
-    return UnloadHack(h_mod);
+    return unload_hack(h_mod);
 }
 
-DWORD WINAPI EntityListThread(void* args) {
+static auto __stdcall entlist_thread(void* args) -> uint32_t {
     while (!initialized_hooks) {
         std::this_thread::sleep_for(std::chrono::milliseconds(1000));
     }
@@ -64,21 +65,21 @@ DWORD WINAPI EntityListThread(void* args) {
     }
 
     dismissed_threads++;
-    ExitThread(NULL);
-    //FreeLibraryAndExitThread(h_mod, NULL);
+    _endthreadex(0);
     return 0;
 }
 
-DWORD WINAPI MemoryScanThreadOne(void* args) {
+static auto __stdcall mem_scan_thread_one(void* args) -> uint32_t {
     while (!g_mem.threads_run) {
         std::this_thread::sleep_for(std::chrono::milliseconds(50));
     }
 
-    //g_mem.offset_fps = g_mem.find_pattern("28 DF C5 0B");
-
-    if (!g_mem.offset_fps)
-        g_mem.offset_fps = g_mem.exe_base + 0x07F29F60;
-
+    //Address of signature = Client-Win64-Shipping.exe + 0x080BCD20
+    //"E8 ? ? ? ? 00 00 00 48 ? 23 46 ? 00 00 00 F0 01 E9 0C"
+    //   "E8 ? ? ? ? 00 00 00 48 ? 23 46 ? 00 00 00 F0 01 E6 0C"
+        //    "E8 ? ? ? ? 00 00 00 48 ? 23 46 ? 00 00 00 F0 01 CA 0C"
+    //
+    g_mem.offset_fps = g_mem.find_pattern(uintptr_t(g_mem.exe_base + 0x080BCD20), 0, std::vector<int>{0});
     g_mem.threads_complete++;
 
     while (!g_globals.unload) {
@@ -87,13 +88,12 @@ DWORD WINAPI MemoryScanThreadOne(void* args) {
         std::this_thread::sleep_for(std::chrono::milliseconds(10));
     }
 
-    //he's finally allowed to leave
     dismissed_threads++;
-    ExitThread(NULL);
+    _endthreadex(0);
     return 0;
 }
 
-DWORD WINAPI MemoryScanThreadTwo(void* args) {
+static auto __stdcall mem_scan_thread_two(void* args) -> uint32_t {
     while (!g_mem.threads_run) {
         std::this_thread::sleep_for(std::chrono::milliseconds(50));
     }
@@ -102,11 +102,11 @@ DWORD WINAPI MemoryScanThreadTwo(void* args) {
 
     g_mem.threads_complete++;
 
-    ExitThread(NULL);
+    _endthreadex(0);
     return 0;
 }
 
-DWORD WINAPI MemoryScanThreadThree(void* args) {
+static auto __stdcall mem_scan_thread_three(void* args) -> uint32_t {
     while (!g_mem.threads_run) {
         std::this_thread::sleep_for(std::chrono::milliseconds(50));
     }
@@ -114,36 +114,37 @@ DWORD WINAPI MemoryScanThreadThree(void* args) {
     g_mem.offset_procevent = g_mem.find_pattern("40 ? 56 57 41 ? 41 ? 41 ? 41 ? 48 81 EC ? ? ? ? 48 8D ? ? ? 48 89 ? ? ? ? ? 48 8B ? ? ? ? ? 48 33 ? 48 89 ? ? ? ? ? 8B 41");
 
     g_mem.threads_complete++;
-    ExitThread(NULL);
+
+    _endthreadex(0);
     return 0;
 }
 
-BOOL APIENTRY DllMain(HMODULE hModule, DWORD reason, LPVOID lpReserved) {
+auto __stdcall DllMain(HMODULE h_module, DWORD reason, LPVOID lp_reserved) -> int {
     switch (reason) {
         case DLL_PROCESS_ATTACH: {
-            DisableThreadLibraryCalls(hModule);
+            DisableThreadLibraryCalls(h_module);
 
-            auto handle = CreateThread(0, 0, (LPTHREAD_START_ROUTINE)MainThread, hModule, 0, 0);
-
-            if (handle)
-                CloseHandle(handle);
-
-            handle = CreateThread(0, 0, &EntityListThread, NULL, 0, 0);
+            auto handle = (HANDLE)_beginthreadex(0, 0, &main_thread, h_module, 0, 0);
 
             if (handle)
                 CloseHandle(handle);
 
-            handle = CreateThread(0, 0, &MemoryScanThreadOne, NULL, 0, 0);
+            handle = (HANDLE)_beginthreadex(0, 0, &entlist_thread, h_module, 0, 0);
 
             if (handle)
                 CloseHandle(handle);
 
-            handle = CreateThread(0, 0, &MemoryScanThreadTwo, NULL, 0, 0);
+            handle = (HANDLE)_beginthreadex(0, 0, &mem_scan_thread_one, h_module, 0, 0);
 
             if (handle)
                 CloseHandle(handle);
 
-            handle = CreateThread(0, 0, &MemoryScanThreadThree, NULL, 0, 0);
+            handle = (HANDLE)_beginthreadex(0, 0, &mem_scan_thread_two, h_module, 0, 0);
+
+            if (handle)
+                CloseHandle(handle);
+
+            handle = (HANDLE)_beginthreadex(0, 0, &mem_scan_thread_three, h_module, 0, 0);
 
             if (handle)
                 CloseHandle(handle);
@@ -152,5 +153,5 @@ BOOL APIENTRY DllMain(HMODULE hModule, DWORD reason, LPVOID lpReserved) {
         }
     }
 
-    return TRUE;
+    return 1;
 }

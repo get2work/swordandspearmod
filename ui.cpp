@@ -4,6 +4,7 @@
 #include <deque>
 #include <algorithm>
 #include <vector>
+#include <imconfig.h>
 
 //template <class T>
 //bool ComboForSkins(const char* label, std::vector current_item, bool(*items_getter)(void* data, int idx, const char** out_text), void* data, int items_count, int popup_max_height_in_items = -1) {
@@ -27,6 +28,7 @@ bool ImGui::ToggleButton(const char* label, bool* v, const ImVec2& size_arg)
 
 	const ImRect bb(pos, pos + size);
 	ImGui::ItemSize(bb, style.FramePadding.y);
+
 	if (!ImGui::ItemAdd(bb, id))
 		return false;
 
@@ -36,7 +38,7 @@ bool ImGui::ToggleButton(const char* label, bool* v, const ImVec2& size_arg)
 
 	// Render
 	const ImU32 col = ImGui::GetColorU32((hovered && held || *v) ? ImGuiCol_ButtonActive : (hovered ? ImGuiCol_ButtonHovered : ImGuiCol_Button));
-	ImGui::RenderFrame(bb.Min, bb.Max, col, hovered, true, style.FrameRounding);
+	ImGui::RenderFrame(bb.Min, bb.Max, col, true, style.FrameRounding);
 	ImGui::RenderTextClipped(bb.Min + style.FramePadding, bb.Max - style.FramePadding, label, NULL, &label_size, style.ButtonTextAlign, &bb);
 	if (pressed)
 		*v = !*v;
@@ -111,33 +113,33 @@ void ImGui::EndGroupBox()
 }
 
 std::string KeyNames[] = {
-	"?",
+	"",
 	"M1",
 	"M2",
 	"CL",
 	"M3",
 	"M4",
 	"M5",
-	"?",
+	"",
 	"BK",
 	"TAB",
-	"?",
-	"?",
+	"",
+	"",
 	"CLR",
 	"RTN",
-	"?",
-	"?",
+	"",
+	"",
 	"SHFT",
 	"CTRL",
 	"MENU",
 	"PAUSE",
 	"CAPITAL",
 	"KANA",
-	"?",
+	"",
 	"JUNA",
 	"FINAL",
 	"KANJI",
-	"?",
+	"",
 	"ESCAPE",
 	"CONVERT",
 	"NONCONVERT",
@@ -247,14 +249,14 @@ std::string KeyNames[] = {
 	"F22",
 	"F23",
 	"F24",
-	"?",
-	"?",
-	"?",
-	"?",
-	"?",
-	"?",
-	"?",
-	"?",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
 	"NUMLOCK",
 	"SCROLL",
 	"OEM_NEC_EQUAL",
@@ -262,15 +264,15 @@ std::string KeyNames[] = {
 	"OEM_FJ_TOUROKU",
 	"OEM_FJ_LOYA",
 	"OEM_FJ_ROYA",
-	"?",
-	"?",
-	"?",
-	"?",
-	"?",
-	"?",
-	"?",
-	"?",
-	"?",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
 	"LSHIFT",
 	"RSHIFT",
 	"LCONTROL",
@@ -279,7 +281,7 @@ std::string KeyNames[] = {
 	"RMENU"
 };
 
-const char* Keymodes[] =
+const char* key_modes[] =
 {
 	"Always on",
 	"On hotkey",
@@ -289,146 +291,165 @@ const char* Keymodes[] =
 
 bool ImGui::Hotkey(const char* label, int* k, int* keymode)
 {
-	ImGuiWindow* window = ImGui::GetCurrentWindow();
+    ImGuiWindow* window = ImGui::GetCurrentWindow();
 
-	if (window->SkipItems)
-		return false;
+    if (window->SkipItems)
+        return false;
 
-	ImGuiContext& g = *GImGui;
-	ImGuiIO& io = g.IO;
-	const ImGuiStyle& style = g.Style;
-	const ImGuiID id = window->GetID(label);
+    ImGuiContext& g = *GImGui;
+    ImGuiIO& io = g.IO;
+    const ImGuiStyle& style = g.Style;
+    const ImGuiID id = window->GetID(label);
 
-	ImVec2 size = ImVec2(15.f, GetFrameHeight());
+    ImVec2 size = ImVec2(0.f, GetFrameHeight());
 
-	const ImRect frame_bb(window->DC.CursorPos, window->DC.CursorPos + size);
-	ImGui::ItemSize(frame_bb, style.FramePadding.y);
+    std::string key_name = " ";
 
-	if (!ImGui::ItemAdd(frame_bb, id, NULL, ImGuiItemAddFlags_Focusable))
-		return false;
+    if (*k != 0)
+        key_name = KeyNames[*k];
 
-	bool focused = (g.CurrentItemFlags & ImGuiItemStatusFlags_Focused) != 0;
-	bool hovered = ImGui::ItemHoverable(frame_bb, id);
+    std::string keystring = "[" + key_name + "]";
 
-	if (hovered) {
-		ImGui::SetHoveredID(id);
-		g.MouseCursor = ImGuiMouseCursor_TextInput;
-	}
+    auto txt_size = ImGui::CalcTextSize(keystring.c_str());
 
-	bool user_clicked = hovered && io.MouseClicked[0];
-	bool user_rclicked = hovered && io.MouseClicked[1];
+    const ImRect frame_bb(window->DC.CursorPos - ImVec2(txt_size.x, 0.f), window->DC.CursorPos + ImVec2(0.f, txt_size.y));
+    ImGui::ItemSize(frame_bb, style.FramePadding.y);
 
-	if (focused || user_clicked) {
-		if (g.ActiveId != id) {
-			// Start edition
-			memset(io.MouseDown, 0, sizeof(io.MouseDown));
-			memset(io.KeysDown, 0, sizeof(io.KeysDown));
-			*k = 0;
-		}
-		ImGui::SetActiveID(id, window);
-		ImGui::FocusWindow(window);
-	}
-	else if (io.MouseClicked[0]) {
-		// Release focus when we click outside
-		if (g.ActiveId == id)
-			ImGui::ClearActiveID();
-	}
+    if (!ImGui::ItemAdd(frame_bb, id, NULL, ImGuiItemFlags_Inputable))
+        return false;
 
-	bool value_changed = false;
-	int key = *k;
+    //Check if current item is focused
+    bool focused = ImGui::IsItemFocused();
+    bool hovered = ImGui::ItemHoverable(frame_bb, id, ImGuiItemFlags_Inputable);
 
-	if (g.ActiveId == id) {
-		for (auto i = 0; i < 5; i++) {
-			if (io.MouseDown[i]) {
-				switch (i) {
-				case 0:
-					key = VK_LBUTTON;
-					break;
-				case 1:
-					key = VK_RBUTTON;
-					break;
-				case 2:
-					key = VK_MBUTTON;
-					break;
-				case 3:
-					key = VK_XBUTTON1;
-					break;
-				case 4:
-					key = VK_XBUTTON2;
-					break;
-				}
-				value_changed = true;
-				ImGui::ClearActiveID();
+    if (hovered) {
+        ImGui::SetHoveredID(id);
+        g.MouseCursor = ImGuiMouseCursor_TextInput;
+    }
+
+    bool user_clicked = hovered && io.MouseClicked[0];
+    bool user_rclicked = hovered && io.MouseClicked[1];
+
+    if (focused || user_clicked) {
+        if (g.ActiveId != id) {
+            // Start edition
+            memset(io.MouseDown, 0, sizeof(io.MouseDown));
+            memset(io.KeysDown, 0, sizeof(io.KeysDown));
+            *k = 0;
+        }
+        ImGui::SetActiveID(id, window);
+        ImGui::FocusWindow(window);
+    }
+    else if (io.MouseClicked[0]) {
+        // Release focus when we click outside
+        if (g.ActiveId == id)
+            ImGui::ClearActiveID();
+    }
+
+    bool value_changed = false;
+    int key = *k;
+
+    if (g.ActiveId == id) {
+        for (auto i = 0; i < 5; i++) {
+            if (io.MouseDown[i]) {
+                switch (i) {
+                case 0:
+                    key = VK_LBUTTON;
+                    break;
+                case 1:
+                    key = VK_RBUTTON;
+                    break;
+                case 2:
+                    key = VK_MBUTTON;
+                    break;
+                case 3:
+                    key = VK_XBUTTON1;
+                    break;
+                case 4:
+                    key = VK_XBUTTON2;
+                    break;
+                }
+                value_changed = true;
+                ImGui::ClearActiveID();
+            }
+        }
+        if (!value_changed) {
+            for (auto i = VK_BACK; i <= VK_RMENU; i++) {
+                if (io.KeysDown[i]) {
+                    key = i;
+                    value_changed = true;
+                    ImGui::ClearActiveID();
+                }
+            }
+        }
+
+        if (IsKeyPressed(ImGuiKey_Escape)) {
+            *k = 0;
+            ImGui::ClearActiveID();
+        }
+        else {
+            *k = key;
+        }
+    }
+
+    // Render
+    // Select which buffer we are going to display. When ImGuiInputTextFlags_NoLiveEdit is Set 'buf' might still be the old value. We Set buf to NULL to prevent accidental usage from now on.
+
+    const ImRect clip_rect(frame_bb.Min.x, frame_bb.Min.y, frame_bb.Min.x + size.x, frame_bb.Min.y + size.y); // Not using frame_bb.Max because we have adjusted size
+
+    if (g.ActiveId == id)
+        ImGui::PushStyleColor(ImGuiCol_Text, ImGui::GetColorU32(ImGuiCol_CheckMark));
+
+    ImGui::RenderText(ImVec2(frame_bb.Min.x, frame_bb.Min.y + style.FramePadding.y), keystring.c_str());
+
+    if (g.ActiveId == id)
+        ImGui::PopStyleColor();
+
+    char popupname[100];
+    strcpy_s(popupname, label);
+    strcat_s(popupname, "popup");
+
+    if (hovered && io.MouseClicked[1])
+    {
+        ImGui::OpenPopup(popupname);
+        ImGui::SetNextWindowPos(g.LastItemData.Rect.GetBL() + ImVec2(-1, style.ItemSpacing.y));
+    }
+
+    if (BeginPopupContextItem(popupname))
+    {
+        ImGui::PushID(label);
+        ImGui::PushItemWidth(120.f);
+
+        ImGui::BeginListBox("##keymode", ImVec2(120.f, 80.f));
+        for (int i = 0; i < IM_ARRAYSIZE(key_modes); i++)
+        {
+            const auto& is_selected = (*keymode == i);
+
+			if (is_selected) {
+				//set text color to active
+				ImGui::PushStyleColor(ImGuiCol_Text, ImGui::GetColorU32(ImGuiCol_CheckMark));
 			}
-		}
-		if (!value_changed) {
-			for (auto i = VK_BACK; i <= VK_RMENU; i++) {
-				if (io.KeysDown[i]) {
-					key = i;
-					value_changed = true;
-					ImGui::ClearActiveID();
-				}
+
+            if (ImGui::Selectable(key_modes[i], is_selected))
+                *keymode = i;
+
+			if (is_selected) {
+				ImGui::PopStyleColor();
+				ImGui::SetItemDefaultFocus();
 			}
-		}
+        }
+        ImGui::EndListBox();
 
-		if (IsKeyPressedMap(ImGuiKey_Escape)) {
-			*k = 0;
-			ImGui::ClearActiveID();
-		}
-		else {
-			*k = key;
-		}
-	}
+        ImGui::PopItemWidth();
+        ImGui::PopID();
 
-	// Render
-	// Select which buffer we are going to display. When ImGuiInputTextFlags_NoLiveEdit is Set 'buf' might still be the old value. We Set buf to NULL to prevent accidental usage from now on.
+        EndPopup();
+    }
 
-	std::string key_name = " ";
+    if (user_clicked || user_rclicked)
+        MarkItemEdited(id);
 
-	if (*k != 0)
-		key_name = KeyNames[*k];
-
-	std::string keystring = "[" + key_name + "]";
-
-	const ImRect clip_rect(frame_bb.Min.x, frame_bb.Min.y, frame_bb.Min.x + size.x, frame_bb.Min.y + size.y); // Not using frame_bb.Max because we have adjusted size
-
-	auto txt_size = ImGui::CalcTextSize(KeyNames[*k].c_str());
-
-	if (g.ActiveId == id)
-		ImGui::PushStyleColor(ImGuiCol_Text, ImGui::GetColorU32(ImGuiCol_CheckMark));
-
-	ImGui::RenderText(ImVec2(frame_bb.Min.x - txt_size.x, frame_bb.Min.y + style.FramePadding.y), keystring.c_str());
-
-	if (g.ActiveId == id)
-		ImGui::PopStyleColor();
-
-	char popupname[100];
-	strcpy_s(popupname, label);
-	strcat_s(popupname, "popup");
-
-	if (hovered && io.MouseClicked[1])
-	{
-		ImGui::OpenPopup(popupname);
-		ImGui::SetNextWindowPos(window->DC.LastItemRect.GetBL() + ImVec2(-1, style.ItemSpacing.y));
-	}
-
-	if (BeginPopup(popupname))
-	{
-		ImGui::PushID(label);
-		ImGui::PushItemWidth(120.f);
-
-		ImGui::ListBox("##keymode", keymode, Keymodes, ARRAYSIZE(Keymodes), ARRAYSIZE(Keymodes));
-
-		ImGui::PopItemWidth();
-		ImGui::PopID();
-
-		EndPopup();
-	}
-
-	if (user_clicked || user_rclicked)
-		MarkItemEdited(id);
-
-	return value_changed;
+    return value_changed;
 }
 
 

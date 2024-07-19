@@ -1,6 +1,7 @@
 #pragma once
 #include "SDK/Engine_classes.hpp"
-#include "imgui/imgui.h"
+#include <imgui.h>
+#include <array>
 #include "pch.h"
 #include "menu.h"
 
@@ -21,13 +22,14 @@ public:
 	SDK::UGameplayStatics* gameplay_statics;
 	SDK::APawn* local_pawn;
 	SDK::ACharacter* local_character;
-
+	
 	HWND h_wnd;
 	bool unload = false;
 	bool bprocevent = false;
 	bool in_game = false;
 	bool loaded_scripts = false;
 	std::string username = "";
+	std::string cur_config = "";
 
 	std::unordered_map<std::string, std::string> custom_items;
 
@@ -96,16 +98,22 @@ public:
 		float misc_max_fps = 60.f;
 
 		//
+		// MENU
+		//
+		bool m_watermark = true;
+		ImVec2 m_pos = ImVec2(100, 100);
+
+		//
 		// COLORS
 		//
-		SDK::FColor color_menuaccent = SDK::FColor(0, 150, 255, 255);
-		SDK::FColor color_item_collect = SDK::FColor(0, 255, 255, 255);
-		SDK::FColor color_item_treasure = SDK::FColor(0, 0, 255, 255);
-		SDK::FColor color_item_gameplay = SDK::FColor(255, 0, 255, 255);
-		SDK::FColor color_item_animal = SDK::FColor(255, 255, 0, 255);
-		SDK::FColor color_item_sceneobj = SDK::FColor(255, 255, 255, 255);
-		SDK::FColor color_item_teleport = SDK::FColor(255, 0, 150, 255);
-		SDK::FColor color_critter_name = SDK::FColor(255, 255, 255, 255);
+		SDK::FColor clr_m_accent = SDK::FColor(0, 150, 255, 255);
+		SDK::FColor clr_item_collect = SDK::FColor(0, 255, 255, 255);
+		SDK::FColor clr_item_treasure = SDK::FColor(0, 0, 255, 255);
+		SDK::FColor clr_item_gameplay = SDK::FColor(255, 0, 255, 255);
+		SDK::FColor clr_item_animal = SDK::FColor(255, 255, 0, 255);
+		SDK::FColor clr_item_sceneobj = SDK::FColor(255, 255, 255, 255);
+		SDK::FColor clr_item_teleport = SDK::FColor(255, 0, 150, 255);
+		SDK::FColor clr_critter_name = SDK::FColor(255, 255, 255, 255);
 
 	} menu;
 

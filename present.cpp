@@ -1,6 +1,6 @@
 #include "pch.h"
 #include "rD3D11.h"
-#include "imgui/imgui.h"
+#include <imgui.h>
 #include "imgui/imgui_impl_dx11.h"
 #include "imgui/imgui_impl_win32.h"
 #include "globals.h"
@@ -59,6 +59,8 @@ HRESULT WINAPI hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT Fl
             ImGui::GetIO().WantCaptureMouse || ImGui::GetIO().WantTextInput || ImGui::GetIO().WantCaptureKeyboard;
             io.ConfigFlags |= ImGuiConfigFlags_NavEnableKeyboard;
 
+            g_menu.initialize();
+
             DXGI_SWAP_CHAIN_DESC Desc;
             pSwapChain->GetDesc(&Desc);
             WindowHwnd = Desc.OutputWindow;
@@ -67,12 +69,13 @@ HRESULT WINAPI hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT Fl
             ImGui_ImplDX11_Init(rd11.pDevice, rd11.pContext);
             ImGui_ImplDX11_CreateDeviceObjects();
 
-            ImGui::GetIO().ImeWindowHandle = WindowHwnd;
+            //io.ImeWindowHandle = WindowHwnd;
             Process::WndProc = (WNDPROC)SetWindowLongPtr(WindowHwnd, GWLP_WNDPROC, (LONG_PTR)hWndProc);
 
-            g_menu.initialize();
-
             ImGui_Initialised = true;
+        }
+        else {
+            g_globals.print("Failed to initialize device\n");
         }
     }
 
@@ -100,6 +103,7 @@ HRESULT WINAPI hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT Fl
         g_render.render_text(ImGui::GetForegroundDrawList(), "Loading...", ImVec2(200, 200), 64, g_menu.get_u32(SDK::FColor(0, 255, 0, 255)));
     }
 
+    ImGui::EndFrame();
     ImGui::Render();
 
     rd11.pContext->OMSetRenderTargets(1, &rd11.pRenderTargetView, NULL);
