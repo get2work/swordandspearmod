@@ -5,6 +5,8 @@
 #include "d3d11_vmt_indices.h"
 #include "MinHook.h"
 
+#pragma comment(lib, "d3d11.lib")
+
 #define safe_release(p) if (p) { p->Release(); p = nullptr; }
 
 class c_directx
@@ -27,6 +29,16 @@ public:
 	auto init_dx_draw(IDXGISwapChain* p_swapchain) -> bool; //call this inside the Present() hook
 
 	auto cleanup_dx() -> void;
+
+	struct s_window {
+		WNDPROC proc;
+		int width;
+		int height;
+		LPCSTR title;
+		LPCSTR class_name;
+		LPCSTR path;
+		HWND hwnd;
+	}; s_window window;
 
 	~c_directx();
 };

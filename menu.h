@@ -74,6 +74,10 @@ public:
 		return fabsf(_scroll_value-_scroll_max);
 	}
 
+	inline auto initialized_imgui() const -> bool { return imgui_initialized; }
+
+	inline auto imgui_setup_done() -> void { imgui_initialized = true; }
+
 private:
 	ImVec2 m_consolesize = ImVec2(400, 200);
 
@@ -105,6 +109,8 @@ private:
 
 	char cur_item_id[128];
 	char cur_item_name[128];
+
+	bool imgui_initialized = false;
 
 	std::string cfg_popup_txt;
 	int selected_item_idx = 0;

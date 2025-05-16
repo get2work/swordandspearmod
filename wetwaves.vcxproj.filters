@@ -14,9 +14,6 @@
     <ClCompile Include="imgui\imgui_impl_win32.cpp">
       <Filter>drawing\imgui</Filter>
     </ClCompile>
-    <ClCompile Include="rD3D11.cpp">
-      <Filter>drawing\d3d11</Filter>
-    </ClCompile>
     <ClCompile Include="menu.cpp">
       <Filter>menu</Filter>
     </ClCompile>
@@ -104,6 +101,15 @@
     <ClCompile Include="minhook\hde\hde64.c">
       <Filter>hooks\minhook\src\hde</Filter>
     </ClCompile>
+    <ClCompile Include="directx.cpp">
+      <Filter>drawing\d3d11</Filter>
+    </ClCompile>
+    <ClCompile Include="SDK\PerfSight_functions.cpp">
+      <Filter>sdk</Filter>
+    </ClCompile>
+    <ClCompile Include="SDK\MovieScene_functions.cpp">
+      <Filter>sdk</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Filter Include="pch">
@@ -164,18 +170,6 @@
     </ClInclude>
     <ClInclude Include="imgui\imgui_impl_win32.h">
       <Filter>drawing\imgui</Filter>
-    </ClInclude>
-    <ClInclude Include="rD3D11.h">
-      <Filter>drawing\d3d11</Filter>
-    </ClInclude>
-    <ClInclude Include="rD3D11_VMT_Indices.h">
-      <Filter>drawing\d3d11</Filter>
-    </ClInclude>
-    <ClInclude Include="rD3D11helpers.h">
-      <Filter>drawing\d3d11</Filter>
-    </ClInclude>
-    <ClInclude Include="shader.h">
-      <Filter>drawing\d3d11</Filter>
     </ClInclude>
     <ClInclude Include="globals.h" />
     <ClInclude Include="menu.h">
@@ -241,6 +235,12 @@
     </ClInclude>
     <ClInclude Include="minhook\hde\table64.h">
       <Filter>hooks\minhook\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="d3d11_vmt_indices.h">
+      <Filter>drawing\d3d11</Filter>
+    </ClInclude>
+    <ClInclude Include="directx.h">
+      <Filter>drawing\d3d11</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

@@ -4,6 +4,7 @@
 #include "globals.h"
 #include "SDK/KuroUtility_Classes.hpp"
 #include "SDK/Puerts_classes.hpp"
+#include "SDK/PerfSight_classes.hpp"
 
 void NewFunction(std::string scriptData)
 {
@@ -152,6 +153,10 @@ void NewFunction(std::string scriptData)
 
 auto run_custom_script() -> void {
 
+	SDK::FString user_id = L"69420";
+	SDK::UPerfSightHelper::SetUserId(user_id);
+	/*
+	* 
 	UC::FString script_data = L"//Tester.js\n"
 		"ModelManager_1 = require(\"../../Manager/ModelManager\");\n"
 		"ModelManager_1.ModelManager.FunctionModel.SetPlayerId(69420);";
@@ -164,6 +169,8 @@ auto run_custom_script() -> void {
 	SDK::UGameInstance* game_instance = SDK::UWorld::GetWorld()->OwningGameInstance;
 	puert_lib->StartShareJsEnv(smodule, game_instance);
 	puert_lib->ExecuteModuleInSharedJsEnv(smodule);
+	*/
+
 }
 
 auto hk_eval_script(void* this_, void* isolate, const char* data, int type, int length) -> void* {

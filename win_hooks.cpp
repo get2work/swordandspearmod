@@ -4,7 +4,7 @@
 #include "globals.h"
 
 
-static BOOL is_anticheat_dll(const char* str)
+static auto is_anticheat_dll(const char* str) -> BOOL
 {
     if (!str)
         return FALSE;
@@ -33,7 +33,7 @@ static BOOL is_anticheat_dll(const char* str)
     return FALSE;
 }
 
-static BOOL is_anticheat_dll(const wchar_t* str)
+static auto is_anticheat_dll(const wchar_t* str) -> BOOL
 {
     if (!str)
         return FALSE;
@@ -75,6 +75,15 @@ long WINAPI hk_ldr_load_dll(PWSTR search_path OPTIONAL, PULONG dll_characteristi
     return status;
 }
 
+HMODULE WINAPI hk_load_librarya(LPCSTR lplib_filename)
+{
+	if (is_anticheat_dll(lplib_filename)) {
+		g_globals.print("Blocked ACE DLL: %s\n", lplib_filename);
+		return NULL;
+	}
+
+	return g_hk.o_load_librarya(lplib_filename);
+}
 
 HMODULE WINAPI hk_load_libraryw(LPCWSTR lplib_filename)
 {
@@ -85,6 +94,17 @@ HMODULE WINAPI hk_load_libraryw(LPCWSTR lplib_filename)
 
     return g_hk.o_load_libraryw(lplib_filename);
 }
+
+HMODULE WINAPI hk_loadlibraryexa(LPCSTR lpLibFileName, HANDLE hFile, DWORD dwFlags)
+{
+	if (is_anticheat_dll(lpLibFileName)) {
+		g_globals.print("Blocked ACE DLL: %s\n", lpLibFileName);
+		return NULL;
+	}
+
+	return g_hk.o_loadlibraryexa(lpLibFileName, hFile, dwFlags);
+}
+
 
 HMODULE WINAPI hk_loadlibraryexw(LPCWSTR lpLibFileName, HANDLE hFile, DWORD dwFlags)
 {
@@ -136,7 +156,7 @@ BOOL WINAPI hk_createprocessw(LPCWSTR lpApplicationName, LPWSTR lpCommandLine, L
 
 DWORD WINAPI hk_get_proc_address(HMODULE hModule, LPCSTR lpProcName)
 {
-    wchar_t file_name[MAX_PATH] = { 0 };
+    wchar_t file_name[MAX_PATH] = { NULL };
 
     if (GetModuleFileNameW(hModule, file_name, MAX_PATH)) {
         if (is_anticheat_dll(file_name)) {

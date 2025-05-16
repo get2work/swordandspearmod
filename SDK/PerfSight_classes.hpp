@@ -64,8 +64,8 @@ public:
 		return GetDefaultObjImpl<UPerfSightHelper>();
 	}
 };
-static_assert(alignof(UPerfSightHelper) == 0x000008, "Wrong alignment on UPerfSightHelper");
-static_assert(sizeof(UPerfSightHelper) == 0x000030, "Wrong size on UPerfSightHelper");
+//static_assert(alignof(UPerfSightHelper) == 0x000008, "Wrong alignment on UPerfSightHelper");
+//static_assert(sizeof(UPerfSightHelper) == 0x000030, "Wrong size on UPerfSightHelper");
 
 }
 

@@ -17,6 +17,7 @@ static auto find_current_process_window() -> HWND
     param_data function_data{ 0 };
     function_data.pid = dw_pid;
 
+    while (!function_data.h_wnd)
     EnumWindows([](HWND cur_wnd, LPARAM l_param) -> BOOL {
 
         auto& data = *(param_data*)l_param;

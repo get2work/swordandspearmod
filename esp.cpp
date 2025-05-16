@@ -2,7 +2,7 @@
 #include "globals.h"
 #include "SDK/CoreUObject_classes.hpp"
 #include "SDK/Engine_classes.hpp"
-#include "rD3D11.h"
+#include "directx.h"
 #include "render.h"
 #include <array>
 #include "hooks.h"
@@ -151,6 +151,15 @@ auto c_esp::update() -> void
 				s_creature_num++;
 			}
 		}
+		else if (g_globals.menu.world_gamedilation && actor->IsA(SDK::AMatineeActor::StaticClass()))
+		{
+			auto matineeActor = static_cast<SDK::AMatineeActor*>(actor);
+
+			if (matineeActor && !matineeActor->bIsSkippable) {
+				matineeActor->bIsSkippable = true;
+				g_globals.print("[+] Skipped Matinee Actor\n");
+			}
+		}
 	}
 
 	set_itemnum(s_item_num);
@@ -170,6 +179,7 @@ auto c_esp::main() -> void
 	}
 
 	if (!s_item_num && !s_creature_num) {
+		g_globals.bprocevent = false;
 		return;
 	}
 
@@ -179,6 +189,11 @@ auto c_esp::main() -> void
 	}
 
 	auto level = g_globals.world->PersistentLevel;
+
+	if (!level) {
+		g_globals.bprocevent = false;
+		return;
+	}
 
 	if (g_globals.gameplay_statics->IsGamePaused(g_globals.world)) {
 		g_globals.bprocevent = false;
@@ -191,63 +206,65 @@ auto c_esp::main() -> void
 
 	if (g_globals.menu.esp_item_enabled) {
 		std::array<draw_item, 100>* s_item_array = nullptr;
-		this->lock(&s_item_array);
 
-		#pragma loop(hint_parallel(0))
-		for (int i = 0; i < s_item_num; i++) {
-			const auto& cur_item = s_item_array->at(i);
+		if (this->lock(&s_item_array)) {
 
-			if (!cur_item.actor)
-				continue;
+			#pragma loop(hint_parallel(0))
+			for (int i = 0; i < s_item_num; i++) {
+				const auto& cur_item = s_item_array->at(i);
 
-			auto root_comp = cur_item.actor->RootComponent;
+				if (!cur_item.actor)
+					continue;
 
-			if (!root_comp)
-				continue;
+					auto root_comp = cur_item.actor->RootComponent;
 
-			auto location = root_comp->K2_GetComponentLocation();
+					if (!root_comp)
+						continue;
 
-			if (g_globals.controller->ProjectWorldLocationToScreen(location, &screen_pos, false)) {
-				if (g_globals.menu.esp_item_name)
-					g_render.render_text(draw, cur_item.name, ImVec2(screen_pos.X, screen_pos.Y), text_size, cur_item.color);
+				auto location = root_comp->K2_GetComponentLocation();
 
-				if (g_globals.menu.esp_item_dist)
-					g_render.render_text(draw, cur_item.distance, ImVec2(screen_pos.X, screen_pos.Y - text_size), text_size, cur_item.color);
+				if (g_globals.controller->ProjectWorldLocationToScreen(location, &screen_pos, false)) {
+					if (g_globals.menu.esp_item_name)
+						g_render.render_text(draw, cur_item.name, ImVec2(screen_pos.X, screen_pos.Y), text_size, cur_item.color);
+
+					if (g_globals.menu.esp_item_dist)
+						g_render.render_text(draw, cur_item.distance, ImVec2(screen_pos.X, screen_pos.Y - text_size), text_size, cur_item.color);
+				}
 			}
-		}
 
-		this->unlock();
+			this->unlock();
+		}
 	}
 
 	if (g_globals.menu.esp_critter_enabled) {
 		const auto name_color = get_u32(g_globals.menu.clr_critter_name);
 		std::array<draw_creature, 100>* s_creature_array = nullptr;
-		this->lock(&s_creature_array);
+		if (this->lock(&s_creature_array)) {
 
-		#pragma loop(hint_parallel(0))
-		for (int i = 0; i < s_creature_num; i++) {
-			const auto& cur_creature = s_creature_array->at(i);
+			#pragma loop(hint_parallel(0))
+			for (int i = 0; i < s_creature_num; i++) {
+				const auto& cur_creature = s_creature_array->at(i);
 
-			if (!cur_creature.actor)
-				continue;
+				if (!cur_creature.actor)
+					continue;
 
-			auto root_comp = cur_creature.actor->RootComponent;
+				auto root_comp = cur_creature.actor->RootComponent;
 
-			if (!root_comp)
-				continue;
+				if (!root_comp)
+					continue;
 
-			auto location = root_comp->K2_GetComponentLocation();
+				auto location = root_comp->K2_GetComponentLocation();
 
-			if (g_globals.controller->ProjectWorldLocationToScreen(location, &screen_pos, false)) {
-				if (g_globals.menu.esp_critter_name)
-					g_render.render_text(draw, cur_creature.name, ImVec2(screen_pos.X, screen_pos.Y), text_size, name_color);
+				if (g_globals.controller->ProjectWorldLocationToScreen(location, &screen_pos, false)) {
+					if (g_globals.menu.esp_critter_name)
+						g_render.render_text(draw, cur_creature.name, ImVec2(screen_pos.X, screen_pos.Y), text_size, name_color);
 
-				if (g_globals.menu.esp_critter_dist)
-					g_render.render_text(draw, cur_creature.distance, ImVec2(screen_pos.X, screen_pos.Y - text_size), text_size, name_color);
+					if (g_globals.menu.esp_critter_dist)
+						g_render.render_text(draw, cur_creature.distance, ImVec2(screen_pos.X, screen_pos.Y - text_size), text_size, name_color);
+				}
 			}
+			this->unlock();
 		}
-
-		this->unlock();
 	}
 
 	g_globals.bprocevent = g_globals.menu.pc_enable && s_creature_num;

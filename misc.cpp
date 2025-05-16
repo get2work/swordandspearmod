@@ -3,7 +3,7 @@
 #include "menu.h"
 
 #include "SDK/KuroAnim_structs.hpp"
-
+#include "SDK/MovieScene_classes.hpp"
 #define M_PI 3.14159265358979323846F
 
 c_misc g_misc;
@@ -63,23 +63,63 @@ auto c_misc::run() -> bool {
 		return false;
 	}
 
-	fps_hack();
-
 	g_globals.gameplay_statics = SDK::UGameplayStatics::GetDefaultObj();
 
-	if (g_globals.gameplay_statics) {
-
-		const auto& input_enabled = g_globals.controller->bShowMouseCursor;
-
-		if (g_globals.menu.world_gamedilation && g_globals.menu.world_gamedilationkeystate && (g_globals.gameplay_statics->IsGamePaused(g_globals.world) || input_enabled)) {
-			g_globals.gameplay_statics->SetGlobalTimeDilation(g_globals.world, g_globals.menu.world_gamedilationamount);
-			b_reset_timedilation = true;
-		}
-		else if (b_reset_timedilation) {
-			g_globals.gameplay_statics->SetGlobalTimeDilation(g_globals.world, 1.f);
-			b_reset_timedilation = false;
-		}
+	if (!g_globals.gameplay_statics) {
+		return false;
 	}
+
+	fps_hack();
+
+	const auto& current_process_focused_window = GetForegroundWindow() == g_dx.window.hwnd;
+	const auto& input_enabled = g_globals.controller->bShowMouseCursor;
+
+	if (current_process_focused_window && g_globals.menu.world_gamedilation && g_globals.menu.world_gamedilationkeystate && (g_globals.gameplay_statics->IsGamePaused(g_globals.world) || input_enabled)) {
+		g_globals.gameplay_statics->SetGlobalTimeDilation(g_globals.world, g_globals.menu.world_gamedilationamount);
+
+		//press the letter F
+        INPUT input;
+        input.type = INPUT_KEYBOARD;
+        input.ki.wVk = 'F';
+        input.ki.dwFlags = 0;
+        input.ki.time = 0;
+        input.ki.dwExtraInfo = 0;
+        SendInput(1, &input, sizeof(INPUT));
+        input.ki.dwFlags = KEYEVENTF_KEYUP;
+        SendInput(1, &input, sizeof(INPUT));
+		b_reset_timedilation = true;
+
+		//get UMovieSceneSequencePlayer
+		//auto movieplayer_obj = SDK::UObject::FindObjectFast("MovieSceneSequencePlayer");
+
+		//auto movieplayer = movieplayer_obj ? reinterpret_cast<SDK::UMovieSceneSequencePlayer*>(movieplayer_obj) : nullptr;
+		
+		//if (movieplayer) {
+		//	movieplayer->PlaybackSettings.bHideHud = false;
+			//movieplayer->PlaybackSettings.PlayRate = g_globals.menu.world_gamedilationamount;
+		//}
+	}
+	else if (b_reset_timedilation) {
+		g_globals.gameplay_statics->SetGlobalTimeDilation(g_globals.world, 1.f);
+
+		//get UMovieSceneSequencePlayer
+		//auto movieplayer_obj = SDK::UObject::FindObjectFast("MovieSceneSequencePlayer");
+
+		//auto movieplayer = movieplayer_obj ? reinterpret_cast<SDK::UMovieSceneSequencePlayer*>(movieplayer_obj) : nullptr;
+
+		//if (movieplayer) {
+		//	movieplayer->PlaybackSettings.bHideHud = true;
+			//movieplayer->PlaybackSettings.PlayRate = 1.f;
+		//}
+
+		b_reset_timedilation = false;
+	}
+
+	//walkable stupid floor shit
+	//if (GetAsyncKeyState('V') && false) {
+	//	g_globals.local_character->CharacterMovement->WalkableFloorAngle = 0.f;
+	//	g_globals.local_character->CharacterMovement->WalkableFloorZ = 0.f;
+	//} 
 
 	auto camera_manager = g_globals.controller->PlayerCameraManager;
 
@@ -94,6 +134,7 @@ auto c_misc::run() -> bool {
 	if (g_globals.menu.pm_flyhack && g_globals.menu.pm_flyhackkeystate)
 		fly_hack(g_globals.local_character);
 	 else if (b_reset_fly) {
+
 		g_globals.local_character->CharacterMovement->MovementMode = SDK::EMovementMode::MOVE_Falling;
 		b_reset_fly = false;
 	 }
@@ -149,10 +190,10 @@ auto c_misc::speed_hack(SDK::ACharacter* localplayer) -> void {
 	b_reset_speedhack = true;
 }
 
-auto c_misc::fly_hack(SDK::ACharacter* localplayer) -> void {
-	localplayer->CharacterMovement->MovementMode = SDK::EMovementMode::MOVE_Flying;
+auto c_misc::fly_hack(SDK::ACharacter* plocal) -> void {
+	plocal->CharacterMovement->MovementMode = SDK::EMovementMode::MOVE_Flying;
 
-	auto root = localplayer->RootComponent;
+	auto root = plocal->RootComponent;
 
 	if (!root)
 		return;
@@ -160,7 +201,7 @@ auto c_misc::fly_hack(SDK::ACharacter* localplayer) -> void {
 	SDK::FVector sum = { };
 	SDK::FRotator new_rot = { };
 
-	float fly_speed = 600.f / 90.f * g_globals.menu.pm_flyhackspeed;
+	float fly_speed = 2000.f * g_globals.menu.pm_flyhackspeed;
 
 	if (GetAsyncKeyState(VK_SHIFT)) {
 		fly_speed *= 1.5;
@@ -202,12 +243,12 @@ auto c_misc::fly_hack(SDK::ACharacter* localplayer) -> void {
 		sum += get_vector_forward(new_rot) * fly_speed;
 	}
 
-	if (GetAsyncKeyState(VK_LCONTROL)) // for extra control over our character...
+	if (GetAsyncKeyState(VK_LSHIFT)) // for extra control over our character...
 		sum.Z -= fly_speed;
 	else if (GetAsyncKeyState(VK_SPACE)) // don't go up if we are holding CTRL
 		sum.Z += fly_speed;
 
-	root->RelativeLocation += sum;
+	plocal->CharacterMovement->Velocity = sum;
 
 	b_reset_fly = true;
 }

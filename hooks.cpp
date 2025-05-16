@@ -1,6 +1,6 @@
 #include "pch.h"
 #include "hooks.h"
-#include "rD3D11.h"
+#include "directx.h"
 #include "MinHook.h"
 #include "globals.h"
 
@@ -11,13 +11,15 @@ auto c_hooks::hook() -> BOOL
 	MH_Initialize();
 
 #ifdef _DEBUG
+	/*
 	auto h_ntdll = GetModuleHandleW(L"ntdll.dll");
 
 	if (h_ntdll) {
 		p_ldrloaddll = (LPVOID)GetProcAddress(h_ntdll, "LdrLoadDll");
+
 		CloseHandle(h_ntdll);
 	}
-	/*
+
 	if (p_ldrloaddll) {
 		if (MH_CreateHook(p_ldrloaddll, &hk_ldr_load_dll, (LPVOID*)(&o_ldr_load_dll)) == MH_OK)
 		{
@@ -37,16 +39,36 @@ auto c_hooks::hook() -> BOOL
 	}
 	*/
 	
-
+	/*
 	auto h_kernel32 = GetModuleHandleW(L"kernel32.dll");
 
 	if (h_kernel32) {
+		p_loadlibrarya = (LPVOID)GetProcAddress(h_kernel32, "LoadLibraryA");
+		p_loadlibraryexa = (LPVOID)GetProcAddress(h_kernel32, "LoadLibraryExA");
 		p_loadlibraryw = (LPVOID)GetProcAddress(h_kernel32, "LoadLibraryW");
 		p_loadlibraryexw = (LPVOID)GetProcAddress(h_kernel32, "LoadLibraryExW");
 		p_createprocessw = (LPVOID)GetProcAddress(h_kernel32, "CreateProcessW");
 		p_getprocaddress = (LPVOID)GetProcAddress(h_kernel32, "GetProcAddress");
 
 		CloseHandle(h_kernel32);
+	}
+
+	if (p_loadlibrarya) {
+		if (MH_CreateHook(p_loadlibrarya, &hk_load_librarya, (LPVOID*)(&o_load_librarya)) == MH_OK)
+		{
+			MH_STATUS stat = MH_EnableHook(p_loadlibrarya);
+			g_globals.print("LoadLibraryA Hook enabled\n");
+		}
+		else
+		{
+			g_globals.print("Failed to hook LoadLibraryA\n");
+			return FALSE;
+		}
+	}
+	else
+	{
+		g_globals.print("Failed to get address of LoadLibraryA\n");
+		return FALSE;
 	}
 
 	if (p_loadlibraryw) {
@@ -64,6 +86,24 @@ auto c_hooks::hook() -> BOOL
 	else
 	{
 		g_globals.print("Failed to get address of LoadLibraryW\n");
+		return FALSE;
+	}
+
+	if (p_loadlibraryexa) {
+		if (MH_CreateHook(p_loadlibraryexa, &hk_loadlibraryexa, (LPVOID*)(&o_loadlibraryexa)) == MH_OK)
+		{
+			MH_STATUS stat = MH_EnableHook(p_loadlibraryexa);
+			g_globals.print("LoadLibraryExA Hook enabled\n");
+		}
+		else
+		{
+			g_globals.print("Failed to hook LoadLibraryExA\n");
+			return FALSE;
+		}
+	}
+	else
+	{
+		g_globals.print("Failed to get address of LoadLibraryExA\n");
 		return FALSE;
 	}
 
@@ -119,16 +159,21 @@ auto c_hooks::hook() -> BOOL
 	{
 		g_globals.print("Failed to get address of GetProcAddress\n");
 		return FALSE;
-	}
+	}*/
 
 #endif
 
 	g_globals.print("[?] Finding DirectX11 Device..\n");
-	if (rd11.DummyDeviceGetPresent())
+	if (g_dx.device_get_present()) {
 		g_globals.print("[+] DirectX11 Device found!\n");
+		g_globals.print("\t[+] Present: %p\n", p_present);
+		g_globals.print("\t[+] ResizeBuffers: %p\n", p_resizebuffers);
+		g_globals.print("\t[+] DrawIndexed: %p\n", p_drawindexed);
+	}
 	else {
 		g_globals.print("[!] Failed to locate DirectX11 Device... exiting\n");
 		std::this_thread::sleep_for(std::chrono::milliseconds(5000));
+		return FALSE;
 	}
 
 	if (MH_CreateHook(p_present, &hk_present, (LPVOID*)(&o_present)) == MH_OK)
@@ -218,7 +263,7 @@ auto c_hooks::unhook() -> BOOL
 	}
 	*/
 	
-
+	/*
 	auto debug_res = MH_DisableHook(p_loadlibraryw);
 	if (debug_res != MH_OK) {
 		g_globals.print("Failed to disable loadlibraryw hook: %d\n", debug_res);
@@ -246,6 +291,7 @@ auto c_hooks::unhook() -> BOOL
 		system("pause");
 		return FALSE;
 	}
+	*/
 #endif
 
 	auto res = MH_DisableHook(p_procevent);

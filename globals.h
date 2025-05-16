@@ -22,8 +22,7 @@ public:
 	SDK::UGameplayStatics* gameplay_statics;
 	SDK::APawn* local_pawn;
 	SDK::ACharacter* local_character;
-	
-	HWND h_wnd;
+
 	bool unload = false;
 	bool bprocevent = false;
 	bool in_game = false;

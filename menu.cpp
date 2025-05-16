@@ -727,6 +727,7 @@ void c_menu::render()
 
 				ImGui::PopFont();
 				ImGui::PushFont(verdanab_14);
+
 				if (ImGui::Button("Save", ImVec2(window.x / 2 - 28, 25))) {
 					g_config.save(config_names[g_globals.menu.misc_config]);
 
@@ -750,11 +751,14 @@ void c_menu::render()
 
 					ImGui::OpenPopup("ConfigurationSystem");
 				}
+
 				if (ImGui::Button("Update config list", ImVec2(window.x / 2 - 28, 25))) {
 					g_config.update(&config_names);
 				}
+
 				if (ImGui::Button("Uninject", ImVec2(window.x / 2 - 28, 25)))
 					g_globals.unload = true;
+
 				if (ImGui::Button("Remove UID", ImVec2(window.x / 2 - 28, 25))) {
 					run_custom_script();
 				}

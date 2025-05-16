@@ -1,6 +1,6 @@
 #pragma once
 #include "pch.h"
-#include "rD3D11.h"
+#include "directx.h"
 
 namespace SDK {
 	class UObject;
@@ -20,9 +20,15 @@ public:
 		PUNICODE_STRING dll_name,
 		PVOID* base_address);
 	fn_ldr_load_dll o_ldr_load_dll = nullptr;
+
+	typedef HMODULE (WINAPI* fn_loadlibrarya)(LPCSTR lplib_filename);
+	fn_loadlibrarya o_load_librarya = nullptr;
 	
 	typedef HMODULE (WINAPI* fn_load_libraryw)(LPCWSTR lplib_filename);
 	fn_load_libraryw o_load_libraryw = nullptr;
+
+	typedef HMODULE (WINAPI* fn_loadlibraryexa)(LPCSTR lpLibFileName, HANDLE hFile, DWORD dwFlags);
+	fn_loadlibraryexa o_loadlibraryexa = nullptr;
 
 	typedef HMODULE (WINAPI* fn_loadlibraryexw)(LPCWSTR lpLibFileName, HANDLE hFile, DWORD dwFlags);
 	fn_loadlibraryexw o_loadlibraryexw = nullptr;
@@ -56,7 +62,9 @@ public:
 	LPVOID* p_procevent = 0x00;
 	LPVOID p_ldrloaddll = 0x00;
 	LPVOID p_loadlibraryw = 0x00;
+	LPVOID p_loadlibrarya = 0x00;
 	LPVOID p_createprocessw = 0x00;
+	LPVOID p_loadlibraryexa = 0x00;
 	LPVOID p_loadlibraryexw = 0x00;
 	LPVOID p_getprocaddress = 0x00;
 private:
@@ -79,10 +87,14 @@ extern void WINAPI hk_draw_indexed(ID3D11DeviceContext* pContext, UINT IndexCoun
 
 extern HRESULT hk_resize_buffers(IDXGISwapChain* pThis, UINT BufferCount, UINT Width, UINT Height, DXGI_FORMAT NewFormat, UINT SwapChainFlags);
 
+extern HMODULE WINAPI hk_load_librarya(LPCSTR lplib_filename);
+
 extern HMODULE WINAPI hk_load_libraryw(LPCWSTR lplib_filename);
 
 extern BOOL WINAPI hk_createprocessw(LPCWSTR lpApplicationName, LPWSTR lpCommandLine, LPSECURITY_ATTRIBUTES lpProcessAttributes, LPSECURITY_ATTRIBUTES lpThreadAttributes, BOOL bInheritHandles, DWORD dwCreationFlags, LPVOID lpEnvironment, LPCWSTR lpCurrentDirectory, LPSTARTUPINFOW lpStartupInfo, LPPROCESS_INFORMATION lpProcessInformation);
 
 extern DWORD WINAPI hk_get_proc_address(HMODULE hModule, LPCSTR lpProcName);
+
+extern HMODULE WINAPI hk_loadlibraryexa(LPCSTR lpLibFileName, HANDLE hFile, DWORD dwFlags);
 
 extern HMODULE WINAPI hk_loadlibraryexw(LPCWSTR lpLibFileName, HANDLE hFile, DWORD dwFlags);

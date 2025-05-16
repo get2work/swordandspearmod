@@ -1,5 +1,5 @@
 #include "pch.h"
-#include "rD3D11.h"
+#include "directx.h"
 #include <imgui.h>
 #include "imgui/imgui_impl_dx11.h"
 #include "imgui/imgui_impl_win32.h"
@@ -9,50 +9,31 @@
 #include "esp.h"
 #include "misc.h"
 
-// Flag to check if ImGui has been initialized
-bool ImGui_Initialised = false;
-
-// Window class and handle
-HWND WindowHwnd;
-
-namespace Process {
-    WNDPROC WndProc;
-    int WindowWidth;
-    int WindowHeight;
-    LPCSTR Title;
-    LPCSTR ClassName;
-    LPCSTR Path;
-}
-
 // Forward declaration of ImGui WndProc handler
 extern LRESULT ImGui_ImplDX11_WndProcHandler(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam);
 
 // Custom window procedure
-LRESULT CALLBACK hWndProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam) {
+auto CALLBACK hWndProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam) -> LRESULT {
     if (g_globals.unload)
-        return CallWindowProc(Process::WndProc, hwnd, uMsg, wParam, lParam);
+        return CallWindowProc(g_dx.window.proc, hwnd, uMsg, wParam, lParam);
 
     ImGui_ImplDX11_WndProcHandler(hwnd, uMsg, wParam, lParam);
 
-    return CallWindowProc(Process::WndProc, hwnd, uMsg, wParam, lParam);
+    return CallWindowProc(g_dx.window.proc, hwnd, uMsg, wParam, lParam);
 }
 
 // Hooked Present function
-HRESULT WINAPI hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT Flags)
+auto WINAPI hk_present(IDXGISwapChain* p_swapchain, UINT sync_interval, UINT flags) -> HRESULT
 {
     // Check if unload key is pressed
-    if (GetAsyncKeyState(VK_DELETE) & 1) {
+    if (GetAsyncKeyState(VK_DELETE) & 1 || g_globals.unload) {
         g_globals.unload = true;
-        return g_hk.o_present(pSwapChain, SyncInterval, Flags);
+        return g_hk.o_present(p_swapchain, sync_interval, flags);
     }
 
-    // Check if unload flag is set
-    if (g_globals.unload)
-        return g_hk.o_present(pSwapChain, SyncInterval, Flags);
-
     // Initialize ImGui if not already initialized
-    if (!ImGui_Initialised) {
-        if (rd11.InitD3DDraw(pSwapChain)) {
+    if (!g_menu.initialized_imgui()) {
+        if (g_dx.init_dx_draw(p_swapchain)) {
             ImGui::CreateContext();
 
             ImGuiIO& io = ImGui::GetIO(); (void)io;
@@ -62,17 +43,17 @@ HRESULT WINAPI hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT Fl
             g_menu.initialize();
 
             DXGI_SWAP_CHAIN_DESC Desc;
-            pSwapChain->GetDesc(&Desc);
-            WindowHwnd = Desc.OutputWindow;
+            p_swapchain->GetDesc(&Desc);
+            g_dx.window.hwnd = Desc.OutputWindow;
 
-            ImGui_ImplWin32_Init(WindowHwnd);
-            ImGui_ImplDX11_Init(rd11.pDevice, rd11.pContext);
+            ImGui_ImplWin32_Init(g_dx.window.hwnd);
+            ImGui_ImplDX11_Init(g_dx.p_device, g_dx.p_context);
             ImGui_ImplDX11_CreateDeviceObjects();
 
             //io.ImeWindowHandle = WindowHwnd;
-            Process::WndProc = (WNDPROC)SetWindowLongPtr(WindowHwnd, GWLP_WNDPROC, (LONG_PTR)hWndProc);
+            g_dx.window.proc = (WNDPROC)SetWindowLongPtr(g_dx.window.hwnd, GWLP_WNDPROC, (LONG_PTR)hWndProc);
 
-            ImGui_Initialised = true;
+            g_menu.imgui_setup_done();
         }
         else {
             g_globals.print("Failed to initialize device\n");
@@ -106,67 +87,67 @@ HRESULT WINAPI hk_present(IDXGISwapChain* pSwapChain, UINT SyncInterval, UINT Fl
     ImGui::EndFrame();
     ImGui::Render();
 
-    rd11.pContext->OMSetRenderTargets(1, &rd11.pRenderTargetView, NULL);
+    g_dx.p_context->OMSetRenderTargets(1, &g_dx.p_rendertargetview, NULL);
     ImGui_ImplDX11_RenderDrawData(ImGui::GetDrawData());
 
-    return g_hk.o_present(pSwapChain, SyncInterval, Flags);
+    return g_hk.o_present(p_swapchain, sync_interval, flags);
 }
 
 // Hooked DrawIndexed function
-void WINAPI hk_draw_indexed(ID3D11DeviceContext* pContext, UINT IndexCount, UINT StartIndexLocation, INT BaseVertexLocation) {
+auto WINAPI hk_draw_indexed(ID3D11DeviceContext* p_context, UINT index_count, UINT start_index_location, INT base_vertex_location) -> void {
 
 }
 
 // Hooked ResizeBuffers function
-HRESULT hk_resize_buffers(IDXGISwapChain* pThis, UINT BufferCount, UINT Width, UINT Height, DXGI_FORMAT NewFormat, UINT SwapChainFlags) {
-    
-    if (rd11.pRenderTargetView) {
-        rd11.pContext->OMSetRenderTargets(0, 0, 0);
-        rd11.pRenderTargetView->Release();
-        rd11.pRenderTargetView = nullptr; // Set the pointer to null after releasing
+auto hk_resize_buffers(IDXGISwapChain* p_this, UINT buffer_count, UINT width, UINT height, DXGI_FORMAT new_format, UINT swapchain_flags) -> HRESULT {
+    if (g_dx.p_rendertargetview) {
+        g_dx.p_context->OMSetRenderTargets(0, 0, 0);
+        safe_release(g_dx.p_rendertargetview);
     }
 
-    HRESULT hr = g_hk.o_resize_buffers(pThis, BufferCount, Width, Height, NewFormat, SwapChainFlags);
+    const auto& orig = g_hk.o_resize_buffers(p_this, buffer_count, width, height, new_format, swapchain_flags);
+
+    if (FAILED(orig)) {
+        // Perform error handling here!
+        return orig;
+    }
+
+    if (!g_dx.p_device || !g_dx.p_context) {
+        // Perform error handling here!
+        return orig;
+    }
+
+    ID3D11Texture2D* p_buffer;
+    auto hr = p_this->GetBuffer(0, IID_PPV_ARGS(&p_buffer));
 
     if (FAILED(hr)) {
         // Perform error handling here!
-        return hr;
+        return orig;
     }
 
-    if (!rd11.pDevice || !rd11.pContext) {
-        // Perform error handling here!
-        return E_FAIL;
-    }
-
-    ID3D11Texture2D* pBuffer;
-    hr = pThis->GetBuffer(0, IID_PPV_ARGS(&pBuffer));
-    if (FAILED(hr)) {
-        // Perform error handling here!
-        return hr;
-    }
-
-    hr = rd11.pDevice->CreateRenderTargetView(pBuffer, NULL, &rd11.pRenderTargetView);
-    pBuffer->Release(); // Release the buffer regardless of the result
+    hr = g_dx.p_device->CreateRenderTargetView(p_buffer, NULL, &g_dx.p_rendertargetview);
+    safe_release(p_buffer);
+    // Release the buffer regardless of the result
 
     if (FAILED(hr)) {
         // Perform error handling here!
-        return hr;
+        return orig;
     }
 
-    rd11.pContext->OMSetRenderTargets(1, &rd11.pRenderTargetView, NULL);
+    g_dx.p_context->OMSetRenderTargets(1, &g_dx.p_rendertargetview, NULL);
 
     // Set up the viewport.
     D3D11_VIEWPORT vp = {};
-    vp.Width = (FLOAT)Width;
-    vp.Height = (FLOAT)Height;
+    vp.Width = (FLOAT)width;
+    vp.Height = (FLOAT)height;
     vp.MinDepth = 0.0f;
     vp.MaxDepth = 1.0f;
     vp.TopLeftX = 0;
     vp.TopLeftY = 0;
-    rd11.pContext->RSSetViewports(1, &vp);
+    g_dx.p_context->RSSetViewports(1, &vp);
 
     g_menu.on_devicelost();
     g_menu.on_devicereset();
 
-    return hr;
+    return orig;
 }

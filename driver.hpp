@@ -1,6 +1,5 @@
 #pragma once
 #include "pch.h"
-//#include "globals.h"
 
 enum INSTRUCTIONS
 {
@@ -16,6 +15,7 @@ enum INSTRUCTIONS
     READ_PROCESS_MEMORY64,
     WRITE_PROCESS_MEMORY64
 };
+
 typedef struct _NULL_MEMORY
 {
     ULONG instruction;
@@ -27,10 +27,11 @@ typedef struct _NULL_MEMORY
     BOOLEAN req_base;
     void* output;
     const char* module_name;
-    PVOID allocate_base;//分配得到的地址
+    PVOID allocate_base;
     DWORD protect;
     PVOID64 address64;
     PVOID64 buffer_address64;
+
 }NULL_MEMORY, * PNULL_MEMORY;
 
 class my_driver
@@ -44,13 +45,12 @@ public:
         static my_driver p_object;
         return p_object;
     }
-    BOOL send_instruction(PNULL_MEMORY pParam)
+    BOOL send_instruction(PNULL_MEMORY p_parameter)
     {
         auto h_win32u = LoadLibrary(L"win32u.dll");
 
         if (h_win32u == NULL)
         {
-           // g_globals.print("[!] driver->send_instruction failed LoadLibrary win32u\n");
             return FALSE;
         }
 
@@ -58,17 +58,17 @@ public:
 
         if (hooked_function == NULL)
         {
-           // g_globals.print("[!] driver->send_instruction failed NtQueryCompositionSurfaceStatistics\n");
             return FALSE;
         }
 
-        auto func = static_cast<uint64_t(_stdcall*)(PNULL_MEMORY)>(hooked_function);
-        func(pParam);
+        auto driver_function = static_cast<uint64_t(_stdcall*)(PNULL_MEMORY)>(hooked_function);
+
+        driver_function(p_parameter);
         return TRUE;
     }
     BOOL read_process_memory(ULONG pid, PVOID address, PVOID buffer, DWORD size)
     {
-        NULL_MEMORY msg;
+        NULL_MEMORY msg{};
         msg.instruction = READ_PROCESS_MEMORY;
         msg.pid = pid;
         msg.address = (UINT_PTR)address;
@@ -79,7 +79,7 @@ public:
     }
     BOOL read_process_memory64(ULONG pid, PVOID64 address64, PVOID64 buffer64, DWORD size)
     {
-        NULL_MEMORY msg;
+        NULL_MEMORY msg{};
         msg.instruction = READ_PROCESS_MEMORY64;
         msg.pid = pid;
         msg.address64 = address64;
@@ -90,7 +90,7 @@ public:
     }
     BOOL write_process_memory(ULONG pid, PVOID address, PVOID buffer, DWORD size)
     {
-        NULL_MEMORY msg;
+        NULL_MEMORY msg{};
         msg.instruction = WRITE_PROCESS_MEMORY;
         msg.pid = pid;
         msg.address = (UINT_PTR)address;
@@ -101,7 +101,7 @@ public:
 
     BOOL write_process_memory64(ULONG pid, PVOID64 address64, PVOID64 buffer64, DWORD size)
     {
-        NULL_MEMORY msg;
+        NULL_MEMORY msg{};
         msg.instruction = WRITE_PROCESS_MEMORY64;
         msg.pid = pid;
         msg.address64 = address64;
@@ -111,7 +111,7 @@ public:
     }
     PVOID allocate_process_memory(ULONG pid, ULONGLONG size, DWORD protect)
     {
-        NULL_MEMORY msg;
+        NULL_MEMORY msg{};
         msg.instruction = ALLOCATE_MEMORY;
         msg.pid = pid;
         msg.address = NULL;
@@ -123,7 +123,7 @@ public:
     }
     BOOL free_process_memory(ULONG pid, PVOID base)
     {
-        NULL_MEMORY msg;
+        NULL_MEMORY msg{};
         msg.instruction = FREE_MEMORY;
         msg.pid = pid;
         msg.address = (UINT_PTR)base;
@@ -132,7 +132,7 @@ public:
     }
     BOOL protect_memory(ULONG pid, UINT_PTR base, ULONGLONG size, DWORD protection)
     {
-        NULL_MEMORY msg;
+        NULL_MEMORY msg{};
         msg.instruction = PROTECT_MEMORY;
         msg.pid = pid;
         msg.address = (UINT_PTR)base;
@@ -143,20 +143,19 @@ public:
     }
     PVOID open_process(ULONG pid)
     {
-        NULL_MEMORY msg;
+        NULL_MEMORY msg{};
         msg.instruction = OPEN_PROCESS;
         msg.pid = pid;
         msg.address = NULL;
         msg.buffer_address = NULL;
         msg.size = 0;
         msg.protect = NULL;
-       // g_globals.print("open process\n");
         send_instruction(&msg);
         return msg.buffer_address;
     }
 private:
-    my_driver(const my_driver&) = delete; //禁用新建操作
-    my_driver& operator = (const my_driver&) = delete;//禁用复制操作
+    my_driver(const my_driver&) = delete;
+    my_driver& operator = (const my_driver&) = delete;
 };
 
 extern my_driver& driver();
