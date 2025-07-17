@@ -1,0 +1,9 @@
+C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/vcpkg/pkgs/pugixml_x64-windows/lib/pugixml.lib
+C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/vcpkg/pkgs/pugixml_x64-windows/bin/pugixml.dll
+C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/vcpkg/pkgs/pugixml_x64-windows/lib/cmake/pugixml/pugixml-targets.cmake
+C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/vcpkg/pkgs/pugixml_x64-windows/lib/cmake/pugixml/pugixml-targets-release.cmake
+C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/vcpkg/pkgs/pugixml_x64-windows/lib/cmake/pugixml/pugixml-config-version.cmake
+C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/vcpkg/pkgs/pugixml_x64-windows/lib/cmake/pugixml/pugixml-config.cmake
+C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/vcpkg/pkgs/pugixml_x64-windows/lib/pkgconfig/pugixml.pc
+C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/vcpkg/pkgs/pugixml_x64-windows/include/pugiconfig.hpp
+C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/vcpkg/pkgs/pugixml_x64-windows/include/pugixml.hpp

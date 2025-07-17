@@ -1,23 +1,19 @@
 #include "pch.h"
 #include "directx.h"
-#include <imgui.h>
-#include "imgui/imgui_impl_dx11.h"
-#include "imgui/imgui_impl_win32.h"
+
+#include <imgui_impl_dx11.h>
+#include <imgui_impl_win32.h>
 #include "globals.h"
 #include "menu.h"
 #include "render.h"
 #include "esp.h"
 #include "misc.h"
 
-// Forward declaration of ImGui WndProc handler
-extern LRESULT ImGui_ImplDX11_WndProcHandler(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam);
-
 // Custom window procedure
 auto CALLBACK hWndProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam) -> LRESULT {
     if (g_globals.unload)
         return CallWindowProc(g_dx.window.proc, hwnd, uMsg, wParam, lParam);
 
-    ImGui_ImplDX11_WndProcHandler(hwnd, uMsg, wParam, lParam);
 
     return CallWindowProc(g_dx.window.proc, hwnd, uMsg, wParam, lParam);
 }

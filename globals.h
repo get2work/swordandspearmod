@@ -13,15 +13,15 @@ enum class e_esp {
 
 class c_globals {
 public:
-	SDK::UEngine* engine;
-	SDK::UGameViewportClient* view_port;
-	SDK::UWorld* world;
-	SDK::ULocalPlayer* local;
-	SDK::APlayerController* controller;
-	SDK::UGameInstance* game_instance;
-	SDK::UGameplayStatics* gameplay_statics;
-	SDK::APawn* local_pawn;
-	SDK::ACharacter* local_character;
+	SDK::UEngine* engine = nullptr;
+	SDK::UGameViewportClient* view_port = nullptr;
+	SDK::UWorld* world = nullptr;
+	SDK::ULocalPlayer* local = nullptr;
+	SDK::APlayerController* controller = nullptr;
+	SDK::UGameInstance* game_instance = nullptr;
+	SDK::UGameplayStatics* gameplay_statics = nullptr;
+	SDK::APawn* local_pawn = nullptr;
+	SDK::ACharacter* local_character = nullptr;
 
 	bool unload = false;
 	bool bprocevent = false;

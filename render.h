@@ -1,13 +1,9 @@
 #pragma once
-#include <string>
-#include <sstream>
-#include <stdint.h>
+#include "pch.h"
 #include "directx.h"
 
-#include <imgui.h>
-#include <imgui_internal.h>
-#include "imgui/imgui_impl_dx11.h"
-#include "imgui/imgui_impl_win32.h"
+#include <imgui_impl_dx11.h>
+#include <imgui_impl_win32.h>
 
 #include "SDK/Engine_classes.hpp"
 

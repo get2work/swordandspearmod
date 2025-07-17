@@ -178,6 +178,10 @@ class UFunction* UClass::GetFunction(const std::string& ClassName, const std::st
 			
 		for (UField* Field = Clss->Children; Field; Field = Field->Next)
 		{
+			if (!Field)
+				continue;
+
+			printf("Checking field: %s\n", Field->GetName().c_str());
 			if(Field->HasTypeFlag(EClassCastFlags::Function) && Field->GetName() == FuncName)
 				return static_cast<class UFunction*>(Field);
 		}

@@ -1,3 +1,5 @@
+#include "pch.h"
+
 #include "menu.h"
 #define NOMINMAX
 
@@ -7,11 +9,9 @@
 //#include "helpers/math.hpp"
 #include "ui.h"
 //#include "config.hpp"
-#include <array>
 
-#define IMGUI_DEFINE_MATH_OPERATORS
-#include "imgui/imgui_impl_dx11.h"
-#include "imgui/imgui_impl_win32.h"
+#include <imgui_impl_dx11.h>
+#include <imgui_impl_win32.h>
 #include "render.h"
 #include "config.hpp"
 
@@ -166,6 +166,11 @@ void c_menu::toggle() {
 	_visible = !_visible;
 }
 
+//define ImVec4 +operator
+ImVec4 add_vector4d(const ImVec4& lhs, const ImVec4& rhs) {
+	return ImVec4(lhs.x + rhs.x, lhs.y + rhs.y, lhs.z + rhs.z, lhs.w + rhs.w);
+}
+
 void c_menu::setup_colors() {
 	auto& style = ImGui::GetStyle();
 	style.Colors[ImGuiCol_Border] = accent;
@@ -196,8 +201,8 @@ void c_menu::setup_colors() {
 	style.Colors[ImGuiCol_TitleBgCollapsed] = background;
 	style.Colors[ImGuiCol_PopupBg] = ImVec4(0.02f, 0.f, 0.05f, 1.f);
 	style.Colors[ImGuiCol_Button] = background;
-	style.Colors[ImGuiCol_ButtonActive] = background + ImVec4(0.1f, 0.1f, 0.1f, 0.1f);
-	style.Colors[ImGuiCol_ButtonHovered] = background + ImVec4(0.1f, 0.1f, 0.1f, 0.1f);
+	style.Colors[ImGuiCol_ButtonActive] = add_vector4d(background, ImVec4(0.1f, 0.1f, 0.1f, 0.1f));
+	style.Colors[ImGuiCol_ButtonHovered] = add_vector4d(background, ImVec4(0.1f, 0.1f, 0.1f, 0.1f));
 	style.Colors[ImGuiCol_ModalWindowDimBg] = ImVec4(0.05f, 0.05f, 0.05f, 0.2f);
 	//style.Colors[ImGuiCol_ModalWindowDimBg] = ImVec4(0.05f, 0.05f, 0.05f, 0.2f);
 }

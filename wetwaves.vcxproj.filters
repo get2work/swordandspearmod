@@ -8,12 +8,6 @@
     <ClCompile Include="present.cpp">
       <Filter>hooks</Filter>
     </ClCompile>
-    <ClCompile Include="imgui\imgui_impl_dx11.cpp">
-      <Filter>drawing\imgui</Filter>
-    </ClCompile>
-    <ClCompile Include="imgui\imgui_impl_win32.cpp">
-      <Filter>drawing\imgui</Filter>
-    </ClCompile>
     <ClCompile Include="menu.cpp">
       <Filter>menu</Filter>
     </ClCompile>
@@ -127,9 +121,6 @@
     <Filter Include="drawing\d3d11">
       <UniqueIdentifier>{06c777c5-5cc7-44db-a587-e3b953b56b5e}</UniqueIdentifier>
     </Filter>
-    <Filter Include="drawing\imgui">
-      <UniqueIdentifier>{a9b0cfb8-6bce-4a35-8b1f-f65a10ca44d7}</UniqueIdentifier>
-    </Filter>
     <Filter Include="drawing\fonts">
       <UniqueIdentifier>{84d6a9aa-f0b9-4866-9916-e03a3bb60bfc}</UniqueIdentifier>
     </Filter>
@@ -164,12 +155,6 @@
     </ClInclude>
     <ClInclude Include="hooks.h">
       <Filter>hooks</Filter>
-    </ClInclude>
-    <ClInclude Include="imgui\imgui_impl_dx11.h">
-      <Filter>drawing\imgui</Filter>
-    </ClInclude>
-    <ClInclude Include="imgui\imgui_impl_win32.h">
-      <Filter>drawing\imgui</Filter>
     </ClInclude>
     <ClInclude Include="globals.h" />
     <ClInclude Include="menu.h">
@@ -242,5 +227,9 @@
     <ClInclude Include="directx.h">
       <Filter>drawing\d3d11</Filter>
     </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="vcpkg.json" />
+    <None Include="vcpkg-configuration.json" />
   </ItemGroup>
 </Project>

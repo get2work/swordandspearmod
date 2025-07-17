@@ -1,0 +1,11 @@
+prefix=C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/x64-windows-static-md/vcpkg/pkgs/pugixml_x64-windows-static-md/debug
+exec_prefix=${prefix}
+includedir=C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/x64-windows-static-md/vcpkg/pkgs/pugixml_x64-windows-static-md/debug/include
+libdir=C:/Users/dev.DESKTOP-Q7BA7UO/source/repos/get2work/swordandspearmod/vcpkg_installed/x64-windows-static-md/vcpkg/pkgs/pugixml_x64-windows-static-md/debug/lib
+
+Name: pugixml
+Description: Light-weight, simple and fast XML parser for C++ with XPath support.
+URL: https://pugixml.org/
+Version: 1.14
+Cflags: -I${includedir}
+Libs: -L${libdir} -lpugixml

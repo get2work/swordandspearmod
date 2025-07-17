@@ -1,0 +1,15 @@
+{
+    "name": "crackhack",
+    "version-string": "0.0.1",
+    "license": "MIT",
+    "dependencies": [
+        "pugixml",
+        {
+            "name": "imgui",
+            "features": [
+                "dx11-binding",
+                "win32-binding"
+            ]
+        }
+    ]
+}

@@ -1,7 +1,5 @@
 #pragma once
 #include "pch.h"
-#include <imgui.h>
-#include <imgui_internal.h>
 #include "SDK/Engine_classes.hpp"
 
 enum class e_tab {

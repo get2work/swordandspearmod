@@ -1,0 +1,6 @@
+# ninja log v6
+6	48	7691098990086462	CMakeFiles/pugixml-shared.dir/scripts/pugixml_dll.rc.res	f6c407ac25b260d7
+10	730	7691098990126430	CMakeFiles/pugixml-shared.dir/src/pugixml.cpp.obj	4065689b0cd59339
+730	812	7691098998005060	pugixml.dll	9a1df0ed7db1759d
+730	812	7691098998005060	pugixml.lib	9a1df0ed7db1759d
+812	863	7691098998165045	CMakeFiles/install.util	ee86c9cb5f4cb7e3

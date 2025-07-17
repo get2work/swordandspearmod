@@ -1,10 +1,8 @@
+#include "pch.h"
+
 #include "ui.h"
 #include "menu.h"
 
-#include <deque>
-#include <algorithm>
-#include <vector>
-#include <imconfig.h>
 
 //template <class T>
 //bool ComboForSkins(const char* label, std::vector current_item, bool(*items_getter)(void* data, int idx, const char** out_text), void* data, int items_count, int popup_max_height_in_items = -1) {
@@ -32,7 +30,6 @@ bool ImGui::ToggleButton(const char* label, bool* v, const ImVec2& size_arg)
 	if (!ImGui::ItemAdd(bb, id))
 		return false;
 
-	if (window->Flags & ImGuiItemFlags_ButtonRepeat) flags |= ImGuiButtonFlags_Repeat;
 	bool hovered, held;
 	bool pressed = ImGui::ButtonBehavior(bb, id, &hovered, &held, flags);
 
@@ -334,7 +331,13 @@ bool ImGui::Hotkey(const char* label, int* k, int* keymode)
         if (g.ActiveId != id) {
             // Start edition
             memset(io.MouseDown, 0, sizeof(io.MouseDown));
-            memset(io.KeysDown, 0, sizeof(io.KeysDown));
+            
+			// Reset key
+			for (auto i = 0; i < sizeof(io.KeysData); i++) {
+				if (io.KeysData[i].Down) {
+					io.KeysData[i].Down = false;
+				}
+			}
             *k = 0;
         }
         ImGui::SetActiveID(id, window);
@@ -374,8 +377,8 @@ bool ImGui::Hotkey(const char* label, int* k, int* keymode)
             }
         }
         if (!value_changed) {
-            for (auto i = VK_BACK; i <= VK_RMENU; i++) {
-                if (io.KeysDown[i]) {
+            for (auto i = 0; i <= sizeof(io.KeysData); i++) {
+                if (io.KeysData[i].Down) {
                     key = i;
                     value_changed = true;
                     ImGui::ClearActiveID();
